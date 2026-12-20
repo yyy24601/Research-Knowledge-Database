@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2506.15201",
+  "doi": null,
+  "title": "Privacy-Shielded Image Compression: Defending Against Exploitation from Vision-Language Pretrained Models",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "27b94230f13dab35095bc25c",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2506.15201v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.15201v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.15201",
+  "source_sha256": "2362971d8eccffee57788da681059c4e50f8c50df79baa244e8f83c16cb1dd70",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A flexible coding method for image compression that can produce bitstreams with multiple decoding options.",
+    "research_problem": "A flexible coding method that can produce bitstreams with multiple decoding options",
+    "research_question": "A flexible coding method",
+    "motivation": "To protect users' privacy",
+    "key_insight": "Privacy-Shielded Image Compression",
+    "contributions": "Privacy-Shielded Image Compression",
+    "key_findings": "A flexible coding method"
+  }
+}

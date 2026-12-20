@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2502.04573",
+  "doi": null,
+  "title": "Zero-shot Meta-learning for Tabular Prediction Tasks with Adversarially Pre-trained Transformer",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "23e36b796a4811429e22c842",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2502.04573v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.04573v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.04573",
+  "source_sha256": "e972f7cf9ca0cca269be2c5be75c62f60217fff7c8153e619d429b1e8b8a021b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Adversarily Pre-trained Transformer",
+    "motivation": "APT is pre-trained with adversarial synthetic data agents",
+    "key_insight": "Adversarily Pre-trained Transformer",
+    "contributions": "Adversarily Pre-trained Transformer",
+    "methodology": "Adversarially Pre-trained Transformer"
+  }
+}

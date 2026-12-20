@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2502.15809",
+  "doi": null,
+  "title": "Black Sheep in the Herd: Playing with Spuriously Correlated Attributes for Vision-Language Recognition",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "27b40f96dbab98dcb599065e",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2502.15809v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.15809v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.15809",
+  "source_sha256": "145639573a88c9283324360a74808130435e7e5e0921f8e2aa7ef496e80f658f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new state-of-the-art benchmark for visual-language models.",
+    "research_question": "We propose Spurious Attribute Probing (SAP) to significantly enhance the generalization of existing attribute-based methods",
+    "motivation": "A state-of-the-art benchmark",
+    "novelty": "Spurious Attribute Probing (SAP)",
+    "conclusion": "Spurious Attribute Probing and SAS significantly enhance the generalization of existing attribute-based methods",
+    "contributions": "Spurious Attribute Probing and Spurious Attribute Shielding",
+    "key_findings": "Spurious Attribute Probing and SAS"
+  }
+}

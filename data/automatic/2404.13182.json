@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2404.13182",
+  "doi": null,
+  "title": "Spectral Convolutional Conditional Neural Processes",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "28d906b91f9eeb861410d53d",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2404.13182v7",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.13182v7",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.13182",
+  "source_sha256": "9550a7b99c11e9d3012bc188f1e478b9fa5187688a8c1491765e9f7e95212484",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose spectral ConvCNPs, which perform global convolution in the frequency domain.",
+    "research_problem": "Convolutional conditional neural processes",
+    "novelty": "We propose spectral ConvCNPs, which perform global convolution in the frequency domain.",
+    "key_insight": "Convolutional conditional neural processes",
+    "key_findings": "We validate the effectiveness of spectral ConvCNPs on both synthetic and real-world datasets"
+  }
+}

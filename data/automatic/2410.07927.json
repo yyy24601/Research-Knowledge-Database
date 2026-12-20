@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2410.07927",
+  "doi": null,
+  "title": "Efficient Reinforcement Learning with Large Language Model Priors",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "1e513f46a235d6f26d957f2a",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2410.07927v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.07927v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.07927",
+  "source_sha256": "58503fef1a2fce79ac9307fb76d5ff1b859739ad381e63b4a4ced11cce72bd6c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose to integrate large language models into RL frameworks through Bayesian inference methods, using variational inference and direct posterior sampling.",
+    "novelty": "incorporating LLM-based action priors into RL frameworks",
+    "key_insight": "Bayesian inference and direct posterior sampling",
+    "contributions": "incorporating LLM-based action priors into RL frameworks"
+  }
+}

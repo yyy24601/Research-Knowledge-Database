@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2505.14681",
+  "doi": null,
+  "title": "Two Experts Are All You Need for Steering Thinking: Reinforcing Cognitive Effort in MoE Reasoning Models Without Additional Training",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "28187c886d58323a056a852a",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2505.14681v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.14681v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.14681",
+  "source_sha256": "211558566271f8c07c47120d0a34026c377712d1215859a7c094cddad89fd709",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Reinforcing Cognitive Experts (RICE) is a novel inference-time steering methodology for large reasoning models."
+  }
+}

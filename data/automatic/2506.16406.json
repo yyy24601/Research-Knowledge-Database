@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2506.16406",
+  "doi": null,
+  "title": "Drag-and-Drop LLMs: Zero-Shot Prompt-to-Weights",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "2fbb5c267d99d1506e62af92",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2506.16406v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.16406v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.16406",
+  "source_sha256": "2474bee2531a0ca3fd73ebc257825ef5d8f91f56a8b84b47c2459af93980bbcd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We introduce prompt-conditioned parameter generation for large language models.",
+    "research_problem": "prompt-conditioned parameter generation",
+    "research_question": "textbfDrag-and-Drop LLMs (textitDnD)",
+    "motivation": "to reduce the cost of customizing large language models",
+    "key_insight": "TextbfDrag-and-Drop LLMs",
+    "contributions": "prompt-conditioned parameter generation",
+    "methodology": "prompt-conditioned parameter generation",
+    "key_findings": "prompt-conditioned parameter generation"
+  }
+}

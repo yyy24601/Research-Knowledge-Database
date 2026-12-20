@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2509.07617",
+  "doi": null,
+  "title": "Transferable Direct Prompt Injection via Activation-Guided MCMC Sampling",
+  "year": 2025,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "262e0804f59a7752a0f9fc11",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2509.07617v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.07617v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.07617",
+  "source_sha256": "e72fa989780cf6a748f2747969a884afdddc68a9a160971ee256f536cb71559f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an activations-guided prompt injection attack framework that enables gradient-free black-box attacks.",
+    "research_problem": "We propose an activations-guided prompt injection attack framework",
+    "research_question": "We propose an activations-guided prompt injection attack framework",
+    "novelty": "We propose an activations-guided prompt injection attack framework.",
+    "conclusion": "We propose an activations-guided prompt injection attack framework",
+    "research_gap": "We propose an activations-guided prompt injection attack framework.",
+    "key_insight": "A neural activations-guided prompt injection attack framework",
+    "contributions": "We propose an activations-guided prompt injection attack framework",
+    "methodology": "A activations-guided prompt injection attack framework",
+    "key_findings": "We propose an activations-guided prompt injection attack framework"
+  }
+}

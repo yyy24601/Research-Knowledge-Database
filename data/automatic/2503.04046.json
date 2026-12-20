@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2503.04046",
+  "doi": null,
+  "title": "Continual Optimization with Symmetry Teleportation for Multi-Task Learning",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "20a4118809fbcff6b75aad87",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.04046v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.04046v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.04046",
+  "source_sha256": "9c390cc53e09884329128a15a3cb327695774b22fa112010aaf94b29cf2425dc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Continual Optimization with Symmetry Teleportation (COST) is a novel approach based on Continual Optimization with Symmetry Teleportation (LoRA).",
+    "research_problem": "Continual Optimization with Symmetry Teleportation",
+    "research_question": "Continual Optimization with Symmetry Teleportation",
+    "motivation": "Continual Optimization with Symmetry Teleportation",
+    "novelty": "Continual Optimization with Symmetry Teleportation",
+    "conclusion": "Continual Optimization with Symmetry Teleportation",
+    "research_gap": "Continual Optimization with Symmetry Teleportation",
+    "key_insight": "Continual Optimization with Symmetry Teleportation",
+    "contributions": "Continual Optimization with Symmetry Teleportation",
+    "methodology": "Continual Optimization with Symmetry Teleportation",
+    "key_findings": "Continual Optimization with Symmetry Teleportation"
+  }
+}

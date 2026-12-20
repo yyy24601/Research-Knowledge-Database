@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2502.08146",
+  "doi": null,
+  "title": "Knowledge-Guided Wasserstein Distributionally Robust Optimization",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "1a617f317766f20cba813e6c",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2502.08146v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.08146v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.08146",
+  "source_sha256": "915938f01bebefa586f8ac0e96e7c6aa5ff7e8ba7ba1a2da839c3e87c6134549",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Knowledge-guided Wasserstein Distributionally Robust Optimization",
+    "motivation": "to leverage external knowledge and improve statistical efficiency",
+    "key_insight": "Knowledge-guided Wasserstein Distributionally Robust Optimization",
+    "contributions": "Knowledge-guided Wasserstein Distributionally Robust Optimization",
+    "methodology": "Knowledge-guided Wasserstein Distributionally Robust Optimization"
+  }
+}

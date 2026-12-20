@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2510.22124",
+  "doi": null,
+  "title": "Efficient Utility-Preserving Machine Unlearning with Implicit Gradient Surgery",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "2df2407b65fc40adfc295a2e",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2510.22124v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.22124v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.22124",
+  "source_sha256": "34f4048dd5d9ea4e73cba44f1c2c4050df77865704eba58b3fab89dfa51a8ea7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an implicit gradient surgery method to achieve efficient utility-preserving machine unlearning.",
+    "motivation": "to achieve better tradeoff results"
+  }
+}

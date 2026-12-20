@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2505.14009",
+  "doi": null,
+  "title": "Activation-Guided Consensus Merging for Large Language Models",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "295f94e75beaa04dfd444f3a",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2505.14009v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.14009v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.14009",
+  "source_sha256": "feed3b5f24b1dc1daf7c8543e109c889876fc04c27225b6fae5069288afc8ce4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel model merging framework that combines the neural mechanisms of the Large Language Models and the reasoning capabilities of System 2 and System 1.",
+    "research_question": "A model merging framework",
+    "motivation": "A novel model merging framework",
+    "novelty": "ACM consistently outperforms all baseline methods",
+    "key_insight": "textbfActivation-Guided textbfConsensus textbfMerging",
+    "contributions": "A novel model merging framework",
+    "key_findings": "ACM outperforms all baseline methods"
+  }
+}

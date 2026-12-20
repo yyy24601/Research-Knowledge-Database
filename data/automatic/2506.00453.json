@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2506.00453",
+  "doi": null,
+  "title": "TMetaNet: Topological Meta-Learning Framework for Dynamic Link Prediction",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "26f900c097ef7c200f9205c3",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2506.00453v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.00453v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.00453",
+  "source_sha256": "3398e26f19b570abbcc132524180848da6041bc19fd8d2b51572693ea3167a76",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "meta-learning and dynamic graph analysis"
+  }
+}

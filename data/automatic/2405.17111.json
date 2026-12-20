@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2405.17111",
+  "doi": null,
+  "title": "Diffusion Bridge AutoEncoders for Unsupervised Representation Learning",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "20a3759409ff14c26b04a2b2",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2405.17111v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.17111v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.17111",
+  "source_sha256": "d0b357c68269cf6a03e6959b82812882fa19661d404d8aa26a0ce2d59f7aa31a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address the information split problem",
+    "novelty": "z holds the full information of samples",
+    "key_findings": "DBAE generates high-fidelity samples in the unconditional generation"
+  }
+}

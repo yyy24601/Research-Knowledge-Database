@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2503.18483",
+  "doi": null,
+  "title": "Explaining Domain Shifts in Language: Concept erasing for Interpretable Image Classification",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "26f6f9e86264e910787e10ea",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.18483v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.18483v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.18483",
+  "source_sha256": "2eab0f7ce06d9afb8ee8e95d51f9f0bdd7e2028361cbbfa9a3716b73c6964662",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel Language-guided Concept-Erasing framework to mitigate the impact of domain-specific concepts on the final predictions of concept-based models.",
+    "research_problem": "Language-guided Concept-Erasing",
+    "research_question": "We propose a novel Language-guided Concept-Erasing framework",
+    "motivation": "to improve the out-of-distribution generalization of concept-based models",
+    "novelty": "We propose a novel Language-guided Concept-Erasing framework.",
+    "conclusion": "We propose a novel Language-guided Concept-Erasing framework.",
+    "research_gap": "We propose a novel Language-guided Concept-Erasing framework.",
+    "key_insight": "Language-guided Concept-Erasing",
+    "contributions": "A novel Language-guided Concept-Erasing framework",
+    "methodology": "Language-guided Concept-Erasing",
+    "key_findings": "We propose a novel Language-guided Concept-Erasing framework."
+  }
+}

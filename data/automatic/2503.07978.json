@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2503.07978",
+  "doi": null,
+  "title": "Detecting Backdoor Attacks in Federated Learning via Direction Alignment Inspection",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "17e4c44c7f9d23c80a6be1e5",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.07978v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.07978v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.07978",
+  "source_sha256": "92cff293674bea075588cb041829a5297f7db0cab6aafc1ea977d5f42078be86",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "AlignIns is a novel defense method designed to safeguard Federated Learning (FL) against backdoor attacks."
+  }
+}

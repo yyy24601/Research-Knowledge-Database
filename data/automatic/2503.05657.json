@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2503.05657",
+  "doi": null,
+  "title": "NoT: Federated Unlearning via Weight Negation",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "1d40cae4f510194f845e1424",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.05657v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.05657v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.05657",
+  "source_sha256": "7953b21cd64d4145b794276f304d96fd6211be3611e70fa71e962d3402232e81",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To overcome these limitations"
+  }
+}

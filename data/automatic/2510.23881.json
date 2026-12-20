@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2510.23881",
+  "doi": null,
+  "title": "Generating Creative Chess Puzzles",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "1e9d0f0487f929f694862fdd",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2510.23881v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.23881v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.23881",
+  "source_sha256": "38fa19c84551f162b98e9e0af0b53afebecc97f54ef7e1c9a525f439b7a713b7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "RL framework with novel rewards based on chess engine search statistics",
+    "research_question": "generating truly creative, aesthetic, and counter-intuitive outputs",
+    "motivation": "RL framework with novel rewards based on chess engine search statistics",
+    "novelty": "RL framework with novel rewards based on chess engine search statistics",
+    "research_gap": "RL framework with novel rewards based on chess engine search statistics",
+    "key_insight": "RL framework with novel rewards based on chess engine search statistics",
+    "contributions": "RL framework with novel rewards based on chess engine search statistics",
+    "key_findings": "RL framework with novel rewards based on chess engine search statistics"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2412.08222",
+  "doi": "10.1609/aaai.v39i20.35499",
+  "title": "Structured IB: Improving Information Bottleneck with Structured Feature Learning",
+  "year": 2025,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "181965de636d7d602179e696",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2412.08222v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2412.08222v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2412.08222",
+  "source_sha256": "5bceeb739b9385638d87d65ae0c21db1666ee80291197e0747da00432ef1adf5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Structured IB is a framework for investigating potential structured features.",
+    "motivation": "to improve the generalization, robustness, and interpretability of deep neural networks"
+  }
+}

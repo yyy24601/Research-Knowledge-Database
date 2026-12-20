@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2609.38998",
+  "doi": null,
+  "title": "Not all solutions are created equal: An analytical dissociation of functional and representational similarity in deep linear neural networks",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "2eb3b38df1653a6d0a759e85",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2609.38998v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.38998v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.38998",
+  "source_sha256": "694f5fda8ab5ac2f35e4512d3383336825a432a3cc03dc9ee5f7d13e94bbfe2d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel representational alignment approach to the decoding and comparison of neural representations of neural networks.",
+    "motivation": "To explore the representational and functional properties of neural networks",
+    "methodology": "A two-layer linear network"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2402.14648",
+  "doi": null,
+  "title": "Rethinking Invariance Regularization in Adversarial Training to Improve Robustness-Accuracy Trade-off",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "1d35673dab5acde71c8525fd",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2402.14648v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.14648v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.14648",
+  "source_sha256": "dbe9f1394166cf6561521863fc0614e6c4ea5ce20c76ce664a455f946f9cfd3a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Asymmetric Representation-regularized Adversarial Training (ARAT) addresses two key issues: gradient conflict and mixture distribution problem.",
+    "research_problem": "Asymmetric Representation-regularized Adversarial Training",
+    "research_question": "Asymmetric Representation-regularized Adversarial Training",
+    "motivation": "Asymmetric Representation-regularized Adversarial Training",
+    "novelty": "Asymmetric Representation-regularized Adversarial Training",
+    "conclusion": "Asymmetric Representation-regularized Adversarial Training",
+    "research_gap": "Asymmetric Representation-regularized Adversarial Training",
+    "key_insight": "Asymmetric Representation-regularized Adversarial Training",
+    "contributions": "Asymmetric Representation-regularized Adversarial Training",
+    "methodology": "Asymmetric Representation-regularized Adversarial Training",
+    "key_findings": "Asymmetric Representation-regularized Adversarial Training"
+  }
+}

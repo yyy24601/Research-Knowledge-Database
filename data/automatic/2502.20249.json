@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2502.20249",
+  "doi": null,
+  "title": "Enhancing 3D Gaze Estimation in the Wild using Weak Supervision with Gaze Following Labels",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "2f4f9cea527096c34f57ef5a",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2502.20249v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.20249v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.20249",
+  "source_sha256": "e6315267f05f52595a91937a6b611ad552ec4c9a968f080c56d7c84e3247e7d4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel self-training framework for 3D gaze estimation in unconstrained environments.",
+    "research_problem": "Accurate 3D gaze estimation in unconstrained real-world environments",
+    "research_question": "A novel Self-Training Weakly-Supervised Gaze Estimation framework",
+    "motivation": "to address state-of-the-art",
+    "novelty": "A novel Self-Training Weakly-Supervised Gaze Estimation framework",
+    "conclusion": "A novel self-training framework for 3D gaze estimation",
+    "research_gap": "A novel Self-Training Weakly-Supervised Gaze Estimation framework",
+    "key_insight": "A novel Self-Training Weakly-Supervised Gaze Estimation framework",
+    "contributions": "A novel self-training framework for 3D gaze estimation",
+    "key_findings": "A novel self-training framework for 3D gaze estimation"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2506.12994",
+  "doi": null,
+  "title": "Differentially Private Bilevel Optimization: Efficient Algorithms with Near-Optimal Rates",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "1f9b2586cfc24395163f3e76",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2506.12994v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.12994v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.12994",
+  "source_sha256": "a6137834de9580d88d04a1f2dfda9701b6d4fcca2c98874c0dcc7981a00c180d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "differentially private bilevel optimization",
+    "research_question": "differentially private bilevel optimization",
+    "key_insight": "differentially private bilevel optimization",
+    "contributions": "differentially private bilevel optimization",
+    "key_findings": "differentially private bilevel optimization"
+  }
+}

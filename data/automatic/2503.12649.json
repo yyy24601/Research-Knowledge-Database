@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2503.12649",
+  "doi": null,
+  "title": "FW-Merging: Scaling Model Merging with Frank-Wolfe Optimization",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "model-merging",
+    "multi-task-learning"
+  ],
+  "paper_id": "2ca68d7aff3403561f1e49d9",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.12649v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.12649v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.12649",
+  "source_sha256": "36924d45ae5fbd93868ed0bd0bf2661e8e7e9eeb0e81f675e0d75b5a2d8f947f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel model merging method that scales across diverse model sources and outperforms the data-informed Adamerging method by 32.8%.",
+    "motivation": "to improve accuracy performance",
+    "conclusion": "We propose a novel approach to model merging that scales across diverse model sources and outperforms the data-informed Adamerging by 8.39%",
+    "research_gap": "primarily designed for in-house fine-tuned models",
+    "key_findings": "We propose a novel approach to model merging that scales across diverse model sources and outperforms the data-informed Adamerging by 8.39%"
+  }
+}

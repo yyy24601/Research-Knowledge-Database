@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2501.04293",
+  "doi": null,
+  "title": "TADFormer : Task-Adaptive Dynamic Transformer for Efficient Multi-Task Learning",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning",
+    "transfer-learning"
+  ],
+  "paper_id": "246ed2a7e5858fc680fb66af",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2501.04293v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.04293v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.04293",
+  "source_sha256": "50504d0d30fdaa972705728e2c70ab0d1236d1cf190c1c091fd14f095fce13d9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Task-Adaptive Dynamic transFormer",
+    "research_question": "A novel Task-Adaptive Dynamic transFormer",
+    "motivation": "A novel Parameter-Efficient Fine-Tuning framework for multi-task learning",
+    "novelty": "A novel Task-Adaptive Dynamic transFormer",
+    "research_gap": "Parameter-Efficient Fine-Tuning",
+    "key_insight": "Task-Adaptive Dynamic transFormer",
+    "contributions": "Task-Adaptive Dynamic transFormer",
+    "methodology": "Task-Adaptive Dynamic transFormer",
+    "key_findings": "A novel Task-Adaptive Dynamic transFormer"
+  }
+}

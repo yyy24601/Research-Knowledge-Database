@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2505.20513",
+  "doi": null,
+  "title": "MetaWriter: Personalized Handwritten Text Recognition Using Meta-Learned Prompt Tuning",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "2605b73d1330c2875c651749",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2505.20513v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.20513v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.20513",
+  "source_sha256": "d16293e42b023e3d671ee4dbeac4519bc7d8cff4cfabfc84f7442b9e2facaa53",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A framework that formulates personalization as prompt tuning",
+    "research_question": "A framework that formulates personalization as prompt tuning",
+    "motivation": "A novel approach to personalized handwritten text recognition",
+    "novelty": "A novel framework that formulates personalization as prompt tuning",
+    "research_gap": "A novel framework for handwritten text recognition that incorporates a self-supervised loss to guide prompt adaptation",
+    "key_insight": "A framework that formulates personalization as prompt tuning",
+    "contributions": "A novel framework for personalized handwritten text recognition"
+  }
+}

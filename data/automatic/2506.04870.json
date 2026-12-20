@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2506.04870",
+  "doi": null,
+  "title": "Aligning Multimodal Representations through an Information Bottleneck",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "237dfa6e544d8a961541ee50",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2506.04870v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.04870v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.04870",
+  "source_sha256": "cc04f51cd02a86beb8f70632b921bd47d2a093a4855bc928d62db94e415c4043",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The Information Bottleneck Principle",
+    "motivation": "to improve the representational alignment",
+    "novelty": "The information bottleneck principle",
+    "contributions": "Contrastive losses are not effective to learn an aligned representation space",
+    "key_findings": "Contrastive losses are not effective to learn an aligned representation space"
+  }
+}

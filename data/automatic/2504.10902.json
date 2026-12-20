@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2504.10902",
+  "doi": null,
+  "title": "Leveraging Submodule Linearity Enhances Task Arithmetic Performance in LLMs",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "19d2d4d159ecea285355b5ba",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2504.10902v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.10902v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.10902",
+  "source_sha256": "fd3cfab2f190f8da8b22468fdc87ef030bdec858cb3b615275926c298a169da1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an innovative model merging strategy that independently merges the model's submodules.",
+    "motivation": "to improve model merging"
+  }
+}

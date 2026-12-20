@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2505.17612",
+  "doi": null,
+  "title": "Distilling LLM Agent into Small Models with Retrieval and Code Tools",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "230486f6950b27dde10fb252",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2505.17612v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.17612v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.17612",
+  "source_sha256": "d0bdd67655227c4aa62c7973827d09ce0d55bea11a338060080f4850a1b2f273",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Agent Distillation, a framework for transferring reasoning capability and full task-solving behavior from teacher LLMs into sLMs with retrieval and code tools."
+  }
+}

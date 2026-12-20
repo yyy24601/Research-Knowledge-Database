@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2504.14875",
+  "doi": null,
+  "title": "ReSpec: Relevance and Specificity Grounded Online Filtering for Learning on Video-Text Data Streams",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "198df71029f76dfdb68445cd",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2504.14875v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.14875v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.14875",
+  "source_sha256": "d2fd94793050670a6cca4db86ae617616ee316fca41953a5eae7b196e9666da6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Relevance and Specificity-based online filtering framework",
+    "research_question": "Relevance and Specificity-based online filtering framework",
+    "motivation": "to improve the efficiency and effectiveness of learning",
+    "novelty": "ReSpec achieves state-of-the-art performance on five zeroshot video retrieval tasks",
+    "conclusion": "ReSpec achieves state-of-the-art performance on five zeroshot video retrieval tasks",
+    "research_gap": "Relevance and Specificity-based online filtering framework",
+    "key_insight": "Relevance and Specificity-based online filtering framework",
+    "key_findings": "Relevance and Specificity-based online filtering framework"
+  }
+}

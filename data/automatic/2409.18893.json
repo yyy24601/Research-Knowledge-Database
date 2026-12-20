@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2409.18893",
+  "doi": null,
+  "title": "HM3: Hierarchical Multi-Objective Model Merging for Pretrained Models",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "model-merging",
+    "online-learning"
+  ],
+  "paper_id": "1ff69d09ac413539fffa5c56",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2409.18893v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.18893v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.18893",
+  "source_sha256": "de82d7dc7d5818c5eb762ec8326427e5198660b657a11dc33aac993dde785c80",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "Model merging as a reinforcement learning task",
+    "motivation": "A framework for model merging",
+    "novelty": "A framework for model merging",
+    "conclusion": "A framework for model merging",
+    "research_gap": "A framework for model merging",
+    "contributions": "A step toward more flexible and comprehensive model merging techniques",
+    "methodology": "A reinforcement learning framework for model merging",
+    "key_findings": "A framework for model merging"
+  }
+}
