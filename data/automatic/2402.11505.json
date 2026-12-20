@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2402.11505",
+  "doi": null,
+  "title": "Federated Fine-tuning of Large Language Models under Heterogeneous Tasks and Client Resources",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "6adfe4255ac12ef6a17a2357",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2402.11505v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.11505v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.11505",
+  "source_sha256": "77b33bbdadf47572232080e400a1f6deacfc7779c3a953d9f3a20c3f5ecb4ec6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "FlexLoRA is a simple yet effective aggregation scheme for LLM fine-tuning.",
+    "motivation": "to improve parameter-efficient fine-tuning of large language models",
+    "conclusion": "FlexLoRA is a simple yet effective aggregation scheme for LLM fine-tuning",
+    "key_findings": "FlexLoRA is a simple yet effective aggregation scheme for LLM fine-tuning"
+  }
+}

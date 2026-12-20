@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2411.09483",
+  "doi": null,
+  "title": "Sparse Bayesian Generative Modeling for Compressive Sensing",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "52110a87a8625051af0f4f32",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2411.09483v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2411.09483v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2411.09483",
+  "source_sha256": "1a555876eb47139534b7a637e8eadf345ab8d03f7417b066da4c00d404d6edc6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new type of regularizing generative prior is proposed for compressive sensing.",
+    "research_problem": "The fundamental linear inverse problem in compressive sensing",
+    "research_question": "The fundamental linear inverse problem in compressive sensing",
+    "motivation": "a new type of regularizing generative prior",
+    "conclusion": "A new type of regularizing generative prior",
+    "contributions": "introducing a new type of regularizing generative prior",
+    "key_findings": "Using different types of compressible signals"
+  }
+}

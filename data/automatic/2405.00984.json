@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2405.00984",
+  "doi": null,
+  "title": "FREE: Faster and Better Data-Free Meta-Learning",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "gradient-conflict",
+    "meta-learning"
+  ],
+  "paper_id": "5139992dbe2bac6f978553b5",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2405.00984v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.00984v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.00984",
+  "source_sha256": "e3b5d5498fd412df2697be494b91cb73cea7ce7406b26c6dc96bdb6e098b4113",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Faster and Better Data-Free Meta-Learning (FREE) framework",
+    "research_question": "Faster and Better Data-Free Meta-Learning (FREE) framework",
+    "motivation": "Faster and Better Data-Free Meta-Learning (FREE) framework",
+    "novelty": "Faster and Better Data-Free Meta-Learning (FREE) framework",
+    "conclusion": "Faster and Better Data-Free Meta-Learning (FREE) framework",
+    "research_gap": "Faster and Better Data-Free Meta-Learning (FREE) framework",
+    "key_insight": "Faster and Better Data-Free Meta-Learning",
+    "contributions": "Faster and Better Data-Free Meta-Learning",
+    "methodology": "Faster and Better Data-Free Meta-Learning (FREE) framework",
+    "key_findings": "Faster and Better Data-Free Meta-Learning (FREE) framework"
+  }
+}

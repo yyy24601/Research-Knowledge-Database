@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2405.07813",
+  "doi": null,
+  "title": "Localizing Task Information for Improved Model Merging and Compression",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "50306432e01c12ca0d395e73",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2405.07813v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.07813v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.07813",
+  "source_sha256": "f7f7af47bb403354cae11b8441056b24cedf63444639555f349a86676b562143",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the general performance of existing model merging approaches"
+  }
+}

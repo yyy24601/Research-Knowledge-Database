@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2405.20978",
+  "doi": null,
+  "title": "Enhancing Noise Robustness of Retrieval-Augmented Language Models with Adaptive Adversarial Training",
+  "year": 2024,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "58e9d1cd4b7739eb34efbc7a",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2405.20978v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.20978v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.20978",
+  "source_sha256": "8eb5dc315bc55bc5d2b7471b2120754fe8d2e4fe2eec48495814c2b808056b2b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel RAG approach to improve the robustness of large language models.",
+    "research_problem": "Retrieval-augmented generation (RAAG)",
+    "research_question": "Retrieval-augmented Adaptive Adversarial Training",
+    "motivation": "to improve the robustness of large language models",
+    "novelty": "Retrieval-augmented Adaptive Adversarial Training",
+    "research_gap": "Retrieval-augmented Adaptive Adversarial Training",
+    "key_insight": "Retrieval-augmented Adaptive Adversarial Training",
+    "contributions": "Retrieval-augmented Adaptive Adversarial Training",
+    "methodology": "Retrieval-augmented Adaptive Adversarial Training",
+    "key_findings": "Retrieval-augmented Adaptive Adversarial Training"
+  }
+}

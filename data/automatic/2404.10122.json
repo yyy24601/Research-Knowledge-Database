@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2404.10122",
+  "doi": null,
+  "title": "Online Estimation via Offline Estimation: An Information-Theoretic Framework",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "6dce5cab21b6e4bd5a3d726c",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2404.10122v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.10122v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.10122",
+  "source_sha256": "c8602fdf50222425b98035c9520bac05d5770b29a3f0505e271dae40364f2da4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new framework for online estimation, Oracle-Efficient Online Estimation (OEOE), where the learner can interact with the data stream directly through a sequence of offline estimators produced by a black-",
+    "motivation": "Motivated by connections between estimation and interactive decision making"
+  }
+}

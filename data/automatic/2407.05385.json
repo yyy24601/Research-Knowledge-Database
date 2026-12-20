@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2407.05385",
+  "doi": null,
+  "title": "Harmony in Diversity: Merging Neural Networks with Canonical Correlation Analysis",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging",
+    "representation-similarity"
+  ],
+  "paper_id": "554b850cae023f7396bd60d0",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2407.05385v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.05385v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.05385",
+  "source_sha256": "572058372ace662282e6835660fa90417d0b15a3315ab09d52d299a108dc78ca",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "CCA Merge works significantly better than past methods",
+    "contributions": "CCA Merge works significantly better than past methods",
+    "key_findings": "CCA Merge works significantly better than past methods"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2404.04232",
+  "doi": null,
+  "title": "Benchmarking and Improving Compositional Generalization of Multi-aspect Controllable Text Generation",
+  "year": 2024,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "696fe9dbbecbfecd1bf4d464",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2404.04232v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.04232v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.04232",
+  "source_sha256": "3ac0953d56844f0cbed713c94135b55075afe36ee469d0d81cce2dac5f1b1b78",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve compositional testing performance",
+    "conclusion": "Meta-MCTG is a training framework incorporating meta-learning"
+  }
+}

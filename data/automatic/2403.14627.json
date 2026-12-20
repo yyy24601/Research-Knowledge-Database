@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2403.14627",
+  "doi": "10.1007/978-3-031-72664-4_21",
+  "title": "MVSplat: Efficient 3D Gaussian Splatting from Sparse Multi-View Images",
+  "year": 2024,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "612399c914e7dabb4852396d",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2403.14627v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.14627v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.14627",
+  "source_sha256": "fc0c750826ad23652af1b02a68fc6d4ee581e59f34d4edd0704ca8aee4d198e9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn feed-forward Gaussian centers"
+  }
+}

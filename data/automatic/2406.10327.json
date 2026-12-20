@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2406.10327",
+  "doi": null,
+  "title": "Analysing Multi-Task Regression via Random Matrix Theory with Application to Time Series Forecasting",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "gradient-conflict",
+    "multi-task-learning"
+  ],
+  "paper_id": "52f0cae9c68ff3eeb704a9f0",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2406.10327v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.10327v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.10327",
+  "source_sha256": "3a1cfb5c02f3cc09d207ef047bf9c3192641657f3a4515493b51dd9cbdd938e7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a closed-form solution for multi-task optimization in linear models.",
+    "research_problem": "A novel theoretical framework for multi-task regression",
+    "motivation": "A novel theoretical framework for multi-task regression",
+    "novelty": "A novel theoretical framework for multi-task regression",
+    "key_insight": "A novel theoretical framework for multi-task regression",
+    "contributions": "A novel theoretical framework for multi-task regression",
+    "methodology": "A novel theoretical framework for multi-task regression"
+  }
+}

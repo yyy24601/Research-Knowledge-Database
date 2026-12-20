@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2406.03288",
+  "doi": null,
+  "title": "Embarrassingly Parallel GFlowNets",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "63f7fb4591d66dfa39656fb2",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2406.03288v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.03288v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.03288",
+  "source_sha256": "8952af193dd21cc966cc491cc15ed90af0fc5519d56a86e858a2c3d86f2ee760",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We propose embarrassingly parallel GFlowNet (EP-GFlowNet)",
+    "novelty": "We propose embarrassingly parallel GFlowNet (EP-GFlowNet)",
+    "conclusion": "We propose embarrassingly parallel GFlowNet (EP-GFlowNet)",
+    "research_gap": "We propose embarrassingly parallel GFlowNet (EP-GFlowNet)",
+    "key_findings": "We propose embarrassingly parallel GFlowNet (EP-GFlowNet)"
+  }
+}

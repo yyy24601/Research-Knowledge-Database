@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2405.19374",
+  "doi": null,
+  "title": "Optimal Multiclass U-Calibration Error and Beyond",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "627acc59a6d3775c8c5359bd",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2405.19374v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.19374v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.19374",
+  "source_sha256": "499b92f45d0214260dc1a2e1c474f81ff3d0d6f179ed0de017d971c76c94c89e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new algorithm for U-calibration error in multiclass U-calibration.",
+    "research_problem": "the problem of online multiclass U-calibration",
+    "research_question": "the problem of online multiclass U-calibration",
+    "methodology": "Follow-the-Perturbed-Leader algorithm"
+  }
+}

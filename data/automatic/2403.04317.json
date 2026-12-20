@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2403.04317",
+  "doi": null,
+  "title": "Online Adaptation of Language Models with a Memory of Amortized Contexts",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning",
+    "online-learning"
+  ],
+  "paper_id": "5d575e567ea3dc49fe4e4328",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2403.04317v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.04317v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.04317",
+  "source_sha256": "8d06e945ded7463bacefec0f1c498020bdbf930c9abc25a256bc4c6764af0435",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Memory of Amortized Contexts",
+    "research_question": "Memory of Amortized Contexts",
+    "motivation": "to address the crucial need to keep models updated",
+    "novelty": "Memory of Amortized Contexts",
+    "conclusion": "Memory of Amortized Contexts",
+    "research_gap": "Memory of Amortized Contexts",
+    "key_insight": "Memory of Amortized Contexts",
+    "contributions": "Memory of Amortized Contexts",
+    "methodology": "Memory of Amortized Contexts",
+    "key_findings": "Memory of Amortized Contexts"
+  }
+}

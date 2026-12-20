@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2405.06284",
+  "doi": null,
+  "title": "Modality-agnostic Domain Generalizable Medical Image Segmentation by Multi-Frequency in Multi-Scale Attention",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "5e45cf845fc4ae9f7a6ad68d",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2405.06284v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.06284v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.06284",
+  "source_sha256": "7dfff3df45eac75e3502205ade6f448f864725ce2825299c38abee7f56678d6e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address the need for a model that is both modality-agnostic and domain-generalizable",
+    "novelty": "MADGNet consistently outperforms state-of-the-art models across various modalities",
+    "key_insight": "Modality-agnostic Domain Generalizable Network",
+    "key_findings": "MADGNet consistently outperforms state-of-the-art models across various modalities"
+  }
+}

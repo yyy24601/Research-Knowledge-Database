@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2308.07124",
+  "doi": null,
+  "title": "OctoPack: Instruction Tuning Code Large Language Models",
+  "year": 2024,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "536d53b114bd91c55aed5e53",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2308.07124v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2308.07124v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2308.07124",
+  "source_sha256": "0de26f68caf386abfb392afd9589b5c49aedd816b5a64a1e82299776521c0612",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve natural language tasks"
+  }
+}

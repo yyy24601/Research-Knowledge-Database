@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2405.01702",
+  "doi": null,
+  "title": "Optimization without Retraction on the Random Generalized Stiefel Manifold",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "662572b2ca3c17e2cc238a26",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2405.01702v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.01702v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.01702",
+  "source_sha256": "63c123d7285406d6ab3d288277030011c224c7dcefef87e8d96987d371d8d744",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "optimization over the set of matrices $X$ that satisfy $Xtop B X = I_p$",
+    "motivation": "to solve a problem"
+  }
+}

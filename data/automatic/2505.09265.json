@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2505.09265",
+  "doi": null,
+  "title": "MetaUAS: Universal Anomaly Segmentation with One-Prompt Meta-Learning",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "53d16a7ef352b356679701fb",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2505.09265v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.09265v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.09265",
+  "source_sha256": "f71aaf6ddf48bfec6e617b2b3e2192cddcad521dbbe3cc57defbfb781ae8667b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Universal Visual Anomaly Segmentation",
+    "research_question": "A pure visual foundation model",
+    "motivation": "to achieve universal anomaly segmentation",
+    "novelty": "A novel paradigm that unifies anomaly segmentation into change segmentation",
+    "research_gap": "A pure visual foundation model",
+    "key_insight": "A pure visual foundation model",
+    "key_findings": "A universal visual anomaly segmentation using a pure vision model"
+  }
+}

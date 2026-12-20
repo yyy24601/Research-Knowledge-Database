@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2401.06066",
+  "doi": null,
+  "title": "DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models",
+  "year": 2024,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "670c36cd3cb57b330b7503db",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2401.06066v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.06066v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.06066",
+  "source_sha256": "e0c968c965a7c49d9fee9d641c628ce66d85ffdce9159224fbb1cc56cd04cd66",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose the DeepSeekMoE architecture towards ultimate expert specialization.",
+    "research_problem": "DeepSeekMoE architecture towards ultimate expert specialization",
+    "research_question": "We propose the DeepSeekMoE architecture towards ultimate expert specialization",
+    "motivation": "to achieve ultimate expert specialization",
+    "novelty": "DeepSeekMoE 2B achieves comparable performance with GShard 2.9B",
+    "conclusion": "We propose the DeepSeekMoE architecture towards ultimate expert specialization.",
+    "contributions": "DeepSeekMoE architecture towards ultimate expert specialization",
+    "methodology": "Scaling up DeepSeekMoE to 145B parameters"
+  }
+}

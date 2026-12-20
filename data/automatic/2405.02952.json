@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2405.02952",
+  "doi": null,
+  "title": "Accelerating Legacy Numerical Solvers by Non-intrusive Gradient-based Meta-solving",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "542add1b8c91611a5b718b71",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2405.02952v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.02952v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.02952",
+  "source_sha256": "d3f73d44df9732d14ecfb8f83533d1dae397feac47cada8dbfb614c70a629fdb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "methodology": "A non-intrusive methodology with a novel gradient estimation technique"
+  }
+}

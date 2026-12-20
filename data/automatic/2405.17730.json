@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2405.17730",
+  "doi": null,
+  "title": "MMPareto: Boosting Multimodal Learning with Innocent Unimodal Assistance",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "70161607bd39be05c95c1bad",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2405.17730v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.17730v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.17730",
+  "source_sha256": "c2af403acf6981d6f8bac2dea8b6002b1be210905f800588f58f4396a6cccd77",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new gradient-based multimodal learning algorithm with a scalability and scalability advantage.",
+    "motivation": "to improve multimodal learning"
+  }
+}

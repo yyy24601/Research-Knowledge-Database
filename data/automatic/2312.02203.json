@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2312.02203",
+  "doi": null,
+  "title": "Learning High-Order Relationships of Brain Regions",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "5a97d7e8b451eaccb688a816",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2312.02203v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2312.02203v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2312.02203",
+  "source_sha256": "f628e4a825b90ad7381f138ef12a3a4e56eb36adb60f0926c7dc775fe74f6ec5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel method to extract MIMR high-order relationships from fMRI data."
+  }
+}

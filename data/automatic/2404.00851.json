@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2404.00851",
+  "doi": null,
+  "title": "Prompt Learning via Meta-Regularization",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "gradient-conflict",
+    "meta-learning"
+  ],
+  "paper_id": "64cb9b24ebaa08cfe519dbb8",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2404.00851v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.00851v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.00851",
+  "source_sha256": "c92667e937ac080e69b18c33484daa3760c8996cee1d39f79c70803a2b15e434",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "ProMetaR improves the generalizability of prompt learning for vision-language models.",
+    "motivation": "to improve the generalizability of prompt learning for vision-language models",
+    "novelty": "ProMetaR improves the generalizability of prompt learning for vision-language models",
+    "conclusion": "ProMetaR improves the generalizability of prompt learning for vision-language models",
+    "research_gap": "ProMetaR improves the generalizability of prompt learning for vision-language models",
+    "contributions": "ProMetaR improves the generalizability of prompt learning for vision-language models",
+    "key_findings": "ProMetaR improves the generalizability of prompt learning for vision-language models"
+  }
+}

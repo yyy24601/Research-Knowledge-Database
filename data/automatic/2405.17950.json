@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2405.17950",
+  "doi": null,
+  "title": "Self-Guiding Exploration for Combinatorial Problems",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "6a6574e656731aa34b8b7a94",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2405.17950v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.17950v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.17950",
+  "source_sha256": "913672ca2e0889f2b7593964c4988772fc1644a8812b6fa9ccb9e2ea4c91c724",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel prompting strategy for combinatorial problems.",
+    "motivation": "to improve the performance of solving combinatorial problems"
+  }
+}

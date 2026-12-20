@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2404.13904",
+  "doi": null,
+  "title": "Deep Regression Representation Learning with Topology",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "525201269863ff4156ce2acd",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2404.13904v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.13904v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.13904",
+  "source_sha256": "6b92d9988e060a22884974f7232b34d38da3e311251b4d4d87b8490d0db38bf6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_findings": "The IB principle provides principles for learning effective representations"
+  }
+}

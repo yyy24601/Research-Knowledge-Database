@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2306.16788",
+  "doi": null,
+  "title": "Sparse Model Soups: A Recipe for Improved Pruning via Model Averaging",
+  "year": 2024,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "5f00d6af9e095b7fd45369b0",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2306.16788v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.16788v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.16788",
+  "source_sha256": "126197582375565a83b6584b3d21f9eba321fe6a82ed9cf60d9b2b877ccdeae4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "IMP's sparse models"
+  }
+}
