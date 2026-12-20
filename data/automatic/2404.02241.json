@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2404.02241",
+  "doi": null,
+  "title": "Linear Combination of Saved Checkpoints Makes Consistency and Diffusion Models Better",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "0711f57f360539621e04b61c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2404.02241v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.02241v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.02241",
+  "source_sha256": "e962d3ce3055e248ffd1825f3e1255c9137f5ef9d5cceca8929b334a0081f55d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the performance of DM and CM"
+  }
+}

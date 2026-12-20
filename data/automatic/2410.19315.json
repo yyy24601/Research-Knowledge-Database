@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2410.19315",
+  "doi": null,
+  "title": "Brain-like Variational Inference",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "06cfc436c755af9163170f4b",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2410.19315v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.19315v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.19315",
+  "source_sha256": "158a73c86eb05a6cc362c92459d61e50e54efbb30188730105ffadab4b42aec8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a framework that derives neural inference dynamics from three principles: natural gradients on F, online belief updating, and iterative refinement.",
+    "motivation": "We propose a framework that derives neural inference dynamics from three principles: natural gradients on F, online belief updating, and iterative refinement."
+  }
+}

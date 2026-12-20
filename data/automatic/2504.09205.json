@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2504.09205",
+  "doi": null,
+  "title": "Query-based Knowledge Transfer for Heterogeneous Learning Environments",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning",
+    "transfer-learning"
+  ],
+  "paper_id": "0ff52c41ceade74bda2e5542",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2504.09205v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.09205v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.09205",
+  "source_sha256": "cff032846077a78c5610eca6eaa4be1f34c887565562c456f415e9602f6b353b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel framework for Query-based Knowledge Transfer (QKT) that enables knowledge acquisition to fulfill specific client needs without direct data exchange.",
+    "research_problem": "Query-based Knowledge Transfer",
+    "research_question": "Query-based Knowledge Transfer",
+    "motivation": "to address the unique needs of clients",
+    "novelty": "Query-based Knowledge Transfer",
+    "research_gap": "Query-based Knowledge Transfer",
+    "key_insight": "Query-based Knowledge Transfer",
+    "contributions": "Query-based Knowledge Transfer",
+    "methodology": "Query-based Knowledge Transfer",
+    "key_findings": "Query-based Knowledge Transfer"
+  }
+}

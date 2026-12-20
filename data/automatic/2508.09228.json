@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2508.09228",
+  "doi": null,
+  "title": "Objective Soups: Multilingual Multi-Task Modeling for Speech Processing",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "13c20f607e58a12c83521f9a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2508.09228v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.09228v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.09228",
+  "source_sha256": "a80ba88ca49b4b8e4a70a51ff55c429425671a94596a90a57b9f5ae5072e5864",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve training a single model for multilingual, multi-task speech processing"
+  }
+}

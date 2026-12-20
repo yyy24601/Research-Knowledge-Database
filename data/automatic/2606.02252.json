@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2606.02252",
+  "doi": null,
+  "title": "ResMerge: Residual-based Spectral Merging of Large Language Models",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "fd1bba045674e37ecac360c8",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.02252v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.02252v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.02252",
+  "source_sha256": "f61648c74822e9fe13a2f3617519cc6259d7924a7ba462de1f9e70540798c8cc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "ResMerge is a residual-based spectral merging framework for RL experts.",
+    "motivation": "To improve the quality of RL expert models",
+    "novelty": "ResMerge provides a more stable basis for aggregation",
+    "conclusion": "ResMerge is a residual-based spectral merging framework for RL experts",
+    "key_findings": "ResMerge is a residual-based spectral merging framework for RL experts"
+  }
+}

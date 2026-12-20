@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2601.02967",
+  "doi": null,
+  "title": "MoE Adapter for Large Audio Language Models: Sparsity, Disentanglement, and Gradient-Conflict-Free",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing",
+    "gradient-conflict",
+    "representation-learning"
+  ],
+  "paper_id": "ffaa4e8ab1be446742e5c742",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.02967v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.02967v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.02967",
+  "source_sha256": "5e75b418746fe0d2aa75d7e09a37b9fbe211d501422e7ebe4d34a0d88cbe8962",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A sparse Mixture-of-Experts architecture designed to decouple acoustic information.",
+    "motivation": "to decouple acoustic information",
+    "novelty": "A sparse Mixture-of-Experts architecture designed to decouple acoustic information",
+    "contributions": "A sparse Mixture-of-Experts architecture designed to decouple acoustic information",
+    "key_findings": "A sparse Mixture-of-Experts architecture designed to decouple acoustic information"
+  }
+}

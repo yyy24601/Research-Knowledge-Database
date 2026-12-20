@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2606.01565",
+  "doi": null,
+  "title": "Hierarchical Semantic-Augmented Navigation: Optimal Transport and Graph-Driven Reasoning for Vision-Language Navigation",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "0f608254524ed1bc3895940d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.01565v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.01565v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.01565",
+  "source_sha256": "4e3764ace585727c9206027c2c82ae1161628cb9b0a7838ff9a092f56d6f979f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach to vision-language navigation in continuous environments.",
+    "research_problem": "Vision-Language Navigation in Continuous Environments",
+    "research_question": "A groundbreaking approach that redefines Vision-Language Navigation in Continuous Environments",
+    "motivation": "A groundbreaking approach to vision-language navigation in continuous environments",
+    "novelty": "A groundbreaking approach that redefines Vision-Language Navigation in Continuous Environments",
+    "conclusion": "We introduce the textbfHierarchical Semantic-Augmented Navigation (HSAN) framework, a groundbreaking approach that redefines Vision-Language Navigation in Continuous Environments (",
+    "research_gap": "static maps and heuristic planners",
+    "key_insight": "Hierarchical Semantic-Augmented Navigation",
+    "contributions": "A groundbreaking approach that redefines Vision-Language Navigation in Continuous Environments",
+    "methodology": "A groundbreaking approach that redefines VLN-CE through three synergistic innovations",
+    "key_findings": "A groundbreaking approach that redefines Vision-Language Navigation in Continuous Environments"
+  }
+}

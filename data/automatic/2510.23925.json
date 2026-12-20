@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2510.23925",
+  "doi": null,
+  "title": "Latent Chain-of-Thought for Visual Reasoning",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "04f49067386073131974371f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2510.23925v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.23925v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.23925",
+  "source_sha256": "ddb2f202faaed9eca1130013dc04c044bf70d6c8402ffd134360352a3de91bf9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a scalable training algorithm based on amortized variational inference.",
+    "research_question": "We propose a scalable training algorithm based on amortized variational inference.",
+    "motivation": "to improve the interpretability and reliability of Large Vision-Language Models",
+    "novelty": "We propose a scalable training algorithm based on amortized variational inference.",
+    "conclusion": "We propose a scalable training algorithm based on amortized variational inference.",
+    "research_gap": "We propose a scalable training algorithm based on amortized variational inference.",
+    "key_insight": "We propose a scalable training algorithm based on amortized variational inference",
+    "contributions": "We propose a scalable training algorithm based on amortized variational inference",
+    "methodology": "A scalable training algorithm based on amortized variational inference"
+  }
+}

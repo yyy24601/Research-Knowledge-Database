@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2608.02168",
+  "doi": "10.1145/3770855.3818397",
+  "title": "Empowering Credit Risk Detection in Weixin Pay with Billion-Scale Deep Graph Learning",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "fd0e15c2fa7516814710b503",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2608.02168v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.02168v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.02168",
+  "source_sha256": "f381ae02302d1c02773b43e47b16c754e1d18db148c750ecd02990d5dbc78267",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve the quality of risk detection for large-scale credit risk detection."
+  }
+}

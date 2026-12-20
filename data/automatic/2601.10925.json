@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.10925",
+  "doi": null,
+  "title": "Massively Multilingual Joint Segmentation and Glossing",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "feb9715cf59f67f70435a000",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.10925v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.10925v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.10925",
+  "source_sha256": "4fd06eb28dfaa0e749dbdef68ad1b28e9670843e5a2a541b4f5ce9c6b7f456f0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to accelerate language documentation efforts"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2505.19659",
+  "doi": null,
+  "title": "LangDAug: Langevin Data Augmentation for Multi-Source Domain Generalization in Medical Image Segmentation",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "0b28680482ecdcb6569cadbd",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2505.19659v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.19659v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.19659",
+  "source_sha256": "0796bafc528ecdf5e146e0a7f37e6e6388e834aa05a68cfea5f42848945700d9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose LangDAug, a novel $textbfLang$evin $textbfD$ata $textbfAug$mentation for multi",
+    "motivation": "to improve the performance of domain generalization methods",
+    "conclusion": "We propose LangDAug, a novel $textbfLang$evin $textbfD$ata $textbfAug$mentation for multi"
+  }
+}

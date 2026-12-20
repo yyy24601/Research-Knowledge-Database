@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2503.18891",
+  "doi": null,
+  "title": "AgentDropout: Dynamic Agent Elimination for Token-Efficient and High-Performance LLM-Based Multi-Agent Collaboration",
+  "year": 2025,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "126cc1454fd3a5deee1ace8a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2503.18891v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.18891v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.18891",
+  "source_sha256": "3cce163d4fdebbcec4eb77ae43ca8f131762a01876e49c42fcc1612d06dbe727",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve both token efficiency and task performance",
+    "key_findings": "AgentDropout achieves notable domain transferability and structure robustness"
+  }
+}

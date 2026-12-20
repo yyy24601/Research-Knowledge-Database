@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.05536",
+  "doi": null,
+  "title": "When Shared Knowledge Hurts: Spectral Over-Accumulation in Model Merging",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "fdd7d12c1a8b1f1326fdd3a0",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.05536v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.05536v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.05536",
+  "source_sha256": "14b0380cf8f05cee3526c986e0ad6e593da9b868771592454d9b7da45587e7a2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Singular Value Calibration (SVC) improves model merging by reshaping the spectral directions."
+  }
+}

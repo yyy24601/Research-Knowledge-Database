@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.13156",
+  "doi": null,
+  "title": "In-Context Autonomous Network Incident Response: An End-to-End Large Language Model Agent Approach",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "ff5f392f5095338798f7441b",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.13156v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.13156v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.13156",
+  "source_sha256": "b88840cb5797df24c39c05ec612f6e4514cdd86da274f403fc7cd71d75de0e5c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel agentic approach to incident response planning by leveraging large language models' pre-trained security knowledge and in-context learning.",
+    "motivation": "to learn and adapt to changing threats",
+    "key_insight": "A lightweight agentic solution for incident response planning",
+    "contributions": "Agentic solution for incident response planning",
+    "methodology": "Agentic solution for incident response planning"
+  }
+}

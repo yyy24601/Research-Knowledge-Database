@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2505.03941",
+  "doi": null,
+  "title": "GRAML: Goal Recognition As Metric Learning",
+  "year": 2025,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "metric-learning"
+  ],
+  "paper_id": "01d04b21270bbef2777dfae0",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2505.03941v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.03941v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.03941",
+  "source_sha256": "32e7db3714a3665f80aaf937ac2d4082be9e2ad9e3fe4c4c08965109f862d50f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "GRAML: Goal Recognition As Metric Learning",
+    "research_question": "Goal Recognition as Metric Learning",
+    "novelty": "GRAML: Goal Recognition As Metric Learning",
+    "conclusion": "GRAML: Goal Recognition As Metric Learning",
+    "research_gap": "GRAML: Goal Recognition As Metric Learning",
+    "key_insight": "GRAML: Goal Recognition As Metric Learning",
+    "contributions": "GRAML: Goal Recognition As Metric Learning",
+    "key_findings": "GRAML: Goal Recognition As Metric Learning"
+  }
+}

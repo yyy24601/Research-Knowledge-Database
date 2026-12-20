@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2505.09666",
+  "doi": null,
+  "title": "System Prompt Optimization with Meta-Learning",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "0a5058d7a06f7a45941e5d6d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2505.09666v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.09666v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.09666",
+  "source_sha256": "cd0023b2e880a52c2707fac6c81370581bbb38c8c7df8355193fc8350b1d0930",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Bilevel system prompt optimization",
+    "research_question": "meta-learns the system prompt",
+    "key_insight": "meta-learns the system prompt",
+    "contributions": "meta-learns the system prompt"
+  }
+}

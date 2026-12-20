@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2502.09297",
+  "doi": null,
+  "title": "When Do Neural Networks Learn World Models?",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "11351c14b4ae058c7ede541f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2502.09297v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.09297v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.09297",
+  "source_sha256": "791ab61330f1e1aa78a33660d5e778d788327d9b341daa71a019e98bf8f94161",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Whether neural networks can learn similar world models",
+    "research_question": "Whether neural networks can learn similar world models",
+    "motivation": "to prove that neural networks can learn similar world models",
+    "novelty": "A low-degree bias model can recover latent data-generating variables under mild assumptions",
+    "research_gap": "A low-degree bias in neural networks",
+    "key_insight": "A theoretical analysis of invertible Boolean transforms",
+    "contributions": "A theoretical analysis of latent data-generating variables",
+    "methodology": "A neural network with a low-degree bias",
+    "key_findings": "A low-degree bias in neural networks can recover latent data-generating variables under mild assumptions"
+  }
+}

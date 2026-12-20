@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2506.15710",
+  "doi": null,
+  "title": "RAST: Reasoning Activation in LLMs via Small-model Transfer",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "04ac5db082a4368509b339a4",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2506.15710v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.15710v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.15710",
+  "source_sha256": "38b009dd326e99061658ed03e812b7df6218659fce976719145c4b8d66c7b867",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve reasoning capabilities of large language models",
+    "research_gap": "RL-induced probability adjustments",
+    "contributions": "Reinforcement learning enhances reasoning capabilities of base models"
+  }
+}

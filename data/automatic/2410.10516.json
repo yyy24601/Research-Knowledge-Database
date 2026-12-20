@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2410.10516",
+  "doi": null,
+  "title": "UniGEM: A Unified Approach to Generation and Property Prediction for Molecules",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "02d4a245b875d363dd737c18",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2410.10516v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.10516v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.10516",
+  "source_sha256": "1b24c9b25c56e8a4ccd52039f7f6df985fe1ef8840f3a1c184e79377b70df27c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Molecular generation and molecular property prediction"
+  }
+}

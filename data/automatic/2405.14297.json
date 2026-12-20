@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2405.14297",
+  "doi": null,
+  "title": "Dynamic Mixture of Experts: An Auto-Tuning Approach for Efficient Transformer Models",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "0b6fbde0abe4300494f2b420",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2405.14297v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.14297v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.14297",
+  "source_sha256": "f49f473e41de6e23f3f9f19d7f6f51809598c65d8ea737a1dd8d6d54513fb4f4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Dynamic Mixture of Experts",
+    "research_question": "Dynamic Mixture of Experts",
+    "novelty": "Dynamic Mixture of Experts",
+    "conclusion": "Dynamic Mixture of Experts",
+    "key_insight": "Dynamic Mixture of Experts",
+    "contributions": "Dynamic Mixture of Experts",
+    "methodology": "Dynamic Mixture of Experts",
+    "key_findings": "Dynamic Mixture of Experts"
+  }
+}

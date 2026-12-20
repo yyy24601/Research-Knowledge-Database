@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2506.18735",
+  "doi": "10.1145/3711896.3737190",
+  "title": "An Audio-centric Multi-task Learning Framework for Streaming Ads Targeting on Spotify",
+  "year": 2025,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "0c6be0832ae616fd603ab7c0",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2506.18735v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.18735v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.18735",
+  "source_sha256": "667b541b0222d36e07ad8489c43b0524551ad060c6c1ffd70a4bf5033710a277",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel framework for ad performance optimization in both audio-centric and multi-modal settings.",
+    "research_problem": "Cross-modal Adaptive Mixture-of-Experts",
+    "motivation": "to overcome unique challenges for computational advertising",
+    "novelty": "Cross-modal Adaptive Mixture-of-Experts",
+    "conclusion": "We propose Cross-modal Adaptive Mixture-of-Experts (CAMoE) to optimize click-through rate prediction in both audio-centric and multi-modal settings.",
+    "key_insight": "Cross-modal Adaptive Mixture-of-Experts",
+    "contributions": "Cross-modal Adaptive Mixture-of-Experts",
+    "methodology": "Cross-modal Adaptive Mixture-of-Experts",
+    "key_findings": "Cross-modal Adaptive Mixture-of-Experts (CAMoE)"
+  }
+}

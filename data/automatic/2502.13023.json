@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2502.13023",
+  "doi": "10.24963/ijcai.2025/1067",
+  "title": "Detection and Geographic Localization of Natural Objects in the Wild: A Case Study on Palms",
+  "year": 2025,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "0d88608a7c8532c47a1c1034",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2502.13023v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.13023v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.13023",
+  "source_sha256": "96ac0b16df8efe10af9f43605300caa7cdad1ff5741dd5e013bdc164fa012d08",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "PRISM is adaptable for other natural objects",
+    "conclusion": "PRISM is adaptable for other natural objects"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2507.15356",
+  "doi": null,
+  "title": "RAD: Retrieval High-quality Demonstrations to Enhance Decision-making",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "fdc699641ca3904cb582c1e5",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2507.15356v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.15356v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.15356",
+  "source_sha256": "0015b1fddd8a6a6dec8075e2b4aad92836f0053e03f36d240f272400a0a696a7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Retrieval High-quAlity Demonstrations",
+    "research_question": "Retrieval High-quAlity Demonstrations",
+    "motivation": "to improve policy generalization",
+    "novelty": "Retrieval High-quAlity Demonstrations",
+    "conclusion": "Retrieval High-QuAlity Demonstrations",
+    "research_gap": "fail to generalize to unseen scenarios",
+    "key_insight": "Retrieval High-quAlity Demonstrations",
+    "contributions": "Retrieval High-QuAlity Demonstrations",
+    "methodology": "Retrieval High-quAlity Demonstrations",
+    "key_findings": "Retrieval High-QuAlity Demonstrations"
+  }
+}

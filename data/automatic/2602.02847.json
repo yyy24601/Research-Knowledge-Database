@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.02847",
+  "doi": null,
+  "title": "Causal Flow Q-Learning for Robust Offline Reinforcement Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "fd1c87f6c35bfb07d4c46f13",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.02847v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.02847v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.02847",
+  "source_sha256": "47cab367a36a2ae32c3f7a17f5711de2cb98d6bcca3d6b59b24d8ed0511d1ea7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Confounding biases in offline RL",
+    "motivation": "We address the challenge of confounded observations in offline RL from a causal perspective."
+  }
+}

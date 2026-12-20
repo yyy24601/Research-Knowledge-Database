@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2504.13837",
+  "doi": null,
+  "title": "Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "095f9295dcc41f643b72faa9",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2504.13837v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.13837v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.13837",
+  "source_sha256": "a971f60592892d414061478f2ae29dcae520cd2b2bcddb2ebd426fd90c8f3332",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new RLVR paradigm that enables reinforcement learning with verifiable rewards to elicit novel reasoning abilities in large language models.",
+    "research_problem": "Reinforcement Learning with Verifiable Rewards",
+    "motivation": "To explore the current state of Reinforcement Learning with Verifiable Rewards (RLVR)",
+    "conclusion": "We find that current RLVR methods do not yet realize the potential of RL to elicit truly novel reasoning abilities in large language models.",
+    "key_insight": "Reinforcement Learning with Verifiable Rewards",
+    "contributions": "We find that current RLVR methods do not yet realize the potential of RL to elicit truly novel reasoning abilities in large language models.",
+    "methodology": "Reinforcement Learning with Verifiable Rewards",
+    "key_findings": "We find that current RLVR methods do not yet realize the potential of RL to elicit truly novel reasoning abilities in large language models."
+  }
+}

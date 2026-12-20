@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2503.00429",
+  "doi": null,
+  "title": "DADM: Dual Alignment of Domain and Modality for Face Anti-spoofing",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "130110bb1f6ed9d5e9557d27",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2503.00429v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.00429v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.00429",
+  "source_sha256": "5ad8155805182cf60229848d466799c4b89f7442f8b5fefa90c41271ff15e1bd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Multi-modal face anti-spoofing",
+    "motivation": "to address two main types of misalignment",
+    "methodology": "dual alignment optimization method"
+  }
+}

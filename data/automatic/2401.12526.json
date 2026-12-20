@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2401.12526",
+  "doi": null,
+  "title": "Refined generalization analysis of the Deep Ritz Method and Physics-Informed Neural Networks",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "02e84b0e046766af72e36100",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2401.12526v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.12526v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.12526",
+  "source_sha256": "792baca1d35792988dcf15c8d7fbc080be1d9bc24e7db8c39d55bedec96b1f70",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We derive refined generalization bounds for the Deep Ritz Method and Physics-Informed Neural Networks.",
+    "research_problem": "A generalization bound for the Deep Ritz Method and Physics-Informed Neural Networks",
+    "research_question": "We derive refined generalization bounds for the Deep Ritz Method and Physics-Informed Neural Networks",
+    "motivation": "to derive refined generalization bounds",
+    "novelty": "We derive refined generalization bounds for the Deep Ritz Method and Physics-Informed Neural Networks.",
+    "conclusion": "We derive refined generalization bounds for the Deep Ritz Method and Physics-Informed Neural Networks.",
+    "key_insight": "A generalization bound for the Deep Ritz Method and Physics-Informed Neural Networks",
+    "contributions": "We derive refined generalization bounds for the Deep Ritz Method and Physics-Informed Neural Networks",
+    "key_findings": "We derive refined generalization bounds for the Deep Ritz Method and Physics-Informed Neural Networks."
+  }
+}

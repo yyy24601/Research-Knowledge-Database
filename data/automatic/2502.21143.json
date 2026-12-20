@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2502.21143",
+  "doi": null,
+  "title": "Variational Bayesian Pseudo-Coreset",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "0e7cfe348681fee91927ed21",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2502.21143v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.21143v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.21143",
+  "source_sha256": "a53aa964c804abd9c1fe7d10e18d33180c5a03a3f1387e2bd7fb8d15657e3932",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Variational Bayesian Pseudo-Coreset",
+    "motivation": "to improve performance across benchmark datasets",
+    "novelty": "Variational Bayesian Pseudo-Coreset",
+    "conclusion": "Variational Bayesian Pseudo-Coreset (VBPC)",
+    "key_insight": "Variational Bayesian Pseudo-Coreset",
+    "contributions": "Variational Bayesian Pseudo-Coreset",
+    "methodology": "Variational Bayesian Pseudo-Coreset",
+    "key_findings": "Variational Bayesian Pseudo-Coreset"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2505.21721",
+  "doi": null,
+  "title": "Nearly Dimension-Independent Convergence of Mean-Field Black-Box Variational Inference",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "01f80f0059cca6a8a6199b7b",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2505.21721v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.21721v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.21721",
+  "source_sha256": "5b1b72bd23cd85de3be5e077192b8b5fccbe0e5e27b84ee6669acb02dbc450db",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "methodology": "A mean-field location-scale variational family"
+  }
+}

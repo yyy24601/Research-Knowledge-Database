@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2609.26177",
+  "doi": null,
+  "title": "Magnitude Profile Pruning: Calibration-Free Structured Attention Head Removal for Transformer Compression",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "fd0a6f46b0e82d03f3dbf69a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2609.26177v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.26177v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.26177",
+  "source_sha256": "f085f968f9b2bba5b4018c0d3efbb296d0475613a04b68d5caa809309782fdc3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A training-free criterion for head importance",
+    "motivation": "To improve the quality of Transformer language models",
+    "research_gap": "a training-free criterion for head importance"
+  }
+}

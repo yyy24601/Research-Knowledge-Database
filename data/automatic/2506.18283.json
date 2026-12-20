@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2506.18283",
+  "doi": null,
+  "title": "Quantifying Uncertainty in the Presence of Distribution Shifts",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "119ca982c70ef90dd72ef5c9",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2506.18283v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.18283v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.18283",
+  "source_sha256": "7335045c23190f08724a762c1f455fd79adc4567607f7c7baf3948886484eefb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To address this problem",
+    "key_insight": "Bayesian framework for uncertainty estimation",
+    "contributions": "Improves uncertainty estimates under covariate distribution shifts",
+    "methodology": "Bayesian framework for uncertainty estimation"
+  }
+}

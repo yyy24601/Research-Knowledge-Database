@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2406.19434",
+  "doi": null,
+  "title": "Lightweight Predictive 3D Gaussian Splats",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "0b8a80d75473791e8b03f5c9",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2406.19434v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.19434v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.19434",
+  "source_sha256": "9b6d745c0a46879a9160d0c13607a74f346c5f2a7ee5b2182502784d065e8eab",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To represent large-scale scenes"
+  }
+}

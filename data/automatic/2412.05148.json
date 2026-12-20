@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2412.05148",
+  "doi": null,
+  "title": "LoRA.rar: Learning to Merge LoRAs via Hypernetworks for Subject-Style Conditioned Image Generation",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "0ccb28c7cf6d8fccae152b5c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2412.05148v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2412.05148v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2412.05148",
+  "source_sha256": "402ce8e707c20aa7923905a290114057fbe23ee80ea943cd4313823f2ad17096",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new method for generating personalized images using content-style LoRAs.",
+    "motivation": "to improve image quality",
+    "novelty": "We propose a new protocol using multimodal large language models for more accurate evaluation",
+    "conclusion": "We propose a new protocol using multimodal large language models for more accurate evaluation of content-style quality.",
+    "key_findings": "We propose a new protocol using multimodal large language models for more accurate evaluation of content-style quality."
+  }
+}

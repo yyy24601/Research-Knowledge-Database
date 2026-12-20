@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.03501",
+  "doi": null,
+  "title": "Reparameterization Flow Policy Optimization",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "fe554d683308c9db119eb3d3",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.03501v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.03501v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.03501",
+  "source_sha256": "f74f9bd9b264d5ad2753aa58b6de864e39b8f337dd3021d55294223c6a794dd2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Reparameterization Flow Policy Optimization (RFO) for model-based reinforcement learning.",
+    "research_question": "We propose Reparameterization Flow Policy Optimization (RFO)",
+    "motivation": "to optimize model-based reinforcement learning",
+    "conclusion": "We propose Reparameterization Flow Policy Optimization (RFO)",
+    "key_findings": "We propose Reparameterization Flow Policy Optimization (RFO)"
+  }
+}

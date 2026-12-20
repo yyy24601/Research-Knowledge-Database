@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2509.05975",
+  "doi": null,
+  "title": "ConstStyle: Robust Domain Generalization with Unified Style Transformation",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "043bd375040f57ffbd6858ae",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2509.05975v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.05975v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.05975",
+  "source_sha256": "f68167ffd1b4b02548ae9a345dbceeb836fa6d5835208d4dbff566add2279f94",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To enhance DG robustness",
+    "conclusion": "ConstStyle can improve DG robustness",
+    "key_findings": "ConstStyle can improve performance"
+  }
+}

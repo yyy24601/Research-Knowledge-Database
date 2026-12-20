@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2502.20499",
+  "doi": null,
+  "title": "Data Distributional Properties As Inductive Bias for Systematic Generalization",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "07e0b8b49bf1d3ad4cf39fd3",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2502.20499v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.20499v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.20499",
+  "source_sha256": "cc012bd60123bdac5daae3ae36a29a633a1f5ade804b3e02be57874ecb454786",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to understand why these properties promote systematic generalization"
+  }
+}

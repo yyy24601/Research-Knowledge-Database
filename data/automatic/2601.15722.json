@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2601.15722",
+  "doi": null,
+  "title": "Communication-efficient Federated Graph Classification via Generative Diffusion Modeling",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "fdef441276ba319048b4de3f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.15722v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.15722v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.15722",
+  "source_sha256": "bb4bd4d3ebf7f35c9aecb2ccfe87974d1a476be287f2c49b148a424f2863e314",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "CeFGC is a novel distributed learning paradigm for federated GNNs.",
+    "motivation": "to improve the performance of GNNs over non-IID data",
+    "novelty": "CeFGC reduces communication volume to a constant of three communication rounds only",
+    "conclusion": "CeFGC reduces communication volume to a constant of three communication rounds only",
+    "key_findings": "CeFGC reduces communication volume to a constant of three communication rounds only"
+  }
+}

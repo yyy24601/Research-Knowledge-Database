@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2505.06580",
+  "doi": null,
+  "title": "TAROT: Towards Essentially Domain-Invariant Robustness with Theoretical Justification",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "domain-generalization"
+  ],
+  "paper_id": "04d706b7e90867ccc32c8c9a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2505.06580v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.06580v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.06580",
+  "source_sha256": "68b0067a86384ee53307137d38bb2ae4967d38c586972b23a2e81d59233ae861",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Robust domain adaptation against adversarial attacks",
+    "motivation": "A new generalization bound for robust risk on the target domain"
+  }
+}

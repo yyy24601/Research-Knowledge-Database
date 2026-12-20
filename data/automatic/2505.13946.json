@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2505.13946",
+  "doi": null,
+  "title": "Visual Instruction Bottleneck Tuning",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "00c1c7e193f01b8f62c59a74",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2505.13946v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.13946v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.13946",
+  "source_sha256": "acfb3164d934bef014266cce15074f469e7f8398033387bb44430284a750bc45",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel representation learning approach to improve multimodal large language models under distribution shifts.",
+    "research_problem": "Visual Instruction Bottleneck Tuning",
+    "motivation": "to improve multimodal large language models",
+    "conclusion": "We propose a novel approach to improve the generalization and robustness of multimodal large language models under distribution shifts, from a representation learning perspective.",
+    "key_insight": "Visual Instruction Bottleneck Tuning",
+    "contributions": "Visual Instruction Bottleneck Tuning",
+    "methodology": "Visual Instruction Bottleneck Tuning",
+    "key_findings": "Visual Instruction Bottleneck Tuning"
+  }
+}

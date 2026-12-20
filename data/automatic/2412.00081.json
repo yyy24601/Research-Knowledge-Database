@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2412.00081",
+  "doi": null,
+  "title": "Task Singular Vectors: Reducing Task Interference in Model Merging",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "06c1b69aa79d6744f7cd4033",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2412.00081v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2412.00081v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2412.00081",
+  "source_sha256": "fbc42aec020b6b75ae5e8d1062908e00d645e7fa63324f11f9eb564ecfd1a383",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new method for combining task vectors at the layer level.",
+    "research_problem": "A new method to merge models without additional training",
+    "motivation": "To improve the performance of task arithmetic",
+    "conclusion": "We propose TSV-Compress (TSV-C) and introduce TSV-Merge (TSV-M)",
+    "research_gap": "A novel model merging approach that combines compression with interference reduction",
+    "key_insight": "A novel model merging approach that combines compression and interference reduction",
+    "contributions": "A novel method to merge models without additional training",
+    "key_findings": "We propose TSV-Compress (TSV-C) a simple procedure that compresses task matrix task vectors to 10% of their original size while retaining 99% of accuracy."
+  }
+}

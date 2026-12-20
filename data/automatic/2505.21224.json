@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2505.21224",
+  "doi": null,
+  "title": "A Representation Level Analysis of NMT Model Robustness to Grammatical Errors",
+  "year": 2025,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "0b9d209a2577cd8124fc934b",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2505.21224v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.21224v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.21224",
+  "source_sha256": "36467cae54d0d63c2c954d0d39e7aeff429021e3ac5efb70f7ccbebd656e9a8c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "We identify Robustness Heads"
+  }
+}

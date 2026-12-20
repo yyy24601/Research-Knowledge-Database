@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2503.17940",
+  "doi": null,
+  "title": "FisherTune: Fisher-Guided Robust Tuning of Vision Foundation Models for Domain Generalized Segmentation",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "bayesian-learning",
+    "domain-generalization"
+  ],
+  "paper_id": "0d90f67905d58d5f0f85ee63",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2503.17940v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.17940v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.17940",
+  "source_sha256": "c4f7d8dee3a28d358b8b4db285c4509bb0fe638f4ae8c483afa5aa0f41245063",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To address domain-sensitive parameter limitations in Vision Foundation Models"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2605.14137",
+  "doi": null,
+  "title": "Flow Field Reconstruction with Sensor Placement Policy Learning",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "0268fbcd8c6498cd24488774",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.14137v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.14137v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.14137",
+  "source_sha256": "f2be5bd827a0fc49d993cf7eda8b5ce5bb8165aae090e4b7bdeb3888870b817e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel two-step constrained PPO procedure for Proximal Policy Optimization",
+    "research_problem": "Flow-field reconstruction from sparse sensor measurements",
+    "research_question": "Flow reconstruction from sparse sensor measurements",
+    "motivation": "to improve the reconstruction model",
+    "novelty": "A novel Two-Step Constrained PPO procedure for Proximal Policy Optimization",
+    "research_gap": "directional transport-aware Graph Neural Network",
+    "contributions": "A novel Two-Step Constrained PPO procedure for Proximal Policy Optimization",
+    "methodology": "a directional transport-aware Graph Neural Network",
+    "key_findings": "A novel Two-Step Constrained PPO procedure for Proximal Policy Optimization"
+  }
+}
