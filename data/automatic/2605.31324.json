@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2605.31324",
+  "doi": null,
+  "title": "Inconsistency-Aware Minimization: Improving Generalization with Unlabeled Data",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "f9df7403f8b8720d79660de9",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.31324v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.31324v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.31324",
+  "source_sha256": "be5b6bca68996e7848f85d24a3d3b1c8f1c5bf11e583914ae0b99b72ac07dc08",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A novel generalization measure, local inconsistency",
+    "novelty": "Local inconsistency correlates with the generalization gap",
+    "conclusion": "Inconsistency-Aware Minimization (IAM) enhances generalization",
+    "research_gap": "A novel generalization measure, local inconsistency",
+    "key_findings": "Local inconsistency correlates with the generalization gap"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2604.03676",
+  "doi": null,
+  "title": "Are LLM-Based Retrievers Worth Their Cost? An Empirical Study of Efficiency, Robustness, and Reasoning Overhead",
+  "year": 2026,
+  "venue": "SIGIR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "f792aa12984accce7ec31de3",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.03676v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.03676v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.03676",
+  "source_sha256": "7ec401a34fdc500a88305f00ed4bbd32ba38487bbe1f5d8a4006442ac89d69e2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Reproducing a reasoning-intensive retrieval benchmark",
+    "motivation": "to reproduce a reasoning-intensive retrieval benchmark",
+    "key_insight": "A reasoning-intensive retrieval benchmark",
+    "contributions": "Reproduce a reasoning-intensive retrieval benchmark",
+    "methodology": "Reproducing a reasoning-intensive retrieval benchmark"
+  }
+}

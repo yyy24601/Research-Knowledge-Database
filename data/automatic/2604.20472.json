@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2604.20472",
+  "doi": null,
+  "title": "Temporal Difference Calibration in Sequential Tasks: Application to Vision-Language-Action Models",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "f67a91e861ea47cea57f2b3f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.20472v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.20472v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.20472",
+  "source_sha256": "3098c56854e453a694341cea8c45f99e6ce4eacc96d73e4dd4f3126f40c21b4c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a sequential extension of the Brier score for binary outcomes, and show that it coincides with the VLA policy's value function.",
+    "research_problem": "assessing and improving calibration in sequential tasks",
+    "research_question": "assessing and improving calibration in sequential tasks",
+    "motivation": "To improve uncertainty quantification in sequential tasks",
+    "key_insight": "A sequential extension of the Brier score",
+    "contributions": "Improves accuracy and performance in sequential tasks",
+    "methodology": "A sequential extension of the Brier score"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.03779",
+  "doi": null,
+  "title": "Tracing the complexity profiles of different linguistic phenomena through the intrinsic dimension of LLM representations",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "fba26e75e200963049bfa27b",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.03779v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.03779v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.03779",
+  "source_sha256": "9674aeab09f91db70cf27c2e3e28cb4b82f1f954f72a6192cb8a110e5af8b5dc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A marker of linguistic complexity",
+    "contributions": "A marker of linguistic complexity",
+    "methodology": "A marker of linguistic complexity"
+  }
+}

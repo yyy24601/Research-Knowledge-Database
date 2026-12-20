@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2601.02641",
+  "doi": null,
+  "title": "An Empirical Study of On-Device Translation for Real-Time Live-Stream Chat on Mobile Devices",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "f7abc90047e3bb97b6d0c1b8",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.02641v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.02641v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.02641",
+  "source_sha256": "778663f9f0dbe909b98ec7526fcbf0d8898c3a2f53cf2c3cec4697fee62bebff",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a systemic empirical evaluation of on-device models for real-world deployment of AI services.",
+    "research_problem": "A systematic empirical assessment of widely adopted on-device models",
+    "motivation": "to provide practical insights into the capabilities and limitations of on-device models for real-world deployment of on-device AI services",
+    "novelty": "A systematic empirical assessment of widely adopted on-device models",
+    "conclusion": "A systematic empirical assessment of widely adopted on-device models",
+    "key_insight": "A systematic empirical assessment of widely adopted on-device models",
+    "contributions": "A systematic empirical assessment of widely adopted on-device models",
+    "methodology": "A benchmark consisting of 1,000 Korean-English parallel sentence pairs",
+    "key_findings": "A systematic empirical assessment of widely adopted on-device models"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2605.15421",
+  "doi": null,
+  "title": "U-SEG: Uncertainty in SEGmentation -- A systematic multi-variable exploration",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "fcbf95207fcfd3f335d5a452",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.15421v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.15421v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.15421",
+  "source_sha256": "d56eecf9a282aac47ea6901424f4be6cb825fe6bad2c1c389ec64af02a351629",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A large scale study of uncertainty estimation and segmentation.",
+    "research_problem": "A large scale study of uncertainty estimation and segmentation",
+    "novelty": "A large scale study of uncertainty estimation and segmentation.",
+    "conclusion": "We address a few understudied topics at the intersection of uncertainty estimation and segmentation.",
+    "contributions": "A large scale study of uncertainty estimation and segmentation",
+    "methodology": "A large scale study across many variables",
+    "key_findings": "A large scale study of uncertainty estimation and segmentation"
+  }
+}

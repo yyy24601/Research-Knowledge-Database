@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2605.00600",
+  "doi": null,
+  "title": "Possibilistic Predictive Uncertainty for Deep Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "f7298bdcede54890a9d0ecb3",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.00600v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.00600v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.00600",
+  "source_sha256": "bb152c1f4814c4b78fcaedf09f86d6a28897e5bdc0ee39dd6267023d46559c10",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a principled framework for uncertainty modeling that is based on possibility theory.",
+    "research_problem": "Dirichlet-approximated possibilistic posterior predictions",
+    "research_question": "Dirichlet-approximated possibilistic posterior predictions",
+    "motivation": "to solve the problem of epistemic uncertainty modeling",
+    "novelty": "Dirichlet-approximated possibilistic posterior predictions",
+    "conclusion": "Dirichlet-approximated possibilistic posterior predictions",
+    "research_gap": "Dirichlet-approximated possibilistic posterior predictions",
+    "key_insight": "Dirichlet-approximated possibilistic posterior predictions",
+    "contributions": "Dirichlet-approximated possibilistic posterior predictions",
+    "methodology": "Dirichlet-approximated possibilistic posterior predictions",
+    "key_findings": "Dirichlet-approximated possibilistic posterior predictions"
+  }
+}

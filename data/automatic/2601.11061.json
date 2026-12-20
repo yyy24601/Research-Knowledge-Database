@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2601.11061",
+  "doi": null,
+  "title": "Spurious Rewards Paradox: Mechanistically Understanding How RLVR Activates Memorization Shortcuts in LLMs",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "fbdfe2c7a346a5e977a91d85",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.11061v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.11061v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.11061",
+  "source_sha256": "57a3d6b9a38ee04839030c30a743a2a54206efe2cd19790385fa4e424d8cf797",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Reinforcement Learning with Verifiable Rewards (RLVR)",
+    "motivation": "To improve LLM reasoning",
+    "key_insight": "Reinforcement Learning with Verifiable Rewards",
+    "methodology": "Path Patching, Logit Lens, JSD analysis, and Neural Differential Equations"
+  }
+}

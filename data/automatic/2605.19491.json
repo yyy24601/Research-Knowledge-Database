@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.19491",
+  "doi": null,
+  "title": "Thinking in Scales: Accelerating Gigapixel Pathology Image Analysis via Adaptive Continuous Reasoning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "f7b38c4063b801427d4bf2aa",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.19491v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.19491v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.19491",
+  "source_sha256": "9c1489730d1b0f9a5571b4c2e7f419eb97fa254e3f762a6b835b691690708e14",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "PathCTM enables token-efficient scale-space continuous reasoning for gigapixel WSIs.",
+    "motivation": "To address this challenge",
+    "research_gap": "pathology-oriented continuous thought model"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2606.00776",
+  "doi": null,
+  "title": "Latent Diffusion Pretraining for Crystal Property Prediction",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "f854e9cd880b74818d0d6eda",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.00776v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.00776v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.00776",
+  "source_sha256": "e8871fc4db077fde7227e08236e9bf97fb02d3272569312d4a77f4a559450f3d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel latent diffusion based pretraining framework for crystal properties prediction.",
+    "motivation": "to mitigate data scarcity",
+    "conclusion": "CrysLDNet significantly outperforms both training-from-scratch and pretrained baselines"
+  }
+}

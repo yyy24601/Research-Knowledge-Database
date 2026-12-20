@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2510.16138",
+  "doi": null,
+  "title": "Expert Merging in Sparse Mixture of Experts with Nash Bargaining",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "fccd68b4fec98b03bd380666",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2510.16138v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.16138v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.16138",
+  "source_sha256": "5003a4cddab1e452a6e531bc8c32bf52cb51f98946c41789c2688aac7b0252c5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Nash Merging of Experts",
+    "research_question": "Nash Merging of Experts",
+    "motivation": "to reinterpret expert merging",
+    "novelty": "Nash Merging of Experts",
+    "conclusion": "We introduce Nash Merging of Experts (NAMEx)",
+    "research_gap": "a principled weighting mechanism",
+    "key_insight": "Nash Merging of Experts",
+    "contributions": "Nash Merging of Experts",
+    "methodology": "Nash Merging of Experts",
+    "key_findings": "Nash Merging of Experts"
+  }
+}

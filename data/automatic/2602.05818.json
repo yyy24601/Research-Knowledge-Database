@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.05818",
+  "doi": null,
+  "title": "TKG-Thinker: Towards Dynamic Reasoning over Temporal Knowledge Graphs via Agentic Reinforcement Learning",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "f6d55fb01e6b5e9c20f61a91",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.05818v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.05818v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.05818",
+  "source_sha256": "c97b8c70e75f30315415633914e0d47bdb18b3aada028501fa25aaebc2e220a5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Temporal knowledge graph question answering",
+    "motivation": "To address two primary ways of constraining model autonomy and generalization"
+  }
+}

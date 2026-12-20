@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2609.02273",
+  "doi": null,
+  "title": "CoMerge: Conflict-Driven Preference Optimization for Multi-Task Model Merging",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "fb74c6ccdc73c03cf53a3077",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2609.02273v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.02273v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.02273",
+  "source_sha256": "a89dc18e504f897e9d75a83ba6f971b8bd8a25a6c95245f199dc6e02f55164c5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve model merging performance",
+    "contributions": "CoMerge improves model merging performance"
+  }
+}

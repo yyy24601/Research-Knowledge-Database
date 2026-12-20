@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2601.10272",
+  "doi": null,
+  "title": "MoST: Mixing Speech and Text with Modality-Aware Mixture of Experts",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "fc85553f50589c2989cb8c4a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.10272v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.10272v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.10272",
+  "source_sha256": "7aca3beb8a31a4109ef97abc552f1ce667450c0d6704b746e8a39f512138037c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to integrate speech and text processing",
+    "research_gap": "MODALITY-Aware Mixture of Experts",
+    "key_insight": "Modality-Aware Mixture of Experts",
+    "methodology": "Modality-Aware Mixture of Experts",
+    "key_findings": "We demonstrate that MoST outperforms existing models of comparable parameter counts."
+  }
+}

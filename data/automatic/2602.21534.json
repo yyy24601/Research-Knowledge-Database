@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.21534",
+  "doi": null,
+  "title": "ARLArena: A Unified Framework for Stable Agentic Reinforcement Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "f53dd443c48bbcc02166e70a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.21534v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.21534v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.21534",
+  "source_sha256": "e577c89fb3d46185dddab8aa621173479c923a2ba617a7d20a6604b452471363",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "ARL to be stable and reproducible",
+    "conclusion": "ARLArena provides a unifying perspective on ARL and offers practical guidance for building stable and reproducible agent training pipelines."
+  }
+}

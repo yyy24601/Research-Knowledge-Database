@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2607.24031",
+  "doi": null,
+  "title": "A Cyclic Adaptation-Generalization Framework with Uncertainty-Guided Self-Paced Learning for Long-Term Brain-Machine Interfaces",
+  "year": 2026,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "domain-generalization"
+  ],
+  "paper_id": "f668d728d38d64b35daf6a99",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2607.24031v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.24031v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.24031",
+  "source_sha256": "3fc224baba311627d5dee9aca6419ab24d050a7ef3aa6ffda034c3f87da43ffc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Uncertainty-guided Self-paced Cycling",
+    "research_question": "Uncertainty-guided Self-paced Cycling",
+    "motivation": "To overcome neural drift",
+    "novelty": "We propose Uncertainty-guided Self-paced Cycling (UnSPC)",
+    "conclusion": "We propose Uncertainty-guided Self-paced Cycling (UnSPC)",
+    "research_gap": "Uncertainty-guided Self-paced Cycling",
+    "key_insight": "Uncertainty-guided Self-paced Cycling",
+    "contributions": "Uncertainty-guided Self-paced Cycling",
+    "methodology": "Uncertainty-guided Self-paced Cycling",
+    "key_findings": "Uncertainty-guided Self-paced Cycling"
+  }
+}

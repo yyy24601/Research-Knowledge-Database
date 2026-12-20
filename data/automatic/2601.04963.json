@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2601.04963",
+  "doi": null,
+  "title": "Text as a Universal Interface for Transferable Personalization",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "f9c2a962755660c646018b54",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.04963v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.04963v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.04963",
+  "source_sha256": "de9f356cd777fa0f2f4d103b03fc1e3eeab2bb3d269d975aec8f74fd531effb0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a two-stage training framework for natural language preference representations.",
+    "research_problem": "We study the problem of personalization in large language models",
+    "research_question": "We study the problem of personalization in large language models",
+    "motivation": "to learn natural language",
+    "contributions": "A universal, model- and task-agnostic interface for preference representation",
+    "methodology": "A two-stage training framework"
+  }
+}

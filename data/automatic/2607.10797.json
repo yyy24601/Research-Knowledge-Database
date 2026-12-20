@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2607.10797",
+  "doi": null,
+  "title": "Compositional Context Fine-Tuning Vision-Language Model for Complex Assembly Action Understanding from Videos",
+  "year": 2026,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "multi-task-learning",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "f9ec962e269a3851ea382bf4",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2607.10797v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.10797v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.10797",
+  "source_sha256": "594c3521ba1dbc8354762cce5030be0410c4a7beea9983e57e5831ad7e2c55d6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a layer-partitioned Alternating Training (LP-AT) method for efficient multi-task learning under limited data.",
+    "motivation": "To improve assembly action understanding",
+    "conclusion": "We adapt vision-language models to this challenging domain with Compositional Context Fine-Tuning (CCFT)",
+    "key_insight": "Compositional Context Fine-Tuning",
+    "methodology": "Compositional Context Fine-Tuning",
+    "key_findings": "We adapt vision-language models to this challenging domain with Compositional Context Fine-Tuning (CCFT)"
+  }
+}

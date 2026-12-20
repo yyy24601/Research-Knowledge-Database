@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.21590",
+  "doi": null,
+  "title": "Scalable Power Sampling: Unlocking Efficient, Training-Free Reasoning for LLMs via Distribution Sharpening",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "fc4f002be806ba4b956b7233",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.21590v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.21590v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.21590",
+  "source_sha256": "365f00c96f698c5b6b17080dfcc9792407bc95f36b3b4db5a34fa2bb90bc1b82",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve reasoning performance of large language models"
+  }
+}

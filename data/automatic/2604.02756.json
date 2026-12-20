@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2604.02756",
+  "doi": null,
+  "title": "STDDN: A Physics-Guided Deep Learning Framework for Crowd Simulation",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "f71f4a8d46eac17084417146",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.02756v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.02756v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.02756",
+  "source_sha256": "9530139aee69dc53b48ca31d0cd8a8345d42ab283e27e3b0635293341cd74c90",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel framework for crowd simulation with macroscopic physics.",
+    "research_problem": "Spatio-Temporal Decoupled Differential Equation Network",
+    "research_question": "Spatio-Temporal Decoupled Differential Equation Network",
+    "motivation": "to improve crowd simulation",
+    "novelty": "Spatio-Temporal Decoupled Differential Equation Network",
+    "conclusion": "We propose the Spatio-Temporal Decoupled Differential Equation Network (STDDN)",
+    "research_gap": "Spatio-Temporal Decoupled Differential Equation Network",
+    "key_insight": "Spatio-Temporal Decoupled Differential Equation Network",
+    "contributions": "Spatio-Temporal Decoupled Differential Equation Network",
+    "methodology": "Spatio-Temporal Decoupled Differential Equation Network",
+    "key_findings": "Spatio-Temporal Decoupled Differential Equation Network"
+  }
+}

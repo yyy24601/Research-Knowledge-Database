@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.06527",
+  "doi": null,
+  "title": "HyPER: Bridging Exploration and Exploitation for Scalable LLM Reasoning with Hypothesis Path Expansion and Reduction",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "f9198497aa2f1f7d9a613d6b",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.06527v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.06527v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.06527",
+  "source_sha256": "946c93b7f6c3cb73b7e11f9207f3323dfa79220a4c85de9ee713ff7ba5b753d4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_findings": "HyPER achieves a superior accuracy-compute trade-off"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.10965",
+  "doi": null,
+  "title": "MoEEdit: Efficient and Routing-Stable Knowledge Editing for Mixture-of-Experts LLMs",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "f7ede79ae7e32671bd1dd1bb",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.10965v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.10965v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.10965",
+  "source_sha256": "82e1d583e6ff162d021578c1b7b254259140d37c7329b367fb5e07be2af8329d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address the challenges of parameter-modifying knowledge editing in sparse Mixture-of-Experts models"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2601.12671",
+  "doi": null,
+  "title": "Exploiting Test-Time Augmentation in Federated Learning for Brain Tumor MRI Classification",
+  "year": 2026,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "fc7e56aa28082aa503c00601",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.12671v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.12671v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.12671",
+  "source_sha256": "a583588cc52d0f997539a60319845716ec21cf3ba71968e04b499275cb0c7b68",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Convolutional neural networks improve federated MRI classification by combining preprocessing and test-time augmentation.",
+    "research_problem": "Efficient brain tumor diagnosis",
+    "motivation": "to improve federated MRI classification",
+    "novelty": "Convolutional neural networks improve federated MRI classification",
+    "conclusion": "Combining test-time augmentation with federated learning provides reliable gains in federated MRI classification",
+    "research_gap": "Preprocessing alone yielded negligible gains; combined with test-time augmentation, it delivered consistent, statistically significant gains in federated MRI classification",
+    "key_insight": "Convolutional neural networks in federated learning",
+    "contributions": "Combined with test-time augmentation, it provides consistent, statistically significant gains in federated MRI classification",
+    "key_findings": "Convolutional neural networks improve federated MRI classification"
+  }
+}

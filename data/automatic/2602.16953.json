@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.16953",
+  "doi": null,
+  "title": "LLM4Cov: Execution-Aware Agentic Learning for High-coverage Testbench Generation",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "f922d63cfb6315caab000837",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.16953v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.16953v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.16953",
+  "source_sha256": "340cde8d7198c1195d123f26286d5530bd0317b055145c3638d9b30bb312fe0b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A novel offline reinforcement learning framework"
+  }
+}

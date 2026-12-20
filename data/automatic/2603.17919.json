@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2603.17919",
+  "doi": null,
+  "title": "Training Diffusion Language Models for Black-Box Optimization",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "f88caff441bfa13dc6413d79",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.17919v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.17919v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.17919",
+  "source_sha256": "85e5e0e5dabbead8bd4a616745e40a0674ae2f2f67567d9e3883e208a0015fee",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a two-stage post-training framework to align diffusion LLM generation with high-label designs.",
+    "research_problem": "offline black-box optimization",
+    "research_question": "We propose adapting diffusion LLMs to offline black-box optimization to leverage their bidirectional modeling capabilities",
+    "conclusion": "We propose adapting diffusion LLMs to offline black-box optimization to leverage their bidirectional modeling capabilities",
+    "key_insight": "adapting diffusion LLMs to offline black-box optimization",
+    "contributions": "adapting diffusion LLMs to offline black-box optimization",
+    "methodology": "unified prompt--response corpus",
+    "key_findings": "We propose adapting diffusion LLMs to offline black-box optimization to leverage their bidirectional modeling capabilities"
+  }
+}

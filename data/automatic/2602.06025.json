@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.06025",
+  "doi": null,
+  "title": "Learning Query-Aware Budget-Tier Routing for Runtime Agent Memory",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "f6ae8d40642416b40c3d54aa",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.06025v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.06025v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.06025",
+  "source_sha256": "77fecfa9a2348ca7ab2def25755a7c3824138ece63524626d0c0ac2f5719cc48",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to provide explicit control over performance-cost control"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.15236",
+  "doi": null,
+  "title": "BindCLIP: A Unified Contrastive-Generative Representation Learning Framework for Virtual Screening",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "representation-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "f7152c79f7ed219738431f26",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.15236v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.15236v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.15236",
+  "source_sha256": "0383cd1333d211f2d7e0786b22693fe2d72dc2a4e0e32c235166d668ff5fe45e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "BindCLIP is a unified contrastive-generative representation learning framework for virtual screening.",
+    "motivation": "To address the insensitivity of CLIP-style models to fine-grained binding interactions",
+    "novelty": "BindCLIP is a unified contrastive-generative representation learning framework for virtual screening"
+  }
+}

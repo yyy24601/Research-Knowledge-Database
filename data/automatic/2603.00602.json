@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2603.00602",
+  "doi": null,
+  "title": "Learning to Explore: Policy-Guided Outlier Synthesis for Graph Out-of-Distribution Detection",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning",
+    "reinforcement-learning"
+  ],
+  "paper_id": "f8345ec162f31344d428bcbf",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.00602v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.00602v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.00602",
+  "source_sha256": "5325f9793d033158127da5f750e7cd0f8f9077dfc0b37b2aef7d092f758bb596",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a Policy-Guided Outlier Synthesis framework that replaces static sampling heuristics with a learned exploration strategy.",
+    "research_problem": "Policy-Guided Outlier Synthesis",
+    "research_question": "A Policy-Guided Outlier Synthesis framework",
+    "motivation": "A policy-guided outlier synthesis framework for graph OOD detection",
+    "novelty": "We propose a Policy-Guided Outlier Synthesis framework that replaces static sampling heuristics with a learned exploration strategy.",
+    "conclusion": "We propose a Policy-Guided Outlier Synthesis framework that replaces static sampling heuristics with a learned exploration strategy.",
+    "research_gap": "A Policy-Guided Outlier Synthesis framework that replaces static sampling heuristics with a learned exploration strategy",
+    "key_insight": "Policy-Guided Outlier Synthesis",
+    "contributions": "Policy-Guided Outlier Synthesis",
+    "methodology": "Policy-Guided Outlier Synthesis",
+    "key_findings": "A Policy-Guided Outlier Synthesis framework that replaces static sampling heuristics with a learned exploration strategy"
+  }
+}

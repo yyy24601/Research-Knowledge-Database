@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2604.06819",
+  "doi": null,
+  "title": "Beyond End-to-End: Dynamic Chain Optimization for Private LLM Adaptation on the Edge",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "fa9ae48f3b1fa73be1626f73",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.06819v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.06819v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.06819",
+  "source_sha256": "2ee1c1ca3d41aac140670dd93ef0f5ede3192dba0fc9a132af5904bc8f45a38d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Chain Federated Fine-Tuning (ChainFed) to break the memory barrier.",
+    "motivation": "to break the memory barrier",
+    "novelty": "Chain Federated Fine-Tuning",
+    "conclusion": "Chain Federated Fine-Tuning (ChainFed)",
+    "key_insight": "Chain Federated Fine-Tuning",
+    "contributions": "Chain Federated Fine-Tuning",
+    "methodology": "Chain Federated Fine-Tuning",
+    "key_findings": "The proposed framework for federated fine-tuning is superior to existing methods, boosting average accuracy by up to 46.46%."
+  }
+}

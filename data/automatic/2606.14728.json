@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2606.14728",
+  "doi": null,
+  "title": "FUSE: Quantifying Uncertainty in Vision-Language Models by Bayesian Fusing Epistemic and Aleatoric Uncertainty",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "f98c5dc89a60939cd044ba03",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.14728v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.14728v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.14728",
+  "source_sha256": "e848719ab01bee04347cc567c4e9494cdca02e7932e24393b642f0e5ae82c610",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Bayesian fusion mechanism for capturing two complementary sources of uncertainty in vision-language modeling.",
+    "research_question": "A Bayesian fusion mechanism that combines these uncertainty sources to produce a scalar measure of uncertainty",
+    "novelty": "A Bayesian fusion mechanism that combines these uncertainty sources to produce a scalar measure of uncertainty",
+    "key_findings": "A Bayesian fusion mechanism that combines these uncertainty sources to produce a scalar measure of uncertainty"
+  }
+}

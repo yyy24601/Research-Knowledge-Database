@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2609.06731",
+  "doi": null,
+  "title": "Event Interaction in Low-Rank Bottlenecks for Temporal Relation Extraction",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "f9696d4f352e63f790232424",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2609.06731v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.06731v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.06731",
+  "source_sha256": "c90180b897be15cb7c2405dc2176b4abec1d799048c741b04fabb45687d43763",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Convolutional Bottleneck Interaction (CBI) is a theoretically grounded architecture that improves temporal relation extraction by utilizing explicit interaction inside low-rank bottlenecks.",
+    "motivation": "to improve temporal relation extraction"
+  }
+}

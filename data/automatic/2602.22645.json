@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2602.22645",
+  "doi": null,
+  "title": "MUG: Meta-path-aware Universal Heterogeneous Graph Pre-Training",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "graph-learning",
+    "representation-learning"
+  ],
+  "paper_id": "fbc3778a908d6c790e7a1394",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.22645v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.22645v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.22645",
+  "source_sha256": "a75f943fd3efffae1bf6e774482b60be194976a0688ff125f7166938213bcf3d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel Meta-path-aware Universal heterogeneous Graph pre-training approach",
+    "research_problem": "Meta-path-aware Universal heterogeneous Graph pre-training",
+    "research_question": "Meta-path-aware Universal heterogeneous Graph pre-training",
+    "motivation": "to train universal encoders to learn transferable representations from unlabeled graphs",
+    "novelty": "Meta-path-aware Universal heterogeneous Graph pre-training",
+    "key_insight": "Meta-path-aware Universal heterogeneous Graph pre-training",
+    "contributions": "Meta-path-aware Universal heterogeneous Graph pre-training",
+    "methodology": "Meta-path-aware Universal heterogeneous Graph pre-training",
+    "key_findings": "Meta-path-aware Universal heterogeneous Graph pre-training"
+  }
+}

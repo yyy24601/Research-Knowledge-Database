@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.18884",
+  "doi": null,
+  "title": "TPRU: Advancing Temporal and Procedural Understanding in Large Multimodal Models",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "f647e51bcdb711172a808137",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.18884v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.18884v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.18884",
+  "source_sha256": "d4569773c94dbded31f5c931bedb8df58db68f24aea701ab88a40c28180abea6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a large-scale, procedural-coherent training framework for multimodal large language models.",
+    "motivation": "to improve the accuracy of multimodal large language models",
+    "key_findings": "TPRU-7B soars from 50.33% to 75.70%"
+  }
+}

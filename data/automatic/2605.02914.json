@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2605.02914",
+  "doi": null,
+  "title": "When Safety Geometry Collapses: Fine-Tuning Vulnerabilities in Agentic Guard Models",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "f986372708b6407eec4f66de",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.02914v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.02914v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.02914",
+  "source_sha256": "e70dafcae18fb69b9f1092e1bec8998473ca8676e1da2fd0b38aef6495a6fd6e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Fisher-Weighted Safety Subspace Regularization (FW-SSR) to mitigate the loss of safety geometry in guard models.",
+    "motivation": "To mitigate the loss of safety alignment",
+    "key_insight": "Fisher-Weighted Safety Subspace Regularization",
+    "contributions": "Fisher-Weighted Safety Subspace Regularization",
+    "methodology": "Fisher-Weighted Safety Subspace Regularization"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2602.04620",
+  "doi": null,
+  "title": "QUATRO: Query-Adaptive Trust Region Policy Optimization for LLM Fine-tuning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "fa5e306c3501c78ed891ee9c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.04620v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.04620v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.04620",
+  "source_sha256": "ef37bd5bd54264b817ffce422604eae16ba28e5f3cba4cbf8cf6236f1b6cfe96",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Query-Adaptive Trust-Region Policy Optimization (QUATRO) is a principled optimization that directly enforces trust-region constraints through a principled optimization.",
+    "research_problem": "Query-Adaptive Trust-Region policy Optimization",
+    "research_question": "Query-Adaptive Trust-Region policy Optimization",
+    "motivation": "Query-Adaptive Trust-Region Policy Optimization",
+    "novelty": "Query-Adaptive Trust-Region policy Optimization",
+    "conclusion": "Query-Adaptive Trust-Region Policy Optimization",
+    "key_insight": "Query-Adaptive Trust-Region policy Optimization",
+    "contributions": "Query-Adaptive Trust-Region policy Optimization",
+    "methodology": "Query-Adaptive Trust-Region policy Optimization"
+  }
+}

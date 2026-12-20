@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2512.11582",
+  "doi": null,
+  "title": "Brain-Semantoks: Learning Semantic Tokens of Brain Dynamics with a Self-Distilled Foundation Model",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "fa4429d7c077fc1f1e73c895",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2512.11582v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.11582v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.11582",
+  "source_sha256": "4779ed6e67813e6c6b60a92349b9524d5fdd9fa85d464d729c638ed140ee75f7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Brain-Semantoks is a self-supervised framework for learning abstract representations of brain dynamics.",
+    "conclusion": "Brain-Semantoks is a self-supervised framework designed to learn abstract representations of brain dynamics."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.14279",
+  "doi": null,
+  "title": "Whom to Query for What: Adaptive Group Elicitation via Multi-Turn LLM Interactions",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "fc68965a761475cf457b2eab",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.14279v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.14279v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.14279",
+  "source_sha256": "65fd1642e3315863bc15e26595a474f30d5954b3156ef3393a86249606409fbb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve population-level response prediction under constrained budgets"
+  }
+}
