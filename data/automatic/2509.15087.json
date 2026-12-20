@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2509.15087",
+  "doi": null,
+  "title": "Adaptive LoRA Experts Allocation and Selection for Federated Fine-Tuning",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "a4aa9393df6af03be15e7522",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2509.15087v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.15087v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.15087",
+  "source_sha256": "1f34b2c7ccf726dc6b1b82ff61bc2681477135ebd601919c36186b904aae21a9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A novel framework for federated LoRA fine-tuning",
+    "contributions": "FedLEASE significantly outperforms existing federated LoRA fine-tuning approaches in heterogeneous client settings"
+  }
+}

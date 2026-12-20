@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2509.15551",
+  "doi": null,
+  "title": "PolyJuice Makes It Real: Black-Box, Universal Red Teaming for Synthetic Image Detectors",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "97e60a39cfee92a39e274382",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2509.15551v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.15551v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.15551",
+  "source_sha256": "415c76e4185a3f339530ed459024b0470bd8d5f37be7fb99af01baeaefc3dbb8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To address the limitations of existing red-teaming solutions"
+  }
+}

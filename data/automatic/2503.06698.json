@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2503.06698",
+  "doi": null,
+  "title": "What's in a Latent? Leveraging Diffusion Latent Space for Domain Generalization",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "9ac2f47144c63272ac5916ce",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.06698v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.06698v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.06698",
+  "source_sha256": "65512756a1ce5bc2d42d355c3327c0edb585fecc965aa21bb875d6421fd97051",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a method to leverage feature richness for domain generalization.",
+    "novelty": "We propose a method to leverage feature richness for domain generalization.",
+    "key_insight": "We propose a method to leverage feature richness for domain generalization."
+  }
+}

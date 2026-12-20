@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2503.08271",
+  "doi": null,
+  "title": "LangTime: A Language-Guided Unified Model for Time Series Forecasting with Proximal Policy Optimization",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "domain-generalization"
+  ],
+  "paper_id": "993f41a19cbd11e818b2c4df",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.08271v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.08271v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.08271",
+  "source_sha256": "735c060e7f53183f6018d9894b9e604701e52fd8f852b468e7c1cd4bbfbe6025",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address cross-domain generalization and cross-modality alignment"
+  }
+}

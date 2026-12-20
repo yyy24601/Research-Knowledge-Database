@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2512.06886",
+  "doi": null,
+  "title": "Balanced Learning for Domain Adaptive Semantic Segmentation",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "a26de44390450075ac3eaea0",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2512.06886v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.06886v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.06886",
+  "source_sha256": "b59242c250226fdaf270c1a88aba9db8326c4140a181ff6c58148f8c26a653e7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Balanced Learning for Domain Adaptation",
+    "research_problem": "Balanced Learning for Domain Adaptation",
+    "research_question": "Balanced Learning for Domain Adaptation",
+    "motivation": "to improve the performance of unsupervised domain adaptation",
+    "novelty": "Balanced Learning for Domain Adaptation",
+    "conclusion": "Balanced Learning for Domain Adaptation",
+    "research_gap": "Balanced Learning for Domain Adaptation",
+    "key_insight": "Balanced Learning for Domain Adaptation",
+    "contributions": "Balanced Learning for Domain Adaptation",
+    "methodology": "Balanced Learning for Domain Adaptation",
+    "key_findings": "Balanced Learning for Domain Adaptation"
+  }
+}

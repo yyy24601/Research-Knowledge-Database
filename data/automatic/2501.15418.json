@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2501.15418",
+  "doi": null,
+  "title": "Episodic Novelty Through Temporal Distance",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "9e4d84ebaf4bd2921115e9f7",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2501.15418v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.15418v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.15418",
+  "source_sha256": "82ee3842658ec741f69115d6298bb867877400d63b8f918fb942494bc50bc753",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Episodic Novelty Through Temporal Distance (ETD) is a novel approach to explore in sparse reward environments.",
+    "research_problem": "Exploration in sparse reward environments",
+    "research_question": "Exploration in sparse reward environments",
+    "motivation": "Exploration in sparse reward environments",
+    "novelty": "Episodic Novelty Through Temporal Distance",
+    "conclusion": "Episodic Novelty Through Temporal Distance",
+    "key_insight": "Episodic Novelty Through Temporal Distance",
+    "contributions": "Episodic Novelty Through Temporal Distance",
+    "methodology": "Episodic Novelty Through Temporal Distance",
+    "key_findings": "Episodic Novelty Through Temporal Distance"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2508.09886",
+  "doi": null,
+  "title": "COME: Dual Structure-Semantic Learning with Collaborative MoE for Universal Lesion Detection Across Heterogeneous Ultrasound Datasets",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "a18dadea21f02152f35bdb55",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2508.09886v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.09886v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.09886",
+  "source_sha256": "6322270fbf8bda59f09a71ba5f7a5734082aafaf09cb1dc09222e3261dcde7f5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Universal Collaborative Mixture of Heterogeneous Source-Specific Experts (COME)",
+    "research_problem": "Universal Collaborative Mixture of Heterogeneous Source-Specific Experts",
+    "motivation": "to provide a universal framework for multi-heterogeneous US datasets",
+    "novelty": "Universal Collaborative Mixture of Heterogeneous Source-Specific Experts",
+    "conclusion": "Universal Collaborative Mixture of Heterogeneous Source-Specific Experts",
+    "research_gap": "a single source-specific decoder or a domain adaptation strategy",
+    "key_insight": "Universal Collaborative Mixture of Heterogeneous Source-Specific Experts",
+    "contributions": "Universal Collaborative Mixture of Heterogeneous Source-Specific Experts",
+    "methodology": "Universal Collaborative Mixture of Heterogeneous Source-Specific Experts",
+    "key_findings": "Universal Collaborative Mixture of Heterogeneous Source-Specific Experts"
+  }
+}

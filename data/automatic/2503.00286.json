@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2503.00286",
+  "doi": null,
+  "title": "A Unified Framework for Heterogeneous Semi-supervised Learning",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "9accb23c81cebedbff934a6d",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.00286v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.00286v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.00286",
+  "source_sha256": "46de753ec4f6d352e78d8ae972fc28a2c3fc1ea6468a0f4ec5ad57fcbfa38acc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Heterogeneous Semi-Supervised Learning",
+    "motivation": "to address heterogeneous learning"
+  }
+}

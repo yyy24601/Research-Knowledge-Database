@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2505.20446",
+  "doi": null,
+  "title": "Time Series Generation Under Data Scarcity: A Unified Generative Modeling Approach",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "9f9fb3664dd8c543981ee047",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2505.20446v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.20446v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.20446",
+  "source_sha256": "279473597876e505e8682f67a6aa9d77a8645a81ca8aadc955893bd795105cc0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Generative modeling of time series",
+    "research_question": "unified diffusion-based generative framework",
+    "motivation": "to close the performance gap between full-data and data-scarce regimes",
+    "research_gap": "state-of-the-art generative models",
+    "key_insight": "unified diffusion-based generative framework",
+    "contributions": "unified diffusion-based generative framework",
+    "methodology": "unified diffusion-based generative framework"
+  }
+}

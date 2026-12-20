@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2501.18739",
+  "doi": null,
+  "title": "Beyond Message Passing: Neural Graph Pattern Machine",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "9b9e0f936746f17d1f194fe3",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2501.18739v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.18739v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.18739",
+  "source_sha256": "6194688d7475a63352a091f8b6cf3a44195be88969233ffec46a66f7aecfe29d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel graph neural network that bypasses message passing by learning directly from graph substructures.",
+    "research_problem": "Neural Graph Pattern Machine",
+    "motivation": "to improve graph learning",
+    "novelty": "GPM outperforms state-of-the-art baselines",
+    "conclusion": "We introduce the Neural Graph Pattern Machine (GPM)",
+    "key_insight": "Neural Graph Pattern Machine",
+    "contributions": "Neural Graph Pattern Machine",
+    "methodology": "Neural Graph Pattern Machine",
+    "key_findings": "GPM outperforms state-of-the-art baselines"
+  }
+}

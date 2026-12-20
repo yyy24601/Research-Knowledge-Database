@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2502.03340",
+  "doi": null,
+  "title": "Interaction-Aware Gaussian Weighting for Clustered Federated Learning",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "938e968fdd25f39a3e824fa0",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2502.03340v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.03340v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.03340",
+  "source_sha256": "a48d8fd34abee1f3ca73f7b52fff8ba1951dd0672513e929f11a57a8d0532722",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel clustered FL method, FedGWC, which groups clients based on their data distribution, enabling improved accuracy while adhering to privacy constraints.",
+    "research_problem": "A novel clustered FL method",
+    "motivation": "to train models while preserving privacy",
+    "research_gap": "A novel clustered FL method",
+    "contributions": "A novel clustered FL method"
+  }
+}

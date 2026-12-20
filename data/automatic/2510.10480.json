@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2510.10480",
+  "doi": null,
+  "title": "Latent Retrieval Augmented Generation of Cross-Domain Protein Binders",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "9dd928efbe78453afc25b981",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2510.10480v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.10480v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.10480",
+  "source_sha256": "31586baf4354f7f445ace065eb515dc8c5610940d97fb9ea3a02331d21fff081",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new framework for protein binders design that leverages knowledge and generative AI to guide the design of novel binders.",
+    "research_problem": "Retrieval-Augmented Diffusion for Aligned interface",
+    "research_question": "A new paradigm for protein binders design",
+    "motivation": "A new paradigm for protein binders design",
+    "novelty": "A new paradigm for protein binders design that successfully bridges retrieval-based knowledge and generative AI",
+    "conclusion": "We propose Retrieval-Augmented Diffusion for Aligned interface (RADiAnce)",
+    "research_gap": "A new paradigm for protein binders design that successfully bridges retrieval-based knowledge and generative AI",
+    "key_insight": "Retrieval-Augmented Diffusion for Aligned interface",
+    "contributions": "Retrieval-Augmented Diffusion for Aligned interface",
+    "methodology": "Retrieval-Augmented Diffusion for Aligned interface",
+    "key_findings": "A new paradigm for protein binders design that successfully bridges retrieval-based knowledge and generative AI"
+  }
+}

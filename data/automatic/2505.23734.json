@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2505.23734",
+  "doi": null,
+  "title": "ZPressor: Bottleneck-Aware Compression for Scalable Feed-Forward 3DGS",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "992b860906a5a02536b0837d",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2505.23734v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.23734v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.23734",
+  "source_sha256": "72188cb6ea5ae558ab9c70e9adeaa06a480ef9fbe2a151faabd66f98b533c91d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve performance under moderate input views"
+  }
+}

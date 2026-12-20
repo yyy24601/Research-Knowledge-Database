@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2601.05459",
+  "doi": null,
+  "title": "Do LLMs Need Inherent Reasoning Before Reinforcement Learning? A Study in Korean Self-Correction",
+  "year": 2025,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "9a2d1cf85fbbeb3097190c75",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2601.05459v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.05459v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.05459",
+  "source_sha256": "ae3732fb1f6d9c34e16c36b9722398734321ad536705de4e82b1a5c690338f25",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a neural-level translation-based reinforcement learning approach to improve multilingual reasoning in large language models.",
+    "research_problem": "Reinforcement learning can enhance Korean reasoning abilities",
+    "motivation": "To improve Korean reasoning abilities",
+    "novelty": "We propose a neural-level tuning approach to improve multilingual reasoning in large language models.",
+    "conclusion": "We propose a neural-level tuning approach to improve multilingual reasoning in large language models.",
+    "research_gap": "We propose a neural-level tuning approach to improve multilingual reasoning in large language models.",
+    "key_insight": "Reinforcement learning can enhance Korean reasoning abilities",
+    "contributions": "Reinforcement learning can enhance Korean reasoning abilities",
+    "key_findings": "We propose a neural-level tuning approach to improve multilingual reasoning in large language models."
+  }
+}

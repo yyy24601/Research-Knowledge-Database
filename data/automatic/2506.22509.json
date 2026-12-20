@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2506.22509",
+  "doi": null,
+  "title": "FreeDNA: Endowing Domain Adaptation of Diffusion-Based Dense Prediction with Training-Free Domain Noise Alignment",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "a25ac5834c01d50109c6e9bd",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2506.22509v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.22509v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.22509",
+  "source_sha256": "874e64db72615eeb8880015df4fece593defb57c5a98a7a261b2da994db2f64f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Domain Adaptation for Dense Prediction",
+    "motivation": "to improve the DA capability of DDP models"
+  }
+}

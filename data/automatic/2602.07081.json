@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.07081",
+  "doi": null,
+  "title": "Federated Prompt-Tuning with Heterogeneous and Incomplete Multimodal Client Data",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "99c74e0f72b4f356b0ec042a",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2602.07081v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.07081v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.07081",
+  "source_sha256": "4acc9a3e48ab088c3e54ddd6cb04ce1b2585be6721e0b34ef62da8e2e08c4f69",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A generalized federated prompt-tuning framework for multi-modal datasets.",
+    "motivation": "A generalized federated prompt-tuning framework for practical scenarios",
+    "key_insight": "federated prompt-tuning framework",
+    "contributions": "a generalized federated prompt-tuning framework",
+    "methodology": "federated prompt-tuning framework"
+  }
+}

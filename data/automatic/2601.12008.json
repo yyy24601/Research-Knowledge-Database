@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2601.12008",
+  "doi": null,
+  "title": "Extreme Value Policy Optimization for Safe Reinforcement Learning",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "99d76425dbbdb4b6349eeb46",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2601.12008v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.12008v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.12008",
+  "source_sha256": "b64197d6fb03d9e3065aa1cf39c95725df3763a91b9529c756e7733423e1f401",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Extreme Value Policy Optimization",
+    "research_question": "Extreme Value Policy Optimization",
+    "motivation": "To address the challenge of minimizing returns under predefined constraints",
+    "novelty": "Extreme Value Policy Optimization",
+    "conclusion": "Extreme Value Policy Optimization",
+    "contributions": "Extreme Value Policy Optimization",
+    "key_findings": "Extreme Value Policy Optimization"
+  }
+}

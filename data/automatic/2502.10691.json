@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2502.10691",
+  "doi": null,
+  "title": "Controlling Neural Collapse Enhances Out-of-Distribution Detection and Transfer Learning",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "a13ec36383e678f223b5b7d8",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2502.10691v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.10691v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.10691",
+  "source_sha256": "9d5dd00ae3686195ac0410ca61ea5030e8e8b239669129670106108028c6c4f0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a method to control neural collapse in DNN layers.",
+    "motivation": "to improve OOD detection and generalization",
+    "novelty": "We propose a method to control neural collapse at different DNN layers.",
+    "conclusion": "We propose a method to control neural collapse at different DNN layers.",
+    "contributions": "We propose a method to control neural collapse at different DNN layers"
+  }
+}

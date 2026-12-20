@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.17484",
+  "doi": null,
+  "title": "Tracing Copied Pixels and Regularizing Patch Affinity in Copy Detection",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "representation-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "a43498813c8684d4ee140826",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2602.17484v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.17484v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.17484",
+  "source_sha256": "f509e1f19441a7ed0ddaf246aaaf4d037fd5f21e5f8258dababc5085d36ac276",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "contributions": "Using geometrical mappings and a geometrically-guided contrastive loss"
+  }
+}

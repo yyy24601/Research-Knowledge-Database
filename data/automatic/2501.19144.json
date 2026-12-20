@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2501.19144",
+  "doi": null,
+  "title": "Prediction-Aware Learning in Multi-Agent Systems",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "94794a4dc751a03b2bb4d663",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2501.19144v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.19144v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.19144",
+  "source_sha256": "ba14998d07ae2e5d006b8dbf01c8c1cdca24afb9cefbb259145ee05ad1a986f3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel prediction-aware framework for time-varying games.",
+    "research_problem": "A novel prediction-aware framework for time-varying games",
+    "research_question": "A novel prediction-aware framework for time-varying games",
+    "motivation": "to provide a prediction-aware framework for time-varying games",
+    "novelty": "A novel prediction-aware framework for time-varying games",
+    "contributions": "A novel prediction-aware framework for time-varying games",
+    "key_findings": "POWMU achieves performance comparable to the static setting"
+  }
+}

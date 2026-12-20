@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2510.25237",
+  "doi": null,
+  "title": "DeepShield: Fortifying Deepfake Video Detection with Local and Global Forgery Analysis",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "9988abb2d1befdf560b994e8",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2510.25237v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.25237v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.25237",
+  "source_sha256": "2158f91c09e67422afbc24073046532f8bf0a5c5acc90426243ccd9b6ac59141",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve robustness against unseen forgeries"
+  }
+}

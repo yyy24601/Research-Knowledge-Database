@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2506.13274",
+  "doi": null,
+  "title": "AdaLRS: Loss-Guided Adaptive Learning Rate Search for Efficient Foundation Model Pretraining",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "9ba3f22ced41751df53dab81",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2506.13274v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.13274v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.13274",
+  "source_sha256": "3bb4d55a00152ad97f9385d9168e5a45d15313718e142e24b12d89a3219e0ef8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve foundation model pretraining"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2504.03193",
+  "doi": null,
+  "title": "Mamba as a Bridge: Where Vision Foundation Models Meet Vision Language Models for Domain-Generalized Semantic Segmentation",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "992953c15d512d34d23550a6",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2504.03193v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.03193v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.03193",
+  "source_sha256": "1a87bbf2e1d36f2ab91e76c7e5e9924d1b4a39f867e517d99c1aca7e28a6e489",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "MFuser significantly outperforms state-of-the-art DGSS methods",
+    "conclusion": "MFuser significantly outperforms state-of-the-art DGSS methods",
+    "key_findings": "MFuser significantly outperforms state-of-the-art DGSS methods"
+  }
+}

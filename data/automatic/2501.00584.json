@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2501.00584",
+  "doi": null,
+  "title": "Online Video Understanding: OVBench and VideoChat-Online",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "a19ef9648600c6982c2169af",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2501.00584v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.00584v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.00584",
+  "source_sha256": "a0272371cff1100d9b444fc4a86ae150516c7376b8672e0b92d55c7592c174ca",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for online video training.",
+    "research_problem": "A framework for online video training",
+    "research_question": "A framework for online video training",
+    "motivation": "A comprehensive evaluation benchmark, model architecture, and training strategy",
+    "conclusion": "A framework for online video training",
+    "key_insight": "A framework for online video training",
+    "contributions": "A comprehensive evaluation benchmark, model architecture, and training strategy",
+    "key_findings": "A robust and efficient online video understanding model"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2501.14155",
+  "doi": null,
+  "title": "Learning to Price with Resource Constraints: From Full Information to Machine-Learned Prices",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "9de575447c7d0e025095bda0",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2501.14155v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.14155v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.14155",
+  "source_sha256": "d71b102a78e8c27e948a19780873e226826003d376c28920da31d6952e190185",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose three algorithms for the dynamic pricing problem with knapsack.",
+    "research_problem": "Dynamic pricing problem with knapsack",
+    "research_question": "A dynamic pricing problem with knapsack",
+    "motivation": "to address the challenge of balancing exploration and exploitation under resource constraints",
+    "novelty": "A Boundary Attracted Re-solve Method for full information",
+    "key_insight": "A dynamic pricing problem with knapsack",
+    "contributions": "A new approach to the dynamic pricing problem with knapsack",
+    "methodology": "A Boundary Attracted Re-solve Method for full information",
+    "key_findings": "A Boundary Attracted Re-solve Method for full information"
+  }
+}

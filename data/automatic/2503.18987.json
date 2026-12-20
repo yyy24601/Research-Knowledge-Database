@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2503.18987",
+  "doi": null,
+  "title": "Balanced Direction from Multifarious Choices: Arithmetic Meta-Learning for Domain Generalization",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization",
+    "meta-learning"
+  ],
+  "paper_id": "a3ce993823b4b739066252c6",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.18987v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.18987v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.18987",
+  "source_sha256": "2b9ec31550e9fdf7bd3856040a6df90854283303d2fd8eeeb70ac22afe2ba385",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A simple yet effective arithmetic meta-learning with arithmetic-weighted gradients.",
+    "motivation": "to address distribution shift",
+    "novelty": "A simple yet effective arithmetic meta-learning with arithmetic-weighted gradients",
+    "conclusion": "A simple yet effective arithmetic meta-learning with arithmetic-weighted gradients",
+    "contributions": "A simple yet effective arithmetic meta-learning with arithmetic-weighted gradients",
+    "key_findings": "A simple yet effective arithmetic meta-learning with arithmetic-weighted gradients"
+  }
+}

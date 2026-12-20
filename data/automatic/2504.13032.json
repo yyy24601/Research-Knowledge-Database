@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2504.13032",
+  "doi": null,
+  "title": "InstructRAG: Leveraging Retrieval-Augmented Generation on Instruction Graphs for LLM-Based Task Planning",
+  "year": 2025,
+  "venue": "SIGIR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "9980bc75842a0348803de659",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2504.13032v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.13032v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.13032",
+  "source_sha256": "c56f769447791ebab1306d552904bd43583a404be8f937c4f772d4398b87ea10",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve task planning performance"
+  }
+}

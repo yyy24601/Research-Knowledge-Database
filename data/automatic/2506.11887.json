@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2506.11887",
+  "doi": null,
+  "title": "Cascaded Language Models for Cost-effective Human-AI Decision-Making",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "98e79e3b3c235434ac7b71a0",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2506.11887v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.11887v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.11887",
+  "source_sha256": "656d8ef7fbecae793f08d0e6e3eaad4776859c9ac94c6dacecfbf4463ba2075f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A challenge in human-AI decision-making",
+    "research_question": "A challenge in human-AI decision-making",
+    "motivation": "A challenge in human-AI decision-making",
+    "research_gap": "A challenge in human-AI decision-making",
+    "methodology": "A cascaded LLM decision framework"
+  }
+}

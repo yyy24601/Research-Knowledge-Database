@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2607.00671",
+  "doi": null,
+  "title": "Multi-Label Node Classification with Label Influence Propagation",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "952a8342e9f76e164cc6350c",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2607.00671v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.00671v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.00671",
+  "source_sha256": "77721a7f15b1bab28b5560ebd6ff6b941f731f1044e9fe0286b143992f9d8cfd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel model for label influence propagation, based on integrated label correlations.",
+    "research_question": "We propose a novel model, Label Influence Propagation (LIP)",
+    "motivation": "To address the complexity of multi-label node classification on graphs",
+    "novelty": "We propose a novel model, Label Influence Propagation (LIP), which is based on integrated label correlations and can be applied to multi-label node classification on graphs.",
+    "conclusion": "We propose a novel model, Label Influence Propagation (LIP)",
+    "research_gap": "We propose a novel model, Label Influence Propagation (LIP)",
+    "key_findings": "We propose a novel model, Label Influence Propagation (LIP)"
+  }
+}
