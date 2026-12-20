@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2410.09508",
+  "doi": null,
+  "title": "CollabEdit: Towards Non-destructive Collaborative Knowledge Editing",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "761158d81979f2165fc94770",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2410.09508v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.09508v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.09508",
+  "source_sha256": "3dd8dcf64dc9c27f7cc20cad13939e99b7485509c33ba801e92131e6f4313847",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "COLLABEDIT is a non-destructive collaborative KE framework that mimics the global KE behavior while preventing severe performance drop.",
+    "motivation": "to address three collaborative KE challenges and future applications"
+  }
+}

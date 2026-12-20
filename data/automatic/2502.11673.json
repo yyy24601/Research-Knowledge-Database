@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2502.11673",
+  "doi": null,
+  "title": "Best of Both Worlds: Regret Minimization versus Minimax Play",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "791e67a5525178dc8b650a92",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2502.11673v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.11673v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.11673",
+  "source_sha256": "bc128ebb9ea42ad28e355ceb74d1c6247a5d6bbb35478a9d8512124ad464d2c6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to test bandit feedback algorithms"
+  }
+}

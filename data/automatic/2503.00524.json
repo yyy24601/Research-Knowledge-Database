@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2503.00524",
+  "doi": null,
+  "title": "End-To-End Learning of Gaussian Mixture Priors for Diffusion Sampler",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "7044f5ac6be4abfd2f6618ef",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.00524v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.00524v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.00524",
+  "source_sha256": "3bba8b8cf908051ca8a6d5b3cbdf0588f53aab3d8d7b08749b5deebeeaa2264d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose end-to-end learnable Gaussian mixture priors (GMPs) that improve exploration, adaptability to target support, and expressiveness to counteract mode collapse.",
+    "research_problem": "Learning Gaussian Mixture Priors",
+    "research_question": "We propose end-to-end learnable Gaussian mixture priors (GMPs)",
+    "motivation": "to improve diffusion models",
+    "novelty": "end-to-end learnable Gaussian mixture priors",
+    "conclusion": "We propose end-to-end learnable Gaussian mixture priors (GMPs) that offer improved control over exploration, adaptability to target support, and improved expressiveness to counteract mode collapse.",
+    "research_gap": "Learning the prior distribution can lead to mode-collapse",
+    "contributions": "Learning Gaussian Mixture Priors",
+    "methodology": "Learning Gaussian mixture priors",
+    "key_findings": "We propose end-to-end learnable Gaussian mixture priors (GMPs)"
+  }
+}

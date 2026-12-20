@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2503.01874",
+  "doi": null,
+  "title": "CABS: Conflict-Aware and Balanced Sparsification for Enhancing Model Merging",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "7fcd17a52a2f6b13f2ac80c3",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.01874v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.01874v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.01874",
+  "source_sha256": "83c6c81622b0a27aa33f0ec41457a6a55ef09c42f5643516632f12bf44884c4a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A simple, yet effective framework for model merging.",
+    "motivation": "to address the conflicts between task vectors"
+  }
+}

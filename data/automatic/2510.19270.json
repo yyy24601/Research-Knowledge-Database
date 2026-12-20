@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2510.19270",
+  "doi": null,
+  "title": "Social World Model-Augmented Mechanism Design Policy Learning",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "7c0a3b437a14cfef47f18705",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2510.19270v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.19270v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.19270",
+  "source_sha256": "923a5e5d24b67347a6b1f50e89bbd3af15f5a315cc50934137ded3dcf8e1a353",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel method for learning mechanisms to optimize mechanism design in heterogeneous and complex systems.",
+    "research_question": "A novel method named SWM-AP",
+    "motivation": "A novel method to enhance mechanism design in heterogeneous and complex systems",
+    "novelty": "SWM-AP improves mechanism design in heterogeneous and complex systems",
+    "conclusion": "We propose a novel method called SWM-AP (Social World Model-Augmented Mechanism Design Policy Learning) that improves mechanism design in heterogeneous and complex systems.",
+    "research_gap": "A novel method to enhance mechanism design in heterogeneous and complex systems",
+    "key_findings": "A novel method to enhance mechanism design in heterogeneous and complex systems"
+  }
+}

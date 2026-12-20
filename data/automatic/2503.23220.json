@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2503.23220",
+  "doi": null,
+  "title": "Large Self-Supervised Models Bridge the Gap in Domain Adaptive Object Detection",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "7f4d3233ba78eae94f56ea19",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.23220v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.23220v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.23220",
+  "source_sha256": "a247cb4d5b030727c8c96f11830eeafd8f7b8dc1c463deb455587f331dbefd83",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "domain adaptive object detection",
+    "motivation": "to leverage state-of-the-art methods in domain adaptive object detection",
+    "key_findings": "We propose a new labeller that generates more accurate labels than Mean Teacher"
+  }
+}

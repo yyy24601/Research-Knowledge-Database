@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2510.09643",
+  "doi": "10.1609/aaai.v39i12.33333",
+  "title": "Direct Routing Gradient (DRGrad): A Personalized Information Surgery for Multi-Task Learning (MTL) Recommendations",
+  "year": 2025,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "81b9e7f1d9002cbcd4dcc3cd",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2510.09643v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.09643v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.09643",
+  "source_sha256": "8536ac7dc023dbc8c255741e253310fb14149cd0065937465d9858b42bf5db23",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a personalized Direct Routing Gradient framework (DRGrad) to address the problem of multi-task learning without increasing model complexity.",
+    "research_problem": "Personalized Direct Routing Gradient framework",
+    "motivation": "to improve multi-task learning",
+    "contributions": "DRGrad improves multi-task learning",
+    "key_findings": "We propose a personalized Direct Routing Gradient framework (DRGrad)"
+  }
+}

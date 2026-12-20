@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2403.03672",
+  "doi": null,
+  "title": "Learning Adversarial MDPs with Stochastic Hard Constraints",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "79069bff442b3021879b0ccb",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2403.03672v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.03672v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.03672",
+  "source_sha256": "7c98fb6966c370ea5a0f6d0fe20acafddd13cf567f9cc2f730d19691fa1f0d5f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "We study online learning in constrained Markov decision processes with adversarial losses and stochastic hard constraints, under bandit feedback",
+    "motivation": "to study online learning in constrained Markov decision processes",
+    "key_insight": "A CMDP with adversarial losses and stochastic hard constraints"
+  }
+}

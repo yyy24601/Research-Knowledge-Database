@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2512.03508",
+  "doi": null,
+  "title": "Exploiting Domain Properties in Language-Driven Domain Generalization for Semantic Segmentation",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "7caada56977e3d09a8582f65",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2512.03508v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.03508v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.03508",
+  "source_sha256": "29eb302d65da90283ee5a46142523d600b38019a20211e67d2c8fb7f3402bcc5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Domain-aware Prompt-driven Masked Transformer",
+    "research_question": "Domain-aware Prompt-driven Masked Transformer",
+    "motivation": "to improve semantic segmentation",
+    "novelty": "Domain-aware prompt learning",
+    "research_gap": "Domain-aware Prompt-driven Masked Transformer",
+    "key_insight": "Domain-aware Prompt-driven Masked Transformer",
+    "contributions": "Domain-aware Prompt-driven Masked Transformer",
+    "methodology": "Domain-aware Prompt-driven Masked Transformer",
+    "key_findings": "Domain-aware Prompt-driven Masked Transformer"
+  }
+}

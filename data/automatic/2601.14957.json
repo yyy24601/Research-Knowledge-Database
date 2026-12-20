@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2601.14957",
+  "doi": null,
+  "title": "Improving Regret Approximation for Unsupervised Dynamic Environment Generation",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "7730a6d60438bc907e4b710c",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2601.14957v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.14957v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.14957",
+  "source_sha256": "387355413e8a088f4aac4ee6ea6ae23d048502e08769ccae48b1b72076130385",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve generalisation and zero-shot performance",
+    "novelty": "MNA outperforms current regret approximations",
+    "research_gap": "a difficult credit assignment problem",
+    "key_insight": "Dynamic Environment Generation for UED",
+    "contributions": "Dynamic Environment Generation for UED",
+    "key_findings": "MNA outperforms current regret approximations"
+  }
+}

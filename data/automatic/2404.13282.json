@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2404.13282",
+  "doi": null,
+  "title": "Wills Aligner: Multi-Subject Collaborative Brain Visual Decoding",
+  "year": 2025,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "773b1207a4df318f2df559f9",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2404.13282v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.13282v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.13282",
+  "source_sha256": "5bcf364b9a44e85901fe6d7a90647fd40bf55740581a0a30ad0a1ea93c368371",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to achieve multi-subject collaborative brain visual decoding",
+    "conclusion": "Wills Aligner achieves promising performance",
+    "key_findings": "Wills Aligner achieves promising performance"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2509.17786",
+  "doi": null,
+  "title": "Accurate and Efficient Low-Rank Model Merging in Core Space",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "7111ec0d9ccdced09a6cfed9",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2509.17786v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.17786v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.17786",
+  "source_sha256": "fddc8bd06f923a4d7c5c3e9254679c1d3e73165436fe20154462379396a517be",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Core Space merging framework",
+    "motivation": "to improve existing merging techniques",
+    "novelty": "Core Space merges LoRA-adapted models within a common alignment basis",
+    "research_gap": "Core Space merging framework",
+    "key_insight": "Core Space merging framework",
+    "contributions": "Core Space merging framework",
+    "methodology": "Core Space merging framework",
+    "key_findings": "Core Space merges LoRA-adapted models within a common alignment basis"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2502.16819",
+  "doi": null,
+  "title": "Fast, Accurate Manifold Denoising by Tunneling Riemannian Optimization",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "7e860ac2fe0921e653b16fef",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2502.16819v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.16819v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.16819",
+  "source_sha256": "996c4fe81a2c3a2c96f82f227bbd079bef21c353d11b52c81cb051f35a5d4bf3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for test-time efficient manifold denoising.",
+    "research_problem": "Learning to optimize over the manifold of clean signals using only noisy samples",
+    "research_question": "A framework for test-time efficient manifold denoising",
+    "motivation": "to learn to optimize over a new noisy data point",
+    "novelty": "Learning to optimize over the manifold of clean signals using only noisy samples",
+    "conclusion": "Learning to optimize over a manifold of clean signals using only noisy samples",
+    "key_findings": "Learning to optimize over a manifold of clean signals using only noisy samples"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2410.21508",
+  "doi": null,
+  "title": "Group-SAE: Efficient Training of Sparse Autoencoders for Large Language Models via Layer Groups",
+  "year": 2025,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "71d32b4d6d84e3f60cca68f1",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2410.21508v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.21508v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.21508",
+  "source_sha256": "630f00ad03b9e4bec50dc70f89cedcd821a321a72503f8e22e26f80a59c33e38",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel strategy for training SAEs in large language models.",
+    "motivation": "to train SAEs in modern LLMs",
+    "novelty": "A novel strategy to train SAEs in modern LLMs",
+    "conclusion": "We propose textitGroup-SAE, a novel strategy to train SAEs in modern LLMs.",
+    "key_findings": "A novel strategy to train SAEs in modern LLMs"
+  }
+}

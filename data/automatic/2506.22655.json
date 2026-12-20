@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2506.22655",
+  "doi": null,
+  "title": "Learning Stochastic Multiscale Models",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "7eabe8d332b01ddd8853b5a3",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2506.22655v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.22655v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.22655",
+  "source_sha256": "68e29ac636ccf2e313ac821c116cff586106ca07682b2a7091d8bc838ee35416",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a stochastic multiscale model learning approach that learns stochastic multiscale models directly from observational data.",
+    "research_problem": "A method for learning stochastic multiscale models",
+    "research_question": "A method for learning stochastic multiscale models",
+    "motivation": "A method for learning stochastic multiscale models",
+    "novelty": "A method for learning stochastic multiscale models",
+    "research_gap": "A method for learning stochastic multiscale models",
+    "key_insight": "A method for learning stochastic multiscale models",
+    "contributions": "A method for learning stochastic multiscale models",
+    "key_findings": "A method for learning stochastic multiscale models"
+  }
+}

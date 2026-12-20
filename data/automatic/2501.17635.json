@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2501.17635",
+  "doi": null,
+  "title": "In-Context Meta LoRA Generation",
+  "year": 2025,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "75576b35ce58d58757d9d49a",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2501.17635v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.17635v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.17635",
+  "source_sha256": "9c30c5e022a90869e8fbd2159c556d37296e808bd35e87f3c93b4fc7dcf1c1e4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "In-Context Meta LoRA",
+    "research_question": "In-Context Meta LoRA",
+    "motivation": "To address task specific fine-tuning limitations",
+    "research_gap": "In-Context Meta LoRA",
+    "key_insight": "In-Context Meta LoRA",
+    "contributions": "In-Context Meta LoRA",
+    "methodology": "In-Context Meta LoRA",
+    "key_findings": "A novel approach to task-specific parameter generation"
+  }
+}

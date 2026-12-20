@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2410.19735",
+  "doi": null,
+  "title": "Model merging with SVD to tie the Knots",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "791bc38857e408d9d304f96d",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2410.19735v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.19735v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.19735",
+  "source_sha256": "aaffdf758d24aa4e4c678adc380b7c977c7d5c34214c2a194b6dd72461d1c6ec",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose KnOTS to improve LoRA model merges.",
+    "motivation": "to improve LoRA model merges"
+  }
+}

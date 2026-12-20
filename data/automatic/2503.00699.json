@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2503.00699",
+  "doi": null,
+  "title": "Parameter Expanded Stochastic Gradient Markov Chain Monte Carlo",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "820d2c8dbe28b813fa21fc05",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.00699v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.00699v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.00699",
+  "source_sha256": "251af2c7b1adb6261012ca8b27f66914a8801aec3c4d85512e9b81c20a95c011",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A simple yet effective approach to enhance sample diversity in stochastic gradient Markov Chain Monte Carlo without the need for tempering or running multiple chains",
+    "motivation": "A simple yet effective approach to enhance sample diversity in stochastic gradient Markov Chain Monte Carlo without the need for tempering or running multiple chains",
+    "key_insight": "A simple yet effective approach to enhance sample diversity in Bayesian Neural Networks",
+    "contributions": "A simple yet effective approach to enhance sample diversity in stochastic gradient Markov Chain Monte Carlo",
+    "methodology": "A simple yet effective approach to enhance sample diversity in Stochastic Gradient Markov Chain Monte Carlo without the need for tempering or running multiple chains"
+  }
+}

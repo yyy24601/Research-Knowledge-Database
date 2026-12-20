@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2502.00604",
+  "doi": null,
+  "title": "Gradient Alignment in Physics-informed Neural Networks: A Second-Order Optimization Perspective",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "gradient-conflict",
+    "multi-task-learning"
+  ],
+  "paper_id": "71fe05674c0b24aa04ace4a1",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2502.00604v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.00604v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.00604",
+  "source_sha256": "74de17fc96ab7cd5c4d5c3eeccbf972fe3b4316c8cdc6b7dfd0c3a886a042114",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "physics-informed neural networks",
+    "motivation": "to solve directional conflicts",
+    "research_gap": "A novel gradient alignment score",
+    "key_insight": "A new theoretical and practical approach for addressing directional conflicts between loss terms",
+    "methodology": "A quasi-Newton method"
+  }
+}

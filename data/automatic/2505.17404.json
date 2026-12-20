@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2505.17404",
+  "doi": null,
+  "title": "Wasserstein Transfer Learning",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "7e285a68239475c7ffb7e524",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2505.17404v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.17404v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.17404",
+  "source_sha256": "e86fe19b38d01d5b448a348eae70202da1c109432ed6b7e70f6d25f3ae112a50",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve learning in a target domain"
+  }
+}

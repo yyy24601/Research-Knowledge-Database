@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2505.19588",
+  "doi": null,
+  "title": "LogiCoL: Logically-Informed Contrastive Learning for Set-based Dense Retrieval",
+  "year": 2025,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "767e5487121df962f9767dbd",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2505.19588v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.19588v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.19588",
+  "source_sha256": "609905b5e4503867bffe7e24a3239d1423eebb92a83fd080429bdb1d147a6f42",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "LogiCoL is a logically-informed contrastive learning objective for dense retrievers.",
+    "motivation": "to address the challenge of logical connectives",
+    "novelty": "LogiCoL is a logically-informed contrastive learning objective for dense retrievers.",
+    "conclusion": "LogiCoL is a logically-informed contrastive learning objective for dense retrievers",
+    "key_findings": "LogiCoL is the best logically-informed contrastive learning objective for dense retrievers"
+  }
+}

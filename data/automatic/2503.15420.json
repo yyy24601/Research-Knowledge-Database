@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2503.15420",
+  "doi": null,
+  "title": "LIFT: Latent Implicit Functions for Task- and Data-Agnostic Encoding",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "7fdf89e56d0bce45a3eba8c0",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.15420v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.15420v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.15420",
+  "source_sha256": "3092a55e3f44620404bbfc5e56b0845526f32c7c5f7ca96119a8ca8efb976d4e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We introduce LIFT, a novel, high-performance meta-learning framework that captures multiscale information through meta-learning.",
+    "motivation": "We introduce LIFT, a novel, high-performance framework that addresses the challenges of deep learning",
+    "novelty": "We introduce LIFT, a novel, high-performance framework that addresses the convergence-capacity gap found in comparable methods",
+    "conclusion": "We introduce LIFT, a novel, high-performance framework that addresses the challenges of deep learning",
+    "research_gap": "We introduce LIFT, a novel, high-performance framework that addresses the challenges of deep learning by capturing multiscale information through meta-learning."
+  }
+}

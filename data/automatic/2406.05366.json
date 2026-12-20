@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2406.05366",
+  "doi": null,
+  "title": "Regret Bounds for Episodic Risk-Sensitive Linear Quadratic Regulator",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "7b518bf6547d44ae390e827f",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2406.05366v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.05366v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.05366",
+  "source_sha256": "6e1905eea1bf846682b022d79124dc25bd7b87da199fd2d640133d4a1928ca5e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a least-squares greedy algorithm for risk-sensitive linear quadratic regulator in the finite horizon episodic setting.",
+    "research_problem": "A least-squares greedy algorithm for risk-sensitive linear quadratic regulator",
+    "motivation": "A simple least-squares greedy algorithm",
+    "novelty": "We propose a least-squares greedy algorithm and show that it achieves $widetildemathcalO(log N)$ regret under a specific identifiability assumption,",
+    "conclusion": "We propose a least-squares greedy algorithm and show that it achieves $widetildemathcalO(log N)$ regret under a specific identifiability assumption,",
+    "key_insight": "A least-squares greedy algorithm for risk-sensitive linear quadratic regulator",
+    "contributions": "We propose a least-squares greedy algorithm and show that it achieves $widetildemathcalO(log N)$ regret under a specific identifiability assumption,",
+    "methodology": "A least-squares greedy algorithm",
+    "key_findings": "We propose a least-squares greedy algorithm and show that it achieves $widetildemathcalO(log N)$ regret under a specific identifiability assumption,"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2503.20117",
+  "doi": null,
+  "title": "Exact and Linear Convergence for Federated Learning under Arbitrary Client Participation is Attainable",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "7377b5cf5e4638975376f6a1",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.20117v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.20117v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.20117",
+  "source_sha256": "d969c4a348a9f0c25d0711156df71207b63098998add530077f51ff0008a74a7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel model for arbitrary client participation and local update procedures.",
+    "motivation": "to address the fundamental challenges in Federated Learning"
+  }
+}

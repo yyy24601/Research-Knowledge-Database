@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2411.12164",
+  "doi": null,
+  "title": "Diffusion Transformers as Open-World Spatiotemporal Foundation Models",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "72e5d9426da0fe327a7eb8fd",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2411.12164v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2411.12164v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2411.12164",
+  "source_sha256": "5f0985b5832c4da4799b4a8318acbcf9565d586b1e1aafddf24cdae4523e6924",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A foundation model for open-world urban spatio-temporal learning",
+    "motivation": "to scale up diffusion transformers in urban systems"
+  }
+}

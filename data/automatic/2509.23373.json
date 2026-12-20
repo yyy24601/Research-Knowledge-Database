@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2509.23373",
+  "doi": null,
+  "title": "Graph Your Own Prompt",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "7a1a87f2e72289ecb9714032",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2509.23373v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.23373v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.23373",
+  "source_sha256": "b8dbb02ba3c2ecc72e93eb3e4c1875d2c41cbfdf7844535392ac2b117d976373",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve semantic structure"
+  }
+}

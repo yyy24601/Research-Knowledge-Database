@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2503.03995",
+  "doi": null,
+  "title": "Subgraph Federated Learning for Local Generalization",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "78953a477686f38d37076bfd",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.03995v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.03995v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.03995",
+  "source_sha256": "a92da62206b4493f5849106de37dcfbb77e774679209a480b510debb8f63051a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "FedLoG is a novel method for generating global synthetic data for training graphs.",
+    "motivation": "to improve performance without compromising the privacy of each client",
+    "conclusion": "We alleviate local overfitting by adaptively generalizing the absent knowledge within each local dataset.",
+    "key_findings": "We alleviate local overfitting by adaptively generalizing the absent knowledge within each local dataset"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2503.08497",
+  "doi": null,
+  "title": "MMRL: Multi-Modal Representation Learning for Vision-Language Models",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "7f2312d6a179d3d8053fca08",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.08497v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.08497v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.08497",
+  "source_sha256": "97f2546446bf9851fcb052c30dd9a8b6c2969fd26d32b7d03ad759828c02ca2d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel Multi-Modal Representation Learning framework that introduces a shared, learnable, and modality-agnostic representation space.",
+    "research_problem": "Multi-Modal Representation Learning",
+    "research_question": "We propose a novel Multi-Modal Representation Learning framework that introduces a shared, learnable, and modality-agnostic representation space.",
+    "motivation": "to improve transfer learning across diverse tasks",
+    "novelty": "Multi-Modal Representation Learning",
+    "conclusion": "We propose a novel Multi-Modal Representation Learning framework that introduces a shared, learnable, and modality-agnostic representation space.",
+    "key_insight": "Multi-Modal Representation Learning",
+    "contributions": "Multi-Modal Representation Learning",
+    "methodology": "Multi-Modal Representation Learning",
+    "key_findings": "Multi-Modal Representation Learning"
+  }
+}

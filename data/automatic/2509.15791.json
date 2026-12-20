@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2509.15791",
+  "doi": null,
+  "title": "Minimal Semantic Sufficiency Meets Unsupervised Domain Generalization",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "770a66cfec4f26303d143573",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2509.15791v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.15791v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.15791",
+  "source_sha256": "d7c4d4b40e2a721161d1df7ae587eb654d9c31e5db3c5f790317aafe391cf304",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a Minimal Sufficient Semantic Representation (MS-UDG) as a learnable model that achieves sufficiency and minimality without category labels.",
+    "research_question": "We address the challenge of distinguishing semantics from variations without category labels.",
+    "motivation": "to improve the generalization ability of deep learning",
+    "novelty": "We propose a Minimal-Sufficient UDG (MS-UDG) model that is a learnable model by integrating an InfoNCE-based objective to achieve sufficiency and a reconstruction-based",
+    "conclusion": "We propose a Minimal-Sufficient UDG (MS-UDG) model that is a learnable model by integrating an InfoNCE-based objective to achieve sufficiency and a reconstruction-based",
+    "research_gap": "A Minimal Sufficient Semantic Representation"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2503.02101",
+  "doi": null,
+  "title": "Generalized Diffusion Detector: Mining Robust Features from Diffusion Models for Domain-Generalized Detection",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "domain-generalization"
+  ],
+  "paper_id": "7c28c85b611a1852e94e0f73",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.02101v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.02101v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.02101",
+  "source_sha256": "0a074e8270ed73a8124f28b36c3864ae9da79d6581866ba3a111c973e6a3de5a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel domain generalization method for object detection.",
+    "research_problem": "Domain generalization for object detection",
+    "research_question": "Domain generalization for object detection",
+    "motivation": "to enhance detectors' performance in unseen scenarios"
+  }
+}
