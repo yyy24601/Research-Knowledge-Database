@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.13534",
+  "doi": null,
+  "title": "Diff-MN: Diffusion Parameterized MoE-NCDE for Continuous Time Series Generation with Irregular Observations",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "ae88c5840a11d7c4d96539cd",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.13534v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.13534v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.13534",
+  "source_sha256": "542c35db2a8ed3d2dfebd6e9a7b5f8f9fe6b95a78360972221a05c1279d9adb5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve neural controlled differential equations"
+  }
+}

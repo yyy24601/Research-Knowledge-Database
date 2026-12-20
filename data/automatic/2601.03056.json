@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2601.03056",
+  "doi": null,
+  "title": "Fine-Grained Generalization via Structuralizing Concept and Feature Space into Commonality, Specificity and Confounding",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "ac3e9d87bcc9b237b6d52d09",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.03056v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.03056v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.03056",
+  "source_sha256": "3aa30ea3529df5a411c78e3202b6fdaf3b7e8e4647233ed7c66a87dada73a9e9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Concept-Feature Structuralized Generalization (CFSG) to improve performance and explainability of deep learning models.",
+    "research_problem": "Concept-Feature Structuralized Generalization",
+    "research_question": "Concept-Feature Structuralized Generalization",
+    "novelty": "Concept-Feature Structuralized Generalization",
+    "conclusion": "We propose Concept-Feature Structuralized Generalization (CFSG)",
+    "key_insight": "Concept-Feature Structuralized Generalization",
+    "contributions": "Concept-Feature Structuralized Generalization",
+    "methodology": "Concept-Feature Structuralized Generalization",
+    "key_findings": "We propose Concept-Feature Structuralized Generalization (CFSG)"
+  }
+}

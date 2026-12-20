@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2601.03823",
+  "doi": null,
+  "title": "Step Potential Advantage Estimation: Harnessing Intermediate Confidence and Correctness for Efficient Mathematical Reasoning",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "aea4f4d1aa1bb31bde13b74a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.03823v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.03823v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.03823",
+  "source_sha256": "51eac54c191c25719015de7af82222dea02e08622062d1b4b5615fd7c27d610e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Step Potential Advantage Estimation",
+    "research_question": "Step Potential Advantage Estimation",
+    "motivation": "A step-level measure of reasoning progress",
+    "novelty": "Step Potential Advantage Estimation",
+    "conclusion": "Step Potential Advantage Estimation",
+    "research_gap": "Step Potential Advantage Estimation",
+    "key_insight": "Step Potential Advantage Estimation",
+    "contributions": "Step Potential Advantage Estimation",
+    "methodology": "Step Potential Advantage Estimation",
+    "key_findings": "Step Potential Advantage Estimation"
+  }
+}

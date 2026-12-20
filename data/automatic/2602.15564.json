@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.15564",
+  "doi": null,
+  "title": "Beyond Static Pipelines: Learning Dynamic Workflows for Text-to-SQL",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "afa29e66ed3f7fa3f87fcbf8",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.15564v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.15564v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.15564",
+  "source_sha256": "404dfdc2ee658955c37af361ef071f6d3a946e41e9e7b511a8f5eb06d2bfaa6a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to enable systems to adaptively construct workflows at inference time",
+    "novelty": "Dynamic workflow construction consistently outperforms the best static workflow methods"
+  }
+}

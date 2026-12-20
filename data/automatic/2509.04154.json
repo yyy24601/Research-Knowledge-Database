@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2509.04154",
+  "doi": null,
+  "title": "Robust Filter Attention: Self-Attention as Precision-Weighted State Estimation",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "acac75874c88fc89e99de655",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2509.04154v14",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.04154v14",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.04154",
+  "source_sha256": "30f3269a087bdf2d2d66f4ce732f73de9dce367b5f088820d732eabf4dbf0773",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Robust Filter Attention (RFA) is a formulation of self-attention as a robust state estimator."
+  }
+}

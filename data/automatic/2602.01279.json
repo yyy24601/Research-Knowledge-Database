@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.01279",
+  "doi": null,
+  "title": "Richer Bayesian Last Layers with Subsampled NTK Features",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "b0cefb8585ad660eeeeca38a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.01279v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.01279v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.01279",
+  "source_sha256": "4920f085ae02892f995a8205c15eeb6b51ce55afbec563e1af7e67289f36eafe",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A method that improves Bayesian Last Layers",
+    "motivation": "A method to improve Bayesian Last Layers",
+    "key_insight": "A method that improves Bayesian Last Layers by leveraging a projection of Neural Tangent Kernel features onto the space spanned by the last-layer features",
+    "contributions": "Improve Bayesian Last Layers",
+    "methodology": "A method that improves Bayesian Last Layers by leveraging a projection of Neural Tangent Kernel features onto the space spanned by the last-layer features"
+  }
+}

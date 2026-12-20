@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2604.09087",
+  "doi": null,
+  "title": "DIAURec: Dual-Intent Space Representation Optimization for Recommendation",
+  "year": 2026,
+  "venue": "SIGIR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "ab8bd407c32acc615067dad5",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.09087v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.09087v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.09087",
+  "source_sha256": "4ef50e7bb7a231593bfa99d5802f9f7e82dd365d2f13f0807bc6d6110348b525",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve recommendation quality",
+    "novelty": "DIAURec consistently outperforms state-of-the-art baselines",
+    "key_findings": "DIAURec consistently outperforms state-of-the-art baselines"
+  }
+}

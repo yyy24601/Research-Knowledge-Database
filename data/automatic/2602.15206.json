@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.15206",
+  "doi": null,
+  "title": "MAVRL: Learning Reward Functions from Multiple Feedback Types with Amortized Variational Inference",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "aca78b4a590ed4e0b1128b98",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.15206v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.15206v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.15206",
+  "source_sha256": "d689059f0fc626d8e3a69b45daeed0a4e88bb76befd4318f41dab77f3f295c0a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "jointly inferred reward posteriors",
+    "motivation": "to jointly learn reward functions from heterogeneous feedback types",
+    "contributions": "jointly inferred reward posteriors outperform single-type baselines",
+    "methodology": "A scalable amortized variational inference approach",
+    "key_findings": "jointly inferred reward posteriors outperform single-type baselines"
+  }
+}

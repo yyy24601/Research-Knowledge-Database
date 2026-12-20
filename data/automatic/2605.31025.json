@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2605.31025",
+  "doi": "10.1145/3770855.3817801",
+  "title": "TRACE: Discovering Task-Specific Parameter via Adaptation-Aware Probing for Continual Fine-Tuning",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "ae4877242dde95e9ff733d77",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.31025v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.31025v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.31025",
+  "source_sha256": "20fedd2643cd3cfac20c01b8cec3b81fd2539c7c539a58bc33a13fc5f81f8d29",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel approach for discovering task-specific core parameters via Adaptation-aware probing for Continual finE-tuning.",
+    "motivation": "to mitigate catastrophic forgetting"
+  }
+}

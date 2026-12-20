@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2601.16519",
+  "doi": null,
+  "title": "DANCE: Dynamic, Available, Neighbor-gated Condensation for Federated Text-Attributed Graphs",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning",
+    "graph-learning"
+  ],
+  "paper_id": "a3f26855d7a468eefeaa6dd3",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.16519v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.16519v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.16519",
+  "source_sha256": "b0cfbaf792fec68458c30bc7f2c5c5c277baf6e2f2ef88956f2f2e62b16c462a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new TAG-FGL paradigm with graph condensation to improve textbfsuboptimal performance and improve textbfinterpretability.",
+    "motivation": "To improve textbfsuboptimal performance",
+    "novelty": "A new TAG-FGL paradigm with GC",
+    "conclusion": "We propose textbfDANCE, a new TAG-FGL paradigm with GC.",
+    "research_gap": "A new TAG-FGL paradigm with GC",
+    "key_insight": "Text-attributed graph federated learning",
+    "contributions": "Text-attributed graph federated learning",
+    "methodology": "Text-attributed graph federated learning",
+    "key_findings": "A new TAG-FGL paradigm with graph condensation"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2606.16939",
+  "doi": null,
+  "title": "Scalable Circuit Learning for Interpreting Large Language Models",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "abccdd6f1a577ea4451f3b6a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.16939v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.16939v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.16939",
+  "source_sha256": "8a6518a0c1cecc53be04aa7c3913f5df9998b7b3e5e3b67386370a5208688252",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "CircuitLasso is a scalable circuit learning approach based on sparse linear regression.",
+    "motivation": "to learn sparse circuits",
+    "conclusion": "CircuitLasso is a scalable circuit learning approach based on sparse linear regression"
+  }
+}

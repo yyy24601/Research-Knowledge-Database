@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2602.01270",
+  "doi": null,
+  "title": "Mixture-of-World Models: Scaling Multi-Task Reinforcement Learning with Modular Latent Dynamics",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "b096a5b2183a0363290fed6d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.01270v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.01270v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.01270",
+  "source_sha256": "d3c1e5fb8d9c5c1f828cdbfaf6ab9d0415dc34e7712072bb2fd2b2b271b5f850",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Mixture-of-World Models",
+    "research_question": "A fundamental challenge in multi-task reinforcement learning",
+    "motivation": "A fundamental challenge in multi-task reinforcement learning",
+    "novelty": "Mixture-of-World Models",
+    "conclusion": "We introduce Mixture-of-World Models (MoW)",
+    "key_insight": "Mixture-of-World Models",
+    "contributions": "Mixture-of-World Models",
+    "methodology": "Mixture-of-World Models"
+  }
+}

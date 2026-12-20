@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2602.03389",
+  "doi": null,
+  "title": "Chain-of-Goals Hierarchical Policy for Long-Horizon Offline Goal-Conditioned RL",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "ad584bf0d0315f4041502b58",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.03389v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.03389v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.03389",
+  "source_sha256": "da2cb945e3413a0cc84f9346282420999470f3c7d6ba948074bb4b5b61e74682",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Chain-of-Goals Hierarchical Policy",
+    "motivation": "improve long-horizon task performance",
+    "novelty": "CoGHP consistently outperforms strong offline baselines",
+    "research_gap": "Hierarchical decision-making remains challenging for long-horizon tasks",
+    "key_insight": "Chain-of-Goals Hierarchical Policy",
+    "contributions": "Chain-of-Goals Hierarchical Policy",
+    "methodology": "Chain-of-Goals Hierarchical Policy"
+  }
+}

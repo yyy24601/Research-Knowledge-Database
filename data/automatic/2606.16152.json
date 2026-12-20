@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2606.16152",
+  "doi": null,
+  "title": "The Quality-Utility Paradox: Why High-Reward Data Impairs Small Model Mathematical Reasoning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "acb1d837c6f7e7196a9bff3e",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.16152v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.16152v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.16152",
+  "source_sha256": "0d05036e6715aec1742a015d98692b270bd49cbcca00a206d1a12572f959d8f6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We identify a counterintuitive textbfQuality-Utility Paradox in mathematical reasoning distillation.",
+    "research_question": "A counterintuitive textbfQuality-Utility Paradox in mathematical reasoning distillation",
+    "motivation": "to improve small language models",
+    "novelty": "A counterintuitive textbfQuality-Utility Paradox in mathematical reasoning distillation",
+    "conclusion": "The textbfQuality-Utility Paradox in mathematical reasoning distillation"
+  }
+}

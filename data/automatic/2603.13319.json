@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.13319",
+  "doi": null,
+  "title": "LightningRL: Breaking the Accuracy-Parallelism Trade-off of Block-wise dLLMs via Reinforcement Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "a28008f00f24d4aa541a4431",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.13319v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.13319v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.13319",
+  "source_sha256": "4688e62381f8dceb661024c20031f538f5cc8e82fd61ef5da01a11cac61624f7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to optimize the speed-quality Pareto frontier of pre-trained dLLMs"
+  }
+}

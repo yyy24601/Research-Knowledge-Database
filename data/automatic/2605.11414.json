@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.11414",
+  "doi": null,
+  "title": "Generative Diffusion Prior Distillation for Long-Context Knowledge Transfer",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "b09b1dc181bfa94c23ced3d6",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.11414v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.11414v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.11414",
+  "source_sha256": "c5060d5d9a1e44e860df89f880845b4b348b6fcd0eda6e9e724c0e7afec83d27",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel knowledge distillation framework that provides a generative prior over teacher features to provide a more generalization ability for partial time series classifiers.",
+    "motivation": "to provide progressive, diverse, and collective teacher supervision",
+    "key_findings": "A knowledge distillation framework that provides a distribution of task-relevant long-context knowledge"
+  }
+}

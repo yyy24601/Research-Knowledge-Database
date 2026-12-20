@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.11351",
+  "doi": null,
+  "title": "Pushing Forward Pareto Frontiers of Proactive Agents with Behavioral Agentic Optimization",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "ae447457762d1dba36791151",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.11351v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.11351v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.11351",
+  "source_sha256": "6da3d1e9a93474f6dbf61694fa225889dcf9d10d68a6574d580674e08d656aa7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to train agents in multi-turn settings",
+    "conclusion": "We propose Behavior Agentic Optimization (BAO)"
+  }
+}

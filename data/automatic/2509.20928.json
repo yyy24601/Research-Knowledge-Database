@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2509.20928",
+  "doi": null,
+  "title": "Conditionally Whitened Generative Models for Probabilistic Time Series Forecasting",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "covariance-estimation"
+  ],
+  "paper_id": "a4fd3ce3c327804632880fff",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2509.20928v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.20928v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.20928",
+  "source_sha256": "0b1d625259c49fedb498d771b58c72c5d2ccdf6a6b66498e0abc92595d05c3bf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Conditionally Whitened Generative Models",
+    "research_question": "Conditionally Whitened Generative Models",
+    "motivation": "A framework that incorporates prior information through conditional whitening",
+    "novelty": "Conditionally Whitened Generative Models",
+    "conclusion": "Conditionally Whitened Generative Models (CW-Gen) improves prediction performance",
+    "research_gap": "Conditionally Whitened Generative Models",
+    "key_insight": "Conditionally Whitened Generative Models",
+    "contributions": "Conditionally Whitened Generative Models",
+    "methodology": "Conditionally Whitened Generative Models",
+    "key_findings": "Conditionally Whitened Generative Models"
+  }
+}

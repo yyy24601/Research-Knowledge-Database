@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2508.02557",
+  "doi": null,
+  "title": "RL-U$^2$Net: A Dual-Branch UNet with Reinforcement Learning-Assisted Multimodal Feature Fusion for Accurate 3D Whole-Heart Segmentation",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "ad40889f0ae6ef8d5178928a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2508.02557v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.02557v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.02557",
+  "source_sha256": "71fffc18f46e1743e93285f0421f706fe81eed75ea84e1ee2d45924a944b89dc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A dual-branch U-Net architecture for multi-modal 3D whole-heart segmentation.",
+    "research_problem": "RL-U$2$Net",
+    "research_question": "RL-U$2$Net",
+    "novelty": "RL-U$2$Net",
+    "research_gap": "RL-U$2$Net",
+    "key_insight": "RL-U$2$Net",
+    "contributions": "RL-U$2$Net",
+    "methodology": "RL-U$2$Net",
+    "key_findings": "RL-U$2$Net"
+  }
+}

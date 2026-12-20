@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2509.03810",
+  "doi": null,
+  "title": "Online time series prediction using feature adjustment",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "ab690b7be77ecd2a04f1b2ca",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2509.03810v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.03810v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.03810",
+  "source_sha256": "33d5abef393d90a33d87da5b370d5ff57c8fad8fa4e22ee016eefe62f2dc9667",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new adaptive parameter selection approach to time series forecasting that addresses the critical problem of delayed feedback in multi-step forecasting.",
+    "conclusion": "ADAPT-Z overcomes the critical problem of delayed feedback in multi-step forecasting"
+  }
+}

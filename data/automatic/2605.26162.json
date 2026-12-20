@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2605.26162",
+  "doi": "10.1145/3770855.3817925",
+  "title": "On the Push-Based Asynchronous Federated Learning: A Bias-Correction Aggregation Approach",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "afb9a9bd20766eb908b594a8",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.26162v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.26162v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.26162",
+  "source_sha256": "a8dc7a6532979ab53abc91d483126fd842630bb87f12ac7fefc893cdad3e03fb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Asynchronous decentralized federated learning",
+    "key_findings": "PushCen-ADFL improves accuracy under data heterogeneity by up to 6%"
+  }
+}

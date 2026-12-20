@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2601.07155",
+  "doi": null,
+  "title": "Stable On-Policy Distillation through Adaptive Target Reformulation",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "ab9f69ac2fddffbeba875ddb",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.07155v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.07155v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.07155",
+  "source_sha256": "06d7bbdbf93de16e4194034b95a83c0575e5efdb2de35cca22242cde93bb1371",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to bridge the distributional gap between the novice and the expert teacher",
+    "key_findings": "Veto consistently outperforms supervised fine-tuning and existing on-policy baselines"
+  }
+}

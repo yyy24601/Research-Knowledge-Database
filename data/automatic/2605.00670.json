@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2605.00670",
+  "doi": null,
+  "title": "Robust Multimodal Recommendation via Graph Retrieval-Enhanced Modality Completion",
+  "year": 2026,
+  "venue": "SIGIR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "b092d54ec6aa49570ca0b04e",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.00670v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.00670v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.00670",
+  "source_sha256": "cabc5206be93840c4e129d6aa5955f7acdbd8b0f24d976909d57b6b178343b02",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "GRE-MC is a Graph Retrieval-Enhanced Modality Completion framework",
+    "novelty": "GRE-MC is a Graph Retrieval-Enhanced Modality Completion framework that overcomes state-of-the-art methods for reconstructed multimodal features.",
+    "conclusion": "GRE-MC is a Graph Retrieval-Enhanced Modality Completion framework that overcomes state-of-the-art methods for reconstructed multimodal features.",
+    "key_findings": "GRE-MC is a Graph Retrieval-Enhanced Modality Completion framework"
+  }
+}

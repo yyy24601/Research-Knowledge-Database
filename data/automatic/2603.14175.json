@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2603.14175",
+  "doi": null,
+  "title": "Balancing Multimodal Domain Generalization via Gradient Modulation and Projection",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "a52e904ebed04aad3dc36ae8",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.14175v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.14175v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.14175",
+  "source_sha256": "0fdbc8d79ba9a6f001c70953ea750869ede910654cdcc0dbdf0af1a6443ad35b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Gradient Modulation Projection (GMP) to optimize multimodal domain generalization.",
+    "research_question": "We propose Gradient Modulation Projection (GMP)",
+    "motivation": "A central challenge in multimodal learning"
+  }
+}

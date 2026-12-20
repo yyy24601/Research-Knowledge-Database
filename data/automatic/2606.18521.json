@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2606.18521",
+  "doi": null,
+  "title": "Sparsity Curse: Understanding RLVR Model Parameter Space from Model Merging",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "abab3c3f330fa8629d750826",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.18521v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.18521v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.18521",
+  "source_sha256": "599ae877cb057ccad8a8e7292d562773ad445805b27edd525131a80055dabafe",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a merging recipe for RLVR models that addresses the unique structure of parameter spaces.",
+    "research_problem": "RLVR models suffer severe degradation under standard merging methods",
+    "motivation": "RLVR models suffer severe degradation under standard merging methods",
+    "novelty": "RLVR models suffer severe degradation under standard merging methods",
+    "research_gap": "RLVR models suffer severe degradation under standard merging methods",
+    "key_insight": "Sensitivity-aware Resolving Merging",
+    "contributions": "Sensitivity-aware Resolving Merging"
+  }
+}

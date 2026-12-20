@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2604.23099",
+  "doi": null,
+  "title": "ProEval: Proactive Failure Discovery and Efficient Performance Estimation for Generative AI Evaluation",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "a2a87a58a1e7bf16c84bceae",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.23099v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.23099v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.23099",
+  "source_sha256": "31ac232f3b5d3f3db590ded1072a198aeab6518c26196b477b88c713b9e2bdf2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "ProEval is significantly more efficient than competitive baselines",
+    "conclusion": "ProEval is significantly more efficient than competitive baselines",
+    "key_findings": "ProEval is significantly more efficient than competitive baselines"
+  }
+}

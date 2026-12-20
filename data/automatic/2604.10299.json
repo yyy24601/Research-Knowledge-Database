@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2604.10299",
+  "doi": null,
+  "title": "Seeing No Evil: Blinding Large Vision-Language Models to Safety Instructions via Adversarial Attention Hijacking",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "b0bcedd6cab1e763f9ae4788",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.10299v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.10299v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.10299",
+  "source_sha256": "e1835f58b72aeac15a1ddf0cf44b0e2d0354fe851517b736ecbfda4739c9e32d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Attention-Guided Visual Jailbreaking",
+    "research_problem": "Attention-Guided Visual Jailbreaking",
+    "research_question": "Attention-Guided Visual Jailbreaking",
+    "motivation": "Attention-Guided Visual Jailbreaking",
+    "novelty": "Attention-Guided Visual Jailbreaking",
+    "conclusion": "Attention-Guided Visual Jailbreaking",
+    "research_gap": "Attention-Guided Visual Jailbreaking",
+    "key_insight": "Attention-Guided Visual Jailbreaking",
+    "contributions": "Attention-Guided Visual Jailbreaking",
+    "methodology": "Attention-Guided Visual Jailbreaking",
+    "key_findings": "Attention-Guided Visual Jailbreaking"
+  }
+}

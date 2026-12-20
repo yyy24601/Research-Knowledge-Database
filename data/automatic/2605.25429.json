@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2605.25429",
+  "doi": null,
+  "title": "Rethinking Feature Alignment in Generalist Graph Anomaly Detection: A Relational Fingerprint-based Approach",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "distribution-alignment",
+    "transfer-learning"
+  ],
+  "paper_id": "b0994da7f13bcd8fcd00d73c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.25429v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.25429v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.25429",
+  "source_sha256": "8192817f51f9de65982491f6c8b44987f2579c769442dad9a4547e33787811d8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a Relational Fingerprint-based Generalist GAD approach that combines a transformer-based encoder with a SNR-guided refinement module for domain-specific adaptation.",
+    "research_problem": "Generalist graph anomaly detection",
+    "motivation": "to detect anomalies on unseen graphs without graph-specific retraining",
+    "key_insight": "Relational Fingerprint-based generalist GAD approach",
+    "methodology": "Relational Fingerprint-based generalist GAD approach"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.04759",
+  "doi": null,
+  "title": "Stacked from One: Multi-Scale Self-Injection for Context Window Extension",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "b104c27564039bec7877a021",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.04759v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.04759v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.04759",
+  "source_sha256": "f6ec0b89c3adff82a8d5cc880433a8d349befa67615853154bb5d5c62878f8b9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address the bottleneck for their broader application across diverse domains"
+  }
+}

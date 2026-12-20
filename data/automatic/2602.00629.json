@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2602.00629",
+  "doi": null,
+  "title": "Action-Free Offline-to-Online RL via Discretised State Policies",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "aec0aa7776bdf67c85a45087",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.00629v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.00629v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.00629",
+  "source_sha256": "5b8e1e5e786cc0d9812b59fc71a04ad6d7c5f59ab008f205d7131009351a8b54",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Action-free offline-to-online RL",
+    "motivation": "A novel method for action-free offline-to-online RL",
+    "novelty": "A novel state discretisation transformation and a novel guided online learning mechanism",
+    "research_gap": "A novel state discretisation transformation and a novel guided online learning mechanism",
+    "key_insight": "A novel state discretisation transformation",
+    "contributions": "A novel framework for action-free offline-to-online RL",
+    "methodology": "A simple yet novel state discretisation transformation and Offline State-Only DecQN (algo)"
+  }
+}

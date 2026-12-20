@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2605.19510",
+  "doi": null,
+  "title": "Return of Frustratingly Easy Unsupervised Video Domain Adaptation",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "b10d90df4084b522e94de602",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.19510v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.19510v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.19510",
+  "source_sha256": "8b3476351c3f3c441abe48f71072ed7b2a76acd60fe63d38926268fd6d2c4f8b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "MetaTrans is a novel method for unsupervised video domain adaptation.",
+    "research_problem": "Unsupervised video domain adaptation",
+    "motivation": "A frustratingly easy UVDA method",
+    "conclusion": "MetaTrans effectively removes spatial and temporal divergence",
+    "key_findings": "MetaTrans effectively removes spatial and temporal divergence"
+  }
+}

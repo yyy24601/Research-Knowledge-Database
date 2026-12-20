@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2606.21851",
+  "doi": null,
+  "title": "TALAS: Teacher-Anchored Layer Alignment with Adaptive Sharpness-Aware Minimization for Embedding Distillation",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "a486913c6f2f821346dc6fee",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.21851v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.21851v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.21851",
+  "source_sha256": "7a6de4451b440f04a2b016fa142f5e0cf575713b7d99ae20dc880e720bd8d511",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "TALAS (Teacher-Anchored Layer Alignment with Sharpness-Aware Minimization)"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.04441",
+  "doi": null,
+  "title": "Improving and Accelerating Offline RL in Large Discrete Action Spaces with Structured Policy Initialization",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "b0718f2f9b0009ec0ada4381",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.04441v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.04441v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.04441",
+  "source_sha256": "b5a48031705a262c88db9220fc9480bab11d0f0148400779ff43ba4cf85e1090",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Reinforcement learning in discrete combinatorial action spaces"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2505.24262",
+  "doi": null,
+  "title": "On Fairness of Task Arithmetic: The Role of Task Vectors",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "afb4f0aa0585c4accdc46e75",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2505.24262v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.24262v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.24262",
+  "source_sha256": "cef647c8676c7d9f010d6e0d8d40ecebba4e153d27115dcd837c0c9e7aae6703",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Task arithmetic with task vectors is a cost-efficient editing method, and a fairness-aware alternative to existing adaptation techniques.",
+    "research_problem": "Task arithmetic with task vectors",
+    "research_question": "Task arithmetic with task vectors",
+    "motivation": "To evaluate task arithmetic in binary text and image classification",
+    "conclusion": "Task arithmetic is a cost-efficient editing method, but also a fairness-aware alternative to existing adaptation techniques.",
+    "research_gap": "A systematic study of group fairness in task arithmetic",
+    "key_insight": "Task arithmetic with task vectors",
+    "contributions": "Task arithmetic with task vectors is a cost-efficient editing method, and a fairness-aware alternative to existing adaptation techniques",
+    "methodology": "Task arithmetic with task vectors",
+    "key_findings": "Task arithmetic can be optimized to achieve competitive accuracy while reducing disparities"
+  }
+}

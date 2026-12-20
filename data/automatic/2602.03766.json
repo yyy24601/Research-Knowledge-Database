@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.03766",
+  "doi": null,
+  "title": "FOVI: A biologically-inspired foveated interface for deep vision models",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "a2e2a47e87a04a3b6c0d9b70",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.03766v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.03766v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.03766",
+  "source_sha256": "e36214867170f1b28e4bbe3cd5b640ef72008e6398401808f1dfec43e38b785e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A foveated vision interface based on the human retina and primary visual cortex",
+    "conclusion": "FOVI is a foveated vision interface based on the human retina and primary visual cortex"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.01840",
+  "doi": null,
+  "title": "Tackling Resource-Constrained and Data-Heterogeneity in Federated Learning with Double-Weight Sparse Pack",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "federated-learning",
+    "model-compression"
+  ],
+  "paper_id": "b125c562e2983f073c3eeaca",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.01840v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.01840v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.01840",
+  "source_sha256": "cc313be384f2a2fbad526eade243cb15a7d5b09d3ee7f83c80de8cafb9acbd8f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to leverage limited client resources"
+  }
+}

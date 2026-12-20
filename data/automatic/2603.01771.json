@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2603.01771",
+  "doi": null,
+  "title": "Hyperparameter Trajectory Inference with Conditional Lagrangian Optimal Transport",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "distribution-alignment",
+    "reinforcement-learning"
+  ],
+  "paper_id": "ab69917a877127fae11f371f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.01771v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.01771v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.01771",
+  "source_sha256": "ba0775dc4dd9bf9f052e385b97cf0e16e0c682acebb7ca2c2bccbd5e11af9232",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a method for learning conditional Lagrangian optimal transport and a surrogate model for neural networks.",
+    "motivation": "to learn how a neural network's conditional output distribution changes with its hyperparameters",
+    "methodology": "A method based on conditional Lagrangian optimal transport"
+  }
+}

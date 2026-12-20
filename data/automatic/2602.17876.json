@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.17876",
+  "doi": null,
+  "title": "Interactive Learning of Single-Index Models via Stochastic Gradient Descent",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "abf4202dcfa1db6d32101e9b",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.17876v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.17876v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.17876",
+  "source_sha256": "67db221caf5faf3835496db58e77f42b63ae4cf82fbe90f5956965254ec4e7a6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to explore the learning dynamics of stochastic gradient descent"
+  }
+}

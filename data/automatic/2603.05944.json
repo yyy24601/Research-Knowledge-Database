@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2603.05944",
+  "doi": null,
+  "title": "How to Model Your Crazyflie Brushless",
+  "year": 2026,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "aebd38e87e4bf7a15d0ba690",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.05944v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.05944v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.05944",
+  "source_sha256": "246d3e0b793b65517610d93d97ebca3a630bb702efed546d6839ff48ed8075d0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A dynamic model of the Crazyflie Brushless quadcopter.",
+    "research_problem": "Dynamic model of the Crazyflie Brushless",
+    "motivation": "to support researchers utilizing this new platform",
+    "novelty": "A dynamic model of the Crazyflie Brushless",
+    "key_insight": "Dynamic model of the Crazyflie Brushless",
+    "contributions": "A dynamic model of the Crazyflie Brushless",
+    "methodology": "Simulations and hardware analyses",
+    "key_findings": "The Crazyflie Brushless is a leading platform for nano-quadcopter research"
+  }
+}

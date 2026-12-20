@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2602.06336",
+  "doi": null,
+  "title": "AdFL: In-Browser Federated Learning for Online Advertisement",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "aef7ad67596b5bd934d61629",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.06336v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.06336v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.06336",
+  "source_sha256": "f7e3b764cd0c3dd369ef628fe2d583397d8730606ee7a17cf656d7d64818a963",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "AdFL is a Federated Learning framework that works in the browsers to learn user ad preferences.",
+    "motivation": "A framework for distributed learning",
+    "conclusion": "AdFL is a Federated Learning framework that works in the browsers to learn user ad preferences.",
+    "key_findings": "AdFL achieves up to 92.59% AUC"
+  }
+}

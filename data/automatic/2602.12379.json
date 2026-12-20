@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2602.12379",
+  "doi": null,
+  "title": "Deep Doubly Debiased Longitudinal Effect Estimation with ICE G-Computation",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "a4217b309ff65cb181867a68",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.12379v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.12379v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.12379",
+  "source_sha256": "c2c8f2437b3a0d7789c0b0b94f2b9fe9b83b88672291e01e7715f057a1b65970",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose D3-Net, a framework that mitigates error propagation in Iterative Conditional Expectation training and then applies a robust final correction.",
+    "research_question": "We propose D3-Net, a framework that mitigates error propagation in Iterative Conditional Expectation training and then applies a robust final correction.",
+    "motivation": "A framework that mitigates error propagation in Iterative Conditional Expectation G-computation",
+    "novelty": "D3-Net mitigates error propagation in Iterative Conditional Expectation training and then applies a robust final correction",
+    "conclusion": "We propose D3-Net, a framework that mitigates error propagation in Iterative Conditional Expectation training and then applies a robust final correction.",
+    "research_gap": "We propose D3-Net, a framework that mitigates error propagation in Iterative Conditional Expectation training and then applies a robust final correction.",
+    "key_findings": "We propose D3-Net, a framework that mitigates error propagation in Iterative Conditional Expectation training and then applies a robust final correction."
+  }
+}

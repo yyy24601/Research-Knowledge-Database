@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.06807",
+  "doi": null,
+  "title": "SuReNav: Superpixel Graph-based Constraint Relaxation for Navigation in Over-constrained Environments",
+  "year": 2026,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "b114817c8c5d9459821bc32a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.06807v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.06807v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.06807",
+  "source_sha256": "a96225b8a08e24c824a851a7420d2b4a94a68d90a689023bc0c6caab807f187f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to overcome the over-constrained planning problem in semi-static environments"
+  }
+}

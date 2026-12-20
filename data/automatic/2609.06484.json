@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2609.06484",
+  "doi": null,
+  "title": "Second-Order Smooth Planning with Optimal-Transport Bellman Smoothing",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "ae61ae53e50b701114f8d578",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2609.06484v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.06484v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.06484",
+  "source_sha256": "135bb6cf9c458ade8346fb6eaf2aa455339a816fc7d4fd9abb4c5b8693c8edcc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a first-order sampling-complexity regime for a generative model.",
+    "novelty": "The sample-complexity exponent of SmoothCruiser is governed by the order $$ of the local Taylor remainder, giving oracle complexity $widetilde O(varepsil"
+  }
+}

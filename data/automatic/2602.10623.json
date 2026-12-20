@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2602.10623",
+  "doi": null,
+  "title": "Mitigating Reward Hacking in RLHF via Bayesian Non-negative Reward Modeling",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "bayesian-learning",
+    "reinforcement-learning"
+  ],
+  "paper_id": "b0e72ba53cdd7fd62533ab6c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.10623v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.10623v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.10623",
+  "source_sha256": "6d327ab53cb0f6f4b4542a8f669b750946d0c371e4075d438648128050d29512",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Bayesian Non-Negative Reward Model",
+    "research_question": "We propose Bayesian Non-Negative Reward Model (BNRM)",
+    "motivation": "We propose Bayesian Non-Negative Reward Model (BNRM)",
+    "novelty": "Bayesian Non-Negative Reward Model",
+    "conclusion": "We propose Bayesian Non-Negative Reward Model (BNRM)",
+    "key_insight": "Bayesian Non-Negative Reward Model",
+    "contributions": "Bayesian Non-Negative Reward Model",
+    "methodology": "Bayesian Non-Negative Reward Model",
+    "key_findings": "Bayesian Non-Negative Reward Model"
+  }
+}

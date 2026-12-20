@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2511.10264",
+  "doi": null,
+  "title": "Beyond Single-Step Updates: Reinforcement Learning of Heuristics with Limited-Horizon Search",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "a22dda240914cbd4e28c24ed",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2511.10264v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.10264v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.10264",
+  "source_sha256": "bab5a778dec500e20bc8a2817a2cabcd61e1493455ea0117c47a8dc8bd7c8154",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A generalized approach to shortest-path problems by incorporating both edge costs and heuristic values of frontier states.",
+    "research_question": "A generalized approach that enhances both state sampling and heuristic updates",
+    "motivation": "A generalized approach to improve state sampling and heuristic updates",
+    "contributions": "A generalized approach to shortest-path problems",
+    "methodology": "A generalized approach that enhances both state sampling and heuristic updates"
+  }
+}
