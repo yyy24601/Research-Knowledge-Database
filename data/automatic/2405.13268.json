@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2405.13268",
+  "doi": null,
+  "title": "Stochastic Online Conformal Prediction with Semi-Bandit Feedback",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "65d129ad2bae2e04c23922c9",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2405.13268v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.13268v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.13268",
+  "source_sha256": "c741b04284d9c3d0328e709c1cde21fa73426aa2c613aee52a147a049ec62003",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel conformal prediction algorithm for online learning, and prove that it achieves sublinear regret compared to the optimal conformal predictor.",
+    "motivation": "A novel conformal prediction algorithm for uncertainty quantification",
+    "methodology": "A novel conformal prediction algorithm"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2502.19638",
+  "doi": null,
+  "title": "Sensor-Invariant Tactile Representation",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "5ff9d6ebdb61eda51100925e",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2502.19638v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.19638v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.19638",
+  "source_sha256": "d49f1f23bf0e60dc24be3049d5a8819b649710bd1b4c392cc631de42b8e0bc08",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel method for extracting Sensor-Invariant Tactile Representations (SITR) from optical tactile sensors",
+    "research_question": "A novel method for extracting Sensor-Invariant Tactile Representations (SITR)",
+    "motivation": "to address the lack of transferability between sensors",
+    "novelty": "enabling zero-shot transfer across optical tactile sensors",
+    "key_insight": "A novel method for extracting Sensor-Invariant Tactile Representations (SITR)",
+    "contributions": "Extracting Sensor-Invariant Tactile Representations",
+    "methodology": "Extracting Sensor-Invariant Tactile Representations",
+    "key_findings": "a novel method for extracting Sensor-Invariant Tactile Representations (SITR)"
+  }
+}

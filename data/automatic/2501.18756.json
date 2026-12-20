@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2501.18756",
+  "doi": null,
+  "title": "A Unified Framework for Entropy Search and Expected Improvement in Bayesian Optimization",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "63a917dbee38a4169d617e98",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2501.18756v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.18756v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.18756",
+  "source_sha256": "562b13173b6e54fd2be0bdc89972e15814838941fb96638c8859928d11407029",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the quality of the acquisition function"
+  }
+}

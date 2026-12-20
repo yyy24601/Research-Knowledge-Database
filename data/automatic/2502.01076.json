@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2502.01076",
+  "doi": null,
+  "title": "qNBO: quasi-Newton Meets Bilevel Optimization",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "701a4b7065b0473d2de773a3",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2502.01076v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.01076v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.01076",
+  "source_sha256": "2e5c6bbe4d9afb684a0f8bf24b8372075c79d641d54148a6ac11454e913c5b33",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a general framework to address computational challenges in bilevel optimization.",
+    "research_question": "We introduce a general framework to address computational hurdles in bilevel optimization",
+    "motivation": "to address computational hurdles",
+    "novelty": "We introduce a general framework to address computational hurdles in a coordinated manner.",
+    "conclusion": "We introduce a general framework to address computational hurdles in bilevel optimization.",
+    "research_gap": "We introduce a general framework to address computational hurdles in bilevel optimization",
+    "key_insight": "A general framework to address computational hurdles in bilevel optimization",
+    "contributions": "We introduce a general framework to address computational hurdles in bilevel optimization",
+    "methodology": "A general framework to address computational hurdles in bilevel optimization",
+    "key_findings": "We propose a general framework to address computational hurdles in bilevel optimization"
+  }
+}

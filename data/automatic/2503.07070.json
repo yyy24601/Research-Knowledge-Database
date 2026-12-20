@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2503.07070",
+  "doi": null,
+  "title": "PIED: Physics-Informed Experimental Design for Inverse Problems",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "650c2b92549330c47d88efc5",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.07070v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.07070v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.07070",
+  "source_sha256": "5a9300af3a682712b5d25072da88e1a16a8c399e5bafc794a8e32c366d61beec",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "contributions": "PIED significantly outperforms existing ED methods in solving IPs",
+    "key_findings": "PIED significantly outperforms existing ED methods in solving IPs"
+  }
+}

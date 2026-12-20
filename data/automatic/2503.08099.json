@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2503.08099",
+  "doi": null,
+  "title": "Whoever Started the Interference Should End It: Guiding Data-Free Model Merging via Task Vectors",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "602e66d7f2b6f041073192ad",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.08099v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.08099v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.08099",
+  "source_sha256": "b39514c9dbf91707f8b6bd986f49d57d0975c3f133bc4016fe6db0c7ffe3f869",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a simple yet effective model merging method that eliminates interference without additional data or rescaling coefficients.",
+    "research_question": "resolving interference without additional data for retraining or test-time computation",
+    "novelty": "We propose textbfWUDI-Merging (textbfWhoever started the interference shotextbfUld entextbf",
+    "conclusion": "We propose textbfWUDI-Merging (textbfWhoever started the interference shotextbfUld entextbf",
+    "key_findings": "We propose textbfWUDI-Merging (textbfWhoever started the interference shotextbfUld entextbf"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2510.19980",
+  "doi": null,
+  "title": "Abstain Mask Retain Core: Time Series Prediction by Adaptive Masking Loss with Representation Consistency",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "6f15a118d345a2d3d0e58fac",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2510.19980v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.19980v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.19980",
+  "source_sha256": "812de816b7d77cba5af5e873023ac588a7981a1f662bdb5da9bcbbcd05923520",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel method for time series forecasting that effectively suppresses redundant feature learning.",
+    "research_problem": "Adaptive Masking Loss with Representation Consistency",
+    "motivation": "to improve forecast accuracy",
+    "novelty": "AMRC effectively suppresses redundant feature learning while significantly improving model performance",
+    "conclusion": "Adaptive Masking Loss with Representation Consistency (AMRC) effectively suppresses redundant feature learning while significantly improving model performance",
+    "key_insight": "Adaptive Masking Loss with Representation Consistency",
+    "contributions": "Adaptive Masking Loss with Representation Consistency",
+    "key_findings": "AMRC effectively suppresses redundant feature learning while significantly improving model performance"
+  }
+}

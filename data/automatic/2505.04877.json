@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2505.04877",
+  "doi": null,
+  "title": "Learning from Loss Landscape: Generalizable Mixed-Precision Quantization via Adaptive Sharpness-Aware Gradient Aligning",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "6368fb1862cd183171acc316",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2505.04877v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.04877v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.04877",
+  "source_sha256": "e5a18005cc48212a49690c492d494193e6baadc1186c6f812f978fa30f5fc9be",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel approach to search for quantization policies on small datasets and then generalize them to large-scale datasets.",
+    "motivation": "to improve the accuracy of MPQ algorithms",
+    "contributions": "A novel approach to mixed precision quantization"
+  }
+}

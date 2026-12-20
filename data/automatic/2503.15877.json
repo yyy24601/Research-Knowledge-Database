@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2503.15877",
+  "doi": null,
+  "title": "Repurposing 2D Diffusion Models with Gaussian Atlas for 3D Generation",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "5a95014e6630aad002bca8c4",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.15877v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.15877v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.15877",
+  "source_sha256": "acbf33d406fa0ca113f8c4656dc93a6f1e7d7534a6f46ff68d586f9336152d04",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to bridging the gap between 2D and 3D modeling"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2503.06339",
+  "doi": null,
+  "title": "Learning to Unlearn while Retaining: Combating Gradient Conflicts in Machine Unlearning",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "6c99401a70065953d8dd87dd",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.06339v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.06339v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.06339",
+  "source_sha256": "6d9debfd7de736ff0838aa791a3e735c1fd3b61b256b23b306b96806a84b80f6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Learning to Unlearn while Retaining",
+    "research_problem": "Learning to Unlearn while Retaining",
+    "research_question": "Learning to Unlearn while Retaining",
+    "motivation": "A fundamental challenge in this process",
+    "novelty": "Learning to Unlearn while Retaining",
+    "conclusion": "Learning to Unlearn while Retaining",
+    "research_gap": "Learning to Unlearn while Retaining",
+    "key_insight": "Learning to Unlearn while Retaining",
+    "contributions": "Learning to Unlearn while Retaining",
+    "methodology": "Learning to Unlearn while Retaining",
+    "key_findings": "Learning to Unlearn while Retaining"
+  }
+}

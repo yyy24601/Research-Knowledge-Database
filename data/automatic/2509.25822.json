@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2509.25822",
+  "doi": null,
+  "title": "Act to See, See to Act: Diffusion-Driven Perception-Action Interplay for Adaptive Policies",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "6d769e6169c6bb87bcda9e22",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2509.25822v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.25822v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.25822",
+  "source_sha256": "42049aed7eb8faab6e5c13f7c3f47a623b9b1976459f1942877a2eb1526f89c9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Action-Guided Diffusion Policy",
+    "research_question": "Action-Guided Diffusion Policy",
+    "motivation": "To bridge the gap between perception and action",
+    "novelty": "Action-Guided Diffusion Policy",
+    "key_insight": "Action-Guided Diffusion Policy",
+    "contributions": "Action-Guided Diffusion Policy",
+    "methodology": "Action-Guided Diffusion Policy"
+  }
+}

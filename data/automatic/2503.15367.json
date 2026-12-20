@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2503.15367",
+  "doi": null,
+  "title": "FedBEns: One-Shot Federated Learning based on Bayesian Ensemble",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "5fa476f675e60bdfeffcddd1",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.15367v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.15367v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.15367",
+  "source_sha256": "e8924f23433b077aeb7d9f67ea860c7469fae6ebaa2bbd12d9674a2a0b4fe49c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "One-Shot Federated Learning",
+    "motivation": "to find better global models",
+    "contributions": "A Bayesian Learning Approach",
+    "methodology": "A Bayesian inference algorithm",
+    "key_findings": "A Bayesian method for evaluating global models"
+  }
+}

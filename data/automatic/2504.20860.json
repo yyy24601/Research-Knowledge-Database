@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2504.20860",
+  "doi": null,
+  "title": "FedMVP: Federated Multimodal Visual Prompt Tuning for Vision-Language Models",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "681888e9ac377676b3a89d55",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2504.20860v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.20860v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.20860",
+  "source_sha256": "65a6bd454cb9711d227372db54d43300d0d6f90eaacd7e0c8a26e2e85aae272b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Multimodal Visual Prompt Tuning",
+    "motivation": "to improve the performance of federated learning",
+    "novelty": "The multimodal visual prompt tuning improves performance on in-distribution classes and domains, and also preserves performance on unseen classes and domains.",
+    "research_gap": "Textual prompt tuning suffers from overfitting to known concepts",
+    "key_insight": "Multimodal Visual Prompt Tuning",
+    "contributions": "Multimodal Visual Prompt Tuning",
+    "key_findings": "Multimodal Visual Prompt Tuning"
+  }
+}

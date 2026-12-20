@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2510.00574",
+  "doi": null,
+  "title": "Private Online Learning against an Adaptive Adversary: Realizable and Agnostic Settings",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "6c7ccc39c778d20ff26d0bf7",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2510.00574v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.00574v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.00574",
+  "source_sha256": "9f4ab21e71c10ac45a2d09597763551ae06b086448c0a49e06425ee386bd65c8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new algorithm with a mistake bound of $O_d(log T)$ against an adaptive adversary.",
+    "research_problem": "A new algorithm with a mistake bound of $O_d(log T)$ against an adaptive adversary",
+    "motivation": "A new algorithm with a mistake bound of $O_d(log T)$ against an adaptive adversary",
+    "key_insight": "A new algorithm with a mistake bound of $O_d(log T)$ against an adaptive adversary",
+    "contributions": "A new algorithm with a mistake bound of $O_d(log T)$ against an adaptive adversary",
+    "methodology": "A new algorithm with a mistake bound of $O_d(log T)$ against an adaptive adversary",
+    "key_findings": "A new algorithm with a mistake bound of $O_d(log T)$ against an adaptive adversary"
+  }
+}

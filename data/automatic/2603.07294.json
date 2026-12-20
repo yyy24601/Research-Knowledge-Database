@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.07294",
+  "doi": null,
+  "title": "MAviS: A Multimodal Conversational Assistant For Avian Species",
+  "year": 2025,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "6a320bcf5094a86c426c3c45",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2603.07294v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.07294v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.07294",
+  "source_sha256": "7cd6907258176b2d21138abfc229ef73f18fe264c8da33f554b33ef702f194c7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to provide accurate and contextually relevant information in specialized topics"
+  }
+}

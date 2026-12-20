@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2502.20158",
+  "doi": null,
+  "title": "Learning to Generalize without Bias for Open-Vocabulary Action Recognition",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "5c5abb92e523c8e2ff7c0e5d",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2502.20158v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.20158v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.20158",
+  "source_sha256": "54c2205ba5c39d77a4ea7fd9e605ab045e1eca3a14259c5d2913ae8bf1d5a278",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve known-to-open generalizing and image-to-video debiasing"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2503.13227",
+  "doi": null,
+  "title": "Mind the Gap: Confidence Discrepancy Can Guide Federated Semi-Supervised Learning Across Pseudo-Mismatch",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "6ad37f93444efcfe95643d40",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.13227v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.13227v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.13227",
+  "source_sha256": "54ac9f077eb65c8b82a37c2b1b4ecd6887b9689d0083ccf0289589f71386734a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Federated Semi-Supervised Learning (FSSL)",
+    "research_question": "The problem of FSSL in-depth",
+    "motivation": "to improve model performance and convergence",
+    "novelty": "SAGE outperforms existing FSSL methods in both performance and convergence",
+    "conclusion": "SAGE outperforms existing FSSL methods in both performance and convergence",
+    "key_insight": "Semi-supervised Aggregation for Globally-Enhanced Ensemble",
+    "contributions": "SAGE outperforms existing FSSL methods in both performance and convergence",
+    "methodology": "Semi-supervised Aggregation for Globally-Enhanced Ensemble",
+    "key_findings": "Semi-supervised Aggregation for Globally-Enhanced Ensemble"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2412.06359",
+  "doi": null,
+  "title": "On-Device Self-Supervised Learning of Low-Latency Monocular Depth from Only Events",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "638a8e1f5c730bfd8d0cc349",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2412.06359v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2412.06359v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2412.06359",
+  "source_sha256": "197045cb8b460089ce40c8e33761a7005889059cb09107f3450795726da7bbf9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Online, on-device robot learning of low-latency monocular depth",
+    "research_question": "A pipeline for on-device learning of low-latency monocular depth",
+    "motivation": "to improve the time and memory efficiency of the contrast maximization pipeline",
+    "key_insight": "A pipeline for on-device learning of low-latency monocular depth",
+    "contributions": "improves the time and memory efficiency of the contrast maximization pipeline",
+    "methodology": "A pipeline for on-device learning of low-latency monocular depth"
+  }
+}

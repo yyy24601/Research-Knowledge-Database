@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2402.02225",
+  "doi": null,
+  "title": "Rethinking the Starting Point: Collaborative Pre-Training for Federated Downstream Tasks",
+  "year": 2025,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "6169b27f8f4b01b29d583756",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2402.02225v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.02225v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.02225",
+  "source_sha256": "064e2a7244f2042f14835f9100c9c88330a53c3f112915b25391c9bc92dd81c9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "CoPreFL provides a robust initialization for downstream FL tasks",
+    "conclusion": "CoPreFL provides a robust initialization for downstream FL tasks",
+    "contributions": "CoPreFL provides a robust initialization for downstream FL tasks",
+    "key_findings": "CoPreFL provides a robust initialization for downstream FL tasks"
+  }
+}

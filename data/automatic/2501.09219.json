@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2501.09219",
+  "doi": null,
+  "title": "A Simple Graph Contrastive Learning Framework for Short Text Classification",
+  "year": 2025,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "658fe0ee7eb267db1aca32f4",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2501.09219v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.09219v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.09219",
+  "source_sha256": "38306ededca6ee08a24c2ee630bf83bd9497087150bae70bef007934b34e0999",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A graph contrastive learning framework for short text classification.",
+    "research_problem": "Abstract: A Simple graph contrastive learning framework for Short Text Classification (SimSTC)",
+    "research_question": "Abstract: A Simple graph contrastive learning framework for Short Text Classification (SimSTC)",
+    "motivation": "A Simple graph contrastive learning framework for Short Text Classification",
+    "novelty": "Simplified graph contrastive learning framework for short text classification",
+    "research_gap": "SUBJECT: Simple graph contrastive learning framework for Short Text Classification",
+    "key_insight": "A Simple graph contrastive learning framework for Short Text Classification",
+    "contributions": "Simple graph contrastive learning framework for Short Text Classification",
+    "methodology": "Simple graph contrastive learning framework for Short Text Classification",
+    "key_findings": "A Simple graph contrastive learning framework for Short Text Classification"
+  }
+}

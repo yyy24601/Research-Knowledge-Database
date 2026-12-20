@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2510.19163",
+  "doi": null,
+  "title": "Natural Gradient VI: Guarantees for Non-Conjugate Models",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "5d75530fa77041a6da9d5432",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2510.19163v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.19163v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.19163",
+  "source_sha256": "aa1e93b6e83e12460f2569de347652fd0b7d738ad7807f7998eb5d00713fb363",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the theoretical underpinnings of Stochastic Natural Gradient Variational Inference",
+    "key_insight": "A modified NGVI algorithm incorporating non-Euclidean projections",
+    "methodology": "A modified NGVI algorithm"
+  }
+}

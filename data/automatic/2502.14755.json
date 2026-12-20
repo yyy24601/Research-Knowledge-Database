@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2502.14755",
+  "doi": null,
+  "title": "Multi-Objective Causal Bayesian Optimization",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "6fd68ad8b5be5d49c9b09518",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2502.14755v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.14755v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.14755",
+  "source_sha256": "4aa64cbea9cd4c40447be41b50cbe31b8a5d4bf94a1d1d7c703ee80255c8dbcf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Multi-Objective Causal Bayesian Optimization",
+    "motivation": "to optimize decision-making",
+    "conclusion": "We propose Multi-Objective Causal Bayesian Optimization (MO-CBO)",
+    "key_insight": "Multi-Objective Causal Bayesian Optimization",
+    "contributions": "Multi-Objective Causal Bayesian Optimization",
+    "methodology": "Multi-Objective Causal Bayesian Optimization",
+    "key_findings": "Multi-Objective Causal Bayesian Optimization"
+  }
+}

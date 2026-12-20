@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2509.03131",
+  "doi": null,
+  "title": "RecBase: Generative Foundation Model Pretraining for Zero-Shot Recommendation",
+  "year": 2025,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "6958ac0332795d4cc6de26b0",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2509.03131v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.03131v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.03131",
+  "source_sha256": "4b5830f9867f2b8994f8f0db86ffa16086e885edf3eec61ac97f4f42c0aacbed",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A domain-agnostic foundational model pretrained with a recommendation-oriented objective",
+    "motivation": "to bridge the gap between language-centric pretraining and the recommendation task",
+    "conclusion": "RecBase is a domain-agnostic foundational model pretrained with a recommendation-oriented objective"
+  }
+}

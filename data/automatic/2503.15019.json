@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2503.15019",
+  "doi": null,
+  "title": "Learning 4D Panoptic Scene Graph Generation from Rich 2D Visual Scene",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "5e65f8643b80c9e7341aaf0e",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.15019v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.15019v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.15019",
+  "source_sha256": "cac260697f81a73fe282173b5e57f231fa2ee5490eb9a4c55449e39196934d16",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "4D Panoptic Scene Graph (4D-PSG)",
+    "conclusion": "We propose a 2D-to-4D visual scene transfer learning framework"
+  }
+}

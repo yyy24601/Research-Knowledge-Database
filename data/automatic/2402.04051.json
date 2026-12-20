@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2402.04051",
+  "doi": null,
+  "title": "Analysis of Linear Mode Connectivity via Permutation-Based Weight Matching: With Insights into Other Permutation Search Methods",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "64193066e68798aaf9b25f41",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2402.04051v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.04051v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.04051",
+  "source_sha256": "18f6f9f0889f32f4e96c6ac960edbf95b934f5236a7034e088cd9e92e702b6e3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Aims to identify permutations that satisfy linear mode connectivity.",
+    "motivation": "to understand stochastic gradient descent's effectiveness",
+    "conclusion": "We analyze LMC using weight matching"
+  }
+}

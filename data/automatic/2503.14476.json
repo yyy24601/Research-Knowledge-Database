@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2503.14476",
+  "doi": null,
+  "title": "DAPO: An Open-Source LLM Reinforcement Learning System at Scale",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "6e45f4da3ec00c31f9ed2519",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.14476v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.14476v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.14476",
+  "source_sha256": "c5786e140d50c5595cea60d6e21a3e99ac2f28249011242c696df04ef2744737",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose the $textbfD$ecoupled Clip and $textbfD$ynamic s$textbfA$mpling $textbf",
+    "research_problem": "We propose the $textbfD$ecoupled Clip and $textbfD$ynamic s$textbfA$mpling $textbf",
+    "research_question": "We propose the $textbfD$ecoupled Clip and $textbfD$ynamic s$textbfA$mpling $textbf",
+    "motivation": "to improve the training of LLMs",
+    "novelty": "We propose the $textbfD$ecoupled Clip and $textbfD$ynamic s$textbfA$mpling $textbf",
+    "conclusion": "We propose the $textbfD$ecoupled Clip and $textbfD$ynamic s$textbfA$mpling $textbf",
+    "contributions": "Open-source a state-of-the-art large-scale RL system",
+    "methodology": "We propose the $textbfD$ecoupled Clip and $textbfD$ynamic s$textbfA$mpling $textbf",
+    "key_findings": "We propose the $textbfD$ecoupled Clip and $textbfD$ynamic s$textbfA$mpling $textbf",
+    "future_work": "We propose the $textbfD$ecoupled Clip and $textbfD$ynamic s$textbfA$mpling $textbf"
+  }
+}

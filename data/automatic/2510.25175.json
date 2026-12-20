@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2510.25175",
+  "doi": null,
+  "title": "Test-Time Adaptive Object Detection with Foundation Model",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "5c96527bb901f6014f4a3e60",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2510.25175v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.25175v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.25175",
+  "source_sha256": "7f47367fbe6f26357233106b2e7a8a32e433e9c103603bb8b3edc4a779985661",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to overcome traditional closed-set limitations",
+    "methodology": "A foundation model-powered test-time adaptive object detection method"
+  }
+}

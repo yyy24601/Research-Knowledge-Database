@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2606.14416",
+  "doi": null,
+  "title": "Federated Learning for Feature Generalization with Convex Constraints",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "6ff020cbc8c4a2b13eb101c3",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2606.14416v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.14416v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.14416",
+  "source_sha256": "379ded88a43bf8042ea20c6150718c5645bb069de9aa794a5fc710462d0c1955",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose FedCONST, an adaptive parameter strength modulation approach that optimizes local and global generalization.",
+    "motivation": "to address local and global learning challenges"
+  }
+}

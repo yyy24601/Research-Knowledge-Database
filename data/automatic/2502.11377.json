@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2502.11377",
+  "doi": null,
+  "title": "PrivilegedDreamer: Explicit Imagination of Privileged Information for Rapid Adaptation of Learned Policies",
+  "year": 2025,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "meta-learning"
+  ],
+  "paper_id": "5e2a7e89c6441c181e7b0e48",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2502.11377v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.11377v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.11377",
+  "source_sha256": "c09fd57c4789264f85ddec14c4eab6499a00a7f5df74fa3f2c3f39217225213a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Privileged-Dreamer is a model-based reinforcement learning framework that explicitly estimates hidden parameters from limited historical data."
+  }
+}

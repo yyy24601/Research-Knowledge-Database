@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2505.12082",
+  "doi": null,
+  "title": "Model Merging in Pre-training of Large Language Models",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "5bdaab92759f1c060987412d",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2505.12082v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.12082v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.12082",
+  "source_sha256": "e03a8f7f194984544c82212a8007bedaa29f413ba98cabcc9ccd4add90c60404",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve large language models",
+    "conclusion": "We provide practical pre-training guidelines for effective model merging",
+    "key_findings": "We provide practical pre-training guidelines for effective model merging"
+  }
+}

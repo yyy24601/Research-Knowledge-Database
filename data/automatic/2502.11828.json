@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2502.11828",
+  "doi": null,
+  "title": "Intersectional Fairness in Reinforcement Learning with Large State and Constraint Spaces",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "6803f1c76c5c3b4701364126",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2502.11828v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.11828v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.11828",
+  "source_sha256": "1de3844f8b0d806808f49b10372a03e12970f0623ac2515298b28296b9d414ef",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Multi-objective Optimization Problem",
+    "motivation": "to optimize over multiple objectives simultaneously",
+    "methodology": "A state-based reweighting of a single scalar reward function"
+  }
+}
