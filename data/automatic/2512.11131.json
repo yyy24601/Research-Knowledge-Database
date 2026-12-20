@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2512.11131",
+  "doi": null,
+  "title": "Fairness-Regularized Online Optimization with Switching Costs",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "baf4705b30815046e4ecdbf8",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2512.11131v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.11131v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.11131",
+  "source_sha256": "ee0f3ecd6fb6a4a02aff1ec1ff767c9632f3085392fbba25cab7806bc835c870",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose FairOBD, a new and challenging approach to the problem of fairness-regularized smoothed online convex optimization with switching costs.",
+    "research_problem": "Fairness-regularized smoothed online convex optimization with switching costs",
+    "contributions": "Fairness-regularized online balanced descent"
+  }
+}

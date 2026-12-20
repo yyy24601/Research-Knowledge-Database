@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2505.02388",
+  "doi": null,
+  "title": "MetaScenes: Towards Automated Replica Creation for Real-world 3D Scans",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "be1a08e3ceab87602be3b47a",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2505.02388v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.02388v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.02388",
+  "source_sha256": "ba27ec53e83304d4d202fd1f579ef3f69253c3e29efe488f19463a93880bf475",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Embbody AI (EAI) research"
+  }
+}

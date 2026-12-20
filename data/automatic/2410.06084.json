@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2410.06084",
+  "doi": null,
+  "title": "Diversity-Rewarded CFG Distillation",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "bd47012a0ea47ed5135b937f",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2410.06084v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.06084v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.06084",
+  "source_sha256": "451e31414f8ed7e6c993d6971935c721d9e37a3409aa54779cbbdb5c2622682f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel distillation procedure that distills the strengths of Classifier-Free Guidance while addressing its limitations.",
+    "research_question": "We propose a novel distillation procedure that distills the strengths of Classifier-Free Guidance while addressing its limitations.",
+    "motivation": "to improve the quality-diversity of music",
+    "novelty": "We propose a novel distillation procedure that distills the strengths of Classifier-Free Guidance while addressing its limitations.",
+    "conclusion": "We propose a novel distillation procedure that distills the strengths of Classifier-Free Guidance while addressing its limitations.",
+    "key_insight": "A novel finetuning procedure that distills the strengths of Classifier-Free Guidance while addressing its limitations",
+    "contributions": "We propose a novel distillation procedure that distills the strengths of Classifier-Free Guidance while addressing its limitations",
+    "methodology": "A novel finetuning procedure that distills the strengths of Classifier-Free Guidance while addressing its limitations",
+    "key_findings": "We propose a novel distillation procedure that distills the strengths of Classifier-Free Guidance while addressing its limitations."
+  }
+}

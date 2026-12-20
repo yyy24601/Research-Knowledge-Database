@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2503.06273",
+  "doi": null,
+  "title": "Zero-AVSR: Zero-Shot Audio-Visual Speech Recognition with LLMs by Learning Language-Agnostic Speech Representations",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "be5fd3a3f026f56f0bc4f8f0",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.06273v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.06273v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.06273",
+  "source_sha256": "b470068bd157de54bf87648d4057bcb60319fb91d907958538b5c78a2a58d924",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel zero-shot Audio-Visual Speech Recognition framework",
+    "research_question": "a novel zero-shot Audio-Visual Speech Recognition framework",
+    "motivation": "To explore a novel zero-shot Audio-Visual Speech Recognition framework"
+  }
+}

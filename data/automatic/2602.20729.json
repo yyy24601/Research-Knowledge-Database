@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.20729",
+  "doi": null,
+  "title": "Fuz-RL: A Fuzzy-Guided Robust Framework for Safe Reinforcement Learning under Uncertainty",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "baf250bfc6a2243f43aaccca",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2602.20729v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.20729v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.20729",
+  "source_sha256": "38918cda8814c8aae2b266e09daec66d26979a155c7e06aaf18fbdd832ba4602",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To address the challenges of interplay of multiple uncertainty sources in real environments"
+  }
+}

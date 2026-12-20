@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2507.04051",
+  "doi": null,
+  "title": "Generate, Refine, and Encode: Leveraging Synthesized Novel Samples for On-the-Fly Fine-Grained Category Discovery",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "c27392f200eb0c8f416d45d1",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2507.04051v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.04051v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.04051",
+  "source_sha256": "56b67534345c9f287aded03d33110c7ac10105e6c018c2c1c91b2130244fef25",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A diffusion-based OCD framework",
+    "research_question": "A practical yet challenging task: On-the-fly Category Discovery (OCD)",
+    "motivation": "A practical yet challenging task: On-the-fly Category Discovery",
+    "novelty": "DiffGRE integrates generation, refinement, and encoding in a multi-stage fashion",
+    "research_gap": "A diffusion-based OCD framework",
+    "key_insight": "A diffusion-based OCD framework",
+    "key_findings": "A diffusion-based OCD framework"
+  }
+}

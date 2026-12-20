@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2505.10717",
+  "doi": "10.18653/v1/2025.acl-long.950",
+  "title": "A Modular Approach for Clinical SLMs Driven by Synthetic Data with Pre-Instruction Tuning, Model Merging, and Clinical-Tasks Alignment",
+  "year": 2025,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "domain-adaptation",
+    "model-merging"
+  ],
+  "paper_id": "c2d700583f0544007ac0088f",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2505.10717v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.10717v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.10717",
+  "source_sha256": "c7d46ef1ba0eb977e83e4bac4a04fdee0ef8962cc207a66509dfc1be4629e6e8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel framework for adapting small language models into high-performing clinical models.",
+    "research_problem": "We propose a novel framework for adapting small language models into high-performing clinical models.",
+    "research_question": "We propose a novel framework for adapting small language models into high-performing clinical models.",
+    "motivation": "to adapt small language models into high-performing clinical models",
+    "novelty": "We propose a novel framework for adapting small language models into high-performing clinical models.",
+    "conclusion": "We propose a novel framework for adapting small language models into high-performing clinical models.",
+    "research_gap": "We propose a novel framework for adapting small language models into high-performing clinical models.",
+    "key_insight": "A novel framework for adapting small language models into high-performing clinical models",
+    "contributions": "We propose a novel framework for adapting small language models into high-performing clinical models.",
+    "key_findings": "We propose a novel framework for adapting small language models into high-performing clinical models."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2506.10314",
+  "doi": "10.18653/v1/2025.acl-long.1083",
+  "title": "Detecting Sockpuppetry on Wikipedia Using Meta-Learning",
+  "year": 2025,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "b6bfaf7154b0d0788764a184",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2506.10314v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.10314v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.10314",
+  "source_sha256": "481733e0a56ce317655fe2a2368c2a9a4acf1232c7995fd3652f18d1b0e3d94a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Meta-learning improves the accuracy of predictions compared to pre-trained models.",
+    "motivation": "to improve performance in data-scarce settings",
+    "novelty": "Meta-learning improves accuracy of predictions compared to pre-trained models"
+  }
+}

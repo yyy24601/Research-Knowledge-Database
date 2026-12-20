@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2506.17090",
+  "doi": null,
+  "title": "Better Language Model Inversion by Compactly Representing Next-Token Distributions",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "b9e9a7753d3b1d3137669015",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2506.17090v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.17090v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.17090",
+  "source_sha256": "7f7c219984840a1b9f62f921541d548719c00dbaed6402f1b3e1a705158a11ee",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new method for inversion of language model outputs.",
+    "research_problem": "A new method for language model inversion",
+    "research_question": "A new method for inversion of language model outputs",
+    "motivation": "A new method for language model inversion",
+    "novelty": "A new method for language model inversion",
+    "research_gap": "A novel method for inversion of language model outputs",
+    "key_insight": "A new method for language model inversion",
+    "contributions": "A new method for language model inversion",
+    "methodology": "A new method for language model inversion",
+    "key_findings": "A novel method for inversion of language model outputs"
+  }
+}

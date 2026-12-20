@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2410.14273",
+  "doi": null,
+  "title": "REEF: Representation Encoding Fingerprints for Large Language Models",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging",
+    "representation-similarity"
+  ],
+  "paper_id": "b6480a2eaf8f5081ca9bb2a1",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2410.14273v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.14273v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.14273",
+  "source_sha256": "a5b17abe58b447dcbd0b295480fcdb84583df7a675ea7e8d09372703344f7bc5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to protect LLMs' intellectual property"
+  }
+}

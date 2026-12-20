@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2505.06333",
+  "doi": null,
+  "title": "NSF-MAP: Neurosymbolic Multimodal Fusion for Robust and Interpretable Anomaly Prediction in Assembly Pipelines",
+  "year": 2025,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "transfer-learning",
+    "transferability-estimation"
+  ],
+  "paper_id": "b8144709c4de900dd7d8eeaf",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2505.06333v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.06333v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.06333",
+  "source_sha256": "3e4817473dc813d0719ce77d3a59e194ba5dcb840f82654bf4f4d4f9fad2921b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A neurosymbolic AI-based fusion model for multimodal anomaly prediction in assembly pipelines.",
+    "research_problem": "A neurosymbolic AI-based fusion model for multimodal anomaly prediction in assembly pipelines",
+    "research_question": "A neurosymbolic AI-based fusion approach for multimodal anomaly prediction in assembly pipelines",
+    "motivation": "A neurosymbolic AI-based fusion approach for multimodal anomaly prediction in assembly pipelines",
+    "novelty": "A neurosymbolic AI-based fusion model that leverages decision-level fusion techniques",
+    "conclusion": "A neurosymbolic AI-based fusion model for multimodal anomaly prediction in assembly pipelines",
+    "research_gap": "A neurosymbolic AI-based fusion model for multimodal anomaly prediction in assembly pipelines",
+    "key_insight": "A neurosymbolic AI-based fusion approach for multimodal anomaly prediction in assembly pipelines",
+    "contributions": "A neurosymbolic AI-based fusion approach for multimodal anomaly prediction in assembly pipelines",
+    "methodology": "A neurosymbolic AI-based fusion model that leverages decision-level fusion techniques",
+    "key_findings": "A neurosymbolic AI-based fusion model for multimodal anomaly prediction in assembly pipelines"
+  }
+}

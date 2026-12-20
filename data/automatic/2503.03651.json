@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2503.03651",
+  "doi": null,
+  "title": "DoraCycle: Domain-Oriented Adaptation of Unified Generative Model in Multimodal Cycles",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "c2eb1776d40dcf3501cec18b",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.03651v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.03651v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.03651",
+  "source_sha256": "4b1418b0e8d9af0757d0b2cd41c03d742ddbefe2be37cbfd357a2b3366414ba0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "adapting generative models to specific domains",
+    "motivation": "to satisfy specialized requirements"
+  }
+}

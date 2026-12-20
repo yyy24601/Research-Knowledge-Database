@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2501.02427",
+  "doi": null,
+  "title": "MetaNeRV: Meta Neural Representations for Videos with Spatial-Temporal Guidance",
+  "year": 2025,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "c0a314d00679545f247fe5a4",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2501.02427v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.02427v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.02427",
+  "source_sha256": "e2d4dd2b13318d3d1e89247e236b3a94f09dfedf26082b89278cb220c4681d0d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Meta Neural Representations for Videos is a novel framework for fast NeRV representation for unseen videos.",
+    "research_problem": "Meta Neural Representations for Videos",
+    "research_question": "Meta Neural Representations for Videos",
+    "motivation": "To improve the efficiency of video representation",
+    "conclusion": "MetaNeRV is a novel framework for fast NeRV representation for unseen videos.",
+    "research_gap": "Meta Neural Representations for Videos",
+    "key_insight": "Meta Neural Representations for Videos",
+    "contributions": "Meta Neural Representations for Videos",
+    "methodology": "Meta Neural Representations for Videos",
+    "key_findings": "MetaNeRV is a novel framework for fast NeRV representation for unseen videos"
+  }
+}

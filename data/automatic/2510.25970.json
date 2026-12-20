@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2510.25970",
+  "doi": null,
+  "title": "SplitFlow: Flow Decomposition for Inversion-Free Text-to-Image Editing",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "gradient-conflict",
+    "multi-task-learning"
+  ],
+  "paper_id": "b9b7eca32909bad18a9538fb",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2510.25970v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.25970v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.25970",
+  "source_sha256": "0a6bda449f256c4697417c516e22e90e6778f23429833061612af8dff080a222",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A flow decomposition-and-aggregation framework",
+    "motivation": "to improve image quality",
+    "research_gap": "A flow decomposition-and-aggregation framework",
+    "key_insight": "A flow decomposition-and-aggregation framework",
+    "contributions": "A flow decomposition-and-aggregation framework",
+    "methodology": "projection and soft-aggregation mechanism"
+  }
+}

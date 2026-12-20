@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2509.25270",
+  "doi": null,
+  "title": "InfMasking: Unleashing Synergistic Information by Contrastive Multimodal Interactions",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "bdd042a2aeccbefe73d42cdd",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2509.25270v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.25270v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.25270",
+  "source_sha256": "54adabe8545321eae9dd001442e0184165d4789d69282e2e8ed5bd199747697e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "InfMasking is a contrastive synergistic information extraction method designed to enhance synergistic information between modalities.",
+    "motivation": "To address the challenge of capturing synergistic information",
+    "novelty": "InfMasking effectively enhances synergistic information between modalities",
+    "conclusion": "InfMasking effectively enhances synergistic information between modalities",
+    "key_findings": "InfMasking effectively enhances synergistic information between modalities"
+  }
+}

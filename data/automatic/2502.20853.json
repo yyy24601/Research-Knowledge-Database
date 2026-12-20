@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2502.20853",
+  "doi": null,
+  "title": "Oscillation-Reduced MXFP4 Training for Vision Transformers",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "c233bce0d92d0fb00c0617cb",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2502.20853v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.20853v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.20853",
+  "source_sha256": "a13f4151d1798b8ecb891d6ed9a8d9bc55eaa6482a7d7d715ecc4db131bcd369",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "TetraJet is a novel training method for FP4 training.",
+    "research_problem": "TetraJet for a more accurate FP4 training",
+    "research_question": "The main source of the degradation in MXFP4 training",
+    "motivation": "to improve the representation ability of the FP4 format",
+    "novelty": "TetraJet consistently outperforms the existing 4-bit training methods",
+    "conclusion": "TetraJet can improve the accuracy of FP4 training",
+    "contributions": "TetraJet can improve the accuracy of FP4 training",
+    "key_findings": "TetraJet consistently outperforms the existing 4-bit training methods"
+  }
+}

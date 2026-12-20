@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2406.00368",
+  "doi": null,
+  "title": "Learning Spatiotemporal Dynamical Systems from Point Process Observations",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "bf238fdf9275420f852c3498",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2406.00368v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.00368v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.00368",
+  "source_sha256": "364f85038dee841843286bdb4cac2a59f113a32c6e25fd9c6d1390c289f398bd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new method for learning spatiotemporal dynamics from point process observations",
+    "motivation": "to learn spatiotemporal dynamics",
+    "contributions": "A new method that can effectively learn spatiotemporal dynamics from point process observations",
+    "methodology": "neural network-based spatiotemporal modeling approaches",
+    "key_findings": "A new method that can effectively learn spatiotemporal dynamics from point process observations"
+  }
+}

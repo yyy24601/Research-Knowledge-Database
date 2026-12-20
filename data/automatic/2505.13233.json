@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2505.13233",
+  "doi": null,
+  "title": "From Local Details to Global Context: Advancing Vision-Language Models with Attention-Based Selection",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "bb36ed4bdc7c460dab320577",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2505.13233v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.13233v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.13233",
+  "source_sha256": "2c1457686e41549cfa9d2e7fd47fb0e26013f1be02aa2ca9bd3549ed8b56279a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Attention-guided cropping in both raw images and feature space",
+    "research_question": "Attention-guided cropping in both raw images and feature space",
+    "motivation": "to improve zero-shot performance",
+    "conclusion": "We propose an attention-guided cropping method from local details to global context",
+    "research_gap": "Attention-guided cropping in both raw images and feature space",
+    "contributions": "Attention-guided cropping in both raw images and feature space",
+    "key_findings": "Attention-guided cropping in both raw images and feature space"
+  }
+}

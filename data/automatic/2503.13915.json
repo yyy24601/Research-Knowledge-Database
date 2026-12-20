@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2503.13915",
+  "doi": null,
+  "title": "Unlocking the Potential of Unlabeled Data in Semi-Supervised Domain Generalization",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "bb299c6639782aca03f84df4",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.13915v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.13915v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.13915",
+  "source_sha256": "e721df4571698f415b56c49120bbeb171b7254209bb4b91259a550691f64d4cb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a method for incorporating unconfident-unlabeled samples in semi-supervised domain generalization.",
+    "research_problem": "semi-supervised domain generalization",
+    "motivation": "to explore a method for incorporating the unconfident-unlabeled samples"
+  }
+}

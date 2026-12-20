@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2505.06977",
+  "doi": null,
+  "title": "CAT Merging: A Training-Free Approach for Resolving Conflicts in Model Merging",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "b996ce365eea9a346ab8fa97",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2505.06977v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.06977v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.06977",
+  "source_sha256": "f5d2aa650ecad5e9aa725667deda1a8b978c4e22da3be6360b64dd05cbad12a5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Conflict-Aware Task Merging",
+    "motivation": "to improve multi-task model merging",
+    "novelty": "CAT Merging effectively suppresses knowledge conflicts",
+    "conclusion": "CAT Merging effectively suppresses knowledge conflicts",
+    "key_insight": "Conflict-Aware Task Merging",
+    "contributions": "Conflict-Aware Task Merging",
+    "key_findings": "CAT Merging effectively suppresses knowledge conflicts"
+  }
+}

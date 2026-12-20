@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2502.06335",
+  "doi": null,
+  "title": "Microcanonical Langevin Ensembles: Advancing the Sampling of Bayesian Neural Networks",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "c01489b07fbd1f15703a55cb",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2502.06335v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.06335v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.06335",
+  "source_sha256": "41d528fb2ce5eca39104dd8348f69321e021fe1f8db07dbfa990794192567e54",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "sampling-based inference for Bayesian Neural Networks",
+    "research_question": "sampling-based inference for Bayesian Neural Networks",
+    "motivation": "to tackle sampling-based inference for Bayesian Neural Networks",
+    "research_gap": "sampling-based inference for Bayesian Neural Networks",
+    "key_insight": "Microcanonical Langevin Monte Carlo",
+    "contributions": "A promising direction for practical, scalable inference for Bayesian neural networks",
+    "methodology": "Microcanonical Langevin Monte Carlo"
+  }
+}

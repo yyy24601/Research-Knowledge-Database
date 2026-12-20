@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2410.17146",
+  "doi": null,
+  "title": "LiNeS: Post-training Layer Scaling Prevents Forgetting and Enhances Model Merging",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "bcc2e1818707154e16c99788",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2410.17146v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.17146v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.17146",
+  "source_sha256": "7977290288cea374f196c161367f5dc7ae4ffe31611cde9fe72460a063ceccb9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve pre-trained models",
+    "contributions": "LiNeS, Layer-increasing Network Scaling"
+  }
+}

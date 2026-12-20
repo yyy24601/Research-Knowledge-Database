@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2502.12706",
+  "doi": null,
+  "title": "Scalable Model Merging with Progressive Layer-wise Distillation",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "bc56e5796d34e380d341dc54",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2502.12706v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.12706v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.12706",
+  "source_sha256": "e3cd9beb198b5a49269557c1d4fe62b3832b49c062e83458e3ec6e616daaba85",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose ProDistill, a few-shot merging algorithm that improves model merging performance.",
+    "research_problem": "Model merging and distillation",
+    "research_question": "The relationship between model merging and distillation",
+    "motivation": "to improve model merging performance",
+    "novelty": "ProDistill achieves state-of-the-art performance",
+    "conclusion": "ProDistill improves model merging performance",
+    "contributions": "ProDistill improves model merging performance",
+    "key_findings": "ProDistill improves model merging performance"
+  }
+}

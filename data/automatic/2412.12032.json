@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2412.12032",
+  "doi": "10.1109/cvpr52734.2025.02269",
+  "title": "FSFM: A Generalizable Face Security Foundation Model via Self-Supervised Facial Representation Learning",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "c134b9e8405d09594a527f70",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2412.12032v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2412.12032v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2412.12032",
+  "source_sha256": "9b30eead0159d3133da1ae6115a472c7595691f8b2c4fbc54ce3384e54f3775a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "methodology": "Self-supervised pretraining framework"
+  }
+}

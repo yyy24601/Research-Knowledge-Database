@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/compsac69091.2026.00477",
+  "title": "Mitigating Catastrophic Forgetting in Android Malware Classification via Incremental Knowledge Distillation and Adaptive Memory Replay",
+  "year": 2026,
+  "venue": "IEEE 50th Annual Computers, Software, and Applications Conference (COMPSAC)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization",
+    "replay"
+  ],
+  "paper_id": "27147c442947330e856d6a51",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://www.semanticscholar.org/paper/46529b9e934899fea91c5965830675e8b380d58c",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/46529b9e934899fea91c5965830675e8b380d58c",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "46529b9e934899fea91c5965830675e8b380d58c",
+  "source_sha256": "6f1176812f7859b2b1d633e88bb18f1177377810ef00fef50abc907692777684",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A collaborative teacher-student architecture for on-device deployment.",
+    "motivation": "To enable sustainable, on-device security protection"
+  }
+}

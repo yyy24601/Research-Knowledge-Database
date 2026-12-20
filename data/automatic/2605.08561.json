@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2605.08561",
+  "doi": null,
+  "title": "CONTRA: Conformal Prediction Region via Normalizing Flow Transformation",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "bb892879186fe83169ea7801",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2605.08561v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.08561v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.08561",
+  "source_sha256": "7a04a47269e9aaf3b7816bda0b9c49376b81a51c082a0b30d1712908baa53143",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We introduce CONTRA: CONformal prediction region via normalizing flow TRAnsformation.",
+    "research_problem": "CONTRA: CONformal prediction region via normalizing flow TRAnsformation",
+    "research_question": "CONTRA: CONformal prediction region via normalizing flow TRAnsformation",
+    "motivation": "to address the under-explored challenge of delivering multi-dimensional prediction regions",
+    "novelty": "CONTRA: CONformal prediction region via normalizing flow TRAnsformation",
+    "research_gap": "CONTRA: CONformal prediction region via normalizing flow TRAnsformation",
+    "key_insight": "CONTRA: CONformal prediction region via normalizing flow TRAnsformation"
+  }
+}

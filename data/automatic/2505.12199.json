@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2505.12199",
+  "doi": null,
+  "title": "Always Clear Depth: Robust Monocular Depth Estimation under Adverse Weather",
+  "year": 2025,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "bc992b708d762144b0274670",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2505.12199v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.12199v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.12199",
+  "source_sha256": "ce274629ba7ac359a845f0a3cd7fbc2b8121c91efd786fcf5d2400c1811f2d51",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A robust monocular depth estimation method",
+    "research_question": "A robust monocular depth estimation method",
+    "motivation": "A robust monocular depth estimation method",
+    "research_gap": "A robust monocular depth estimation method",
+    "key_insight": "A robust monocular depth estimation method",
+    "contributions": "A robust monocular depth estimation method",
+    "methodology": "A robust monocular depth estimation method"
+  }
+}

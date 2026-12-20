@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2409.16167",
+  "doi": null,
+  "title": "Merging LoRAs like Playing LEGO: Pushing the Modularity of LoRA to Extremes Through Rank-Wise Clustering",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "b8a185686c0457d78354bfe2",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2409.16167v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.16167v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.16167",
+  "source_sha256": "2466c586915d838bb9d5ed5e29fc851e9e5bbf5a6295fcab5412eef10fc4e05c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a LoRA-LEGO framework that combines multiple LoRAs at a finer granularity.",
+    "research_problem": "We propose the LoRA-LEGO framework.",
+    "research_question": "We propose the LoRA-LEGO framework.",
+    "motivation": "We propose the LoRA-LEGO framework.",
+    "novelty": "We propose the LoRA-LEGO framework.",
+    "conclusion": "We propose the LoRA-LEGO framework.",
+    "research_gap": "We propose the LoRA-LEGO framework.",
+    "key_insight": "We propose the LoRA-LEGO framework.",
+    "contributions": "We propose the LoRA-LEGO framework",
+    "methodology": "We propose the LoRA-LEGO framework.",
+    "key_findings": "We propose the LoRA-LEGO framework."
+  }
+}

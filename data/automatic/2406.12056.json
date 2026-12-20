@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2406.12056",
+  "doi": null,
+  "title": "Learning Molecular Representation in a Cell",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "baa09e1cf7444e89976233d8",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2406.12056v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.12056v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.12056",
+  "source_sha256": "8c88bf6973ec8fcba30a2ce40fe06252c3ddc34ea0689ad8e1d4e889ad454815",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn molecular representations"
+  }
+}

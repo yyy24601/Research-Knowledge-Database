@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2509.21526",
+  "doi": null,
+  "title": "TRiCo: Triadic Game-Theoretic Co-Training for Robust Semi-Supervised Learning",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "b66d1220dc44aa501e224499",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2509.21526v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.21526v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.21526",
+  "source_sha256": "381e81f3365ca346138210e76c7613c20389e2deaf6eeecf6e644f2df93689d0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to rethink the structure of semi-supervised learning",
+    "novelty": "TRiCo provides a principled and generalizable solution to the structure of semi-supervised learning",
+    "conclusion": "TRiCo provides a principled and generalizable solution to state-of-the-art performance in low-label regimes"
+  }
+}

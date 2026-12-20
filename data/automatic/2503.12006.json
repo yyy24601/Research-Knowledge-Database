@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2503.12006",
+  "doi": null,
+  "title": "ROS-SAM: High-Quality Interactive Segmentation for Remote Sensing Moving Object",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "c129455b6d4971cb6d6bf1a2",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.12006v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.12006v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.12006",
+  "source_sha256": "fffc23c87bbcb2ceea8544a0b73890dbb6ab5877adf6f8cdb5f1f3b7c9face50",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "ROS-SAM is a powerful tool for fine-grained segmentation in remote sensing applications"
+  }
+}

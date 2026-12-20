@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2505.20177",
+  "doi": null,
+  "title": "The Power of Iterative Filtering for Supervised Learning with (Heavy) Contamination",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "bb635f668bddd123bb920aab",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2505.20177v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.20177v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.20177",
+  "source_sha256": "d1ad1828af737366a97be11fd6a29168744d0850b7e1b56bcf8eb5862842b9ea",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a general outlier removal algorithm for supervised learning with contamination.",
+    "research_problem": "supervised learning with contamination",
+    "motivation": "to improve agnostic learning"
+  }
+}
