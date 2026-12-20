@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2604.01787",
+  "doi": null,
+  "title": "DEFT: Distribution-guided Efficient Fine-Tuning for Human Alignment",
+  "year": 2024,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "07b10c5d03797506f64e460d",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2604.01787v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.01787v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.01787",
+  "source_sha256": "e5a2177a9a4cf2807496001cdccb5ab611c2332159c6748caa6bea7853348e10",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new approach to RLHF is proposed to improve the generalization ability of large language models.",
+    "research_problem": "Distribution-guided Efficient Fine-Tuning",
+    "research_question": "The effectiveness of distribution-guided Efficient Fine-Tuning",
+    "motivation": "to improve alignment efficiency and performance while mitigating the loss of generalization ability",
+    "conclusion": "The authors propose a new approach to RLHF that improves the generalization ability of large language models.",
+    "key_insight": "Distribution-guided Efficient Fine-Tuning",
+    "contributions": "Enhanced alignment capability and generalization ability",
+    "methodology": "Distribution-guided Efficient Fine-Tuning",
+    "key_findings": "DEFT improves the performance of large language models"
+  }
+}

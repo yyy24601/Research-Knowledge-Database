@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2405.18080",
+  "doi": null,
+  "title": "HarmoDT: Harmony Multi-Task Decision Transformer for Offline Reinforcement Learning",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "meta-learning",
+    "transferability-estimation"
+  ],
+  "paper_id": "0ebde25dcd1162fbc6a9d95b",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2405.18080v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.18080v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.18080",
+  "source_sha256": "a9dc0e21be23e8c362a44614a3d806bf269007e45b99ce261ab1f59b0edba13a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel solution to optimize the Harmony Multi-Task Decision Transformer (HarmoDT) for offline multi-task reinforcement learning.",
+    "research_problem": "Harmony Multi-Task Decision Transformer",
+    "motivation": "A meta-learning framework",
+    "contributions": "A novel solution to optimize the Harmony Multi-Task Decision Transformer",
+    "methodology": "A meta-learning framework"
+  }
+}

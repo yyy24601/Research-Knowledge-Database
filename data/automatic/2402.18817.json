@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2402.18817",
+  "doi": null,
+  "title": "Gradient Alignment for Cross-Domain Face Anti-Spoofing",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "219343b76ae3c0be2ae446a1",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2402.18817v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.18817v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.18817",
+  "source_sha256": "f561a5cccc532e572151b419844f91a09470146407973623fd3833616c9d863d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "GAC-FAS is a novel learning objective that encourages the model to be robust against domain shifts.",
+    "conclusion": "GAC-FAS is a novel learning objective that encourages the model to be robust against domain shifts."
+  }
+}

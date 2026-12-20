@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2401.05224",
+  "doi": null,
+  "title": "Do Vision and Language Encoders Represent the World Similarly?",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "0b6e41749525a270488c2833",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2401.05224v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.05224v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.05224",
+  "source_sha256": "61d972c3ef1446486fe6d5339a6dbc9417c5fd796f172872c443b3dce32f7747",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A seeded graph-matching problem exploiting the semantic similarity between graphs",
+    "motivation": "A seeded graph-matching problem exploiting the semantic similarity between graphs",
+    "novelty": "A seeded graph-matching problem exploiting the semantic similarity between graphs",
+    "key_insight": "A seeded graph-matching problem exploiting the semantic similarity between graphs",
+    "contributions": "A seeded graph-matching problem exploiting the semantic similarity between graphs",
+    "methodology": "A seeded graph-matching problem exploiting the semantic similarity between graphs",
+    "key_findings": "A seeded graph-matching problem exploiting the semantic similarity between graphs"
+  }
+}

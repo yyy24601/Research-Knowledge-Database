@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2401.13856",
+  "doi": null,
+  "title": "LAA-Net: Localized Artifact Attention Network for Quality-Agnostic and Generalizable Deepfake Detection",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "0150b635efea048ae934d35a",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2401.13856v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.13856v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.13856",
+  "source_sha256": "9d84991cb8da3a985c99bfd85e13fb31fa48fc8c4918d8ba3cb3c70f9967cc56",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Localized Artifact Attention Network",
+    "research_question": "Localized Artifact Attention Network",
+    "motivation": "to improve the quality of deepfake detection",
+    "conclusion": "A novel approach for high-quality deepfake detection",
+    "key_insight": "Localized Artifact Attention Network",
+    "contributions": "Localized Artifact Attention Network",
+    "methodology": "Localized Artifact Attention Network"
+  }
+}

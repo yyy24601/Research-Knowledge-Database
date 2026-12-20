@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2401.10549",
+  "doi": null,
+  "title": "Unified View Imputation and Feature Selection Learning for Incomplete Multi-view Data",
+  "year": 2024,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "1f42403594b8490f4583a58d",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2401.10549v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.10549v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.10549",
+  "source_sha256": "4a45df3cb9707768a84fa22f3a1c8bb2c345271f69596f364f7bc27e6c295bda",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel method for multi-view unsupervised feature selection is proposed.",
+    "research_question": "The local structure of multi-view data",
+    "motivation": "to improve feature selection performance",
+    "novelty": "UNIFIER outperforms other state-of-the-art methods",
+    "conclusion": "The method outperforms existing methods",
+    "key_insight": "UNified view Imputation and Feature selectIon lEaRning",
+    "contributions": "A novel MUFS method",
+    "key_findings": "The proposed method outperforms existing state-of-the-art methods"
+  }
+}

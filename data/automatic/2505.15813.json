@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2505.15813",
+  "doi": null,
+  "title": "Meta-Learning an In-Context Transformer Model of Human Higher Visual Cortex",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "fce6414ee9bc1d90925b0178",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2505.15813v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.15813v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.15813",
+  "source_sha256": "2912a08f3e51dbc20d4a3f1928151f792f33b023d85ff3fce6dcb129a0bb576f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel in-context neural encoder architecture that can be trained on a variety of in-context image stimuli.",
+    "research_question": "Understanding functional representations within higher visual cortex",
+    "motivation": "to learn voxelwise neural representations"
+  }
+}

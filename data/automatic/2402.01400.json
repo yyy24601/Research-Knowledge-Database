@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2402.01400",
+  "doi": null,
+  "title": "Query-Efficient Correlation Clustering with Noisy Oracle",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "1ca841ce7c8bac0eb6df29ee",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2402.01400v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.01400v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.01400",
+  "source_sha256": "49141b6f18f39205dfbbb0a743f80ff1b495afcd2b203995177d758e00692baf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "methodology": "A sampling strategy with a classic approximation algorithm for correlation clustering"
+  }
+}

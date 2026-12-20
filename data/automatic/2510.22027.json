@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2510.22027",
+  "doi": null,
+  "title": "Online Optimization for Offline Safe Reinforcement Learning",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "fd86b3231d3c3483b89f90a1",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2510.22027v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.22027v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.22027",
+  "source_sha256": "e67a8210aad5f5110f4230d3ca796e63e6bce11f166cc7efe0c420902c64b346",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Offline Safe Reinforcement Learning",
+    "research_question": "The problem of Offline Safe Reinforcement Learning",
+    "key_insight": "Offline Safe Reinforcement Learning",
+    "contributions": "Offline Safe Reinforcement Learning",
+    "methodology": "Offline Safe Reinforcement Learning"
+  }
+}

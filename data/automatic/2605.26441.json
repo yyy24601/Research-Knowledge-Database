@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2605.26441",
+  "doi": null,
+  "title": "Rethinking Weakly-supervised Video Temporal Grounding From a Game Perspective",
+  "year": 2024,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "0828d61c3d1c17b775d69792",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2605.26441v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.26441v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.26441",
+  "source_sha256": "cd757a3b1df972bbf5c0b09566726372e66cb9030d783c92d9cbf7ee4123a24c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel game-based approach to learn the uncertainty between video frames and query words for cross-modal learning.",
+    "research_problem": "A novel game perspective",
+    "research_question": "A novel game perspective",
+    "motivation": "A novel game perspective",
+    "novelty": "A novel game perspective",
+    "research_gap": "A novel game perspective",
+    "key_insight": "A novel game-based approach to weakly-supervised video temporal grounding",
+    "contributions": "A novel game perspective",
+    "methodology": "A novel game perspective",
+    "key_findings": "A novel game-based approach to weakly-supervised video temporal grounding"
+  }
+}

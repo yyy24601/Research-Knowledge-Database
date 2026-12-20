@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2410.10524",
+  "doi": null,
+  "title": "Get Rid of Isolation: A Continuous Multi-task Spatio-Temporal Learning Framework",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "1f64a9b4c912df353e44d02c",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2410.10524v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.10524v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.10524",
+  "source_sha256": "5026507224944de0b60ee90b72152396cfe6ca76089a8383c4d27dd4188d551a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continuous Multi-task Spatio-Temporal Learning framework",
+    "research_question": "Continuous Multi-task Spatio-Temporal learning framework",
+    "motivation": "to empower collective urban intelligence",
+    "novelty": "Continuous Multi-task Spatio-Temporal Learning framework",
+    "conclusion": "Continuous Multi-task Spatio-Temporal Learning framework",
+    "research_gap": "Continuous Multi-task Spatio-Temporal Learning framework",
+    "key_insight": "Continuous Multi-task Spatio-Temporal learning framework",
+    "contributions": "Continuous Multi-task Spatio-Temporal Learning framework",
+    "methodology": "Continuous Multi-task Spatio-Temporal learning framework",
+    "key_findings": "Continuous Multi-task Spatio-Temporal Learning framework"
+  }
+}

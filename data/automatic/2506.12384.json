@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2506.12384",
+  "doi": null,
+  "title": "Model Merging for Knowledge Editing",
+  "year": 2025,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "ff12bbe1076fec1087428624",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2506.12384v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.12384v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.12384",
+  "source_sha256": "41aa4552c4d1702f1727d3811762b685cd8946e58e1dcd22c11c5c9d6b45864b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A two-stage framework combining robust supervised fine-tuning and model merging for knowledge editing.",
+    "research_problem": "Robust supervised fine-tuning and model merging for knowledge editing",
+    "motivation": "to improve the performance of large language models",
+    "research_gap": "Robust supervised fine-tuning and model merging for knowledge editing",
+    "key_insight": "Robust supervised fine-tuning and model merging for knowledge editing",
+    "contributions": "Robust supervised fine-tuning and model merging for knowledge editing",
+    "methodology": "Robust supervised fine-tuning (R-SFT) with model merging",
+    "key_findings": "Robust supervised fine-tuning and model merging for knowledge editing"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2505.12585",
+  "doi": null,
+  "title": "Learning Robust Spectral Dynamics for Temporal Domain Generalization",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "fd94119bd765e01490c0aea3",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2505.12585v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.12585v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.12585",
+  "source_sha256": "0636a2e3db976b64a7e6f82f0cc2a3d8a8d083ff0ea415be7a38b789019dc645",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "FreKoo is a novel frequency-domain analysis of parameter trajectories that tackles the challenges of dynamic domain generalization.",
+    "conclusion": "FreKoo's novel frequency-domain analysis of parameter trajectories overcomes existing approaches to model generalization",
+    "key_findings": "FreKoo's significant superiority over SOTA TDG approaches"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2508.20577",
+  "doi": null,
+  "title": "MERIT: Maximum-normalized Element-wise Ratio for Language Model Large-batch Training",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "fd67b2bc8ae8bba83cdacf35",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2508.20577v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.20577v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.20577",
+  "source_sha256": "0535f0c8a8f8d82244936ab4678b56d7436e5ef03a3d1a564a8c00a951123392",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "MAX-NORM-based trust ratios in LAMB",
+    "motivation": "to improve training stability and generalization of large language models"
+  }
+}

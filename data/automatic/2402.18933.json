@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2402.18933",
+  "doi": null,
+  "title": "Modality-Agnostic Structural Image Representation Learning for Deformable Multi-Modality Medical Image Registration",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "2437cd1ba719bf7ce7676acf",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2402.18933v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.18933v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.18933",
+  "source_sha256": "c192e883d61bcf05b87dfe2540683f2644dbef8b5f98623fb29e7f2473f3549f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A method for multi-modality image registration",
+    "research_question": "A method for multi-modality image registration",
+    "motivation": "A method for discriminating and contrast-invariance deep structural image representations",
+    "research_gap": "A method for discriminating and contrast-invariance deep structural image representations",
+    "key_insight": "A method for discriminating and contrast-invariance deep structural image representations",
+    "contributions": "A method for discriminating and contrast-invariance deep structural image representations",
+    "methodology": "MODALITY-Agnostic Structure Representation Learning"
+  }
+}

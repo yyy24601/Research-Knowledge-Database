@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2403.19211",
+  "doi": null,
+  "title": "Dual-Personalizing Adapter for Federated Foundation Models",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "2041e575e6da3ec96b74268e",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2403.19211v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.19211v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.19211",
+  "source_sha256": "f2730e710b3a70e1d057d9b161e675bf30c29a02853f0861c00b0ca74704169f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a simple yet effective solution, a Federated Dual-Personalizing Adapter architecture.",
+    "motivation": "to bridge the gap in existing research",
+    "novelty": "The proposed method addresses the shortcomings of conventional methods for test-time distribution shifts in personalized FL.",
+    "conclusion": "We propose a simple yet effective solution, a Federated Dual-Personalizing Adapter architecture.",
+    "key_insight": "Federated Dual-Personalizing Adapter",
+    "contributions": "a simple yet effective solution, a Federated Dual-Personalizing Adapter architecture",
+    "methodology": "Federated Dual-Personalizing Adapter"
+  }
+}

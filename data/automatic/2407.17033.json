@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2407.17033",
+  "doi": null,
+  "title": "Sparse Inducing Points in Deep Gaussian Processes: Enhancing Modeling with Denoising Diffusion Variational Inference",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "1ffd225686f1a0d6179f4e4a",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2407.17033v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.17033v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.17033",
+  "source_sha256": "5cae10b9103e2649bbb37af5b99d2d25094b087dad942b916762e7dba2e52f2e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an alternative method for posterior inference of inducing points for deep Gaussian processes.",
+    "research_problem": "Denoising Diffusion Variational Inference",
+    "motivation": "to reduce computational complexity and improve model efficiency",
+    "novelty": "The method is a variational lower bound for the marginal likelihood function of DGP",
+    "key_insight": "Denoising Diffusion Variational Inference",
+    "contributions": "Denoising Diffusion Variational Inference",
+    "methodology": "Denoising Diffusion Variational Inference",
+    "key_findings": "The effectiveness of Denoising Diffusion Variational Inference"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2607.18609",
+  "doi": null,
+  "title": "Mitigating Matthew Effect: Multi-Hypergraph Boosted Multi-Interest Self-Supervised Learning for Conversational Recommendation",
+  "year": 2024,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "126b0ed8a0cdad489c7cf0ce",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2607.18609v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.18609v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.18609",
+  "source_sha256": "8278bf7e35a8f1cb200793d3cc22063e62e74b977af40181833dc32085ae464b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address Matthew effect in the Conversational Recommender System",
+    "novelty": "The new state-of-the-art performance",
+    "key_insight": "Multi-Hypergraph Boosted Multi-Interest Self-Supervised Learning for Conversational Recommendation",
+    "contributions": "Multi-Hypergraph Boosted Multi-Interest Self-Supervised Learning for Conversational Recommendation",
+    "methodology": "Multi-Hypergraph Boosted Multi-Interest Self-Supervised Learning for Conversational Recommendation",
+    "key_findings": "The Matthew effect is a big challenge in Recommender Systems"
+  }
+}

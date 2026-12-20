@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2401.10446",
+  "doi": null,
+  "title": "Large Language Models are Efficient Learners of Noise-Robust Speech Recognition",
+  "year": 2024,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "0f83d4abb49e48cf02fc54db",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2401.10446v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.10446v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.10446",
+  "source_sha256": "b09d2a553375d1998efb782b544b86df8abd7aa0d1e53aee8d6af4b1583e798c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve recognition results",
+    "methodology": "A knowledge distillation approach"
+  }
+}

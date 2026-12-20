@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2503.23605",
+  "doi": null,
+  "title": "Partial Transportability for Domain Generalization",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "0eaafb6cace20b1152c1ac1b",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.23605v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.23605v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.23605",
+  "source_sha256": "909b55232c3e54c81ad42fcc3fb5394c48c45e5f0125de9247061226bc8a8a23",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A general estimation technique for transportability problems.",
+    "motivation": "to provide performance guarantees for predictions made in unseen domains",
+    "novelty": "A general estimation technique for transportability problems",
+    "conclusion": "A general estimation technique for transportability problems",
+    "key_insight": "A general estimation technique for transportability problems",
+    "contributions": "A general estimation technique for transportability problems",
+    "methodology": "A general estimation technique for transportability problems",
+    "key_findings": "A generalization error of a classifier"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2404.10740",
+  "doi": "10.5555/3737916.3741467",
+  "title": "N-Agent Ad Hoc Teamwork",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "0b527be5e111c70474211e90",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2404.10740v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.10740v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.10740",
+  "source_sha256": "9c34d50794a3f1f0f9b9b0ba0ad257c163712db292483a68d00d71f9868be503",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A policy gradient, multi-agent reinforcement learning approach to the $N$-agent ad hoc teamwork problem.",
+    "research_problem": "Policy Optimization with Agent Modelling",
+    "motivation": "to expand the class of scenarios that cooperative learning methods may optimally address",
+    "key_insight": "Policy Optimization with Agent Modelling",
+    "contributions": "Policy Optimization with Agent Modelling",
+    "methodology": "Policy Optimization with Agent Modelling",
+    "key_findings": "POAM improves cooperative task returns compared to baseline approaches"
+  }
+}

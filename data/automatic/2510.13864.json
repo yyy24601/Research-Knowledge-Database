@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2510.13864",
+  "doi": null,
+  "title": "Self-Training with Dynamic Weighting for Robust Gradual Domain Adaptation",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "fee0a2cad071fe6052d2ceb6",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2510.13864v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.13864v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.13864",
+  "source_sha256": "8d1fb8858279a41295eec124142273d78f1d9897da0a54b25ae0bd3070caf139",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Self-Training with Dynamic Weighting",
+    "motivation": "to enhance robustness in Gradual Domain Adaptation",
+    "novelty": "Self-Training with Dynamic Weighting",
+    "research_gap": "Inefficient knowledge migration or incomplete intermediate data",
+    "key_insight": "Self-Training with Dynamic Weighting",
+    "contributions": "Self-Training with Dynamic Weighting",
+    "methodology": "Self-Training with Dynamic Weighting"
+  }
+}

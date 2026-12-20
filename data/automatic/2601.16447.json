@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2601.16447",
+  "doi": null,
+  "title": "Mixing Expert Knowledge: Bring Human Thoughts Back To the Game of Go",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "fce52cd56d5e624859158b76",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2601.16447v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.16447v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.16447",
+  "source_sha256": "92e6fdaecf00289ca40da7a37bb600d540d928b4348b160187fe8053e11d07c3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel general language model that combines Go expertise and general reasoning capabilities to achieve high performance in domain-specific tasks.",
+    "motivation": "to bridge the gap between general reasoning capabilities and expert knowledge in domain-specific tasks"
+  }
+}

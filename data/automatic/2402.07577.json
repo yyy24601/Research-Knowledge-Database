@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2402.07577",
+  "doi": null,
+  "title": "Topic Modeling as Multi-Objective Contrastive Optimization",
+  "year": 2024,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "gradient-conflict",
+    "self-supervised-learning"
+  ],
+  "paper_id": "0d5d09b7a786e104e5b8361f",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2402.07577v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.07577v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.07577",
+  "source_sha256": "9dd05f3da627f9089274f59e79e9aa6c449dc3dab3816c5983db7efd3475aa20",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Contrastive topic modeling as a gradient-based multi-objective optimization problem"
+  }
+}

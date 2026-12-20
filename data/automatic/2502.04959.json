@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2502.04959",
+  "doi": null,
+  "title": "No Task Left Behind: Isotropic Model Merging with Common and Task-Specific Subspaces",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "fdf3140e061b809d8b8aae8f",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2502.04959v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.04959v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.04959",
+  "source_sha256": "050184047f0210e091802602e560c4653bac1fffa51082b2c06c42c3b0530c39",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve model merging dynamics"
+  }
+}

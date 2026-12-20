@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2401.17642",
+  "doi": null,
+  "title": "Exploring the Common Appearance-Boundary Adaptation for Nighttime Optical Flow",
+  "year": 2024,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "252f711e37ed4a56a5fedb8f",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2401.17642v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.17642v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.17642",
+  "source_sha256": "e04364baf881188f8750cff7cf41d69a8429e56300d6a90d578908b7d1ea041a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel common appearance-boundary adaptation framework for nighttime optical flow",
+    "motivation": "To overcome the domain gap",
+    "key_insight": "A novel common appearance-boundary adaptation framework for nighttime optical flow",
+    "contributions": "A novel common appearance-boundary adaptation framework for nighttime optical flow",
+    "methodology": "A novel common appearance-boundary adaptation framework for nighttime optical flow"
+  }
+}

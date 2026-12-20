@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2406.04012",
+  "doi": null,
+  "title": "Theoretical Guarantees for Variational Inference with Fixed-Variance Mixture of Gaussians",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "0d0ea93ca99229b5dbdc5635",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2406.04012v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.04012v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.04012",
+  "source_sha256": "059f6a5cc285b565026e8f8d18b7130dc87b8d303519056fffbe677f9253b9fd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "The theoretical properties of variational inference can be casted as the minimization of a Mollified relative entropy",
+    "contributions": "Theoretical properties of variational inference",
+    "key_findings": "Theoretical properties of variational inference"
+  }
+}

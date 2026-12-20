@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2404.01697",
+  "doi": null,
+  "title": "Preventing Model Collapse in Gaussian Process Latent Variable Models",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "0867cf6ba78fffdeb13a23f7",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2404.01697v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.01697v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.01697",
+  "source_sha256": "bc4abe5743c77c8ae493e613253c4b789eac9d9d64ed9f0e43728a8571f5d700",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a linear GPLVM with a kernel-based kernel approximation and a differentiable random Fourier feature kernel approximation to tackle model collapse due to inadequate kernel flexibility.",
+    "research_problem": "model collapse due to inadequate kernel flexibility",
+    "research_question": "The impact of projection variance on model collapse",
+    "motivation": "to improve the performance of GPLVMs",
+    "research_gap": "A linear GPLVM with a kernel flexibility and a differentiable random Fourier feature kernel approximation",
+    "key_insight": "A Gaussian process latent variable model",
+    "contributions": "A novel linear GPLVM with a differentiable random Fourier feature kernel"
+  }
+}
