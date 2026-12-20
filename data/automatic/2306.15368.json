@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2306.15368",
+  "doi": null,
+  "title": "Mean Field Theory in Deep Metric Learning",
+  "year": 2024,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "metric-learning"
+  ],
+  "paper_id": "f3448d81cd6b24f8f17e566f",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2306.15368v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.15368v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.15368",
+  "source_sha256": "223eb49ccfd9e9804e4040ab3705054b498875fbbf73e5a362e505cb44284916",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We develop a pair-based loss function for deep metric learning.",
+    "research_problem": "A theoretical approach to loss functions",
+    "research_question": "A technique from statistical physics",
+    "motivation": "A theoretical approach to loss functions",
+    "novelty": "A new loss function for pair-based loss functions",
+    "conclusion": "We develop a pair-based loss function that outperforms baseline methods in two out of three image-retrieval datasets.",
+    "key_insight": "A theoretical approach to loss functions",
+    "contributions": "A theoretical approach to loss functions",
+    "methodology": "A method from statistical physics",
+    "key_findings": "We develop a pair-based loss function that outperforms baseline methods in two out of three image-retrieval datasets."
+  }
+}

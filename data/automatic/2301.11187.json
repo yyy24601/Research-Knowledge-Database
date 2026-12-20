@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2301.11187",
+  "doi": null,
+  "title": "Smoothed Online Learning for Prediction in Piecewise Affine Systems",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "08a3aff97ffe79818f107d06",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2301.11187v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2301.11187v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2301.11187",
+  "source_sha256": "8db47ba9bdc340693ae9092741e81a58790ab536368cad618fa9b3d51a6b63c7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new algorithm for prediction and simulation in piecewise affine dynamics.",
+    "research_question": "A problem of piecewise affine dynamics",
+    "motivation": "to develop algorithms for prediction and simulation in piecewise affine dynamics",
+    "conclusion": "We develop several technical tools of more general interest.",
+    "key_insight": "A new algorithm for prediction and simulation in piecewise affine dynamics",
+    "contributions": "The first algorithms for prediction and simulation in piecewise affine dynamics",
+    "methodology": "Achieving polynomial regret in piecewise affine dynamics"
+  }
+}

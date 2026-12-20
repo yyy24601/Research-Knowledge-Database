@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2301.01947",
+  "doi": null,
+  "title": "StitchNet: Composing Neural Networks from Pre-Trained Fragments",
+  "year": 2023,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "090edc3936ca89cf8e5e8cee",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2301.01947v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2301.01947v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2301.01947",
+  "source_sha256": "153b44a8845ddaf5f31ca40c0b8ed25ed070eacff2d23e15b251669be61d605d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A novel on-the-fly personalized model creation and inference application",
+    "motivation": "to create high-performing neural networks"
+  }
+}

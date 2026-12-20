@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2403.02695",
+  "doi": null,
+  "title": "Controllable Prompt Tuning For Balancing Group Distributional Robustness",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "f3dcdc1da899a0aa634a119d",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2403.02695v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.02695v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.02695",
+  "source_sha256": "584dc36109297f32fa3c5e3e81b9f4ac54875a3cde8fc574906330a11a1d22b4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Controllable Prompt Tuning (CPT) is a novel approach to achieving good performance across groups without severely sacrificing performance on any of them.",
+    "motivation": "to achieve good performance across groups",
+    "conclusion": "Controllable Prompt Tuning (CPT)"
+  }
+}

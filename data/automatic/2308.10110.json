@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2308.10110",
+  "doi": null,
+  "title": "Robust Mixture-of-Expert Training for Convolutional Neural Networks",
+  "year": 2023,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "081a748bd354e9ce2640977a",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2308.10110v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2308.10110v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2308.10110",
+  "source_sha256": "7ee76256b6c82bee29eef6496105482df9f228d8a097a108a2687da20e87a909",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A new router-expert alternating Adversarial training framework for MoE",
+    "research_question": "Can we robustly train it like an ordinary CNN model?",
+    "motivation": "to advance convolutional neural networks",
+    "research_gap": "A new router-expert alternating Adversarial training framework for MoE",
+    "methodology": "A new router-expert alternating Adversarial training framework for MoE"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2407.02721",
+  "doi": null,
+  "title": "Model and Feature Diversity for Bayesian Neural Networks in Mutual Learning",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "1d5c48ddf227021acaf461db",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2407.02721v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.02721v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.02721",
+  "source_sha256": "09b07fd385c84b888aa7d4ce0a70eee114cb002464ccff65d303661167850a7f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel approach to improve Bayesian neural networks performance through deep mutual learning.",
+    "research_problem": "A novel approach to improve Bayesian Neural Networks performance through deep mutual learning",
+    "motivation": "A novel approach to improve Bayesian neural networks performance through deep mutual learning",
+    "novelty": "A novel approach to improve Bayesian Neural Networks performance through deep mutual learning",
+    "conclusion": "We propose a novel approach to improve Bayesian Neural Networks performance through deep mutual learning.",
+    "research_gap": "A novel approach to improve Bayesian Neural Networks performance through deep mutual learning",
+    "key_insight": "A novel approach to improve Bayesian Neural Networks performance through deep mutual learning",
+    "contributions": "Improve Bayesian Neural Networks performance through deep mutual learning",
+    "methodology": "A novel approach to improve Bayesian Neural Networks performance through deep mutual learning",
+    "key_findings": "We propose a novel approach to improve Bayesian Neural Networks performance through deep mutual learning."
+  }
+}

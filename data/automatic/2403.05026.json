@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2403.05026",
+  "doi": null,
+  "title": "Spectral Invariant Learning for Dynamic Graphs under Distribution Shifts",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "088b72dc6ce275e24b877447",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2403.05026v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.05026v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.05026",
+  "source_sha256": "04fc936c2f125fe100e4edb75aed43d98d82282b0d9221ae97392895ea8c2801",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Spectral Invariant Learning for Dynamic Graphs under Distribution Shifts",
+    "motivation": "to learn distribution shifts on dynamic graphs",
+    "key_insight": "Spectral Invariant Learning for Dynamic Graphs under Distribution Shifts",
+    "contributions": "Spectral Invariant Learning for Dynamic Graphs under Distribution Shifts",
+    "methodology": "Spectral Invariant Learning for Dynamic Graphs under Distribution Shifts"
+  }
+}

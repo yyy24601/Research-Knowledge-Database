@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2402.13379",
+  "doi": null,
+  "title": "Referee-Meta-Learning for Fast Adaptation of Locational Fairness",
+  "year": 2024,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "f5936d41966a1bea31bf7683",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2402.13379v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.13379v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.13379",
+  "source_sha256": "320280f26a8507be9a219fee3d1ef9c7bd45796620e0e0ce1ed234374d7bb816",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a meta-referee to govern the locational fairness of a deep neural network.",
+    "research_problem": "locational biases in AI",
+    "motivation": "To mitigate biases over locations",
+    "novelty": "Meta-Ref can improve locational fairness",
+    "contributions": "Improve locational fairness of the model"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2406.00551",
+  "doi": null,
+  "title": "Strategic Linear Contextual Bandits",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "fc6844006675e272de48e40a",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2406.00551v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.00551v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.00551",
+  "source_sha256": "fd4b6e165a6a71cecf9b24eb431ccb20e57116e299c7b652ac3f926c322629da",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A strategy variant of the linear contextual bandit problem.",
+    "research_problem": "linear contextual bandit problem",
+    "research_question": "A strategic variant of the linear contextual bandit problem",
+    "key_insight": "Optimistic Grim Trigger Mechanism",
+    "contributions": "Optimistic Grim Trigger Mechanism",
+    "methodology": "Optimistic Grim Trigger Mechanism",
+    "key_findings": "Optimistic Grim Trigger Mechanism"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2402.01567",
+  "doi": null,
+  "title": "Understanding Adam Optimizer via Online Learning of Updates: Adam is FTRL in Disguise",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "f24b565bfc60f22b3fa58911",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2402.01567v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.01567v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.01567",
+  "source_sha256": "73ed722c12343837d98c6392000615f16955cff7d26c9ecb642ec67facb10b62",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new perspective on the Adam optimizer, based on online learning.",
+    "research_question": "The benefits of Adam's algorithmic components from the online learning perspective",
+    "motivation": "to explore the importance of Adam's algorithmic components",
+    "contributions": "The importance of Adam's algorithmic components",
+    "key_findings": "A different perspective based on online learning"
+  }
+}

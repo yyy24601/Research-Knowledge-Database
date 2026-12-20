@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2405.06089",
+  "doi": null,
+  "title": "Learning Low-dimensional Latent Dynamics from High-dimensional Observations: Non-asymptotics and Lower Bounds",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "fbe60a90a24989dd843e80a4",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2405.06089v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.06089v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.06089",
+  "source_sha256": "4bf328d8886fb839606fed65d39db5555e9cf69fc09f7f1a51da9308aaf984d5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel algorithm for learning linear time-invariant models from a meta-dataset.",
+    "research_problem": "A linear time-invariant model with low-dimensional latent variables but high-dimensional observations",
+    "motivation": "A meta-learning problem",
+    "novelty": "A meta-learning problem",
+    "key_insight": "A meta-learning problem",
+    "contributions": "A meta-learning algorithm",
+    "methodology": "A meta-learning problem",
+    "key_findings": "A meta-learning problem"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2411.15763",
+  "doi": null,
+  "title": "Integrating Deep Metric Learning with Coreset for Active Learning in 3D Segmentation",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "metric-learning"
+  ],
+  "paper_id": "fbf1338aba9ce4eb1ae7d29e",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2411.15763v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2411.15763v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2411.15763",
+  "source_sha256": "d0ba891052a37812c7a2d21fa176f9eaa1d8d1f17d8a1912ae29c3e84694f5eb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Active learning in 3D medical segmentation",
+    "motivation": "to reduce annotation burden"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2308.15074",
+  "doi": null,
+  "title": "Exploring Model Transferability through the Lens of Potential Energy",
+  "year": 2023,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "04987250e2457eed1ef98706",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2308.15074v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2308.15074v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2308.15074",
+  "source_sha256": "5ae65cffae61ab82e977b6b921c2d9a395f833f07cd71f16e0801c9242485fc4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a physics-inspired approach to the transferability of pre-trained deep learning models.",
+    "motivation": "to improve the transferability of pre-trained models"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2302.10911",
+  "doi": null,
+  "title": "Revisiting Weighted Aggregation in Federated Learning with Neural Networks",
+  "year": 2023,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "federated-learning",
+    "model-merging"
+  ],
+  "paper_id": "28d8b94cab8f55c5c18fb058",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2302.10911v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.10911v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.10911",
+  "source_sha256": "c17d6338ca4f23bbb7364a3bc21ecf3dc009f2caa1632ad2670fabf99dfedfd5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a method for Federated Learning with Learnable Aggregation Weights, named FedLAW.",
+    "motivation": "to improve generalization of the global model",
+    "key_insight": "A method for Federated Learning with Learnable Aggregation Weights"
+  }
+}

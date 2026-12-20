@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2401.14121",
+  "doi": null,
+  "title": "Incorporating Test-Time Optimization into Training with Dual Networks for Human Mesh Recovery",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "f45275b4d14a42c31d109e97",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2401.14121v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.14121v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.14121",
+  "source_sha256": "16131ac88e9836eefcce611bb7e77cdb907e8504c64ce4d669c740ff5f0a134a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the accuracy of the meta-model"
+  }
+}

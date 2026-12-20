@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2303.12317",
+  "doi": null,
+  "title": "Re-thinking Federated Active Learning based on Inter-class Diversity",
+  "year": 2023,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "1da9a8379aa68ceae0e674cc",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2303.12317v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.12317v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.12317",
+  "source_sha256": "1096a756ba48170041f2bfb3272ef2ef78e16cb14783218c33afc6589af7ed47",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a federated active learning framework that integrates global and local inter-class diversity.",
+    "research_problem": "federated active learning framework",
+    "motivation": "to improve the performance of two selector models",
+    "contributions": "a federated active learning framework"
+  }
+}

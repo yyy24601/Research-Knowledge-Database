@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2305.00666",
+  "doi": null,
+  "title": "Part Aware Contrastive Learning for Self-Supervised Action Recognition",
+  "year": 2023,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "186a830274efcad38d06fe99",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2305.00666v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.00666v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.00666",
+  "source_sha256": "52c7283d1bcd9ed126e9f0c0f11af5fa39fd98b28ed55ee67b7b543f02b04f43",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A multi-head attention mask module",
+    "motivation": "Attention-based contrastive learning",
+    "novelty": "The SkeAttnCLR integrates local similarity and global features for skeleton-based action representations.",
+    "contributions": "Attention-based contrastive learning framework for skeleton representation learning"
+  }
+}

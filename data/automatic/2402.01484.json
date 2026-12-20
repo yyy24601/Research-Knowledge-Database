@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2402.01484",
+  "doi": null,
+  "title": "Connecting the Dots: Is Mode-Connectedness the Key to Feasible Sample-Based Inference in Bayesian Neural Networks?",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "fc7edf1b132172e2f109f333",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2402.01484v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.01484v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.01484",
+  "source_sha256": "232796b0834b4ef64a4b24ec5539f818145fe80270c4dd79938a858feb586f1e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A deep ensemble approach to sampling and convergence diagnosis.",
+    "research_problem": "A major challenge in sample-based inference",
+    "research_question": "A major challenge in sample-based inference",
+    "motivation": "competitive performance and uncertainty quantification",
+    "research_gap": "A major challenge in sample-based inference",
+    "key_insight": "A major challenge in sample-based inference",
+    "contributions": "A major challenge in sample-based inference",
+    "methodology": "A deep ensemble initialized approach"
+  }
+}

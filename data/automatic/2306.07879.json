@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2306.07879",
+  "doi": null,
+  "title": "Rethinking pose estimation in crowds: overcoming the detection information-bottleneck and ambiguity",
+  "year": 2023,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "181cc7cec50be8d56621efea",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2306.07879v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.07879v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.07879",
+  "source_sha256": "a2088fdd34573d2ef7515d29c2ccc86c3de5d0d192f3e88bb0e718a73bed8d08",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A novel pipeline called bottom-up conditioned top-down pose estimation",
+    "motivation": "to improve the performance of pose estimation algorithms",
+    "key_insight": "bottom-up conditioned top-down pose estimation",
+    "methodology": "bottom-up conditioned top-down pose estimation"
+  }
+}

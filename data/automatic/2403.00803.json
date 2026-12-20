@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2403.00803",
+  "doi": null,
+  "title": "LiMAML: Personalization of Deep Recommender Models via Meta Learning",
+  "year": 2024,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "f89083978444af0719cf58ab",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2403.00803v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.00803v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.00803",
+  "source_sha256": "0141dfc489c42912b892d6d4c220206e6ff0e1ab69b8ee675fa1ade1d2fd7971",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to provide personalized recommendations"
+  }
+}

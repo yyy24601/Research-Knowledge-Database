@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2406.13488",
+  "doi": null,
+  "title": "Approximately Equivariant Neural Processes",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "f31cd843ef72e1409fd08440",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2406.13488v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.13488v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.13488",
+  "source_sha256": "3ca75569197e6e0b8ae8beb4ca4fa6cfac423887d4278d40602b6972b7be64a7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We develop a general approach to achieve this using existing equivariant architectures.",
+    "research_question": "We develop a general approach to achieve this using existing equivariant architectures",
+    "novelty": "We develop a general approach to achieve this using existing equivariant architectures.",
+    "conclusion": "We develop a general approach to achieve this using existing equivariant architectures.",
+    "key_insight": "Agnostic to both the choice of symmetry group and model architecture",
+    "contributions": "Agnostic to both the choice of symmetry group and model architecture",
+    "methodology": "Agnostic to both the choice of symmetry group and model architecture",
+    "key_findings": "We develop a general approach to achieve this using existing equivariant architectures."
+  }
+}

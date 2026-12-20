@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2406.03722",
+  "doi": null,
+  "title": "Offline Multi-Objective Optimization",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "feca5e7158812f987a988e21",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2406.03722v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.03722v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.03722",
+  "source_sha256": "889bb85197019abc473e71af28a6e3070e24d53e2035b4e4787c02c1c755d8c0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A benchmark for offline MOO",
+    "research_question": "A benchmark for offline MOO",
+    "motivation": "to bridge the gap",
+    "novelty": "The effectiveness of offline MOO methods",
+    "conclusion": "We finally discuss future challenges for offline MOO",
+    "key_insight": "Design-Bench for SOO",
+    "contributions": "A benchmark for offline MOO",
+    "methodology": "Design-Bench for SOO",
+    "key_findings": "Improves over the best value of the training set"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2305.13944",
+  "doi": null,
+  "title": "Acquiring Frame Element Knowledge with Deep Metric Learning for Semantic Frame Induction",
+  "year": 2023,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "metric-learning"
+  ],
+  "paper_id": "2613b9a876b7530fe9daf2c8",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2305.13944v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.13944v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.13944",
+  "source_sha256": "e8d17ca82f37d94b971335f29c0a6297e3a5d4d2281eeb810280bcdf78d048b4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a method that applies deep metric learning to frame-annotated data.",
+    "research_problem": "A method that applies deep metric learning",
+    "research_question": "A method that applies deep metric learning",
+    "motivation": "A method that applies deep metric learning",
+    "novelty": "A method that applies deep metric learning",
+    "conclusion": "A method that applies deep metric learning",
+    "research_gap": "A method that applies deep metric learning",
+    "key_insight": "A method that applies deep metric learning",
+    "contributions": "A method that applies deep metric learning",
+    "methodology": "A method that applies deep metric learning",
+    "key_findings": "A method that applies deep metric learning"
+  }
+}

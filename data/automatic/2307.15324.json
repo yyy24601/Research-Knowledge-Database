@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2307.15324",
+  "doi": null,
+  "title": "TaskExpert: Dynamically Assembling Multi-Task Representations with Memorial Mixture-of-Experts",
+  "year": 2023,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "11ecdccdc4dc4503086601bd",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2307.15324v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2307.15324v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2307.15324",
+  "source_sha256": "e1613836c3455103ee7507ab829663d76332a6dfab58b1baa83021d90f90c129",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn multiple representative task-generic feature spaces and decode task-specific features in a dynamic manner"
+  }
+}

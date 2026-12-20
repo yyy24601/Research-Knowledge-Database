@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2304.11597",
+  "doi": null,
+  "title": "Learning Partial Correlation based Deep Visual Representation for Image Classification",
+  "year": 2023,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "covariance-estimation"
+  ],
+  "paper_id": "02ca364358e84f09e8d5680a",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2304.11597v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.11597v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.11597",
+  "source_sha256": "11f158a2610988e41e0720018d8f927152ed36efd6fe697fe80f88c4125e219b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We develop an iterative method to solve sparse inverse covariance estimation in CNN.",
+    "research_problem": "sparse inverse covariance estimation",
+    "motivation": "to improve CNN classification",
+    "novelty": "We develop an iterative method to solve the sparse inverse covariance estimation during forward and backward propagation steps.",
+    "conclusion": "We develop an iterative method to solve the sparse inverse covariance estimation in CNN.",
+    "research_gap": "A novel structured layer of CNN",
+    "key_insight": "sparse inverse covariance estimation",
+    "contributions": "We develop an iterative method to solve the sparse inverse covariance estimation in CNN",
+    "methodology": "sparse inverse covariance estimation"
+  }
+}

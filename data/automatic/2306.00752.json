@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2306.00752",
+  "doi": null,
+  "title": "Robust covariance estimation with missing values and cell-wise contamination",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "covariance-estimation"
+  ],
+  "paper_id": "29919ff3366faa235784f221",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2306.00752v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.00752v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.00752",
+  "source_sha256": "3a6f3b3ddce728e2af2789fc8699a7896fc70b467c7459ef6bb29b4bd553e36c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A unbiased estimator for the covariance matrix in the presence of missing values",
+    "research_question": "A unbiased estimator for the covariance in the presence of missing values",
+    "research_gap": "A robust estimator for the covariance matrix in the presence of missing values",
+    "key_insight": "A unbiased estimator for the covariance matrix in the presence of missing values",
+    "contributions": "unbiased estimator for the covariance matrix",
+    "methodology": "A unbiased estimator for the covariance matrix in the presence of missing values",
+    "key_findings": "A unbiased estimator for the covariance matrix in the presence of missing values"
+  }
+}
