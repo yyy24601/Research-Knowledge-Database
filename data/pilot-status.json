@@ -18,8 +18,8 @@
   },
   "source_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
   "counts": {
+    "semantic_scholar_requests": 1,
     "crossref_requests": 20,
-    "crossref_http_404": 6,
     "returned": 0
   },
   "provider_state": {
@@ -29,13 +29,13 @@
       "last_result": "ok"
     },
     "semantic_scholar": {
-      "failures": 4,
-      "next_allowed": 1797784000.9008012,
-      "last_result": "429"
+      "failures": 0,
+      "next_allowed": 1797784013.3264594,
+      "last_result": "ok"
     },
     "crossref": {
       "failures": 0,
-      "next_allowed": 1797783706.6973436,
+      "next_allowed": 1797784054.1212208,
       "last_result": "ok"
     },
     "openalex": {
@@ -44,5 +44,5 @@
       "last_result": "ok"
     }
   },
-  "elapsed_seconds": 43.8
+  "elapsed_seconds": 44.0
 }
