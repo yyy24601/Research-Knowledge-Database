@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.07409",
+  "doi": "10.18653/v1/2026.acl-long.1048",
+  "title": "The Proxy Presumption: From Semantic Embeddings to Valid Social Measures",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "9d5ae7f7093d048502b83414",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://openalex.org/W7166810876",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7166810876",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7166810876",
+  "source_sha256": "235eb2f4b78fe5526fece56ef13b0964877fdb23dfd07f24e1f60e8f2a9a24ca",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a framework for evaluating semantic embeddings and valid social measures."
+  }
+}

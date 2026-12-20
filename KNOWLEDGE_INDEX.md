@@ -2,7 +2,7 @@
 
 Machine candidates are not reviewed. Missing fields are unknown.
 
-Distinct cards: 11825; focus-topic candidates: 10522; intersection candidates: 631; minimum screening fields: 1643.
+Distinct cards: 11826; focus-topic candidates: 10522; intersection candidates: 631; minimum screening fields: 1643.
 
 [Detailed progress and field coverage](data/progress.json)
 
@@ -9435,6 +9435,7 @@ Distinct cards: 11825; focus-topic candidates: 10522; intersection candidates: 6
 | InfoGeo: Information-Theoretic Object-Centric Learning for Cross-View Generalizable UAV Geo-Localization | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://arxiv.org/abs/2605.07099v5) |
 | Neurosymbolic Framework for Concept-Driven Logical Reasoning in Skeleton-Based Human Action Recognition | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2605.07140v1) |
 | Star Elastic: Many-in-One Reasoning LLMs with Efficient Budget Control | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2605.07182v1) |
+| The Proxy Presumption: From Semantic Embeddings to Valid Social Measures | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://openalex.org/W7166810876) |
 | SR$^2$-LoRA: Self-Rectifying Inter-layer Relations in Low-Rank Adaptation for Class-Incremental Learning | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://arxiv.org/abs/2605.07420v1) |
 | DIMoE-Adapters: Dynamic Expert Evolution for Continual Learning in Vision-Language Models | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2605.07494v1) |
 | Hierarchical Dual-Subspace Decoupling for Continual Learning in Vision-Language Models | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2605.07512v1) |
