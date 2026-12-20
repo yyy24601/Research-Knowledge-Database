@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.01967",
+  "doi": null,
+  "title": "Mixture-of-Experts with Intermediate CTC Supervision for Accented Speech Recognition",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "b22716fcd6165857cbf2ac58",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.01967v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.01967v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.01967",
+  "source_sha256": "f3cba3d6f2e6255d68e52a6997b5dabb6159d7c76a9a93e093359064a6f41692",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Accented speech remains a persistent challenge for automatic speech recognition"
+  }
+}

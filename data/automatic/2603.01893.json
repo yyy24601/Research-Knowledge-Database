@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2603.01893",
+  "doi": null,
+  "title": "Generative Visual Chain-of-Thought for Image Editing",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "b243375e041b653c28595a83",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.01893v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.01893v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.01893",
+  "source_sha256": "38308d2c1afc078a7c9829ef976512136033b0cb915623ea4326493d8370924b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Generative Visual Chain-of-Thought",
+    "motivation": "to improve reasoning and editing quality",
+    "conclusion": "Generative Visual Chain-of-Thought",
+    "key_insight": "Generative Visual Chain-of-Thought",
+    "contributions": "Generative Visual Chain-of-Thought",
+    "methodology": "Generative Visual Chain-of-Thought",
+    "future_work": "Generative Visual Chain-of-Thought"
+  }
+}

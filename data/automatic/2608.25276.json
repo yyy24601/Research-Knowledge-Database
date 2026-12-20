@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2608.25276",
+  "doi": null,
+  "title": "Groundhog Bit-Flip Attack: Seeding Infinite Generation Loops in Mixture-of-Experts LLMs through Bit Flips",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "b4d0fa73fc1b95f5eeca4a27",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2608.25276v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.25276v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.25276",
+  "source_sha256": "b81a1bf673f829e02300531d6f64ccf8952a3431626feac29d22768b37d23fe9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We present a bit-flip-based textit Denial-of-Wallet availability attack against Mixture-of-Experts (MoE) architectures.",
+    "motivation": "To demonstrate the robustness vulnerability of Mixture-of-Experts architectures to bit flip",
+    "key_findings": "A robustness vulnerability of Mixture-of-Experts architectures to bit flip"
+  }
+}

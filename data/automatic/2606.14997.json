@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2606.14997",
+  "doi": null,
+  "title": "AI Engram: In Search of Memory Traces in Artificial Intelligence",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "b3677863b6c2da4e7c588d83",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.14997v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.14997v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.14997",
+  "source_sha256": "4b01fd5dc9b21a4a5e74509ba0ef95e8d19ebec84afde21cb37d646d551b5519",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A geometric framework to identify \"AI engrams\"",
+    "research_problem": "A geometric framework to identify such \"AI engrams\"",
+    "motivation": "A geometric framework to identify \"AI engrams\"",
+    "novelty": "A geometric framework to identify \"AI engrams\"",
+    "conclusion": "A geometric framework to identify such \"AI engrams\"",
+    "key_insight": "A geometric framework to identify such \"AI engrams\"",
+    "contributions": "A geometric framework to identify \"AI engrams\"",
+    "methodology": "A geometric framework to identify such \"AI engrams\"",
+    "key_findings": "A geometric framework to identify such \"AI engrams\""
+  }
+}

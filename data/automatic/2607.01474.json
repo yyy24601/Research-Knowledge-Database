@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2607.01474",
+  "doi": null,
+  "title": "Class-Grouped Normalized Momentum and Faster Hyperparameter Exploration to Tackle Class Imbalance in Federated Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "b3ee3539f14f9887acce3cc0",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2607.01474v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.01474v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.01474",
+  "source_sha256": "e0cd6c1b23804a51acb313abf6dbc819dea7050b429e5c447102af0da2580b34",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Class imbalance poses a critical challenge in federated learning",
+    "motivation": "A client-side optimizer in FL",
+    "contributions": "A client-side optimizer in federated learning"
+  }
+}

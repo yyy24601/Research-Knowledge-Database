@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2604.03688",
+  "doi": null,
+  "title": "Fusion and Alignment Enhancement with Large Language Models for Tail-item Sequential Recommendation",
+  "year": 2026,
+  "venue": "SIGIR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "b906354882b31fb50f1d120b",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.03688v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.03688v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.03688",
+  "source_sha256": "e3e0732f67bb136cbcad7c85563cd356be84ce38df258ac7b1e6ecd4c2c25ff1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve item representations"
+  }
+}

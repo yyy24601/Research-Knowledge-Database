@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2603.01152",
+  "doi": "10.1145/3805712.3808597",
+  "title": "DeepResearch-9K: A Challenging Benchmark Dataset of Deep-Research Agent",
+  "year": 2026,
+  "venue": "SIGIR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "b5ea32556406d0372f8b6c6c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.01152v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.01152v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.01152",
+  "source_sha256": "7fd295b5dfc35315af8fec5f900b06952bb762e04738453fd8c33fa96a01c956",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to bridge the gap between deep-research and open-source frameworks",
+    "conclusion": "DeepResearch-9K achieves state-of-the-art results on challenging deep-research benchmarks",
+    "key_findings": "DeepResearch-9K achieve state-of-the-art results on challenging deep-research benchmarks"
+  }
+}

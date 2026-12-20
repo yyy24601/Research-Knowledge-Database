@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2607.04112",
+  "doi": null,
+  "title": "DynaVieW: Schema-Guided World Modeling for Understanding Hierarchical Visual Dynamics",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "b3fc2766dc8fddff03df7ffe",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2607.04112v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.04112v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.04112",
+  "source_sha256": "316667180d72ec68a9c4e50a08232a82e366ef121c2d7971148154729a2ac04e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "DynaVieW is a dynamic schema-guided world model optimized for visual dynamic prediction and simulation.",
+    "motivation": "to improve the performance of multimodal LLMs",
+    "conclusion": "DynaVieW improves its downstream performance in visual narrative creation and world simulation"
+  }
+}

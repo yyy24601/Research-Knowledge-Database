@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2601.07349",
+  "doi": null,
+  "title": "Reward Modeling from Natural Language Human Feedback",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "b4ef3c211e48769729df6987",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.07349v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.07349v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.07349",
+  "source_sha256": "a852df0fba62c21beb33723bfc5ed313ebca48408d4746fc6e7665159f025390",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Reward Modeling from Natural Language Human Feedback",
+    "motivation": "To improve the effectiveness of reinforcement learning",
+    "key_insight": "Reward Modeling from Natural Language Human Feedback",
+    "contributions": "Reward Modeling from Natural Language Human Feedback",
+    "methodology": "Reward Modeling from Natural Language Human Feedback"
+  }
+}

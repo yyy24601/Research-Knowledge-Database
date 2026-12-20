@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2604.02881",
+  "doi": null,
+  "title": "One Model to Translate Them All? A Journey to Mount Doom for Multilingual Model Merging",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "b7b9f9f9487ce7628266efa2",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.02881v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.02881v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.02881",
+  "source_sha256": "0e2b819e0bf8a813154527df2cc8c646880720f702e4b6428b8f921c6114fca5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Weight-space merging for multilingual machine translation",
+    "motivation": "to explore the behavior of weight-space merging for multilingual machine translation",
+    "conclusion": "We find that weight-space merging fails to preserve the peak performance of language-specific checkpoints.",
+    "key_insight": "Weight-space merging for multilingual machine translation",
+    "contributions": "Weight-space merging for multilingual machine translation",
+    "methodology": "Weight-space model merging",
+    "key_findings": "We find that weight-space merging fails to preserve the peak performance of language-specific checkpoints."
+  }
+}

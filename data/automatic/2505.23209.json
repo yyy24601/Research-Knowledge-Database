@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2505.23209",
+  "doi": null,
+  "title": "Navigating the Accuracy-Size Trade-Off with Flexible Model Merging",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "b711b80f7e4ba724959383d9",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2505.23209v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.23209v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.23209",
+  "source_sha256": "1e7bb348db18a3027a5a27d3239aba30ef910e8a4b2fc0124ac105ed780ae3d8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to combine multiple single-task fine-tuned models",
+    "novelty": "A novel data-free model merging framework",
+    "contributions": "A novel data-free model merging framework"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2512.17221",
+  "doi": null,
+  "title": "DAVE: A VLM Vision Encoder for Document Understanding and Web Agents",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "b86245eb4019fc61c0136f9c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2512.17221v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.17221v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.17221",
+  "source_sha256": "37cd0aa99ed8bad167e25f6e2b48e7cd1cf01249508555f657215213ee94a301",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We introduce DAVE, a vision encoder for document and web applications.",
+    "motivation": "to bridge the gap between document and web encoders",
+    "novelty": "DAVE is a strong vision encoder for document and web applications",
+    "conclusion": "DAVE is a strong vision encoder for document and web applications",
+    "contributions": "DAVE is a strong vision encoder for document and web applications",
+    "key_findings": "DAVE is a strong vision encoder for document and web applications"
+  }
+}

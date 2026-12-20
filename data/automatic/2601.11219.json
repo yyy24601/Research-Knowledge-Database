@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2601.11219",
+  "doi": null,
+  "title": "SDFLoRA: Selective Decoupled Federated LoRA for Privacy-preserving Fine-tuning with Heterogeneous Clients",
+  "year": 2026,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "federated-learning",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "b77c33437f0ec3cf5299359b",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.11219v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.11219v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.11219",
+  "source_sha256": "fbfbad702df6c95c7089ac26a24f6b3760b3841201281521d059e4e01c9b4684",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Selective Decoupled Federated LoRA",
+    "research_question": "We propose Selective Decoupled Federated LoRA (SDFLoRA)",
+    "motivation": "To improve the utility-privacy trade-off",
+    "novelty": "Selective Decoupled Federated LoRA",
+    "conclusion": "We propose Selective Decoupled Federated LoRA (SDFLoRA) to improve the utility-privacy trade-off.",
+    "research_gap": "We propose Selective Decoupled Federated LoRA (SDFLoRA)",
+    "key_insight": "Selective Decoupled Federated LoRA",
+    "contributions": "Selective Decoupled Federated LoRA",
+    "methodology": "Selective Decoupled Federated LoRA",
+    "key_findings": "We propose Selective Decoupled Federated LoRA (SDFLoRA)"
+  }
+}

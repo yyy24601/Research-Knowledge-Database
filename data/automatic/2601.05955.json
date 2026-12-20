@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2601.05955",
+  "doi": "10.1609/aaai.v40i25.39177",
+  "title": "Multi-Modal Style Transfer-based Prompt Tuning for Efficient Federated Domain Generalization",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "domain-generalization"
+  ],
+  "paper_id": "b6e2a475c663e83056bfe5a9",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.05955v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.05955v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.05955",
+  "source_sha256": "23c5bc0523b04b1370096e348d0aa07d28ccff292b3b412749fcda64b95b2a96",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "FaST-PT is a novel framework for Federated Domain Generalization."
+  }
+}

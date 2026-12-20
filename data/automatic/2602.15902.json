@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.15902",
+  "doi": null,
+  "title": "Doc-to-LoRA: Learning to Instantly Internalize Contexts",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "b7277b0d3f14f2620a4c6198",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.15902v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.15902v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.15902",
+  "source_sha256": "c47f940fbdf394fa64174e045cb1f1484bef3ccad64c34abd20fe09fd359a6ed",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We propose Doc-to-LoRA (D2L)",
+    "conclusion": "We propose Doc-to-LoRA (D2L) to facilitate rapid adaptation of Large Language Models",
+    "key_findings": "D2L can facilitate rapid adaptation of LLMs"
+  }
+}

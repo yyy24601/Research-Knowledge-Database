@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2604.25098",
+  "doi": null,
+  "title": "Revisiting the Effectiveness of LLM Pruning for Test-Time Scaling",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "b475aac3258e3c309b4df529",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.25098v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.25098v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.25098",
+  "source_sha256": "5ffa3d4edf110c6a81df4852aa9296d98a6677985bd0203cac7ac418f8b3aad4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a method for pruning large language models that can improve TTS reasoning performance.",
+    "research_problem": "pruning large language models",
+    "research_question": "We revisit this assumption and investigate whether unstructured pruning augments TTS reasoning performance compared to structured pruning",
+    "motivation": "To investigate pruning methods that remove redundant/detrimental weights",
+    "novelty": "Unstructured pruning augments TTS performance compared to structured pruning",
+    "conclusion": "Unstructured pruning enhances TTS reasoning performance",
+    "contributions": "Unstructured pruning enhances TTS reasoning performance",
+    "key_findings": "Unstructured pruning augments TTS performance compared to structured pruning"
+  }
+}

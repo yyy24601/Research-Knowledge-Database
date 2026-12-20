@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2603.10379",
+  "doi": null,
+  "title": "Optimal Expert-Attention Allocation in Mixture-of-Experts: A Scalable Law for Dynamic Model Design",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "b83344f6a3b2aa16654637aa",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.10379v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.10379v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.10379",
+  "source_sha256": "a3dd15d40a70ee678c62df0adf2b33550cb10ab95898ae7d553ee74493027715",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new framework for tuning Mixture-of-Experts models.",
+    "research_question": "The optimal allocation of compute between expert and attention sub-layers",
+    "motivation": "A new framework for tuning Mixture-of-Experts models",
+    "novelty": "A novel extension of neural scaling laws to Mixture-of-Experts models",
+    "contributions": "A novel extension of neural scaling laws to Mixture-of-Experts models"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2603.00144",
+  "doi": null,
+  "title": "Disentangled Hierarchical VAE for 3D Human-Human Interaction Generation",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "b237b7a2e3e0c111877f9eec",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.00144v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.00144v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.00144",
+  "source_sha256": "a899d00fc78dcb35ce990411ad567ef746dc35084c597a95404308d485d07766",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Disentangled Hierarchical Variational Autoencoder (DHVAE) based latent diffusion",
+    "research_gap": "Disentangled Hierarchical Variational Autoencoder (DHVAE) based latent diffusion",
+    "key_insight": "Disentangled Hierarchical Variational Autoencoder",
+    "contributions": "Disentangled Hierarchical Variational Autoencoder",
+    "methodology": "Disentangled Hierarchical Variational Autoencoder"
+  }
+}

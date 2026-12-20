@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.04212",
+  "doi": null,
+  "title": "Language Models Struggle to Use Representations Learned In-Context",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "b5ae4d5b91ee960420fa1c3f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.04212v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.04212v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.04212",
+  "source_sha256": "5b825559787120c60a9e69e8fed0fa2929872081a1a773e94f2999f58c2a75ab",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We investigate whether open-weights LLMs can use in-context representations to perform simple downstream tasks.",
+    "research_question": "Does open-weights LLMs use in-context representations for next-token prediction?",
+    "motivation": "to explore the limitations of open-weights LLMs"
+  }
+}

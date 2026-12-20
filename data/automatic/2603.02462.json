@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2603.02462",
+  "doi": null,
+  "title": "Can Computational Reducibility Lead to Transferable Models for Graph Combinatorial Optimization?",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning",
+    "transfer-learning"
+  ],
+  "paper_id": "b743475250d01c07b73b966b",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.02462v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.02462v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.02462",
+  "source_sha256": "a69d871d5847aaa1e17190aa1f8cd4ca3882fbd70f06554cd067bceedb87ac21",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to develop unified neural solvers for combinatorial optimization"
+  }
+}

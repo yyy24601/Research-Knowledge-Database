@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2605.28441",
+  "doi": null,
+  "title": "Bayesian Gated Non-Negative Contrastive Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "bayesian-learning",
+    "representation-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "b543525ce144b4840d7de701",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.28441v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.28441v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.28441",
+  "source_sha256": "56adf27336d3b7178e49b126b3d26f151bcb0f48de33c527d7dbc60c9919b4be",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "BayesNCL is a probabilistic gating mechanism that dynamically filters out common features while selectively retaining discriminative semantics.",
+    "motivation": "to solve the optimization conflict"
+  }
+}

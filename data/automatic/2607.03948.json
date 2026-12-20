@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2607.03948",
+  "doi": null,
+  "title": "Online Linear Programming for Multi-Objective Routing in LLM Serving",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "b436f48e20de8160c2323c26",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2607.03948v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.03948v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.03948",
+  "source_sha256": "0108baab75ccc93600af640cf44a859dfe49ac749ecdfe4dc2457d91176aa28e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "The online routing problem in large language model serving",
+    "contributions": "A science-based approach outperforms others based on heuristics",
+    "key_findings": "A science-based approach outperforms others based on heuristics"
+  }
+}

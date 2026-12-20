@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2602.00781",
+  "doi": null,
+  "title": "Fast Non-Episodic Finite-Horizon RL with K-Step Lookahead Thresholding",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "b381ca0e56ab80bab6f48a6d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.00781v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.00781v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.00781",
+  "source_sha256": "f36a141b01ed50a8538a17e7e84801162b891fb520816349ca0534be7ca44f7e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a modified Q-function that truncates planning to the next K steps. We propose a thresholding mechanism that enables a fast finite-sample convergence.",
+    "motivation": "A modified Q-function that truncates planning to the next K steps",
+    "conclusion": "We propose a modified Q-function that truncates planning to the next K steps.",
+    "methodology": "A modified Q-function"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2607.06871",
+  "doi": null,
+  "title": "Geometric Collapse: When Vision Models Fail to Verify Physical Causality",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "b5e4d3b938ac01d13d7fc6ec",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2607.06871v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.06871v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.06871",
+  "source_sha256": "09496ec26a58df54e3d01382840c32a03632dc98702cbb057f5f1ce2e04e20f0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Scrambled Edges induce 3.2x larger deviation from clean predictions than energy-matched noise.",
+    "motivation": "Exploiting unsupported edge cues"
+  }
+}

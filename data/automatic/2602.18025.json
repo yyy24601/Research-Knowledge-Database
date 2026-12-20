@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2602.18025",
+  "doi": null,
+  "title": "Cross-Embodiment Offline Reinforcement Learning for Heterogeneous Robot Datasets",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "b401a6ecfcec74f12e6b694c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.18025v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.18025v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.18025",
+  "source_sha256": "87259b15ca4e253c6b1cbfab7e07d87ba990b5cc880decabc557eb9e135c58ad",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a combination of offline reinforcement learning and cross-embodiment learning to improve pre-training with diverse robot trajectories.",
+    "research_problem": "Scalable robot policy pre-training",
+    "motivation": "To improve pre-training accuracy",
+    "novelty": "A systematic analysis of offline reinforcement learning and cross-embodiment learning",
+    "conclusion": "We propose a combination of offline reinforcement learning and cross-embodiment learning to improve pre-training with diverse robot trajectories.",
+    "research_gap": "A systematic analysis of offline reinforcement learning and cross-embodiment learning",
+    "key_insight": "A systemic analysis of offline reinforcement learning and cross-embodiment learning",
+    "contributions": "A systematic analysis of offline reinforcement learning and cross-embodiment learning",
+    "methodology": "A combination of offline reinforcement learning and cross-embodiment learning",
+    "key_findings": "We propose a combination of offline reinforcement learning and cross-embodiment learning to improve pre-training with diverse robot trajectories."
+  }
+}

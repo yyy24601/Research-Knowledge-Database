@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.19628",
+  "doi": "10.1145/3805712.3808562",
+  "title": "Understanding Wacky Weights: A Dissection of SPLADE's Learned Term Importance",
+  "year": 2026,
+  "venue": "SIGIR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "b4dc79e7a07de73a2266aaab",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.19628v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.19628v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.19628",
+  "source_sha256": "8901c7735ec3f50d56cb8e62df382b6310b95be223e635f06b62c07de5f5aafb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to understand the origins of wacky weights",
+    "conclusion": "We present a comprehensive dissection of wacky weights across the SPLADE family of models.",
+    "contributions": "We present a comprehensive dissection of wacky weights across the SPLADE family of models."
+  }
+}

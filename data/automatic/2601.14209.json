@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2601.14209",
+  "doi": null,
+  "title": "InT: Self-Proposed Interventions Enable Credit Assignment in LLM Reasoning",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "b12817060424be0496008f80",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.14209v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.14209v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.14209",
+  "source_sha256": "4bb52999d75f14c86aafb09dceb9c63890c9aa3025a5b2dc4b1900ffdd06a352",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "We introduce Intervention Training (InT)",
+    "research_question": "We introduce Intervention Training (InT)",
+    "motivation": "To improve the reasoning capabilities of large language models",
+    "conclusion": "We propose intervention training to improve the accuracy of RL training.",
+    "research_gap": "We introduce Intervention Training (InT)",
+    "contributions": "We propose intervention training to improve the reasoning capabilities of large language models",
+    "key_findings": "We propose intervention training to improve the accuracy of RL training."
+  }
+}

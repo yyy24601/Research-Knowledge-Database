@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2606.21906",
+  "doi": null,
+  "title": "Deeper is Not Always Better: Mitigating the Alignment Tax via Confident Layer Decoding",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "b529ab9dd3c5d6a05224952a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.21906v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.21906v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.21906",
+  "source_sha256": "fc3bcf86260fcc5a49c14b3f4d1aba28a6861b654e68e041393ec17ba09866b5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Learning to decode from the final layer"
+  }
+}

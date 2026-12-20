@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2601.04448",
+  "doi": null,
+  "title": "Merging Triggers, Breaking Backdoors: Defensive Poisoning for Instruction-Tuned Language Models",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "b26cb6b3b4b6e015f052a896",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.04448v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.04448v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.04448",
+  "source_sha256": "f5d6d54b0b5d68c1c7c987b3f087af75557bc4c2663fd750144f2edf00685e16",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose MB-Defense (Merging & Breaking Defense Framework) to immunize instruction-tuned LLMs against diverse backdoor threats.",
+    "novelty": "MB-Defense significantly lowers attack success rates while preserving instruction-following ability",
+    "conclusion": "MB-Defense improves the robustness of instruction-tuned LLMs against unseen backdoor attacks",
+    "key_findings": "MB-Defense significantly lowers attack success rates while preserving instruction-following ability"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2609.26907",
+  "doi": null,
+  "title": "Small Cues, Big Consequences: Learning Pivotal Cues for Multimodal Meme Classification",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "b8ae2125ec7bfa36c5ab6976",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2609.26907v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.26907v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.26907",
+  "source_sha256": "c32da8aeef186ba1fde4bd97c114cc31d67b4f0f30469aa4c3f42e23b21b65a7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve robustness and contribute meaningfully beyond global multimodal representations",
+    "novelty": "MemeCF, MemePIVOT, MemeCF, MemeCF, MemeCF, MemeCF, MemeCF, MemeCF, MemeCF, MemeCF, MemeCF, Meme",
+    "conclusion": "MemeCF and MemePIVOT improve robustness and contribute meaningfully beyond global multimodal representations.",
+    "research_gap": "MemeCF, MemeCF, PrideMM, MemeCF, MemePIVOT",
+    "contributions": "MemeCF, MemePIVOT, MemeCF, MemeCF, MemeCF, MemeCF, MemeCF, MemeCF, MemeCF, MemeCF, MemeCF, Meme"
+  }
+}

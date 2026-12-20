@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.08679",
+  "doi": null,
+  "title": "PersonaDual: Balancing Personalization and Objectivity via Adaptive Reasoning",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "b2804d40d084a5ae1ae035db",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.08679v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.08679v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.08679",
+  "source_sha256": "fa7f1f0b999244f461b548c69dd315ff8ccef33c792f2ba9a9d3a56c06de4ab1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to alleviate the problem of misaligning LLMs"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2604.25925",
+  "doi": null,
+  "title": "SpecTr-GBV: Multi-Draft Block Verification Accelerating Speculative Decoding",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "b625441323a1c04848c3cb7f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.25925v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.25925v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.25925",
+  "source_sha256": "f5c3483b6004847361f803475a522583e76d4a0050b62f71efd1bbcd56849a2f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "SpecTr-GBV improves both theoretical efficiency and empirical performance",
+    "conclusion": "SpecTr-GBV improves both theoretical efficiency and empirical performance",
+    "key_findings": "SpecTr-GBV improves both theoretical efficiency and empirical performance"
+  }
+}

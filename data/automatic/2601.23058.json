@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2601.23058",
+  "doi": null,
+  "title": "From Absolute to Relative: Rethinking Reward Shaping in Group-Based Reinforcement Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "b2464fd5ab1666e009a5e024",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.23058v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.23058v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.23058",
+  "source_sha256": "cdb4c3162aca3586d9aecd21c994a4787e1991ee5fe9357855ffddeeded54a29",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Reinforcement Learning with Relative Rewards",
+    "research_question": "Reinforcement Learning with Relative Rewards",
+    "motivation": "Reinforcement Learning with Relative Rewards",
+    "novelty": "Reinforcement Learning with Relative Rewards",
+    "conclusion": "Reinforcement Learning with Relative Rewards",
+    "research_gap": "Reinforcement Learning with Relative Rewards",
+    "key_insight": "Reinforcement Learning with Relative Rewards",
+    "contributions": "Reinforcement Learning with Relative Rewards",
+    "methodology": "Reinforcement Learning with Relative Rewards",
+    "key_findings": "Reinforcement Learning with Relative Rewards"
+  }
+}
