@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2402.07875",
+  "doi": null,
+  "title": "Implicit Bias of Policy Gradient in Linear Quadratic Control: Extrapolation to Unseen Initial States",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "e511db0c9ccc3df3b2e9b542",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2402.07875v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.07875v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.07875",
+  "source_sha256": "767ffffb352074dd5e3c8241492cb187e3697ace82729be47f98e7b6d94f655f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Policy gradient in terms of extrapolation to unseen initial states",
+    "motivation": "to improve optimal control"
+  }
+}

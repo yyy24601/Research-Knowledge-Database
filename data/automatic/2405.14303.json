@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2405.14303",
+  "doi": null,
+  "title": "Similarity-Navigated Conformal Prediction for Graph Neural Networks",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "d6a88eccd1c964c8e39c1753",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2405.14303v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.14303v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.14303",
+  "source_sha256": "a0196af65083687ecc2abfade4f524852933e8ba51ef6b06f32bb2a4cfbb1b16",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel algorithm for aggregating the non-conformity scores of nodes with the same label.",
+    "key_insight": "Similarity-Navigated Adaptive Prediction Sets",
+    "contributions": "SNAPS improves the efficiency of conformal prediction sets while maintaining valid marginal coverage"
+  }
+}

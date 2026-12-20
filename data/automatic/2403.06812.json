@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2403.06812",
+  "doi": null,
+  "title": "Monotone Individual Fairness",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "edced0fdfc12b52657ce538d",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2403.06812v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.06812v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.06812",
+  "source_sha256": "b701cef5287b6d854172431b8c0fd90cb9d8e3b126c9c7d1e73563708025bb04",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an oracle-efficient algorithm for individual fairness violations, and propose an oracle-efficient algorithm for classification.",
+    "research_question": "the problem of online learning with individual fairness",
+    "novelty": "We propose an oracle-efficient algorithm achieving an upper bound frontier of $(mathcalO(T1/2+2b),mathcalO(T3/4-b",
+    "conclusion": "We propose an oracle-efficient algorithm achieving an upper bound frontier of $(mathcalO(T1/2+2b),mathcalO(T3/4-b",
+    "key_insight": "Online Learning with Individual Fairness"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2405.16560",
+  "doi": null,
+  "title": "Task Groupings Regularization: Data-Free Meta-Learning with Heterogeneous Pre-trained Models",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "d2235150bff54be3452ecefe",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2405.16560v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.16560v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.16560",
+  "source_sha256": "ab7e39ff94480cd9f30b545b86a39faf7c311f5d1317feb28288c8bfe337a336",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "We empirically and theoretically identify and analyze model heterogeneity in DFML. We find that homogeneous models reduce task conflicts but also increase the overfitting risk."
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2402.14430",
+  "doi": null,
+  "title": "Robust Training of Federated Models with Extremely Label Deficiency",
+  "year": 2024,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "cc8e1efbab4490fc65bc54da",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2402.14430v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.14430v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.14430",
+  "source_sha256": "ce969c0cfbc541a65531f25320ec6af3e3c44e16bfb27f8777ddb4c4724e77fc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel twin-model paradigm to alleviate gradient conflict between labeled and unlabeled data.",
+    "research_question": "A novel twin-model paradigm",
+    "motivation": "to improve mutual guidance",
+    "key_findings": "A novel twin-model paradigm"
+  }
+}

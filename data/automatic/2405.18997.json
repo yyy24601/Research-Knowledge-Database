@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2405.18997",
+  "doi": null,
+  "title": "Kernel Semi-Implicit Variational Inference",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "e22e1a8f8573604d8fc956b5",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2405.18997v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.18997v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.18997",
+  "source_sha256": "b7994caeb29ec6a02faba13f2793a1ea5089abd20839ae9a4643ac6c27503751",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a kernel SIVI (KSIVI) that eliminates the need for lower-level optimization through kernel tricks.",
+    "research_question": "We propose kernel SIVI (KSIVI)",
+    "novelty": "We propose kernel SIVI (KSIVI) that eliminates the need for lower-level optimization through kernel tricks.",
+    "conclusion": "We propose kernel SIVI (KSIVI) that eliminates the need for lower-level optimization through kernel tricks.",
+    "contributions": "We propose kernel SIVI (KSIVI) that eliminates the need for lower-level optimization through kernel tricks"
+  }
+}

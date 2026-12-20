@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2403.16576",
+  "doi": null,
+  "title": "Antigen-Specific Antibody Design via Direct Energy-based Preference Optimization",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "d98aec7bae4c5aab7fb0440c",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2403.16576v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.16576v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.16576",
+  "source_sha256": "5a8c2223d56b92757ed5f26f7147802d83609c94481041160b0fe2048d8887e0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to optimize antibody design",
+    "key_insight": "Direct energy-based preference optimization",
+    "methodology": "Direct energy-based preference optimization"
+  }
+}

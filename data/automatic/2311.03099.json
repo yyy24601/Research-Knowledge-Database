@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2311.03099",
+  "doi": null,
+  "title": "Language Models are Super Mario: Absorbing Abilities from Homologous Models as a Free Lunch",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "d24121c43ef7e656ead38305",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2311.03099v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.03099v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.03099",
+  "source_sha256": "8e5ca9828160c60a1c0cebb3fa5235896441b7f4f951ff3a567b786c563146d6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We introduce DARE as a plug-in to sparsify delta parameters of homologous SFT homologous models and merge them into a single model by parameter fusing.",
+    "motivation": "to acquire new capabilities"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2312.06353",
+  "doi": null,
+  "title": "Federated Full-Parameter Tuning of Billion-Sized Language Models with Communication Cost under 18 Kilobytes",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "ebcad3c19dd5b73457d2b2c0",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2312.06353v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2312.06353v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2312.06353",
+  "source_sha256": "13861af70c4174768b42b014757c6a30c93d8997a049e394e8128f8a9c1878df",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel federated full-parameter tuning strategy for large language models",
+    "research_question": "federated full-parameter tuning of billion-sized LLMs",
+    "motivation": "federated full-parameter tuning of billion-sized LLMs",
+    "conclusion": "We propose a strategy for federated full-parameter tuning of billion-sized LLMs.",
+    "research_gap": "federated full-parameter tuning of billion-sized LLMs"
+  }
+}

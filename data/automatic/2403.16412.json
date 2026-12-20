@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2403.16412",
+  "doi": null,
+  "title": "Unsupervised Template-assisted Point Cloud Shape Correspondence Network",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "d1350501c2f6e5720d5314ce",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2403.16412v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.16412v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.16412",
+  "source_sha256": "b19693fdf37ae5d38497d031d032bd411de8d581e8ba20e923751547a6a166d5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Template-Assisted point cloud shape correspondence Network",
+    "conclusion": "TANet achieves favorable performance against state-of-the-art methods",
+    "key_findings": "TANet achieves favorable performance against state-of-the-art methods"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2405.19807",
+  "doi": null,
+  "title": "MetaCURL: Non-stationary Concave Utility Reinforcement Learning",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "dede8adc7daf6d7b1c54770d",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2405.19807v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.19807v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.19807",
+  "source_sha256": "ee9517f0354efeabbcc4431abbb48e8b2b6fab8557ed1c0529c11dfe5b70689d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "MetaCURL is a meta-algorithm for non-stationary MDPs.",
+    "motivation": "A meta-algorithm for non-stationary MDPs",
+    "conclusion": "MetaCURL is the first CURL algorithm for non-stationary MDPs."
+  }
+}

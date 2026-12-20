@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2501.03782",
+  "doi": null,
+  "title": "Vision Transformer Neural Architecture Search for Out-of-Distribution Generalization: Benchmark and Insights",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "bf31c821fa89ae35983ef080",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2501.03782v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.03782v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.03782",
+  "source_sha256": "ab70abdc632f5c9c0909938f8736352eb8237d4d3bfe8db95d6bc29f21e37195",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To provide a systematic benchmark for ViT architectures NAS",
+    "contributions": "OoD-ViT-NAS can catalyze further research into how ViT architectures influence OoD generalization"
+  }
+}

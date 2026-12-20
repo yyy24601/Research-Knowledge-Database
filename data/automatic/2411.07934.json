@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2411.07934",
+  "doi": null,
+  "title": "Doubly Mild Generalization for Offline Reinforcement Learning",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "e2942b513ff901d30311bd26",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2411.07934v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2411.07934v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2411.07934",
+  "source_sha256": "40f9ac0412055b6a977e31ba8be510d9191e65b991fb38748a3b2ffcf6c4fa04",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Doubly Mild Generalization (DMG) to leverage generalization in offline reinforcement learning.",
+    "research_question": "We propose Doubly Mild Generalization (DMG)",
+    "motivation": "to exploit generalization in offline RL",
+    "novelty": "We propose Doubly Mild Generalization (DMG)",
+    "conclusion": "We propose Doubly Mild Generalization (DMG) to appropriately exploit generalization in offline RL"
+  }
+}

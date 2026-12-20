@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2404.08079",
+  "doi": null,
+  "title": "DIMAT: Decentralized Iterative Merging-And-Training for Deep Learning Models",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "e20101d6ed9a1e569ecae758",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2404.08079v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.08079v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.08079",
+  "source_sha256": "bca9cca27265dd38f3236825253a4870edd5b25e4b416ed8873f13a28ef29bbd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel decentralized deep learning framework that combines model merging techniques with a decentralized learning framework.",
+    "research_problem": "Decentralized Iterative Merging-And-Training",
+    "research_question": "Decentralized Iterative Merging-And-Training (DIMAT) paradigm",
+    "motivation": "to improve the performance of decentralized deep learning algorithms",
+    "research_gap": "Decentralized Iterative Merging-And-Training",
+    "key_insight": "Decentralized Iterative Merging-And-Training",
+    "contributions": "Decentralized Iterative Merging-And-Training",
+    "methodology": "Decentralized Iterative Merging-And-Training"
+  }
+}

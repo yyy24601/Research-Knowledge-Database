@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2410.22065",
+  "doi": null,
+  "title": "Hamiltonian Monte Carlo on ReLU Neural Networks is Inefficient",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "e0399866b26e9f5d816bb5e5",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2410.22065v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.22065v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.22065",
+  "source_sha256": "ca36debc0eb65010fc6c71a42971b232ee32cb93e86557646627865a1d38f0bf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to analyze the inefficiency of the Hamiltonian Monte Carlo algorithm",
+    "methodology": "A leapfrog integrator for Bayesian neural network inference"
+  }
+}

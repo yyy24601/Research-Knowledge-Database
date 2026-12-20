@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2411.00259",
+  "doi": null,
+  "title": "Enhancing Diversity in Bayesian Deep Learning via Hyperspherical Energy Minimization of CKA",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "d3dc742eb689bf72d132d789",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2411.00259v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2411.00259v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2411.00259",
+  "source_sha256": "9880da7e0fbab436e1c333f3df3f8faa7d23f234b4af61979336e552cd656c45",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a hyperspherical energy-based approach to generating diverse ensembles and hypernetworks that output a network posterior.",
+    "motivation": "to improve training stability"
+  }
+}

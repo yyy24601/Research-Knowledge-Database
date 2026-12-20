@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2405.15599",
+  "doi": null,
+  "title": "On the Computational Landscape of Replicable Learning",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning",
+    "online-learning"
+  ],
+  "paper_id": "e505611472031159a8bdc6c9",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2405.15599v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.15599v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.15599",
+  "source_sha256": "34b9788709da6b72cdf1f7e9a2f217936809b730e3e4cd4b1dc4feea0fae1211",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "We study computational aspects of algorithmic replicability",
+    "methodology": "A replicable lifting framework"
+  }
+}

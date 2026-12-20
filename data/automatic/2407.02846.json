@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2407.02846",
+  "doi": null,
+  "title": "Multi-Task Domain Adaptation for Language Grounding with 3D Objects",
+  "year": 2024,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "edd5c3aabf2c9db8be0dbe76",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2407.02846v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.02846v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.02846",
+  "source_sha256": "2042cf2404f550ad8be3f58d508a3fe95d395d057747de455ef643e319616951",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel method called Domain Adaptation for Language Grounding with 3D objects.",
+    "research_problem": "Domain Adaptation for Language Grounding",
+    "research_question": "Domain Adaptation for Language Grounding",
+    "conclusion": "Domain Adaptation for Language Grounding",
+    "key_insight": "Domain Adaptation for Language Grounding",
+    "contributions": "Domain Adaptation for Language Grounding",
+    "methodology": "Domain Adaptation for Language Grounding"
+  }
+}

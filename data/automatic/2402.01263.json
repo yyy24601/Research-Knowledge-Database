@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2402.01263",
+  "doi": null,
+  "title": "A Differentiable Partially Observable Generalized Linear Model with Forward-Backward Message Passing",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "ddf35faf03d4e16fd6c1b758",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2402.01263v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.01263v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.01263",
+  "source_sha256": "52df68ef05da3714ba5e7796e29b96ff2b07a0289a0c008ed18626befedf7ea9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new differentiable POGLM with forward-backward message passing produces a better performance on one synthetic and two real-world datasets.",
+    "research_problem": "A new differentiable POGLM",
+    "research_question": "A new differentiable POGLM",
+    "motivation": "A new method for learning POGLM",
+    "novelty": "Differentiable POGLMs with forward-backward message passing",
+    "key_insight": "A new differentiable POGLM",
+    "contributions": "A new differentiable POGLM",
+    "methodology": "forward-backward message-passing sampling scheme",
+    "key_findings": "A new differentiable POGLM"
+  }
+}

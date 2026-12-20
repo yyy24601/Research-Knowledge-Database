@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2401.06312",
+  "doi": null,
+  "title": "Video Super-Resolution Transformer with Masked Inter&Intra-Frame Attention",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "cecea9dd3847d8bc7d0b0e38",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2401.06312v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.06312v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.06312",
+  "source_sha256": "c774ccfe9e54ba9d8b816c6b91f40def338a31b7bf5cdb9b2c06114be6c9232e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve memory and computation efficiency",
+    "novelty": "MIA-VSR improves memory and computation efficiency over state-of-the-art methods",
+    "key_findings": "MIA-VSR improves memory and computation efficiency over state-of-the-art methods"
+  }
+}

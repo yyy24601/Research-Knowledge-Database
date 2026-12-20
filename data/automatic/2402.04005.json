@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2402.04005",
+  "doi": null,
+  "title": "Bayesian Uncertainty for Gradient Aggregation in Multi-Task Learning",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "befc58ea2aea3b5c80c28c41",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2402.04005v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.04005v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.04005",
+  "source_sha256": "d75fc76b1e13f4948cb6ca88e605215da8fa52ab3239bcaeef909ae5f7caf4d1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new gradient aggregation approach using Bayesian inference.",
+    "research_problem": "A novel gradient aggregation approach using Bayesian inference",
+    "research_question": "We introduce a novel gradient aggregation approach using Bayesian inference",
+    "motivation": "A novel gradient aggregation approach using Bayesian inference",
+    "novelty": "We introduce a novel gradient aggregation approach using Bayesian inference",
+    "conclusion": "We introduce a novel gradient aggregation approach using Bayesian inference",
+    "research_gap": "We introduce a novel gradient aggregation approach using Bayesian inference",
+    "key_insight": "A novel gradient aggregation approach using Bayesian inference",
+    "contributions": "We introduce a novel gradient aggregation approach using Bayesian inference",
+    "key_findings": "We introduce a novel gradient aggregation approach using Bayesian inference"
+  }
+}

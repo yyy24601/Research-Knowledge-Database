@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2406.10631",
+  "doi": null,
+  "title": "Fast Last-Iterate Convergence of Learning in Games Requires Forgetful Algorithms",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "e6916f9daa2c274518d8de5a",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2406.10631v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.10631v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.10631",
+  "source_sha256": "9b08d0d70c048b97df325a9164fa68c190b7af89bba7e4a87cf285cc5e1f51e0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We prove that the current analysis is too loose.",
+    "research_problem": "The duality gap in two-player zero-sum games",
+    "motivation": "to prove that the current analysis is too loose",
+    "conclusion": "We show that the former is true",
+    "contributions": "We show that the former is true"
+  }
+}

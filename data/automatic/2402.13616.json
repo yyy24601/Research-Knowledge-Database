@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2402.13616",
+  "doi": null,
+  "title": "YOLOv9: Learning What You Want to Learn Using Programmable Gradient Information",
+  "year": 2024,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "d7562c0a1f17741e1b7967fb",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2402.13616v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.13616v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.13616",
+  "source_sha256": "e858a808de1cc32f1b53bea79d8200d840eb3c57405a80408ff9d8956771b9cb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new lightweight network architecture based on gradient path planning to achieve better parameter utilization.",
+    "motivation": "to improve the performance of deep learning"
+  }
+}

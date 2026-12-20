@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2407.11494",
+  "doi": null,
+  "title": "Learning Semantic Latent Directions for Accurate and Controllable Human Motion Prediction",
+  "year": 2024,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "e51158478f71f7a1843dac82",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2407.11494v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.11494v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.11494",
+  "source_sha256": "3bf3584acaa9ef38cedf7eef1ffa62ee0345fa2bfbd3515058eb2e86b349bef3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the accuracy of SHMP"
+  }
+}

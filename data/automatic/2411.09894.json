@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2411.09894",
+  "doi": null,
+  "title": "Free Lunch in Pathology Foundation Model: Task-specific Model Adaptation with Concept-Guided Feature Enhancement",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "cea6025f818e8749be6dc104",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2411.09894v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2411.09894v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2411.09894",
+  "source_sha256": "d4bd93941ab338b3b02e59a8b8a542bc970ac702321ee24283c18b78695432b9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new paradigm for enhancing the expressiveness and discriminativeness of pathology foundation models for downstream tasks.",
+    "research_problem": "A framework for enhancing the expressiveness and discriminativeness of pathology foundation models for specific downstream tasks.",
+    "motivation": "A paradigm for enhancing the expressiveness and discriminativeness of pathology foundation models for downstream tasks.",
+    "novelty": "A framework for enhancing the expressiveness and discriminativeness of pathology foundation models for specific downstream tasks.",
+    "conclusion": "CATE enhances the expressiveness and discriminativeness of pathology foundation models for specific downstream tasks.",
+    "research_gap": "A framework for enhancing the expressiveness and discriminativeness of pathology foundation models for specific downstream tasks.",
+    "key_insight": "Concept Anchor-guided Task-specific Feature Enhancement",
+    "methodology": "Concept Anchor-guided Task-specific Feature Enhancement",
+    "key_findings": "A new paradigm for enhancing the expressiveness and discriminativeness of pathology foundation models for downstream tasks."
+  }
+}

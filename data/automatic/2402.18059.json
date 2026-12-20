@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2402.18059",
+  "doi": null,
+  "title": "Token-Specific Watermarking with Enhanced Detectability and Semantic Coherence for Large Language Models",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "cda6f2aaf9ce13043dbe73a8",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2402.18059v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.18059v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.18059",
+  "source_sha256": "a607564a13682e6426a15b2678837ae69a116ff836700d7dd2e9da6ffdba7a82",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel multi-objective optimization (MOO) approach for watermarking",
+    "motivation": "to improve detection and semantic integrity",
+    "research_gap": "A novel multi-objective optimization (MOO) approach for watermarking",
+    "key_insight": "A novel multi-objective optimization (MOO) approach for watermarking",
+    "contributions": "A novel multi-objective optimization approach for watermarking"
+  }
+}

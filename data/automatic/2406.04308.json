@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2406.04308",
+  "doi": null,
+  "title": "Approximation-Aware Bayesian Optimization",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "edda3ef9075588fbd4292642",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2406.04308v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.04308v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.04308",
+  "source_sha256": "57813fde3ee1a6f66ab901dfae4e0828e6c5a5866ca390b7046e41133e7a27fd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a joint optimization problem for high-dimensional Bayesian optimization tasks.",
+    "research_problem": "We modify SVGPs to better align with the goals of high-dimensional Bayesian optimization",
+    "motivation": "to optimize high-dimensional benchmark tasks",
+    "conclusion": "We modify SVGPs to better align with the goals of high-dimensional Bayesian optimization",
+    "research_gap": "We modify SVGPs to better align with the goals of high-dimensional Bayesian optimization",
+    "key_insight": "We modify SVGPs to better align with the goals of high-dimensional Bayesian optimization",
+    "key_findings": "We modify SVGPs to better align with the goals of high-dimensional Bayesian optimization"
+  }
+}
