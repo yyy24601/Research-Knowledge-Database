@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.28740",
+  "doi": null,
+  "title": "Reverse Probing: Supervised Token-level Uncertainty Quantification for Large Language Models in Clinical Text",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "d33b3580f36d4661bbcf8e18",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.28740v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.28740v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.28740",
+  "source_sha256": "698d97b91a2b2327ac09c1d5e071ee2a1aa10bd3beddbc6226f4354cd704b777",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Reverse Probing is the first UQ framework specialized for clinical summarization.",
+    "motivation": "To improve uncertainty quantification",
+    "conclusion": "Reverse Probing provides interpretable insights into how models internally respond to unsupported clinical content"
+  }
+}

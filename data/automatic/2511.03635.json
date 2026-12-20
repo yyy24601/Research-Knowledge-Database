@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2511.03635",
+  "doi": null,
+  "title": "Towards Transparent Stance Detection: A Zero-Shot Approach Using Implicit and Explicit Interpretability",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "d2684643fa82da8238d8288a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2511.03635v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.03635v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.03635",
+  "source_sha256": "9ed523ad2321ed80e934829ba48ee1323eaf2b5e1fd67a3ac29f1c60c3e9fede",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We develop a novel interpretable ZSSD framework, IRIS",
+    "conclusion": "We develop a novel interpretable ZSSD framework, IRIS.",
+    "key_findings": "We develop a novel interpretable ZSSD framework, IRIS"
+  }
+}

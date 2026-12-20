@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2505.15579",
+  "doi": null,
+  "title": "Federated Learning with Unlabeled Clients: Personalization Can Happen in Low Dimensions",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "d65049dd25a48b69f46505e2",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2505.15579v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.15579v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.15579",
+  "source_sha256": "aa0321db6735e360b920b140a158acc82a50022c76ca0fe4830e14274fd89d5d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "FLowDUP is a novel method for generating a personalized model using only a forward pass with unlabeled data."
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.11549",
+  "doi": null,
+  "title": "Native Reasoning Models: Training Language Models to Reason on Unverifiable Data",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "d29d1543097a90979435bb91",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.11549v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.11549v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.11549",
+  "source_sha256": "4c62a808dcd8999e674b64dee105d8a04e85c6bfc340acf698d1264d9a99a556",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "NRT is a novel framework for training complex reasoning models.",
+    "motivation": "To overcome the limitations of the training paradigm",
+    "novelty": "NRT achieves state-of-the-art performance among verifier-free methods",
+    "conclusion": "NRT achieves state-of-the-art performance among verifier-free methods and exhibits high robustness to policy collapse",
+    "key_findings": "NRT achieves state-of-the-art performance among verifier-free methods"
+  }
+}

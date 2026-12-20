@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2610.26491",
+  "doi": "10.5220/0014477200004084",
+  "title": "PDNet: Exploring Pruning and Distillation for Real-Time Worker Activity Recognition in Industrial Assembly",
+  "year": 2026,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "d3ecca10d957674407acc273",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2610.26491v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.26491v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.26491",
+  "source_sha256": "d7cb005caba8da7718132c3365e1608281ee31a44cfe5040e0fee6c0e7d340c1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new framework for pruning and distillation for 3D convolutional networks."
+  }
+}

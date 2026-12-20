@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2505.13919",
+  "doi": null,
+  "title": "Generative Adaptation of Dynamics to Environmental Shifts via Weight-space Diffusion",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "d7fc941e2a3288f470b9c2d9",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2505.13919v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.13919v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.13919",
+  "source_sha256": "ebe9cb47a33fe0fcc82c7a335cc3aa0fab7fd0794a37adb98d206a24d55263aa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "generative meta-learning framework",
+    "conclusion": "DynaDiff improves average prediction accuracy by 10.78% over competitive baselines",
+    "key_findings": "DynaDiff improves average prediction accuracy by 10.78% over competitive baselines"
+  }
+}

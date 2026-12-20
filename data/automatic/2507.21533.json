@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2507.21533",
+  "doi": null,
+  "title": "Model Predictive Adversarial Imitation Learning for Planning from Observation",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "d51847535e2ba1dcd64c0477",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2507.21533v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.21533v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.21533",
+  "source_sha256": "ab7e387d358975fe5cdc46954110108f4a4009ae91e0a2b3ffedab11551616e4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel model for planning from demonstration data",
+    "research_question": "A common paradigm to perform planning-from-demonstration",
+    "motivation": "A common paradigm to perform planning-from-demonstration",
+    "novelty": "A planning-based agent",
+    "key_insight": "A planning-based agent",
+    "contributions": "A planning-based agent",
+    "key_findings": "A planning-based agent"
+  }
+}

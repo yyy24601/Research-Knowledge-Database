@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2605.07314",
+  "doi": null,
+  "title": "DCGL: Dual-Channel Graph Learning with Large Language Models for Knowledge-Aware Recommendation",
+  "year": 2026,
+  "venue": "SIGIR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "d64e40d4e241f047ca796dff",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.07314v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.07314v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.07314",
+  "source_sha256": "44a20f05843d68f1e8d76bbc2fd9beb5b1ff7bfd4afb99ebbe92061a696cd7ea",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Dual-Channel Graph Learning",
+    "research_question": "The Dual-Channel Graph Learning framework",
+    "motivation": "to improve knowledge sparsity",
+    "conclusion": "The Dual-Channel Graph Learning framework is a novel framework for sparse recommendation and a novel approach to sparse learning.",
+    "key_insight": "Dual-Channel Graph Learning",
+    "contributions": "Dual-Channel Graph Learning",
+    "methodology": "Dual-Channel Graph Learning"
+  }
+}

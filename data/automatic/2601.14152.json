@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2601.14152",
+  "doi": null,
+  "title": "Lost in the Prompt Order: Revealing the Limitations of Causal Attention in Language Models",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "d4e479e1c5df4293b86b401a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.14152v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.14152v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.14152",
+  "source_sha256": "09ce96722d0306909aa1d0528f9a17899077e1da6c9286ae2a2420d83cc9f9d6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel mechanism for determining the likelihood of a language prompt to be a causal mask.",
+    "research_problem": "A case of causal attention",
+    "motivation": "To investigate causal attention in multiple-choice question answering",
+    "novelty": "A striking case: placing context before the questions and options outperforms the reverse order by over 14%p",
+    "conclusion": "The causal mask prevents option tokens from attending to context",
+    "key_insight": "A case of causal attention",
+    "contributions": "A striking case of causal attention",
+    "key_findings": "A striking case: placing context before the questions and options outperforms the reverse order by over 14%p"
+  }
+}

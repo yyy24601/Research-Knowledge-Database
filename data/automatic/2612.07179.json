@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2612.07179",
+  "doi": null,
+  "title": "Not Your Average Agent: Play-style Conditioned Decision Transformers",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "d4b87db3eb2234ecadc54f22",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2612.07179v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.07179v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.07179",
+  "source_sha256": "60c215a87729f13390e31ed66898e7af40346aa52e4f8f885513be7348151a48",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a style-conditioned Decision Transformer that enables inference-time control over agent behavior without requiring reference trajectories.",
+    "motivation": "A style-conditioned Decision Transformer",
+    "methodology": "A style-conditioned Decision Transformer"
+  }
+}

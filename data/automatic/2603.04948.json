@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.04948",
+  "doi": null,
+  "title": "$\\nabla$-Reasoner: LLM Reasoning via Test-Time Gradient Descent in Latent Space",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "d7a631d223661b37fa121f20",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.04948v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.04948v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.04948",
+  "source_sha256": "9f8cab58e075f2dcceb41e0afac8edbc3a998cb9db5d3009bc95ded9de3febda",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the online policy"
+  }
+}

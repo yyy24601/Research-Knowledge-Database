@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2608.16269",
+  "doi": null,
+  "title": "Domain-Agnostic Neural Topic Modeling with Contextual Token-Level Semantic Graph Representation",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "d5270365110a743f99aea498",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2608.16269v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.16269v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.16269",
+  "source_sha256": "4f286e021c3c86e5a0000c20887c83dfc30bfc6e2a2bfea9c898a1a1f87000cb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve topic model performance"
+  }
+}

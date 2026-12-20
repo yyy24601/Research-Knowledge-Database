@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2501.14265",
+  "doi": "10.1609/aaai.v40i7.37413",
+  "title": "Bayesian Neural Networks for One-to-Many Mapping in Image Enhancement",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "d41ee8aedb69fd0c82b32020",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2501.14265v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.14265v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.14265",
+  "source_sha256": "e68e3b05a7c00205c1f0c8f9ea5b079af80f85c68028ef8e124ab8b9b923d8c1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Bayesian Enhancement Model for Image Enhancement",
+    "motivation": "To enable fast inference",
+    "novelty": "A Bayesian Enhancement Model"
+  }
+}

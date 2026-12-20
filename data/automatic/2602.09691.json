@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.09691",
+  "doi": null,
+  "title": "Is Knowledge Distillation Actually Greener? A Case Study in Machine Translation",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "d648d8d1a661c1988493973c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.09691v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.09691v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.09691",
+  "source_sha256": "5bf9ba271dfb3c20b5d6995c7597ebad337e242c25a6f42d096277a3b09d59a1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to evaluate knowledge distillation methods",
+    "contributions": "A tool for evaluating knowledge distillation methods",
+    "methodology": "Machine Learning Life Cycle Assessment tool"
+  }
+}

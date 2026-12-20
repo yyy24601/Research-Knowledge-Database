@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.00545",
+  "doi": null,
+  "title": "Beyond Continuity: Simulation-free Reconstruction of Discrete Branching Dynamics from Single-cell Snapshots",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "d4d9b2a1bc80a3529d0ddaef",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.00545v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.00545v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.00545",
+  "source_sha256": "4281a1adc36f0908f1345d00217a3cbbb27b8ea8445290c9ecada0a962878657",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To learn underlying dynamics"
+  }
+}

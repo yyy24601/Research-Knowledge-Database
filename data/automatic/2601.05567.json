@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.05567",
+  "doi": null,
+  "title": "WildSci: Advancing Scientific Reasoning from In-the-Wild Literature",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "d7c316d95c8cf4550141b677",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.05567v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.05567v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.05567",
+  "source_sha256": "84d3224817980c027f2662bd6dd5dc5317cb52fa4eed87f3460f1a40ba04abec",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to enable scalable and sustainable research in scientific reasoning"
+  }
+}

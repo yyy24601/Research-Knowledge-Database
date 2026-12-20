@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.12394",
+  "doi": null,
+  "title": "Synthetic Interaction Data for Scalable Personalization in Large Language Models",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "d5ff4c9990a679e73012f74f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.12394v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.12394v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.12394",
+  "source_sha256": "4fe804c9b99c1a173bec32ce6e47c1fc280d6df3424022f175f4dd44537ac13b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A high-fidelity synthetic data generation framework for personalized prompt optimization."
+  }
+}

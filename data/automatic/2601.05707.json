@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2601.05707",
+  "doi": "10.18653/v1/2026.findings-acl.1239",
+  "title": "Multimodal In-context Learning for ASR of Low-resource Languages",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "d82fea743a67cef796e98cc2",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.05707v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.05707v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.05707",
+  "source_sha256": "1395abee83da605a3dd210558d6e473d4c03db9f9a56e5bc6eb1882968ea5509",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "ASR with speech LLMs performs poorly on unseen languages.",
+    "conclusion": "ASR with speech LLMs performs poorly on unseen languages",
+    "research_gap": "ASR with speech LLMs performs poorly on unseen languages",
+    "key_insight": "ASR with speech LLMs can improve automatic speech recognition",
+    "contributions": "ASR performance improves with speech LLMs",
+    "methodology": "Speech LLMs can learn unseen languages with multimodal ICL",
+    "key_findings": "ASR with speech LLMs performs poorly on unseen languages"
+  }
+}

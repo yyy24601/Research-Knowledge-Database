@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2601.18207",
+  "doi": null,
+  "title": "PaperSearchQA: Learning to Search and Reason over Scientific Papers with RLVR",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "d3eaf9ffb0ec31d719ea5848",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.18207v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.18207v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.18207",
+  "source_sha256": "9d0daf305dd845ae4c9c7cfbfcb38af54eae02b3e2c8bc5c7ff05d564aeae841",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We train search agents to search and reason over scientific papers.",
+    "research_problem": "We propose training agents to search and reason over scientific papers",
+    "research_question": "We train search agents to search and reason over scientific papers",
+    "motivation": "to train search agents to reason over scientific papers",
+    "novelty": "We train search agents to outperform non-RL retrieval baselines",
+    "conclusion": "We train search agents to outperform non-RL retrieval baselines",
+    "key_insight": "We propose training agents to search and reason over scientific papers",
+    "contributions": "We train search agents to search and reason over scientific papers",
+    "methodology": "We train search agents to search and reason over scientific papers",
+    "key_findings": "We train search agents to search and reason over scientific papers"
+  }
+}

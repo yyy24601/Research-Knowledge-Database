@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2607.28971",
+  "doi": "10.1145/3805712.3808467",
+  "title": "Don't Contrast the Impossible: Region-Constrained Batching for Contrastive User Modeling on a Local Community Platform",
+  "year": 2026,
+  "venue": "SIGIR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "d87ef7049ac441427908c730",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2607.28971v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.28971v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.28971",
+  "source_sha256": "1879216939b974b22bea8c9cdd19ce6004aa1850b95d841bf023bd09310db1da",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Region-Constrained Batch Sampling",
+    "research_question": "Region-Constrained Batch Sampling",
+    "motivation": "to improve user representation quality",
+    "novelty": "Region-Constrained Batch Sampling",
+    "research_gap": "Region-Constrained Batch Sampling",
+    "key_insight": "Region-Constrained Batch Sampling",
+    "contributions": "Region-Constrained Batch Sampling",
+    "methodology": "Region-Constrained Batch Sampling",
+    "key_findings": "Region-Constrained Batch Sampling"
+  }
+}

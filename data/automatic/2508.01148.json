@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2508.01148",
+  "doi": null,
+  "title": "DisTaC: Conditioning Task Vectors via Distillation for Robust Model Merging",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "model-merging",
+    "multi-task-learning"
+  ],
+  "paper_id": "d6e905f5a8cdccbefacab984",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2508.01148v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.01148v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.01148",
+  "source_sha256": "88ea196116bcac064d7ff3230c8eb5ac7ee91b703d9fc2e0484078061e7137f8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel method that pre-conditions task vector norms before the merge.",
+    "motivation": "to address the vulnerability of model merging methods",
+    "conclusion": "DisTaC (Distillation for Task vector Conditioning) is a novel method that pre-conditions task vectors before the merge."
+  }
+}

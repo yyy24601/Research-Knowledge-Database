@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2606.00690",
+  "doi": null,
+  "title": "DistMatch: Adaptive Binning via Distribution Matching for Robust Sequential Conformal Prediction",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "d8018a9daec5f1100927ae8d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.00690v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.00690v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.00690",
+  "source_sha256": "524ac418a7fea74cf71bbc49099c19200d80f7d582b85fdf3f52abe180664a56",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "DistMatch enables locally adaptive inference and improves robustness to distributional shifts",
+    "novelty": "DistMatch enables locally adaptive inference and improves robustness to distributional shifts",
+    "conclusion": "DistMatch outperforms existing sequential CP methods",
+    "key_findings": "DistMatch enables locally adaptive inference and improves robustness to distributional shifts"
+  }
+}

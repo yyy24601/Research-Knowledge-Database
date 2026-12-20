@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2606.11057",
+  "doi": null,
+  "title": "Flexible Kernels for Protein Property Prediction",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "d2f69324549c9530933c9799",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.11057v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.11057v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.11057",
+  "source_sha256": "cfb58664c63af66966a5d88afaceca1910da80dd3790dd5495fd604240d747ba",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to provide data-efficient models of protein property landscapes"
+  }
+}

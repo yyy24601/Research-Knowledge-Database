@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2607.02447",
+  "doi": null,
+  "title": "Understanding the Robustness of Distributed Self-Supervised Learning Frameworks Against Non-IID Data",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "d2b2cc898d3455f9a0ec7b00",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2607.02447v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.02447v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.02447",
+  "source_sha256": "767ed8613358258cd4bf01e42758850a50ab278e2617dfc21c61bbadb68c07c2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a rigorous theoretical analysis of the robustness of distributed self-supervised learning frameworks under non-IID settings.",
+    "research_problem": "A rigorous theoretical analysis of the robustness of distributed self-supervised learning frameworks under non-IID settings",
+    "novelty": "Masked Image Modeling is inherently more robust to heterogeneous data than Contrastive Learning",
+    "conclusion": "We present a rigorous theoretical basis for guiding the design of future D-SSL algorithms.",
+    "contributions": "Robustness of D-SSL frameworks under non-IID settings",
+    "key_findings": "robustness of D-SSL frameworks under non-IID settings"
+  }
+}

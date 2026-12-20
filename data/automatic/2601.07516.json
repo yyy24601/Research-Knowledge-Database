@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2601.07516",
+  "doi": null,
+  "title": "Controlling Multimodal Conversational Agents with Coverage-Enhanced Latent Actions",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "d3530109c7e3771792bae689",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.07516v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.07516v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.07516",
+  "source_sha256": "dc0a9d1bc08b3188441d0e1c3fd03141269ace61c20fb0b76cdd13ba3e7cafda",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We learn a compact latent action space for reinforcement learning for multimodal conversational agents.",
+    "research_problem": "We learn a compact latent action space for reinforcement learning",
+    "research_question": "We learn a compact latent action space for reinforcement learning",
+    "motivation": "A latent action space for reinforcement learning",
+    "novelty": "We learn a compact latent action space for reinforcement learning instead of RL fine-tuning",
+    "conclusion": "We learn a compact latent action space for reinforcement learning",
+    "research_gap": "We learn a compact latent action space for reinforcement learning",
+    "key_insight": "We learn a compact latent action space for reinforcement learning",
+    "contributions": "We learn a compact latent action space for reinforcement learning",
+    "methodology": "A cross-modal projector",
+    "key_findings": "We learn a compact latent action space for reinforcement learning"
+  }
+}

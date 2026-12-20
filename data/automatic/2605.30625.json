@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2605.30625",
+  "doi": null,
+  "title": "Active Timepoint Selection for Learning Measure-Valued Trajectories",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "d5cc33f4f4014ef088e73d85",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.30625v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.30625v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.30625",
+  "source_sha256": "d84d84b1bf79245977b10060357c6d4e5a44a0e6bfc776a3fd2c55583e7f96e8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "active learning strategies to strategically select optimal measurement times",
+    "research_question": "A framework which extends active experimentation to the space of measures",
+    "motivation": "A fundamental challenge in domains like single-cell biology",
+    "key_insight": "Active learning strategies to strategically select optimal measurement times",
+    "contributions": "Active learning strategies for sparse snapshots"
+  }
+}

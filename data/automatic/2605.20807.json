@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2605.20807",
+  "doi": null,
+  "title": "Decomposing Subject-Driven Image Generation via Intermediate Structural Prediction",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "d2cb8a7a4e9e20fce482953d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.20807v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.20807v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.20807",
+  "source_sha256": "0eba9da7122b2cec208cf0f719ee7efcdbb4f470d070237e33d060c484340d55",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A two-stage framework that decouples structure from appearance",
+    "research_question": "A two-stage framework that decouples structure from appearance",
+    "motivation": "A two-stage framework that decouples structure from appearance",
+    "contributions": "A two-stage framework that decouples structure from appearance",
+    "key_findings": "A two-stage framework that decouples structure from appearance"
+  }
+}

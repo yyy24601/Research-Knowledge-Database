@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2604.05267",
+  "doi": null,
+  "title": "Do Domain-specific Experts exist in MoE-based LLMs?",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "d2795dcb48fe786d503b513b",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.05267v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.05267v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.05267",
+  "source_sha256": "7ed9c44887b4e69fe40d63ce96d18c8dbc1fe4d7607e1bc23d63defa24355ccc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Domain-specific experts exist in MoE-based LLMs",
+    "research_question": "Domain-specific experts exist in MoE-based LLMs",
+    "motivation": "to explore the nature of domain-specific experts",
+    "novelty": "Domain-specific experts exist in MoE-based LLMs",
+    "research_gap": "Domain-specific experts exist in MoE-based LLMs",
+    "key_insight": "Domain-specific experts exist in MoE-based LLMs",
+    "contributions": "Domain-specific experts exist in MoE-based LLMs",
+    "methodology": "Domain-specific experts exist in MoE-based LLMs",
+    "key_findings": "Domain-specific experts exist in MoE-based LLMs"
+  }
+}

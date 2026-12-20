@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2604.04170",
+  "doi": null,
+  "title": "Incomplete Multi-View Multi-Label Classification via Shared Codebook and Fused-Teacher Self-Distillation",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "information-theory",
+    "meta-learning",
+    "representation-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "d3d3f1abf6acb21ecdb319ca",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.04170v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.04170v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.04170",
+  "source_sha256": "ce3346ca3103ef1cc052e80b7fdd3bffbac10a1bd43584f13fdd9ae56b21852b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A more structured mechanism for consistent representation learning",
+    "motivation": "to learn consistent representations under missing-label conditions",
+    "key_insight": "A more structured mechanism for consistent representation learning",
+    "contributions": "A more structured mechanism for consistent representation learning",
+    "methodology": "A more structured mechanism for consistent representation learning"
+  }
+}

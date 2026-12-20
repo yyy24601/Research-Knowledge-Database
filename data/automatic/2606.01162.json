@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2606.01162",
+  "doi": null,
+  "title": "Deft Scheduling of Dynamic Cloud Workflows with Varying Deadlines via Mixture-of-Experts",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "d2b9360ce05796a80fb15c1b",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.01162v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.01162v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.01162",
+  "source_sha256": "8f997f57f0452a46794eaf6d79966c6abc9bc3d8c8b4a5f352446718a7fc44f0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We introduce a Mixture-of-Experts architecture for dynamic cloud workflow scheduling.",
+    "research_question": "We introduce $textbfDEFT$ ($textbfD$eadline-p$textbfE$rceptive Mixture-o$textbf",
+    "motivation": "to improve the performance of DRL schedulers",
+    "novelty": "We introduce $textbfDEFT$ ($textbfD$eadline-p$textbfE$rceptive Mixture-o$textbf",
+    "key_findings": "We introduce $textbfDEFT$ ($textbfD$eadline-p$textbfE$rceptive Mixture-o$textbf"
+  }
+}

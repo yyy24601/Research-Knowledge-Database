@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2606.09009",
+  "doi": null,
+  "title": "Scaling by Diversified Experience for Vision-Language-Action Models",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "d4a9b8a821d00d6ebb8d84f6",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.09009v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.09009v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.09009",
+  "source_sha256": "70ada1ab3d6a8d3f4c596f207f0d487d7674afe26a27f6f4b1eeb1e3dda214d9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We introduce SyVLA, a robust VLA model trained with diversified experiences.",
+    "motivation": "to improve vision-language-action models",
+    "research_gap": "A robust vision-language-action model trained with diversified experiences"
+  }
+}

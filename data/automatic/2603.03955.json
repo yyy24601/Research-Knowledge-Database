@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.03955",
+  "doi": null,
+  "title": "GIPO: Gaussian Importance Sampling Policy Optimization",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "d5281f6066bfdedce4f02e95",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.03955v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.03955v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.03955",
+  "source_sha256": "49b6acc1f74107c5565ea5f88c5cc447f5f6d3919f0451b2157c55083ac712a5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "GIPO is a policy optimization objective based on truncated importance sampling."
+  }
+}

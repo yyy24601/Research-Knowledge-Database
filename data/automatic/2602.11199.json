@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.11199",
+  "doi": null,
+  "title": "When and What to Ask: AskBench and Rubric-Guided RLVR for LLM Clarification",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "d6dfd794ff6950408f941544",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.11199v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.11199v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.11199",
+  "source_sha256": "e57f6eb08e3edd3d571a5a1d032e22962b808f3f3e6c01fe44b768a030e7fcd0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a rubric-guided reinforcement learning with verifier-based rewards to improve the accuracy and performance of large language models.",
+    "research_problem": "A unified judge loop",
+    "motivation": "A unified judge loop",
+    "key_insight": "A rubric-guided reinforcement learning with verifier-based rewards",
+    "contributions": "A unified judge loop"
+  }
+}

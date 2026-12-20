@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2605.18936",
+  "doi": null,
+  "title": "FedMental: Evaluating Federated Learning for Mental Health Detection from Social Media Data",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "d6e676b0144e68887462406a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.18936v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.18936v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.18936",
+  "source_sha256": "518c88f41f5048f4a6584adc262854034fc303cb44f603ed9b9e7d0dfa350de4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We evaluate the utility of federated learning and Differentially Private FL for social media text data-sharing tasks.",
+    "research_problem": "federated learning and Differentially Private FL",
+    "motivation": "to test privacy-preserving ML techniques for mental health prediction tasks",
+    "novelty": "Differentially Private FL has a large performance-privacy trade-off",
+    "conclusion": "We evaluate the utility of federated learning and Differentially Private FL for mental health prediction tasks.",
+    "contributions": "We evaluate the potential and limitations of current privacy-preserving ML techniques for mental health prediction tasks.",
+    "key_findings": "Differentially Private FL has a large performance-privacy trade-off"
+  }
+}

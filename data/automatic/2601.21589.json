@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2601.21589",
+  "doi": null,
+  "title": "Heterogeneity-Aware Knowledge Sharing for Graph Federated Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "federated-learning",
+    "graph-learning",
+    "representation-learning"
+  ],
+  "paper_id": "d1d61c3017ed33ebaf70303c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.21589v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.21589v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.21589",
+  "source_sha256": "800a48888772fe71ee5bc0887f516a09f93e1bdec064ec0b88bc63641598f551",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel graph Federated Learning method via Semantic and Structural Alignment",
+    "research_gap": "A novel graph Federated Learning method via Semantic and Structural Alignment",
+    "key_insight": "Semantic and Structural Alignment",
+    "contributions": "A novel graph Federated Learning method",
+    "methodology": "A novel graph Federated Learning method via Semantic and Structural Alignment"
+  }
+}
