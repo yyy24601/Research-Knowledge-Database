@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1145/3770855.3818938",
+  "title": "Hybrid Graph Learning Reconstructs Global Ocean Oxygen Spatiotemporal Changes",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "89de466f642f5b4bbabdc489",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://openalex.org/W7196971840",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7196971840",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7196971840",
+  "source_sha256": "39d77211f06a716d5abd2e93a93cf813118681ed47f80dce0ae0b88588679ad5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve observation-based ocean modeling",
+    "conclusion": "Jingwei revolutionizes observation-based ocean modeling and deepens our understanding of the breathless ocean"
+  }
+}

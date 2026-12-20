@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/asru46091.2019.9003769",
+  "title": "Domain Expansion in DNN-Based Acoustic Models for Robust Speech Recognition",
+  "year": 2019,
+  "venue": "IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "68b5da7b644ee0dc70f5d924",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://openalex.org/W2978556807",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W2978556807",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W2978556807",
+  "source_sha256": "8670906edafd4d65a59c4af385909ce62114697548d61800d56fea79835f472d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn new domains",
+    "methodology": "A domain expansion technique"
+  }
+}

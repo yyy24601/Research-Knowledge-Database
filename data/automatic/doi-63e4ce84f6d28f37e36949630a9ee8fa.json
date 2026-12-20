@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/annes.1993.323080",
+  "title": "Catastrophic forgetting in neural networks: the role of rehearsal mechanisms",
+  "year": 1993,
+  "venue": "Proceedings  The First New Zealand International Two-Stream Conference on Artificial Neural Networks and Expert Systems",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "6a986b803e62ef49f3dcb823",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://openalex.org/W2150595230",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W2150595230",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W2150595230",
+  "source_sha256": "5caee6414ff6c740b8fc086ae0ce1e1817eccbf4a6775d29556bb8b00b36c9b5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The author examines the problem of catastrophic forgetting",
+    "motivation": "to explore the problem of catastrophic forgetting",
+    "novelty": "The use of sweep rehearsal-a much more effective regime",
+    "key_findings": "The use of sweep rehearsal-a much more effective regime"
+  }
+}

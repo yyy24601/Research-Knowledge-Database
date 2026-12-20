@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2610.07848",
+  "doi": "10.1145/3770855.3817911",
+  "title": "Dynamic Positional Attention Modulation for Parameter-Efficient Fine-Tuning of Large Language Models",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "98fa21bbae6aaa77434e1657",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://openalex.org/W7197042598",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7197042598",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7197042598",
+  "source_sha256": "72878ab342c8669abe98dd3e7c75fcd294daa8eb3f12ddfe1cd7afa9d4124264",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to adapt large language models to downstream tasks",
+    "conclusion": "DyPAM consistently outperforms existing strong PEFT baselines",
+    "key_findings": "DyPAM consistently outperforms existing strong PEFT baselines"
+  }
+}

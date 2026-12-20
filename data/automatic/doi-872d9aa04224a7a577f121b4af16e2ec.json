@@ -1,0 +1,34 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/globecom52923.2024.10901105",
+  "title": "Adaptive Federated Continual Learning for Heterogeneous Edge Environments: A Data-Free Distillation Approach",
+  "year": 2024,
+  "venue": "GLOBECOM  -  IEEE Global Communications Conference",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "regularization"
+  ],
+  "paper_id": "83057bda4d68e92e98a07883",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://openalex.org/W4408325634",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4408325634",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4408325634",
+  "source_sha256": "548966cf586786582f2f44f8697aef1495735b5971de312025bb237522360b63",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Adaptive Federated Continual Learning",
+    "motivation": "to address the challenges of Federated Continual Learning",
+    "novelty": "The proposed method eliminates the need for episodic memory in federated settings.",
+    "key_insight": "Adaptive Federated Continual Learning",
+    "contributions": "Adaptive Federated Continual Learning"
+  }
+}

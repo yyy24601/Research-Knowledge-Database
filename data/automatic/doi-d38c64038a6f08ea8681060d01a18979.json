@@ -1,0 +1,29 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1016/j.tics.2020.09.004",
+  "title": "Embracing Change: Continual Learning in Deep Neural Networks",
+  "year": 2020,
+  "venue": "Trends in Cognitive Sciences",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "ba4954b1d2ce55d41e24d6a2",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://openalex.org/W3097816393",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W3097816393",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W3097816393",
+  "source_sha256": "d9f3924c8834ff5381a706a45b2b16702d4cd87a5d7330f6f3166c872b7745b4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve data efficiency"
+  }
+}

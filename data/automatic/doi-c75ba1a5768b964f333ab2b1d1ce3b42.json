@@ -1,0 +1,29 @@
+{
+  "arxiv_id": null,
+  "doi": "10.23919/jcin.2024.10820161",
+  "title": "FCLA-DT: Federated Continual Learning with Authentication for Distributed Digital Twin-Based Industrial IoT",
+  "year": 2024,
+  "venue": "Journal of Communications and Information Networks",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "4e8aa5245855d4e6bdfb55d1",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://openalex.org/W4406011829",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4406011829",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4406011829",
+  "source_sha256": "47223811da3c17f2fa8c2d7379e8ea1d4632ced917be5fa58f7c448c94473755",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new method for distributed digital twin-based industrial IoT (FCLA-DT) that enables the verification of digital twin identities during inter-twin collaborations."
+  }
+}
