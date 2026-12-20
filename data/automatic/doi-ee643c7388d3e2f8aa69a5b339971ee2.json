@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.52202/085713-1142",
+  "title": "A Minimalistic Unified Framework for Incremental Learning across Image Restoration Tasks",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "36cb7c03f40b5a1eb0202d32",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://www.semanticscholar.org/paper/c969ab91165c4d7d9178408ac8689b103cc1e7ce",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/c969ab91165c4d7d9178408ac8689b103cc1e7ce",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "c969ab91165c4d7d9178408ac8689b103cc1e7ce",
+  "source_sha256": "f3b5d0c6e633eddb241d2d3e761d1acaa003f7b2972383a8e13635c62ddbe69c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "MINIconv: a minimalistic and universal paradigm for task-incremental learning",
+    "motivation": "to fill this research gap"
+  }
+}

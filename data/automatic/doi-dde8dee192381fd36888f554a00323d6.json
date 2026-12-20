@@ -1,0 +1,38 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/cvpr52734.2025.02825",
+  "title": "Activating Sparse Part Concepts for 3D Class Incremental Learning",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "compression",
+    "continual-learning"
+  ],
+  "paper_id": "d7c59fefd1078a99881e4108",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://www.semanticscholar.org/paper/a8af19484862ac7abb61b3bd08dc50a694c00fd2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/a8af19484862ac7abb61b3bd08dc50a694c00fd2",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "a8af19484862ac7abb61b3bd08dc50a694c00fd2",
+  "source_sha256": "dce22b0b2a69c42d1b5041e8f83560fb8067940d2f7db41862f414e7f180cc02",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A set of part concepts for part-aware features.",
+    "research_problem": "3D Class-Incremental Learning",
+    "research_question": "A challenge of 3D Class-Incremental Learning (CIL)",
+    "key_insight": "a set of part concepts for part-aware features",
+    "contributions": "3D Class-Incremental Learning",
+    "methodology": "3D Class-Incremental Learning",
+    "key_findings": "A set of part concepts for part-aware features"
+  }
+}

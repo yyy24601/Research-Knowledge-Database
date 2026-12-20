@@ -1,0 +1,29 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/cvpr52733.2024.01392",
+  "title": "AIDE: An Automatic Data Engine for Object Detection in Autonomous Driving",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4f0ca6ea4dd035559016efe3",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://www.semanticscholar.org/paper/7a4b015ca47cdf4582b094961119cb5652712779",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/7a4b015ca47cdf4582b094961119cb5652712779",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "7a4b015ca47cdf4582b094961119cb5652712779",
+  "source_sha256": "f084a80f157bd1111212e92bc4551e973f313fe5ee488e2cd95ced0e7f5989d3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel automatic data engine for detecting and detecting a wide range of issues in a wide range of AV systems.",
+    "research_problem": "Automatic Data Engine (AIDE)"
+  }
+}

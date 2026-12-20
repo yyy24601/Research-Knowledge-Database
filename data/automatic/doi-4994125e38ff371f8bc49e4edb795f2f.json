@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.65109/ihus5472",
+  "title": "A Meta-MDP Approach to Exploration for Lifelong Reinforcement Learning",
+  "year": 2019,
+  "venue": "International Joint Conference on Autonomous Agents and Multiagent Systems",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "b7eb015637eb8a6b786fb671",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://doi.org/10.65109/ihus5472",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.65109/ihus5472",
+  "source_provider": "crossref",
+  "source_identifier": "10.65109/ihus5472",
+  "source_sha256": "9babd27ee715e4d5a885bfdf602ae3b5fcb5e0af449e2a330b22a640081be05c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a reinforcement learning problem that can be formulated as a reinforcement learning problem itself.",
+    "research_question": "The search for an optimal exploration strategy",
+    "motivation": "to improve its ability to solve new problems",
+    "novelty": "A reinforcement learning problem",
+    "key_findings": "A reinforcement learning problem can be formulated as a reinforcement learning problem itself"
+  }
+}

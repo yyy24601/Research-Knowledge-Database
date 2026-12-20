@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/cvpr52734.2025.00309",
+  "title": "AVQACL: A Novel Benchmark for Audio-Visual Question Answering Continual Learning",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "782b2140b1418d83af8e004c",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://www.semanticscholar.org/paper/5d8f87d4e81c8ac31e21ccceb5984d24e6e18e1c",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/5d8f87d4e81c8ac31e21ccceb5984d24e6e18e1c",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "5d8f87d4e81c8ac31e21ccceb5984d24e6e18e1c",
+  "source_sha256": "c26ba45dd4a3eb582142a8cff533d2014cf79a46800832813befb68a3516909d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel continuous learning benchmark for audio-visual question answering continual learning is introduced.",
+    "research_problem": "A novel continuous learning benchmark for audio-visual question answering continual learning",
+    "motivation": "A novel continuous learning benchmark for audio-visual question answering continual learning",
+    "contributions": "A novel continual learning benchmark for audio-visual question answering continual learning",
+    "methodology": "A novel continual learning method"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1609/aaai.v27i1.8684",
+  "title": "Active Task Selection for Lifelong Machine Learning",
+  "year": 2013,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "789164638b52b5c8bf0c6a23",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://www.semanticscholar.org/paper/f7f3c904cfa555bc55d65b4cf40e4a73c09190a7",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/f7f3c904cfa555bc55d65b4cf40e4a73c09190a7",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "f7f3c904cfa555bc55d65b4cf40e4a73c09190a7",
+  "source_sha256": "eadca564466c937048d047fac52845f02ae7cefadb509bb2d53cbea74bb03c70",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "scalability of lifelong learning",
+    "research_question": "scalability of lifelong learning",
+    "novelty": "scalability of lifelong learning",
+    "key_insight": "scalability of lifelong learning",
+    "contributions": "scalability of lifelong learning",
+    "key_findings": "Active task selection is highly reliable and effective"
+  }
+}
