@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2305.19229",
+  "doi": null,
+  "title": "FedDisco: Federated Learning with Discrepancy-Aware Collaboration",
+  "year": 2023,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "92a5a8c9d067f8288eb542d3",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2305.19229v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.19229v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.19229",
+  "source_sha256": "33c9791be3a8591f8e424844307dde8c708c89c5d43e280f12a9723d3ce1b328",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel aggregation method for federated learning with Discrepancy-aware Collaboration",
+    "research_problem": "category distribution heterogeneity in federated learning",
+    "research_question": "category distribution heterogeneity in federated learning",
+    "motivation": "to alleviate data heterogeneity",
+    "key_insight": "Federated Learning with Discrepancy-aware Collaboration",
+    "methodology": "Federated Learning with Discrepancy-aware Collaboration",
+    "key_findings": "the dataset size is not optimal"
+  }
+}

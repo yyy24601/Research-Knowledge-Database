@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2208.09708",
+  "doi": null,
+  "title": "DenseShift: Towards Accurate and Efficient Low-Bit Power-of-Two Quantization",
+  "year": 2023,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "71554c56a8e930db4790323c",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2208.09708v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2208.09708v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2208.09708",
+  "source_sha256": "66d284386726c9558fc231e9412ee9f9138eeac9bc0039aec7782f71b28d58ad",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to reduce memory usage and simplify computation"
+  }
+}

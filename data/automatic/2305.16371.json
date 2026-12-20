@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2305.16371",
+  "doi": null,
+  "title": "INTapt: Information-Theoretic Adversarial Prompt Tuning for Enhanced Non-Native Speech Recognition",
+  "year": 2023,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "9e66c1f0be753ea861a59012",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2305.16371v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.16371v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.16371",
+  "source_sha256": "20bff171e500caa8e4bd3c5ee75418eb527894ed7f5707e2fb4a598241e24445",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel adversarial training method for automatic speech recognition",
+    "motivation": "To improve automatic speech recognition performance",
+    "novelty": "A novel adversarial training method for automatic speech recognition",
+    "research_gap": "A novel adversarial training method for automatic speech recognition",
+    "key_insight": "A novel adversarial training method for automatic speech recognition",
+    "methodology": "A novel adversarial training method for automatic speech recognition"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2305.00441",
+  "doi": null,
+  "title": "Multi-Task Structural Learning using Local Task Similarity induced Neuron Creation and Removal",
+  "year": 2023,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "a3587cabb649c44f25b73e7d",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2305.00441v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.00441v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.00441",
+  "source_sha256": "325d35f705d5fdea5c874fc29574258e11ef7a7ded08ed04b5814471929c4bd2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve multi-task learning"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2303.06060",
+  "doi": null,
+  "title": "Deep Spiking Neural Networks with High Representation Similarity Model Visual Pathways of Macaque and Mouse",
+  "year": 2023,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "99b3603cba03793794bdfb3b",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2303.06060v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.06060v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.06060",
+  "source_sha256": "bf4abc74b05112c2aa5a742e4b09a21b2b967e7eb48029f27985bbd14c0d0f81",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to model the visual cortex",
+    "research_gap": "lack of studies on visual pathways with deep SNNs models",
+    "methodology": "A neural representation similarity experiment"
+  }
+}

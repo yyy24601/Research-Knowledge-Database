@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2302.10844",
+  "doi": null,
+  "title": "Robust Mean Estimation Without Moments for Symmetric Distributions",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "covariance-estimation"
+  ],
+  "paper_id": "77f4901215ed7475ca5712bd",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2302.10844v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.10844v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.10844",
+  "source_sha256": "3c29a7feb4c1b56adf85d369bc6468f7accbe2cd784de224961da4a2de8b59df",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "robustly estimating the mean or location parameter without moment assumptions",
+    "motivation": "to achieve optimal error",
+    "novelty": "The same error as in the Gaussian setting",
+    "conclusion": "We propose a sequence of efficient algorithms that approach this optimal error.",
+    "contributions": "We propose a sequence of efficient algorithms that approach this optimal error"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2302.02563",
+  "doi": null,
+  "title": "Stochastic Gradient Descent-Induced Drift of Representation in a Two-Layer Neural Network",
+  "year": 2023,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "86751583326d5f78f5f25ecc",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2302.02563v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.02563v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.02563",
+  "source_sha256": "b3eb93e78c58a029e6e28a257645c597fecd9d8f0fbb332dfba1569e21c7f82d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The dynamics of representational drift in a two-layer linear feedforward network",
+    "contributions": "We study the drift phenomenon in a two-layer linear feedforward network",
+    "methodology": "A two-layer linear feedforward network",
+    "key_findings": "The drift rate is slower for a more frequently presented stimulus"
+  }
+}

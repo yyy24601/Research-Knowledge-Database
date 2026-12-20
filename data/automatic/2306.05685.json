@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2306.05685",
+  "doi": null,
+  "title": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "7dc32d7e21315e011e5d80e8",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2306.05685v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.05685v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.05685",
+  "source_sha256": "a38eb94670f0178d60b3a82757d554c421d2be894126c05115e6ba724fa47b7b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We explore using strong LLMs as judges to evaluate large language model based chat assistants on more open-ended questions.",
+    "research_problem": "Evaluating large language model (LLM) based chat assistants",
+    "motivation": "to evaluate large language model based chat assistants",
+    "key_findings": "We use strong LLMs as judges to evaluate large language model based chat assistants on more open-ended questions."
+  }
+}

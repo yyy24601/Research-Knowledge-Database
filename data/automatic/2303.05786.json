@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2303.05786",
+  "doi": null,
+  "title": "Vertical Federated Graph Neural Network for Recommender System",
+  "year": 2023,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "89b4c92acfe14c494c5272d1",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2303.05786v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.05786v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.05786",
+  "source_sha256": "0c841e3b6839f03c6a8ebeac261e500bc56a50c46eab53c3a3efd8c77d28f0f3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a vertical federated GNN-based recommender system called VerFedGNN.",
+    "motivation": "to train federated recommendation model"
+  }
+}

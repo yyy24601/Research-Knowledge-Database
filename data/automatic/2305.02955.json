@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2305.02955",
+  "doi": null,
+  "title": "Weighted Tallying Bandits: Overcoming Intractability via Repeated Exposure Optimality",
+  "year": 2023,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "7aef788a35bd45127f67fb59",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2305.02955v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.02955v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.02955",
+  "source_sha256": "1a0f0475338db0d7e36d0cc66fe04988fd6bb09df9e45c6855052fa360302c8e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We study the Weighted Tallying Bandit under Reem Exposure Optimality.",
+    "research_question": "We study it under Repeated Exposure Optimality (REO)",
+    "motivation": "to capture decay of human memory with time",
+    "novelty": "We study it under Repeated Exposure Optimality",
+    "conclusion": "We demonstrate that our algorithm is nearly optimal",
+    "research_gap": "We study it under Repeated Exposure Optimality",
+    "contributions": "We study the minimization of the complete policy regret",
+    "key_findings": "We study the minimization of the complete policy regret in WTB under REO."
+  }
+}

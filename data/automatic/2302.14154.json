@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2302.14154",
+  "doi": null,
+  "title": "Near-Optimal Algorithms for Private Online Optimization in the Realizable Regime",
+  "year": 2023,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "b80b415cae2b090922484711",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2302.14154v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.14154v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.14154",
+  "source_sha256": "4f7d644ca2af41a28d39429ce32cba5e274a0e8ac77cdc4980065e2dd852e83e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new algorithm for the problem of online prediction from experts, and propose a new algorithm for the small-loss setting."
+  }
+}

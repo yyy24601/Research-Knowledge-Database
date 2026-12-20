@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2305.17402",
+  "doi": null,
+  "title": "Learning and Collusion in Multi-unit Auctions",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "8b129f47038d607365802871",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2305.17402v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.17402v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.17402",
+  "source_sha256": "7e198d2e675dc427ade0878ca67fb9f3184f2efd0b3a36d208174b5ff9b2cbf2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "We analyze the properties of the auction in both the offline and online settings.",
+    "key_insight": "We design efficient online learning algorithms for bidding",
+    "contributions": "We analyze the properties of repeated multi-unit auctions with uniform pricing"
+  }
+}

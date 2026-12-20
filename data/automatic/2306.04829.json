@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2306.04829",
+  "doi": null,
+  "title": "Object-Centric Learning for Real-World Videos by Predicting Temporal Feature Similarities",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "94cf85ffce32623381d08abb",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2306.04829v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.04829v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.04829",
+  "source_sha256": "da88ccb34011e57ad8b1a1d2af496dbcf6a46a0ef5c67921a4c82d8797c32a15",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a temporal feature similarity loss for object-centric learning on unsupervised video datasets.",
+    "research_problem": "A temporal feature similarity loss",
+    "motivation": "to learn structured representations from large, unlabeled video collections",
+    "key_insight": "A temporal feature similarity loss",
+    "contributions": "A temporal feature similarity loss",
+    "methodology": "A temporal feature similarity loss"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2211.05528",
+  "doi": null,
+  "title": "PAD-Net: An Efficient Framework for Dynamic Networks",
+  "year": 2023,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "9ea5583de9aa1b48f4757def",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2211.05528v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2211.05528v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2211.05528",
+  "source_sha256": "3a42c95beac250c02458d7f644863b06b63d9d76a5a7318c4e926c83a46087f7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the model's representation power",
+    "research_gap": "redundant parameters and high deployment costs"
+  }
+}

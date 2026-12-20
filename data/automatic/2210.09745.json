@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2210.09745",
+  "doi": null,
+  "title": "Transfer learning with affine model transformation",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "9261ea0fdf0f470899c97bfe",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2210.09745v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2210.09745v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2210.09745",
+  "source_sha256": "f425bbd5829bd4209046b30604687a0bd41f62c3f7d99646336c09bd5932f526",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A general class of transfer learning regression called affine model transfer.",
+    "motivation": "A general class of transfer learning regression",
+    "novelty": "A general class of transfer learning regression called affine model transfer",
+    "conclusion": "A general class of transfer learning regression called affine model transfer",
+    "key_findings": "A general class of transfer learning regression called affine model transfer"
+  }
+}

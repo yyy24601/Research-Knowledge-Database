@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2302.06677",
+  "doi": null,
+  "title": "System identification of neural systems: If we got it right, would we know?",
+  "year": 2023,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "9479f83b93af3d1e8f919b78",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2302.06677v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.06677v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.06677",
+  "source_sha256": "df779ea09b048781563f04a2d3f23c4a5d93fc01de683c412d4e7868107db6f0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_insight": "a linear encoding model and centered kernel alignment",
+    "contributions": "Identifying a model architecture",
+    "methodology": "a linear encoding model and centered kernel alignment"
+  }
+}

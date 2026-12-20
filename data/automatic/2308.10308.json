@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2308.10308",
+  "doi": null,
+  "title": "Representation Disparity-aware Distillation for 3D Object Detection",
+  "year": 2023,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "89eb58e08c59a3691dee14aa",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2308.10308v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2308.10308v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2308.10308",
+  "source_sha256": "f5efc691855de3b526a5b198d16d44b3edf6def22ae526429808ca3ba0a39224",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel representation disparity-aware distillation method for compact 3D detectors.",
+    "research_problem": "A novel representation disparity-aware distillation method",
+    "research_question": "A novel representation disparity-aware distillation method",
+    "novelty": "A novel representation disparity-aware distillation method",
+    "research_gap": "A novel representation disparity-aware distillation method",
+    "key_insight": "A novel representation disparity-aware distillation method",
+    "contributions": "A novel representation disparity-aware distillation method",
+    "methodology": "A novel representation disparity-aware distillation method",
+    "key_findings": "A novel representation disparity-aware distillation method"
+  }
+}

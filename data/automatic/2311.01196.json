@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2311.01196",
+  "doi": null,
+  "title": "Combating Bilateral Edge Noise for Robust Link Prediction",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "9151d3a919e607b809779e5f",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2311.01196v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.01196v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.01196",
+  "source_sha256": "274d217b52db8bcfcd81c3ad99b049c0cd92298cba8e76b5cea553e2b84c2833",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Robust Graph Information Bottleneck (RGIB) is a novel information-theory-guided principle to decouple and balance the mutual dependence among graph topology, target labels, and representation.",
+    "research_problem": "Robust Graph Information Bottleneck",
+    "motivation": "to address the problem of edge noise",
+    "novelty": "Robust Graph Information Bottleneck",
+    "conclusion": "Robust Graph Information Bottleneck",
+    "key_insight": "Robust Graph Information Bottleneck",
+    "contributions": "Robust Graph Information Bottleneck",
+    "methodology": "Robust Graph Information Bottleneck",
+    "key_findings": "Robust Graph Information Bottleneck"
+  }
+}

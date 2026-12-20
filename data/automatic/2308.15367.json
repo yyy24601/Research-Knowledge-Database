@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2308.15367",
+  "doi": null,
+  "title": "Efficient Model Personalization in Federated Learning via Client-Specific Prompt Generation",
+  "year": 2023,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "9dbf8bfa9ec5a8224de6316e",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2308.15367v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2308.15367v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2308.15367",
+  "source_sha256": "e75b9111664aa1c41fd0d2ff199540cf858eeac5398bb22695f5082847de6c26",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Personalized FL framework of client-specific prompt generation",
+    "novelty": "pFedPG is favorable against state-of-the-art personalized FL methods"
+  }
+}

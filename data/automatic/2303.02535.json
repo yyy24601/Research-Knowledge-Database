@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2303.02535",
+  "doi": null,
+  "title": "Streaming Active Learning with Deep Neural Networks",
+  "year": 2023,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "9f510274b41f0a7003d5866e",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2303.02535v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.02535v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.02535",
+  "source_sha256": "64fcfbb04561ca3fc7b39d4f50a196ede75ed711ccfb2dbc3d541e8bd3c35666",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new batch active learning algorithm with deep neural networks in streaming settings."
+  }
+}

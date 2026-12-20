@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2303.14096",
+  "doi": null,
+  "title": "Enhancing Multiple Reliability Measures via Nuisance-extended Information Bottleneck",
+  "year": 2023,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "a04168e064a7867a0f7dee3c",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2303.14096v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.14096v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.14096",
+  "source_sha256": "4fa78b137eaab6031d2c5c88fffdd27c2b12408ff913bfe10e6e228b659a3037",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A adversarial threat model",
+    "novelty": "Improves robustness of learned representations",
+    "conclusion": "Improves robustness of learned representations",
+    "contributions": "Improves robustness of learned representations",
+    "key_findings": "improved robustness of learned representations"
+  }
+}

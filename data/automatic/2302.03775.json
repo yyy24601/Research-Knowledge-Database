@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2302.03775",
+  "doi": null,
+  "title": "Optimal Stochastic Non-smooth Non-convex Optimization through Online-to-Non-convex Conversion",
+  "year": 2023,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "98c07ad1921e4a4c509cd388",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2302.03775v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.03775v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.03775",
+  "source_sha256": "2212dec14ae4d5135c157676217adeea5c811f9b1572da8e1635928a109338a7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Non-smooth, non-convex stochastic objectives",
+    "motivation": "to improve the current best-known complexity for finding a $(,)$-stationary point",
+    "key_insight": "A novel analysis technique",
+    "methodology": "A novel analysis technique"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2301.12874",
+  "doi": null,
+  "title": "Extremal Domain Translation with Neural Optimal Transport",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "9669d0b18d74aeee9490c911",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2301.12874v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2301.12874v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2301.12874",
+  "source_sha256": "412146f49402416e93f857efd90d36aca358cf630f2fbc0d5f92081250573ac0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to approximate ET maps"
+  }
+}

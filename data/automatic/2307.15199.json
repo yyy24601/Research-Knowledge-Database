@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2307.15199",
+  "doi": null,
+  "title": "PromptStyler: Prompt-driven Style Generation for Source-free Domain Generalization",
+  "year": 2023,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "domain-generalization"
+  ],
+  "paper_id": "a1d2966197ce8c8ebf7570ea",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2307.15199v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2307.15199v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2307.15199",
+  "source_sha256": "c151ddf3ace53c3c4008043763c0e43bf13001118bec57a153cf02b2b4341042",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "PromptStyler is a novel method for generating diverse style features in a joint vision-language space.",
+    "motivation": "To learn to synthesize diverse styles via prompts without using any images"
+  }
+}

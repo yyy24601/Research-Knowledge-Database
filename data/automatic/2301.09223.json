@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2301.09223",
+  "doi": null,
+  "title": "Doubly Adversarial Federated Bandits",
+  "year": 2023,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "a2947df94b344f5afd31c691",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2301.09223v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2301.09223v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2301.09223",
+  "source_sha256": "c7990aa8b1896e9536a47e102aea567d16f8d8327638f90a69e1f56535254229",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a near-optimal federated bandit algorithm called FEDEXP3.",
+    "research_problem": "federated multi-armed bandit problem"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2305.00350",
+  "doi": null,
+  "title": "POUF: Prompt-oriented unsupervised fine-tuning for large pre-trained models",
+  "year": 2023,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "a4d9d09381dbfb0acadeb560",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2305.00350v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.00350v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.00350",
+  "source_sha256": "3e0802e37db069ddfabb6338cebd830b57cc27d8a9386187b967cca98cb8a923",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A method to directly fine-tune large-scale pre-trained models",
+    "motivation": "To overcome critical limitation",
+    "key_insight": "A unsupervised fine-tuning framework",
+    "contributions": "A method to fine-tune large-scale pre-trained models",
+    "methodology": "unsupervised fine-tuning framework"
+  }
+}

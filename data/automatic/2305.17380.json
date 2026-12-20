@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2305.17380",
+  "doi": null,
+  "title": "No-Regret Online Reinforcement Learning with Adversarial Losses and Transitions",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "8443fc2d2c1c73a9a5c831c5",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2305.17380v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.17380v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.17380",
+  "source_sha256": "62b5c81c2add04a2a6bd3c0f3c67d3facc223354414651e7926ea4794990ef7e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "We propose an algorithm that enjoys $O(sqrtT + CtextsfP)$ regret where $CtextsfP$ measures how adversarial",
+    "conclusion": "We propose an algorithm that enjoys $O(sqrtT + CtextsfP)$ regret where $CtextsfP$ measures how adversarial",
+    "key_insight": "A black-box reduction approach",
+    "methodology": "A black-box reduction approach",
+    "key_findings": "We propose an algorithm that enjoys $O(sqrtT + CtextsfP)$ regret where $CtextsfP$ measures how adversarial"
+  }
+}
