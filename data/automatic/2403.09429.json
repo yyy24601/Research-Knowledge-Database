@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2403.09429",
+  "doi": null,
+  "title": "VISA: Variational Inference with Sequential Sample-Average Approximations",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "7bd1a081bccf4d0f23a25598",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2403.09429v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.09429v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.09429",
+  "source_sha256": "65b312226916e34233ee2c56a7e8e185f245d62e1dea3bc247ec0c3728480ef2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Variational inference with sequential sample-average approximation",
+    "research_question": "We present variational inference with sequential sample-average approximation (VISA)",
+    "motivation": "to reduce computational cost",
+    "conclusion": "We present variational inference with sequential sample-average approximation (VISA)",
+    "key_insight": "We present variational inference with sequential sample-average approximation (VISA)",
+    "methodology": "Sequential sample-average approximation",
+    "key_findings": "We present variational inference with sequential sample-average approximation (VISA)"
+  }
+}

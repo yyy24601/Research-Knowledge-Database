@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2501.10181",
+  "doi": null,
+  "title": "Improved learning rates in multi-unit uniform price auctions",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "84b929056b80348a3e6ea28c",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2501.10181v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.10181v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.10181",
+  "source_sha256": "fc0dd09ab87f2842dd0d59099499aa399884f6348542fde9253d27d442da05f3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new model of the bid space under bandit feedback.",
+    "research_problem": "A new modeling of the bid space",
+    "motivation": "A new modeling of the bid space",
+    "novelty": "A new modeling of the bid space",
+    "conclusion": "We propose a new model of the bid space.",
+    "research_gap": "A new modeling of the bid space",
+    "key_insight": "A new modeling of the bid space",
+    "contributions": "A new modeling of the bid space"
+  }
+}

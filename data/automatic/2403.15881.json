@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2403.15881",
+  "doi": null,
+  "title": "Fast and Unified Path Gradient Estimators for Normalizing Flows",
+  "year": 2024,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "8f2b0133b33f742143e4ecc4",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2403.15881v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.15881v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.15881",
+  "source_sha256": "ffd77e161c25955d521a33d1bd68685ef90c0d96bad0aa8c8cd242de87da67fa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A fast path gradient estimator for normalizing flows.",
+    "research_problem": "path gradient estimators for normalizing flows",
+    "research_question": "A fast path gradient estimator for normalizing flows",
+    "motivation": "A Fast Path Gradient Estimator for Normalizing Flows",
+    "novelty": "Fast path gradient estimator",
+    "key_insight": "path gradient estimators for normalizing flows",
+    "key_findings": "superior performance and reduced variance for several natural sciences applications"
+  }
+}

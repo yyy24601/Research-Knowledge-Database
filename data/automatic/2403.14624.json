@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2403.14624",
+  "doi": null,
+  "title": "MathVerse: Does Your Multi-modal LLM Truly See the Diagrams in Visual Math Problems?",
+  "year": 2024,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "919490df5652b99557af9ccb",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2403.14624v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.14624v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.14624",
+  "source_sha256": "0c638080314f0b2fb160826b962f64e7532ccbb99b1d648ddf25dc22f6e283a6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "MathVerse is an all-around visual math benchmark designed to evaluate multi-modal large language models.",
+    "motivation": "to provide unique insights to guide the future development of MLLMs"
+  }
+}

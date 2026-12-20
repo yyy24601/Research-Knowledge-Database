@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2404.11225",
+  "doi": null,
+  "title": "In-Context Learning State Vector with Inner and Momentum Optimization",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "904f5235aaa92f511289abc8",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2404.11225v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.11225v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.11225",
+  "source_sha256": "8b447dac47a1ad817b3c43c5c6dea7878c039ccfa87ed764ee30cc31577dd0d4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an optimization method for state vector representations of large language models.",
+    "motivation": "to improve state vectors"
+  }
+}

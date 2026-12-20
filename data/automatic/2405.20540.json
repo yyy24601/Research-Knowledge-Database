@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2405.20540",
+  "doi": null,
+  "title": "Fully Unconstrained Online Learning",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "720caba1659b5548cc40e732",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2405.20540v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.20540v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.20540",
+  "source_sha256": "632268ef08de2c8e5eaf934123320f41490354f2927e1675aaf61a1214e17783",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an algorithm that obtains regret $G|w_star|sqrtTlog(|w_star|GsqrtT) +",
+    "research_problem": "A learning algorithm that obtains regret $G|w_star|sqrtTlog(|w_star|GsqrtT) +",
+    "research_question": "We provide an online learning algorithm that obtains regret $G|w_star|sqrtTlog(|w_star|GsqrtT)",
+    "motivation": "to achieve sublinear regret",
+    "novelty": "This matches the optimal bound $G|w_star|sqrtT$ available with such knowledge (up to logarithmic factors), unless either $G$ or $G$ is",
+    "conclusion": "We provide an online learning algorithm that obtains regret $G|w_star|sqrtTlog(|w_star|GsqrtT)",
+    "key_insight": "A learning algorithm that obtains regret $G|w_star|sqrtTlog(|w_star|GsqrtT) +",
+    "contributions": "A learning algorithm that obtains regret $G|w_star|sqrtTlog(|w_star|GsqrtT) +",
+    "key_findings": "The optimal bound is a sublinear one"
+  }
+}

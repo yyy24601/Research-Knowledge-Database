@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2402.15776",
+  "doi": null,
+  "title": "Truly No-Regret Learning in Constrained MDPs",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "77da269df26f6e251c7cc58c",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2402.15776v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.15776v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.15776",
+  "source_sha256": "a91b8366c32c2677d84304807fe0b0a714bf81e7da03a04f8728f125366b021b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "We prove that our algorithm achieves sublinear regret without error cancellations.",
+    "contributions": "We prove that our algorithm achieves sublinear regret without error cancellations",
+    "key_findings": "We prove that our algorithm achieves sublinear regret without error cancellations."
+  }
+}

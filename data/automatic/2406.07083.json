@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2406.07083",
+  "doi": null,
+  "title": "Efficient Mixture Learning in Black-Box Variational Inference",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "7769fc9749ee48cb0a4bd34c",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2406.07083v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.07083v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.07083",
+  "source_sha256": "231ccc9a5a2677b856dffac74fd97dee61fc3f19c471cd3d3d7f3ca5fdf48d62",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel multiple impact sampling variable autoencoder for black box variational inference (BBVI) and propose a new estimator of the evidence lower bound for mixtures in BBVI.",
+    "research_problem": "Scalability of mixture distributions in black box variational inference",
+    "research_question": "We propose a novel Multiple Importance Sampling Variational Autoencoder (MISVAE) for mixtures in black box variational inference",
+    "motivation": "We propose a novel multiple impact sampling variable autoencoder for black box variational inference",
+    "conclusion": "We construct two new estimators of the evidence lower bound for mixtures in BBVI",
+    "research_gap": "We introduce the novel Multiple Importance Sampling Variational Autoencoder (MISVAE)",
+    "key_insight": "We construct two new estimators of the evidence lower bound for mixtures in black box variational inference",
+    "contributions": "We construct two new estimators of the evidence lower bound for mixtures in BBVI",
+    "methodology": "We construct two new estimators of the evidence lower bound for mixtures in BBVI",
+    "key_findings": "We construct two new estimators of the evidence lower bound for mixtures in BBVI"
+  }
+}

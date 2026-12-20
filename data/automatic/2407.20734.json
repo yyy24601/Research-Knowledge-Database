@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2407.20734",
+  "doi": null,
+  "title": "Efficient Pareto Manifold Learning with Low-Rank Structure",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "7f459dc5dc71838bb4726304",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2407.20734v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.20734v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.20734",
+  "source_sha256": "af25f832d847b1db486d9bdd66c8996ac4461190ac53871c540f987082c46f50",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to optimize performance across multiple tasks"
+  }
+}

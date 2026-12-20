@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2407.04271",
+  "doi": null,
+  "title": "Variational Partial Group Convolutions for Input-Aware Partial Equivariance of Rotations and Color-Shifts",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "80e2d5e71a15bca8aafa6ccf",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2407.04271v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.04271v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.04271",
+  "source_sha256": "04819e3a80e2fa5e5d1336e9b44828ff4fd74ef5af104e89f4f9a1ffc655f296",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Variational Partial G-CNN",
+    "motivation": "to improve the performance of Group Equivariant CNNs",
+    "novelty": "Variational Partial G-CNN",
+    "research_gap": "Variational Partial G-CNN",
+    "key_insight": "Variational Partial G-CNN",
+    "contributions": "Variational Partial G-CNN",
+    "methodology": "Variational Partial G-CNN",
+    "key_findings": "Variational Partial G-CNN"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2401.10480",
+  "doi": null,
+  "title": "Escape Sky-high Cost: Early-stopping Self-Consistency for Multi-step Reasoning",
+  "year": 2024,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "8b22dcec049efbe63b6128ba",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2401.10480v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.10480v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.10480",
+  "source_sha256": "66bfb87701c60323d63af63fb16fd2cf60a85feaba530f11088639c9f9268058",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a simple and scalable sampling process, textbfEarly-Stopping textbfSelf-textbfConsistency (ESC",
+    "research_problem": "A simple and scalable sampling process",
+    "research_question": "We propose a simple and scalable sampling process, textbfEarly-Stopping textbfSelf-textbfConsistency (ESC",
+    "motivation": "To reduce the cost of self-consistency without sacrificing performance",
+    "novelty": "textbfEarly-Stopping textbfSself-textbfConsistency (ESC)",
+    "conclusion": "We propose a simple and scalable sampling process, textbfEarly-Stopping textbfSelf-textbfConsistency (ESC",
+    "key_insight": "A simple and scalable sampling process, textbfEarly-Stopping textbfSelf-textbfConsistency (ESC)",
+    "contributions": "textbfEarly-Stopping textbfSelf-textbfConsistency (ESC)",
+    "methodology": "textbfEarly-Stopping textbfSelf-textbfConsistency (ESC)",
+    "key_findings": "textbfEarly-Stopping textbfSself-textbfConsistency (ESC)"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2403.03662",
+  "doi": null,
+  "title": "Harnessing Meta-Learning for Improving Full-Frame Video Stabilization",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "8e09be4bd223529db6c8c4c6",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2403.03662v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.03662v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.03662",
+  "source_sha256": "da4ba1adb3605b445273c23b2765d4eb792e2b3fa04621c1602cba977a44a5a7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "methodology": "adapting pixel-level synthesis solutions for video stabilization"
+  }
+}

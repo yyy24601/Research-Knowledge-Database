@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2402.17300",
+  "doi": null,
+  "title": "VoCo: A Simple-yet-Effective Volume Contrastive Learning Framework for 3D Medical Image Analysis",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "77941c220405f0b61f9ec74c",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2402.17300v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.17300v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.17300",
+  "source_sha256": "5738ad81a1a6f10ff7abdd9111f59c875416c860a4fb79ddd0175b281aaf1b1e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a simple yet effective Volume Contrast framework to leverage the contextual position priors for pre-training.",
+    "motivation": "to leverage contextual position priors for pre-training"
+  }
+}

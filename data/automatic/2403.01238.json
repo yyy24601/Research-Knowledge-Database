@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2403.01238",
+  "doi": null,
+  "title": "On the Road to Portability: Compressing End-to-End Motion Planner for Autonomous Driving",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "8f486540e8d2f7d01ff7830b",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2403.01238v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.01238v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.01238",
+  "source_sha256": "d386e74a01f5aacb15f6cc1240245e13be888ed919b29667c2734c8ad1c3f607",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose PlanKD, the first knowledge distillation framework designed for compressing end-to-end motion planners.",
+    "research_problem": "A knowledge distillation framework for compressing end-to-end motion planners",
+    "motivation": "To compress end-to-end motion planners",
+    "methodology": "A knowledge distillation framework"
+  }
+}

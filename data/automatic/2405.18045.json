@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2405.18045",
+  "doi": null,
+  "title": "Bridging Mini-Batch and Asymptotic Analysis in Contrastive Learning: From InfoNCE to Kernel-Based Losses",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "75a94946bef811a5a1f9b5e8",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2405.18045v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.18045v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.18045",
+  "source_sha256": "d5d2e7857ee1151d6ab07933b0a1ccd81b760fe370e329ea6bfe0c8d8b71da98",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel objective for contrastive learning that allows for the same minimisations when optimizing batch-level objectives or expectations asymptoticly.",
+    "research_problem": "A novel CL objective",
+    "research_question": "A novel CL objective",
+    "novelty": "A novel CL objective",
+    "conclusion": "We propose a novel CL objective, coined Decoupled Hyperspherical Energy Loss (DHEL).",
+    "methodology": "A novel CL objective",
+    "key_findings": "We propose a novel CL objective, coined Decoupled Hyperspherical Energy Loss (DHEL)."
+  }
+}

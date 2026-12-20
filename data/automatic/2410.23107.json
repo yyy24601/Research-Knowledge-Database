@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2410.23107",
+  "doi": null,
+  "title": "Decoupling Semantic Similarity from Spatial Alignment for Neural Networks",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "8d2194aa166ee57a167dcfda",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2410.23107v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.23107v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.23107",
+  "source_sha256": "d352a52b119aa376fbb568a772599de5b6e092e3669432610d36ffa0021af68f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a set-matching problem for semantic RSMs, which are invariant to spatial permutation.",
+    "research_problem": "A set-matching problem",
+    "research_question": "A set-matching problem",
+    "motivation": "A set-matching problem",
+    "novelty": "A set-matching problem",
+    "key_insight": "A set-matching problem",
+    "contributions": "A set-matching problem",
+    "methodology": "A set-matching problem",
+    "key_findings": "A set-matching problem"
+  }
+}

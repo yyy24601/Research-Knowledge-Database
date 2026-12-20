@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2409.19458",
+  "doi": null,
+  "title": "Scalable Fine-tuning from Multiple Data Sources: A First-Order Approximation Approach",
+  "year": 2024,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "81bc5ae9767a17c8d78815b6",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2409.19458v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.19458v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.19458",
+  "source_sha256": "3fd6874b5629fd0b36e363c53fe856897bdafa078f723ba2f840ddfb364a76c8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "We propose a gradient-based approximation for model fine-tuning performance without requiring repeated training.",
+    "key_findings": "We propose a gradient-based approximation for model fine-tuning performance without requiring repeated training."
+  }
+}

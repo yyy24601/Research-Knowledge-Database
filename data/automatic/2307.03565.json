@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2307.03565",
+  "doi": null,
+  "title": "MALIBO: Meta-learning for Likelihood-free Bayesian Optimization",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "8a1536d6a9cf2ab873c7b9fb",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2307.03565v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2307.03565v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2307.03565",
+  "source_sha256": "9120fc71cd5018ad4445206e673d92edeefc0379f0a426e5f8d8ecfd40a7e65c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to leverage knowledge from related tasks to optimize new tasks faster"
+  }
+}

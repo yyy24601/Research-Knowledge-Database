@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2403.18820",
+  "doi": null,
+  "title": "MetaCap: Meta-learning Priors from Multi-View Imagery for Sparse-view Human Performance Capture and Rendering",
+  "year": 2024,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "8fe1423fd0aaade3fe83ceec",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2403.18820v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.18820v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.18820",
+  "source_sha256": "72cacdc7511951a8839c9e7af6e5caa1d62c0f5b1ad0cb71edec6668e95ed200",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "MetaCap is a novel geometry recovery and novel view synthesis method for sparse multi-view video.",
+    "motivation": "meta-learn the radiance field weights"
+  }
+}

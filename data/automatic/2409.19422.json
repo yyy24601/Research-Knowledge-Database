@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2409.19422",
+  "doi": null,
+  "title": "Identifiable Shared Component Analysis of Unpaired Multimodal Mixtures",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "91995815bb087260c5d3e32b",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2409.19422v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.19422v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.19422",
+  "source_sha256": "3f3baaf1fa21000915fd9fd564ece1f2ecc2f75622de09e3842aede8699a2510",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A set of conditions for identifying shared components from multi-modal linear mixtures where cross-modality samples are unaligned.",
+    "research_problem": "Identifiability of shared components from multi-modal linear mixtures where cross-modality samples are unaligned",
+    "research_question": "Identifiability of shared components from multi-modal linear mixtures where cross-modality samples are unaligned",
+    "motivation": "to provide a framework for identifying shared components",
+    "novelty": "A distribution divergence minimization-based loss",
+    "key_insight": "A distribution divergence minimization-based loss",
+    "contributions": "Identifiability of shared components",
+    "methodology": "A distribution divergence minimization-based loss",
+    "key_findings": "A distribution divergence minimization-based loss"
+  }
+}

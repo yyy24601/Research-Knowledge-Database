@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2408.13320",
+  "doi": null,
+  "title": "Online Zero-Shot Classification with CLIP",
+  "year": 2024,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "80cc73ecba29392ec741c9ff",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2408.13320v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.13320v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.13320",
+  "source_sha256": "db561c97cab4e3cd8304e6b979c087199f8fb87985e92b84422f36d46c53e40a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel online zero-shot transfer scenario",
+    "motivation": "to improve the performance of real-world applications",
+    "research_gap": "A novel online zero-shot transfer scenario",
+    "key_insight": "A novel online zero-shot transfer scenario",
+    "methodology": "Online zero-shot transfer"
+  }
+}

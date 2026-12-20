@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2404.11825",
+  "doi": null,
+  "title": "Hypergraph Self-supervised Learning with Sampling-efficient Signals",
+  "year": 2024,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "876c6be55fc10846eac631c6",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2404.11825v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.11825v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.11825",
+  "source_sha256": "3812faee2307780fd8ad67b17b1ead7fc215c9ce33994c3d38ba71248edfc25e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "SE-HSSL is a hypergraph SSL framework with three sampling-efficient self-supervised signals.",
+    "motivation": "to improve the efficiency of sample utilization"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2405.15424",
+  "doi": null,
+  "title": "Smoothed Online Classification can be Harder than Batch Classification",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "79fadf1543a3888952005b70",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2405.15424v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.15424v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.15424",
+  "source_sha256": "6499ab5334011887c147bb2e285866196aabd5afe29f97449e014263faa2aa12",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Smoothed online classification can be harder than the iid batch setting under PAC model",
+    "research_question": "We study online classification under smoothed adversaries",
+    "motivation": "We study online classification under smoothed adversaries.",
+    "contributions": "We study online classification under smoothed adversaries"
+  }
+}

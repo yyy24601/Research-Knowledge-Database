@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2402.18813",
+  "doi": null,
+  "title": "Protein Multimer Structure Prediction via Prompt Learning",
+  "year": 2024,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "81b99f82bd66a37a7dadf84b",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2402.18813v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.18813v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.18813",
+  "source_sha256": "ae9824c7368e77060ead8ce42e9bc1e733aa779765c5588945500a7a118540d0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a pre-training and textbftextscPromptMSP, a pre-training and textbfPrompt tuning framework for textb",
+    "research_question": "We propose textbftextscPromptMSP, a pre-training and textbfPrompt tuning framework for textbfMultimer",
+    "motivation": "to extend the PPI knowledge to multimers of different scales",
+    "novelty": "We propose textbftextscPromptMSP, a pre-training and textbfPrompt tuning framework for textbfMultimer",
+    "conclusion": "We propose textbftextscPromptMSP, a pre-training and textbfPrompt tuning framework for textbfMultimer",
+    "research_gap": "We propose textbftextscPromptMSP, a pre-training and textbfPrompt tuning framework for textbfMultimer",
+    "contributions": "We propose textbftextscPromptMSP, a pre-training and textbfPrompt tuning framework for textbfMultimer",
+    "key_findings": "We propose textbftextscPromptMSP, a pre-training and textbfPrompt tuning framework for textbfMultimer"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2407.02880",
+  "doi": null,
+  "title": "Knowledge Composition using Task Vectors with Learned Anisotropic Scaling",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "7e7ad4384b8f0a10adcee2bb",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2407.02880v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.02880v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.02880",
+  "source_sha256": "fb461fd7257a103af5b10120d58766ad67eab3f86ac9cc234897cebffaacf2ce",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel linear combination of parameter blocks with different learned coefficients",
+    "motivation": "A novel method for learning and scalability of knowledge transfer",
+    "novelty": "A TLAS algorithm that linearly combines parameter blocks with different learned coefficients",
+    "research_gap": "A novel linear combination of parameter blocks with different learned coefficients",
+    "key_insight": "A novel linear combination of parameter blocks with different learned coefficients"
+  }
+}

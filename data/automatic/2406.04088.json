@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2406.04088",
+  "doi": null,
+  "title": "Deterministic Uncertainty Propagation for Improved Model-Based Offline Reinforcement Learning",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "8119bd125f1f9f1c6ed9ce5d",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2406.04088v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.04088v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.04088",
+  "source_sha256": "1dea25a0cc51181720001c96f79168b9a45263a0a6b0834d6f3abea9cf225681",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "contributions": "Moment Matching Offline Model-Based Policy Optimization"
+  }
+}

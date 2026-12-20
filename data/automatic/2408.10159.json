@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2408.10159",
+  "doi": null,
+  "title": "Customizing Language Models with Instance-wise LoRA for Sequential Recommendation",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "91942afe196e6e5c312ce973",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2408.10159v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.10159v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.10159",
+  "source_sha256": "c02477fdfec929de50abd92c2f888c60ecfc9a6a28597fca6a31b4ba9895a950",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Instance-wise LoRA (iLoRA) to improve sequential recommendation accuracy and predict the next interaction item based on user behavior sequences.",
+    "motivation": "to improve sequential recommendation accuracy",
+    "conclusion": "We propose Instance-wise LoRA (iLoRA)"
+  }
+}

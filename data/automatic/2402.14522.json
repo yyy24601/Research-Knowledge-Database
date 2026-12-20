@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2402.14522",
+  "doi": null,
+  "title": "Towards Unified Task Embeddings Across Multiple Models: Bridging the Gap for Prompt-Based Large Language Models and Beyond",
+  "year": 2024,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning",
+    "multi-task-learning"
+  ],
+  "paper_id": "85430cc49a5fac82eb086741",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2402.14522v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.14522v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.14522",
+  "source_sha256": "372a24f0c4266650f826e3ea88b0c8016a8ce60e44a0199b4112173caba67bd3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Task embeddings in the era of LLMs"
+  }
+}

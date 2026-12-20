@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2406.04426",
+  "doi": null,
+  "title": "DeTra: A Unified Model for Object Detection and Trajectory Forecasting",
+  "year": 2024,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "73b70e2c95e90cd7fdb4a973",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2406.04426v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.04426v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.04426",
+  "source_sha256": "b0a15fdd48b21aa71f7612dfcb2b573db71e3c411810c3bbd45969fcf573639a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel model for object detection and trajectory forecasting",
+    "research_question": "Object Detection and Trajectory Forecasting",
+    "motivation": "to tackle the task of object detection and trajectory forecasting"
+  }
+}

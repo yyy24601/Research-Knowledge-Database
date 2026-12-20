@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2402.05758",
+  "doi": null,
+  "title": "Latent variable model for high-dimensional point process with structured missingness",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "8726ea70580dce0f2d081c01",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2402.05758v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.05758v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.05758",
+  "source_sha256": "695e5b4d9a920f8dacd6d41a456b48fae787530783bf29ebba89fe9e9be8797a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "methodology": "A flexible and efficient latent-variable model"
+  }
+}

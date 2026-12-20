@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2406.17863",
+  "doi": null,
+  "title": "What type of inference is planning?",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "7974a05891e58c3f8a313ea4",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2406.17863v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.17863v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.17863",
+  "source_sha256": "df807ebfe425adc8574e98624fafbef704c4dbb25d477dffcb0b21bf5a1f3b0b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to prove that planning corresponds exactly to a different set of weights"
+  }
+}

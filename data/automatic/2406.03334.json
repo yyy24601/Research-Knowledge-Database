@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2406.03334",
+  "doi": null,
+  "title": "Reparameterization invariance in approximate Bayesian inference",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "7a3a43c317ef87b18922ea6e",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2406.03334v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.03334v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.03334",
+  "source_sha256": "6537cda6683316556879fda2e29fc449751ad3e3675b15ea906d456cbd71a2ea",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new geometric view of reparameterization that explains the success of linearization.",
+    "novelty": "We propose a new geometric view of reparameterization and propose a Riemannian diffusion process for the linearization of the Laplace approximation.",
+    "key_insight": "We propose a new geometric view of reparameterization and propose a Riemannian diffusion process for the linearization of Bayesian neural networks.",
+    "methodology": "A Riemannian diffusion process",
+    "key_findings": "We propose a new geometric view of reparameterization from which we explain the success of linearization."
+  }
+}

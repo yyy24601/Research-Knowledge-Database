@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2406.04843",
+  "doi": null,
+  "title": "Variational Flow Matching for Graph Generation",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "91f264898ae5be95d208e138",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2406.04843v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.04843v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.04843",
+  "source_sha256": "eee62529a68ea4104973e54f4264c9fcd60e7b69d0bdad96758e08bb1fa8dd02",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We develop a flow matching method for categorical data.",
+    "motivation": "We present a formulation of flow matching as variational inference"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2401.05675",
+  "doi": null,
+  "title": "Parrot: Pareto-optimal Multi-Reward Reinforcement Learning Framework for Text-to-Image Generation",
+  "year": 2024,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "8e19d6c3250d8fc41e05c630",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2401.05675v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.05675v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.05675",
+  "source_sha256": "4ef59b80fe79ac61312cee435d9b40cc40b89a6bc1663b058f3dcf7119c6a41c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Parrot is a novel multi-reward optimization algorithm that jointly optimizes the T2I model and a prompt expansion network.",
+    "motivation": "to improve image quality"
+  }
+}

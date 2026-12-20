@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2404.14471",
+  "doi": null,
+  "title": "Narrative Action Evaluation with Prompt-Guided Multimodal Interaction",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "87c0d79f0b76f80f2b5eb67d",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2404.14471v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.14471v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.14471",
+  "source_sha256": "a86d9e26c96fcde8a10df160488ea390f647a905266cd38ec42f24051e452a95",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel multimodal interaction framework for narrative action evaluation.",
+    "research_question": "A novel problem called narrative action evaluation",
+    "motivation": "to generate professional commentary that evaluates the execution of an action",
+    "novelty": "A prompt-guided multimodal interaction framework",
+    "conclusion": "A prompt-guided multimodal interaction framework",
+    "research_gap": "A novel multi-task learning framework",
+    "key_insight": "A prompt-guided multimodal interaction framework",
+    "contributions": "A novel multi-task learning framework for narrative action evaluation",
+    "methodology": "A prompt-guided multimodal interaction framework",
+    "key_findings": "A novel multimodal interaction framework for narrative action evaluation"
+  }
+}

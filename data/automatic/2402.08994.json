@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2402.08994",
+  "doi": null,
+  "title": "CLIP-MUSED: CLIP-Guided Multi-Subject Visual Neural Information Semantic Decoding",
+  "year": 2024,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "7797ffa5c89bd42ae63e8f56",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2402.08994v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.08994v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.08994",
+  "source_sha256": "bc3f62198e0ee246b53cff0a7eddb16d9aab349cd1b045c1a921ae30a2bb4e79",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A method for multi-subject decoding of visual neural information",
+    "research_question": "A method for multi-subject decoding",
+    "motivation": "to overcome the limitations of single-subject decoding methods",
+    "research_gap": "A CLIP-guided Multi-sUbject Visual Neural Information SEmantic Decoding method",
+    "contributions": "A method for multi-subject decoding",
+    "key_findings": "A CLIP-guided Multi-sUbject Visual Neural Information SEmantic Decoding method"
+  }
+}

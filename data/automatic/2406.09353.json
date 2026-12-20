@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2406.09353",
+  "doi": null,
+  "title": "Enhancing Domain Adaptation through Prompt Gradient Alignment",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "domain-adaptation",
+    "gradient-conflict"
+  ],
+  "paper_id": "751cce3488484ccc013a556d",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2406.09353v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.09353v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.09353",
+  "source_sha256": "a0be2b7ad2d94fbe3f156a28b3256993e7376f2c8dc589fcf7bc240d43f2177a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to train a domain-invariant feature extractor",
+    "methodology": "A gradient update procedure"
+  }
+}
