@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2605.17285",
+  "doi": null,
+  "title": "UNR-Explainer: Counterfactual Explanations for Unsupervised Node Representation Learning Models",
+  "year": 2024,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "graph-learning",
+    "representation-learning"
+  ],
+  "paper_id": "ac1a392b3928fbf513211986",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2605.17285v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.17285v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.17285",
+  "source_sha256": "d4f67c9edef236c2f990d862cadd61fe2c048042a42e2f3046b45997f4585f42",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We introduce a method for generating counterfactual explanations in unsupervised node representation learning.",
+    "research_problem": "We introduce a method for generating counterfactual explanations in unsupervised node representation learning",
+    "research_question": "We introduce a method for generating counterfactual explanations in unsupervised node representation learning",
+    "motivation": "to bridge the gap",
+    "conclusion": "We introduce a method for generating expressive counterfactual explanations in unsupervised node representation learning",
+    "key_insight": "A method for generating counterfactual explanations in unsupervised node representation learning"
+  }
+}

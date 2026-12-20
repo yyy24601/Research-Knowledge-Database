@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2402.09345",
+  "doi": null,
+  "title": "InfoRM: Mitigating Reward Hacking in RLHF via Information-Theoretic Reward Modeling",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "a239c2b2fc2743da263e17e1",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2402.09345v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.09345v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.09345",
+  "source_sha256": "5390c8091689698459aefb7263e97dcde04f8275dbfefbf6e89ac04519a5b95d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A framework for reward modeling",
+    "motivation": "to improve reward modeling",
+    "novelty": "A framework for reward modeling",
+    "contributions": "A framework for reward modeling"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2406.11129",
+  "doi": null,
+  "title": "Neural Lineage",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "9ccc5b40577c5f6dee1a00f7",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2406.11129v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.11129v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.11129",
+  "source_sha256": "6ff0bbc8864eee121d85d833927c7f7dc03ce1aa010af0a39af1cafd82b1b9e5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel task known as neural lineage detection",
+    "research_question": "A novel task known as neural lineage detection",
+    "novelty": "A novel task known as neural lineage detection",
+    "conclusion": "We propose two approaches to address this task, namely a learning-free approach and a learning-based lineage detector.",
+    "key_insight": "A novel task known as neural lineage detection",
+    "contributions": "A novel task known as neural lineage detection",
+    "methodology": "A learning-free approach",
+    "key_findings": "A novel task known as neural lineage detection"
+  }
+}

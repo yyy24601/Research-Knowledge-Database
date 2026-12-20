@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2404.00225",
+  "doi": null,
+  "title": "Heterogeneous Contrastive Learning for Foundation Models and Beyond",
+  "year": 2024,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "ace75a79a659c480a8dbcd78",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2404.00225v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.00225v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.00225",
+  "source_sha256": "a6a6b5d3d03484ec2b1df0c0ac22e6aa843f2a3813558b71b73ccfb7d36e97a3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive survey on heterogeneous contrastive learning for foundation models.",
+    "research_problem": "A thorough survey on heterogeneous contrastive learning for foundation models",
+    "research_question": "A thorough survey on heterogeneous contrastive learning for foundation models",
+    "motivation": "to explore the current landscape of heterogeneous contrastive learning for foundation models",
+    "novelty": "A thorough survey on heterogeneous contrastive learning for foundation models",
+    "conclusion": "A thorough survey on heterogeneous contrastive learning for foundation models",
+    "key_insight": "A thorough survey on heterogeneous contrastive learning for foundation models",
+    "contributions": "A thorough survey on heterogeneous contrastive learning for foundation models",
+    "methodology": "A thorough survey on heterogeneous contrastive learning for foundation models",
+    "key_findings": "A thorough survey on heterogeneous contrastive learning for foundation models"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2406.10775",
+  "doi": null,
+  "title": "A Rate-Distortion View of Uncertainty Quantification",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "ad954d7462223b52b71f9c13",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2406.10775v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.10775v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.10775",
+  "source_sha256": "ec94c580024a5bb35682a5fac9463be7f608d50302fe20181c6babeb88e3d894",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We introduce Distance Aware Bottleneck (DAB) to enrich deep neural networks with this property.",
+    "research_problem": "A new method for enriching deep neural networks with this property",
+    "research_question": "A new method for enriching deep neural networks with this property",
+    "motivation": "A new method for enriching deep neural networks with this property",
+    "novelty": "A new method for enriching deep neural networks with this property",
+    "conclusion": "A new method for enriching deep neural networks with this property",
+    "research_gap": "A new method for enriching deep neural networks with this property",
+    "key_insight": "A new method for enriching deep neural networks with this property",
+    "contributions": "A new method for enriching deep neural networks with this property",
+    "methodology": "A new method for enriching deep neural networks with this property",
+    "key_findings": "A new method for enriching deep neural networks with this property"
+  }
+}

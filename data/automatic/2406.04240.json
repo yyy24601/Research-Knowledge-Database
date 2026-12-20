@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2406.04240",
+  "doi": null,
+  "title": "Hypernetworks for Personalizing ASR to Atypical Speech",
+  "year": 2024,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "93490ab8b1684d8b357edb97",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2406.04240v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.04240v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.04240",
+  "source_sha256": "84ae2271072ef9f1694bd85c6539b76468f678fb0c38e1fe74aa8c1fa0c34613",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a meta-learned hypernetwork to adapt to atypical speech characteristics.",
+    "research_problem": "Parameter-efficient fine-tuning for personalizing automatic speech recognition",
+    "research_question": "Parameter-efficient fine-tuning",
+    "motivation": "Parameter-efficient fine-tuning for personalizing automatic speech recognition",
+    "research_gap": "Parameter-efficient fine-tuning",
+    "key_insight": "Parameter-efficient fine-tuning",
+    "contributions": "Parameter-efficient fine-tuning",
+    "methodology": "Parameter-efficient fine-tuning"
+  }
+}

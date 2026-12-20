@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2404.01123",
+  "doi": null,
+  "title": "CLIPtone: Unsupervised Learning for Text-based Image Tone Adjustment",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "adb201705b2652bc8ffc64ba",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2404.01123v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.01123v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.01123",
+  "source_sha256": "58616b2fab0cc68beae2e902eaee4ac110f233da86ee0778874119b515306ea7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to surmount the intrinsic challenges of supervised learning"
+  }
+}

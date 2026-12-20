@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2405.17897",
+  "doi": null,
+  "title": "$C^2M^3$: Cycle-Consistent Multi-Model Merging",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "add998e6e77d17020397315b",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2405.17897v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.17897v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.17897",
+  "source_sha256": "8533bd5ded3f68f47d6d5c564beb1f8a94223aeb0f26ca0d85c75581d70f58bb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a data-free method for merging neural networks in weight space.",
+    "motivation": "A data-free method for merging neural networks in weight space"
+  }
+}

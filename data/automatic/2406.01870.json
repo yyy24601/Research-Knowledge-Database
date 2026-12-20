@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2406.01870",
+  "doi": null,
+  "title": "Understanding Stochastic Natural Gradient Variational Inference",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "b617a58cc238ce94d7d6448f",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2406.01870v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.01870v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.01870",
+  "source_sha256": "27b25665a00cbb57f63494f22b263a2e99ab6e53aed65c59a21594b212b425b7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a non-asymptotic convergence rate of stochastic natural gradient variational inference.",
+    "research_problem": "We aim to lessen this gap and provide a better understanding",
+    "research_question": "We aim to lessen this gap and provide a better understanding",
+    "motivation": "We aim to lessen this gap and provide a better understanding",
+    "novelty": "Non-asymptotic convergence rate of stochastic NGVI",
+    "conclusion": "We propose a non-asymptotic convergence rate of stochastic natural gradient variational inference",
+    "key_insight": "We aim to lessen this gap and provide a better understanding",
+    "contributions": "We aim to lessen this gap and provide a better understanding",
+    "methodology": "Stochastic natural gradient variational inference",
+    "key_findings": "We propose a non-asymptotic convergence rate of stochastic natural gradient variational inference"
+  }
+}

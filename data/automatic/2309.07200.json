@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2309.07200",
+  "doi": null,
+  "title": "Latent Representation and Simulation of Markov Processes via Time-Lagged Information Bottleneck",
+  "year": 2024,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "b9107d89c41114b734ee2728",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2309.07200v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2309.07200v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2309.07200",
+  "source_sha256": "7c65527f822e10c3776464f16d6e783c4fb2af0240d749a9f37d025fb9820a6d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A time-lagged information bottleneck",
+    "motivation": "To simplify the simulation task and minimize the inference error",
+    "research_gap": "A time-lagged information bottleneck",
+    "key_insight": "A time-lagged information bottleneck",
+    "contributions": "A time-lagged information bottleneck",
+    "methodology": "A time-lagged information bottleneck",
+    "key_findings": "We propose Time-lagged Information Bottleneck (T-IB)"
+  }
+}

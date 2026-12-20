@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2407.16125",
+  "doi": null,
+  "title": "Diffusion Prior-Based Amortized Variational Inference for Noisy Inverse Problems",
+  "year": 2024,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "ab8387c50ece62dbec6cdc08",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2407.16125v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.16125v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.16125",
+  "source_sha256": "68a72187c76bd8172bed8e9b0f8e337eb2c061aa1984c7831828e8be505c24d7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Diffusion prior-based Amortized Variational Inference",
+    "research_question": "Diffusion prior-based Amortized Variational Inference",
+    "motivation": "to solve inverse problems",
+    "conclusion": "Diffusion prior-based Amortized Variational Inference",
+    "research_gap": "Diffusion prior-based Amortized Variational Inference",
+    "key_insight": "Diffusion prior-based Amortized Variational Inference",
+    "contributions": "Diffusion prior-based Amortized Variational Inference",
+    "methodology": "Diffusion prior-based Amortized Variational Inference",
+    "key_findings": "Diffusion prior-based Amortized Variational Inference"
+  }
+}

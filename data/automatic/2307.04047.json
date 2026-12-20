@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2307.04047",
+  "doi": null,
+  "title": "Threshold-Consistent Margin Loss for Open-World Deep Metric Learning",
+  "year": 2024,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "metric-learning"
+  ],
+  "paper_id": "adcc9bfedd92d08e7b005ce7",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2307.04047v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2307.04047v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2307.04047",
+  "source_sha256": "04fec1085e8c0329a2e615979a0f561b67d646c35c5b2dea2fc87f1eb327eea0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We define threshold inconsistency as threshold inconsistency",
+    "motivation": "To measure threshold inconsistency",
+    "key_insight": "Threshold-Consistent Margin loss",
+    "contributions": "Threshold-Consistent Margin loss",
+    "methodology": "Threshold-Consistent Margin loss"
+  }
+}

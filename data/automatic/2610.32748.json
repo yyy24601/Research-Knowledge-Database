@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2610.32748",
+  "doi": "10.52202/079017-0247",
+  "title": "On the Identifiability of Hybrid Deep Generative Models: Meta-Learning as a Solution",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "a4c102c130a9dcf6ee91b9de",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2610.32748v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.32748v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.32748",
+  "source_sha256": "72610d2a3847da589ba48ac6cdad35b4d78ac0f9698712a7f3513187e7d164ad",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "The identifiability of hybrid deep generative models has not yet been theoretically probed or established.",
+    "research_problem": "The identifiability of hybrid-DGMs",
+    "research_question": "The identifiability of hybrid-DGMs",
+    "motivation": "Theoretical probe into the identifiability of hybrid-DGMs",
+    "novelty": "The identifiability of hybrid-DGMs",
+    "conclusion": "The identifiability of hybrid-DGMs",
+    "research_gap": "Identifiability of hybrid-DGMs",
+    "key_insight": "Identifiability of hybrid-DGMs",
+    "contributions": "The identifiability of hybrid-DGMs",
+    "key_findings": "The identifiability of hybrid-DGMs"
+  }
+}

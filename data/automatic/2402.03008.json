@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2402.03008",
+  "doi": null,
+  "title": "Diffusive Gibbs Sampling",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "af82a601ca4eae4565c9bf77",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2402.03008v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.03008v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.03008",
+  "source_sha256": "b2abb6ee1d0e5a5d71fb424c51cb0bfb5d32f3d6b836d60f3a7e6ed1e84d65db",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "We propose Diffusive Gibbs Sampling (DiGS)"
+  }
+}

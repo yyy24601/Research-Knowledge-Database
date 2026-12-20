@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2405.14226",
+  "doi": null,
+  "title": "Variational Delayed Policy Optimization",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "b35d9473c0f978de445059fd",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2405.14226v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.14226v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.14226",
+  "source_sha256": "740d90556e29ac33b00850b89d31a69fe0b6db9fc0ae022cc70e463914429e03",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Variational Delayed Policy Optimization (VDPO) improves learning efficiency without sacrificing performance.",
+    "research_problem": "Variational Delayed Policy Optimization",
+    "motivation": "to improve learning efficiency without sacrificing performance",
+    "novelty": "Variational Delayed Policy Optimization",
+    "conclusion": "Variational Delayed Policy Optimization",
+    "key_insight": "Variational Delayed Policy Optimization",
+    "contributions": "Variational Delayed Policy Optimization",
+    "methodology": "Variational Delayed Policy Optimization",
+    "key_findings": "Variational Delayed Policy Optimization"
+  }
+}

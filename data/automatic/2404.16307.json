@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2404.16307",
+  "doi": null,
+  "title": "Boosting Model Resilience via Implicit Adversarial Data Augmentation",
+  "year": 2024,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "a36c6f5591cbf421723ec98a",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2404.16307v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.16307v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.16307",
+  "source_sha256": "4faecbe6f78c8cd0baf28606c595ac0d7453e5235635c2d32e9411797a2a8ab9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve model performance"
+  }
+}

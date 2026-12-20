@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2502.05547",
+  "doi": null,
+  "title": "Dual Defense: Enhancing Privacy and Mitigating Poisoning Attacks in Federated Learning",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "a5c902fe415a0f5a7ccf87ab",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2502.05547v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.05547v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.05547",
+  "source_sha256": "52a0624e25c4e735bd80942447e7b96d322753579213ed0f07229121b5b961fc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Dual Defense Federated learning (DDFed) is a novel framework for federated learning that effectively protects model privacy and mitigates poisoning attacks.",
+    "research_problem": "Dual Defense Federated learning",
+    "research_question": "Dual Defense Federated learning",
+    "motivation": "To overcome impractical assumption of non-colluding two-server setups",
+    "novelty": "Dual Defense Federated learning",
+    "conclusion": "Dual Defense Federated learning (DDFed) effectively protects model privacy and mitigates poisoning attacks",
+    "key_insight": "Dual Defense Federated learning",
+    "contributions": "Dual Defense Federated learning",
+    "methodology": "Dual Defense Federated learning",
+    "key_findings": "Dual Defense Federated learning"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2411.10293",
+  "doi": null,
+  "title": "RETR: Multi-View Radar Detection Transformer for Indoor Perception",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "98496e63698dae7cb31d9f74",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2411.10293v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2411.10293v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2411.10293",
+  "source_sha256": "a2b3e843bb0bbed9495af91e90cd05d9c967c93f45537b9725da8a56ba738efe",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The multi-view radar setting",
+    "motivation": "to improve indoor radar perception",
+    "conclusion": "We propose Radar dEtection TRansformer (RETR)",
+    "research_gap": "a tri-plane loss from both radar and camera coordinates",
+    "key_findings": "We propose Radar dEtection TRansformer (RETR)"
+  }
+}

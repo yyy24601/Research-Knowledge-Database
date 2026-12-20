@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2403.10252",
+  "doi": null,
+  "title": "Region-aware Distribution Contrast: A Novel Approach to Multi-Task Partially Supervised Learning",
+  "year": 2024,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "b7969af360f21b1cef44d25f",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2403.10252v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.10252v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.10252",
+  "source_sha256": "2e2b82f580223c36623467e96594e954dfd63bcd6a5b77cd7024ad46bb54397b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new approach to multi-task dense prediction.",
+    "research_question": "A new approach to multi-task dense prediction",
+    "motivation": "to improve multi-task dense prediction",
+    "novelty": "Segment Anything Model (SAM)",
+    "contributions": "Segment Anything Model (SAM)",
+    "key_findings": "A new approach to pixel-wise multi-task dense prediction"
+  }
+}

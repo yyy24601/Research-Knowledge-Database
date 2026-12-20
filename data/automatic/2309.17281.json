@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2309.17281",
+  "doi": null,
+  "title": "Information Flow in Self-Supervised Learning",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "af4b0d83d47406037512b61a",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2309.17281v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2309.17281v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2309.17281",
+  "source_sha256": "92f53114f65fa2e349b3ce3a3f1a46325586a3cdd177bd9f5b94fa273f853fd8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Matrix Variational Masked Auto-Encoder",
+    "research_question": "Matrix Variational Masked Auto-Encoder",
+    "motivation": "to explore the category of single-branch algorithms",
+    "novelty": "Matrix Variational Masked Auto-Encoder",
+    "conclusion": "We introduce the Matrix Variational Masked Auto-Encoder (M-MAE)",
+    "key_insight": "Matrix Variational Masked Auto-Encoder",
+    "contributions": "Matrix Variational Masked Auto-Encoder",
+    "methodology": "Matrix Variational Masked Auto-Encoder",
+    "key_findings": "Matrix Variational Masked Auto-Encoder"
+  }
+}

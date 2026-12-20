@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2405.14170",
+  "doi": null,
+  "title": "Large Language Models-guided Dynamic Adaptation for Temporal Knowledge Graph Reasoning",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "ae540d03e50b84ce74559e95",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2405.14170v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.14170v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.14170",
+  "source_sha256": "7231a8146a96e9b3fbaf7c677acd4698fec9243962909296a7938e78f4cd148c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A Large Language Model-guided Dynamic Adaptation (LLM-DA) method for Temporal Knowledge Graph Reasoning",
+    "research_question": "A Large Language Models-guided Dynamic Adaptation method for Temporal Knowledge Graph Reasoning",
+    "motivation": "A method for Temporal Knowledge Graph Reasoning",
+    "novelty": "A Large Language Models-guided Dynamic Adaptation (LLM-DA) method for Temporal Knowledge Graph Reasoning",
+    "research_gap": "A Large Language Models-guided Dynamic Adaptation (LLM-DA) method for Temporal Knowledge Graph Reasoning",
+    "key_insight": "A Large Language Models-guided Dynamic Adaptation (LLM-DA) method for Temporal Knowledge Graph Reasoning",
+    "contributions": "A Large Language Model-guided Dynamic Adaptation method for Temporal Knowledge Graph Reasoning"
+  }
+}

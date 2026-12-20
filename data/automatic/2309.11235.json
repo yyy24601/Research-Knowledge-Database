@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2309.11235",
+  "doi": null,
+  "title": "OpenChat: Advancing Open-source Language Models with Mixed-Quality Data",
+  "year": 2024,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "b95f1e97b20d035ce934888c",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2309.11235v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2309.11235v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2309.11235",
+  "source_sha256": "892cbc961f08c7a5938ddb131dc09ac4c7794c17174365405d57a2aed9064ea3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to advance open-source language models with mixed-quality data"
+  }
+}

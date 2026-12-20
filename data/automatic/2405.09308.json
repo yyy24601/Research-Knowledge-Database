@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2405.09308",
+  "doi": null,
+  "title": "TimeX++: Learning Time-Series Explanations with Information Bottleneck",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "9e35df2a21b829de60744001",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2405.09308v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.09308v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.09308",
+  "source_sha256": "ee5a5b1b7cc0827fc814a4b7581af403f829e700f91601b2ab3311a1dc83f6b2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A simple yet practical objective function for time series explainable learning.",
+    "motivation": "to improve explanation quality for time series data",
+    "novelty": "A simple yet practical objective function for time series explainable learning",
+    "research_gap": "A simple yet practical objective function for time series explainable learning",
+    "contributions": "A practical objective function for time series explainable learning"
+  }
+}

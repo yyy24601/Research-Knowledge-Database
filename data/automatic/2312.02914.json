@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2312.02914",
+  "doi": null,
+  "title": "Unsupervised Video Domain Adaptation with Masked Pre-Training and Collaborative Self-Training",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "bbab38b606e4ec439cc01797",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2312.02914v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2312.02914v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2312.02914",
+  "source_sha256": "abb2f4b7767577cd697433aa0eaaf52c5f02693265a877fc4285bee26dd2a1de",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an image teacher model for video action recognition.",
+    "research_question": "The problem of unsupervised domain adaptation for video action recognition",
+    "motivation": "to improve video action recognition",
+    "novelty": "A self-training method for video action recognition",
+    "key_insight": "A self-training method for video action recognition",
+    "contributions": "A self-training approach to video action recognition",
+    "methodology": "A self-training method for video action recognition"
+  }
+}

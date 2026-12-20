@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2403.09176",
+  "doi": null,
+  "title": "Switch Diffusion Transformer: Synergizing Denoising Tasks with Sparse Mixture-of-Experts",
+  "year": 2024,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "9691ca96b361e3c4b64078c5",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2403.09176v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.09176v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.09176",
+  "source_sha256": "e408528ac02952fe8950095757eab2bf2d2c54077bde083bff8316cea433a83e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a method for constructing a synergistic denoising path for a multi-task learning model.",
+    "motivation": "To improve image quality and convergence rate"
+  }
+}

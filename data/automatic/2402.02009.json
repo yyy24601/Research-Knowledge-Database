@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2402.02009",
+  "doi": null,
+  "title": "Robust Multi-Task Learning with Excess Risks",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "b172823d1281acfae7dc44f3",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2402.02009v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.02009v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.02009",
+  "source_sha256": "942b6b124cd7acbef28fbf732b12698f80a2d00c7c435fe2e7137d291921b436",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an excess risk-based task balancing method that updates task weights by their distances to convergence instead of adaptive weights.",
+    "research_problem": "Excess risk-based task balancing",
+    "motivation": "Excess risk-based task balancing",
+    "conclusion": "We propose Multi-Task Learning with Excess Risks (ExcessMTL)",
+    "research_gap": "Excess risk-based task balancing",
+    "key_insight": "Multi-Task Learning with Excess Risks",
+    "key_findings": "ExcessMTL achieves convergence guarantees and Pareto stationarity"
+  }
+}

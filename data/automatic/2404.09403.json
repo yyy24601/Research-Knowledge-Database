@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2404.09403",
+  "doi": null,
+  "title": "Neuro-Inspired Information-Theoretic Hierarchical Perception for Multimodal Learning",
+  "year": 2024,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "b49ce20e1b30018395a478c5",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2404.09403v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.09403v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.09403",
+  "source_sha256": "7b9f84613443810254df64edd9164e7585047f220c3241114f27347ee270820e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We develop the Information-Theoretic Hierarchical Perception model, which utilizes the concept of information bottleneck.",
+    "research_problem": "Information-Theoretic Hierarchical Perception",
+    "research_question": "The Information-Theoretic Hierarchical Perception (ITHP) model",
+    "conclusion": "We develop the Information-Theoretic Hierarchical Perception model, which utilizes the concept of information bottleneck.",
+    "key_insight": "Information-Theoretic Hierarchical Perception",
+    "contributions": "Information-Theoretic Hierarchical Perception",
+    "methodology": "Information-Theoretic Hierarchical Perception"
+  }
+}

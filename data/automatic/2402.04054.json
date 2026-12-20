@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2402.04054",
+  "doi": null,
+  "title": "More Flexible PAC-Bayesian Meta-Learning by Learning Learning Algorithms",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "b9c1a8b24b3025ec136dfbf0",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2402.04054v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.04054v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.04054",
+  "source_sha256": "7da8f6c5baabbe7404d4714d4c3da684056f0dbccc91d42c2a7dbc774d9e7f71",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the prediction quality in practical meta-learning mechanisms"
+  }
+}

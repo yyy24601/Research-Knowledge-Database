@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2407.13771",
+  "doi": null,
+  "title": "Training-Free Model Merging for Multi-target Domain Adaptation",
+  "year": 2024,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "b562db8b34727b17fb814688",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2407.13771v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.13771v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.13771",
+  "source_sha256": "86ca23f3cd4fac94360809be1c3086e8d63fb79ec3d2835a4a1801f376bd6b6d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a method for merging model parameters and merging model buffers.",
+    "research_problem": "Multi-target domain adaptation of scene understanding models",
+    "motivation": "to study multi-target domain adaptation of scene understanding models",
+    "research_gap": "Adaptation of scene understanding models",
+    "key_insight": "Merging model parameters and merging model buffers",
+    "contributions": "We study multi-target domain adaptation of scene understanding models",
+    "methodology": "merging model parameters and merging model buffers"
+  }
+}

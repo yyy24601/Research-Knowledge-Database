@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2401.00308",
+  "doi": null,
+  "title": "On Sparse Canonical Correlation Analysis",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "9c43544e21b89207c52e0e6f",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2401.00308v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.00308v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.00308",
+  "source_sha256": "74cdb13a89746368ae8b680927e90605b821de2c31cb8feb7d8cf5bf78070bd3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A combinatorial formulation of Sparse Canonical Correlation Analysis that generalizes three well-known sparse optimization problems",
+    "research_problem": "Sparse Canonical Correlation Analysis",
+    "research_question": "Sparse Canonical Correlation Analysis",
+    "motivation": "to develop strong formulations and efficient algorithms",
+    "novelty": "The proposed formulations and algorithms are based on the NP-hard problem classification.",
+    "key_insight": "Sparse Canonical Correlation Analysis",
+    "contributions": "Sparse Canonical Correlation Analysis"
+  }
+}

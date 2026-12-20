@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2403.08161",
+  "doi": null,
+  "title": "LAFS: Landmark-based Facial Self-supervised Learning for Face Recognition",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "b71ef8d6cfa017e1a09d1bc8",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2403.08161v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.08161v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.08161",
+  "source_sha256": "34427e5f9633ae853014f8e6a935b8eb12be8e57ebd2db3cc4bda225403aa096",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A recent finding that faces are unlabeled",
+    "novelty": "We learn key representations that are more critical for face recognition, and incorporate landmark-specific augmentations to further regularize the learning.",
+    "conclusion": "We learn key representations that are more critical for face recognition",
+    "key_insight": "A self-supervised learning method for face recognition",
+    "key_findings": "A vastly larger magnitude of unlabeled facial images exists in the real world"
+  }
+}

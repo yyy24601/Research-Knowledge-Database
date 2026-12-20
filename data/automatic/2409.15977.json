@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2409.15977",
+  "doi": "10.18653/v1/2024.emnlp-main.117",
+  "title": "TCSinger: Zero-Shot Singing Voice Synthesis with Style Transfer and Multi-Level Style Control",
+  "year": 2024,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "ab93be4f7ffb7bd7761f71cc",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2409.15977v6",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.15977v6",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.15977",
+  "source_sha256": "85c4bfdf60b4b7c2d4eb2b5a25f267b4dc1d76f3f2d8d1d36f058adfc709db41",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "TCSinger is the first zero-shot SVS model for style transfer across speech and singing styles, along with multi-level style control.",
+    "research_problem": "Zero-shot singing voice synthesis",
+    "motivation": "To address the multifaceted nature of singing styles"
+  }
+}

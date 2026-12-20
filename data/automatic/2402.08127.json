@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2402.08127",
+  "doi": null,
+  "title": "Efficient Contextual Bandits with Uninformed Feedback Graphs",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "9bf3b7c376546314061d642b",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2402.08127v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.08127v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.08127",
+  "source_sha256": "cf84127ae5cce678a7676c11dc88e2ebbeafb711e0ca1dd0b18b7fa42469bdb8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A contextual algorithm for uninformed settings.",
+    "research_problem": "a contextual algorithm for such uninformed settings",
+    "research_question": "The contextual version of this problem",
+    "motivation": "to learn the graphs",
+    "novelty": "Log loss instead of squared loss",
+    "conclusion": "The empirical effectiveness of our algorithm on a bidding application",
+    "key_insight": "a reduction to online regression",
+    "contributions": "The empirical effectiveness of our algorithm",
+    "key_findings": "effectiveness of our algorithm"
+  }
+}

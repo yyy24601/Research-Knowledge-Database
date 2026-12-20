@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2411.00383",
+  "doi": null,
+  "title": "Preventing Model Collapse in Deep Canonical Correlation Analysis by Noise Regularization",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "b11cad3f6c6694e27607c0c4",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2411.00383v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2411.00383v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2411.00383",
+  "source_sha256": "6450f69c0761d7ac94ee63cccfbfb5504a2b41f699e553237517f5135f41c264",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We develop a novel noise regularization approach to prevent model collapse.",
+    "research_problem": "The model collapse issue",
+    "research_question": "The model collapse issue",
+    "motivation": "to prevent model collapse",
+    "key_findings": "The Correlation Invariant Property is the key to preventing model collapse"
+  }
+}

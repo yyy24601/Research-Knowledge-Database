@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2406.10685",
+  "doi": null,
+  "title": "Scale Equivariant Graph Metanetworks",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "b3bb0315a4dbe95c7a22342d",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2406.10685v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.10685v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.10685",
+  "source_sha256": "b54dc942c3aad1828e24eda9c5de7bbcb10b7a2558a1d412026305d30883321a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to adapt the Graph Metanetwork paradigm"
+  }
+}

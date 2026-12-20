@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2412.05823",
+  "doi": null,
+  "title": "DapperFL: Domain Adaptive Federated Learning with Model Fusion Pruning for Edge Devices",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "ae602b5c0b2bc4457ccec224",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2412.05823v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2412.05823v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2412.05823",
+  "source_sha256": "5f08cfe6c8e87f7a85bbf229c3f93cbc5a557967cec0579b03d69442eb8821b6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to enhance model performance across multiple domains"
+  }
+}
