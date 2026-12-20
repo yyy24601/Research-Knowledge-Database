@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2601.21187",
+  "doi": null,
+  "title": "FRISM: Fine-Grained Reasoning Injection via Subspace-Level Model Merging for Vision-Language Models",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "cb385c6e02fb3540d0204668",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.21187v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.21187v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.21187",
+  "source_sha256": "7894e9a8252eac2b1f85e033ced265a176b63903037c413bd39ed11b30fab620",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Efficiently enhancing the reasoning capabilities of Vision-Language Models by merging them with Large Reasoning Models"
+  }
+}

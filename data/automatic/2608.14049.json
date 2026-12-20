@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2608.14049",
+  "doi": null,
+  "title": "FlatLab: A Unified Methodology Framework and Simulation-Based Benchmark for Robotic Manipulation of Flat Objects",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "cd6cb96a4c70df13302fc2b2",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2608.14049v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.14049v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.14049",
+  "source_sha256": "b5a0b6c5d3fb2ed1f4bfb55c6ca25877c0baf6079a7a93aa8b3b34e266fbc73a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a unified framework that decouples manipulation into a strategy generator and an action execution module.",
+    "research_problem": "Robotic manipulation of flat objects",
+    "research_question": "A framework for robotic flat object manipulation",
+    "motivation": "to provide systematic evaluation",
+    "novelty": "A unified framework for robotic flat object manipulation",
+    "key_insight": "A unified framework that decouples manipulation into a strategy generator and an action execution module",
+    "contributions": "A unified framework for robotic flat object manipulation",
+    "methodology": "a strategy generator and an action execution module"
+  }
+}

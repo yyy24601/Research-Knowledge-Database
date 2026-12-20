@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.12389",
+  "doi": null,
+  "title": "SEMIR: Semantic Minor-Induced Representation Learning on Graphs for Visual Segmentation",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "graph-learning",
+    "representation-learning"
+  ],
+  "paper_id": "cb98f84d9f7b9bce43bc09f2",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.12389v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.12389v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.12389",
+  "source_sha256": "ef3865c50c91a108da2a2c7cc32e2bae8fa0507c1740966cbf4fe3141bd5ca64",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "SEMIR is a neural network-based representation learning framework for a task-adapted, topology-preserving latent graph representation with exact decoding."
+  }
+}

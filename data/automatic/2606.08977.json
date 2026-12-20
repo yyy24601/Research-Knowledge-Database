@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2606.08977",
+  "doi": null,
+  "title": "Online Learning with Recency: Algorithms for Sliding-window Streaming Multi-armed Bandits",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "ccf40db7adc7bf47447d62ef",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.08977v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.08977v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.08977",
+  "source_sha256": "202d3463c0d7c94894e717fcd04761c097bcbc0b659de3d155fa94f2458f8c2f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A single-pass *sliding-window streaming multi-armed bandits model",
+    "methodology": "A single-pass *sliding-window streaming multi-armed bandits model",
+    "key_findings": "We propose a single-pass algorithm for single-pass streaming multi-armed bandits"
+  }
+}

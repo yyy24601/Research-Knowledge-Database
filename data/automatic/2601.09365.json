@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2601.09365",
+  "doi": null,
+  "title": "Frame of Reference: Addressing the Challenges of Common Ground Representation in Situational Dialogs",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "cb2a0d60a69060f8b7f5f072",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.09365v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.09365v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.09365",
+  "source_sha256": "a7a20317b1acc6acacc7a00ff681ee3a452acf2f03e237feb068f154e1a31db0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A model with a strong ability to establish common ground in a dynamic and shared environment of a dialog.",
+    "research_problem": "A model's ability to establish common ground",
+    "research_question": "a model's ability to establish common ground",
+    "motivation": "to evaluate a model's ability to establish common ground",
+    "novelty": "A model's ability to establish common ground"
+  }
+}

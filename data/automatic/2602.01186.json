@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.01186",
+  "doi": null,
+  "title": "The Gaussian-Head OFL Family: One-Shot Federated Learning from Client Global Statistics",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "federated-learning",
+    "model-compression"
+  ],
+  "paper_id": "caf01deca59a60de52fc5b4f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.01186v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.01186v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.01186",
+  "source_sha256": "c960a97a839b5eb211e7303b8dc20f0976eaf9766ec7c4a4584c286ef364d39b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to overcome communication costs and privacy risks"
+  }
+}

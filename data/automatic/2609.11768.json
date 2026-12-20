@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2609.11768",
+  "doi": null,
+  "title": "A Unified Per-Token Gating Family for On-Policy Distillation: FKL/RKL Mixing with Multi-Channel and Bias Coefficients",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "ccc59a8421467b6abafc64d6",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2609.11768v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.11768v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.11768",
+  "source_sha256": "b7b20add3566371cb18f6ce5101c78dd4e36a24f8e11584f400d48f351cde084",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a four-coefficient parameterization of per-token gating design for short-output classification OPD.",
+    "research_problem": "Parameterization of per-token gating design in short-output classification OPD",
+    "research_question": "A four-coefficient parameterization",
+    "key_insight": "Parameterization of per-token gating design in short-output classification OPD",
+    "contributions": "A four-coefficient parameterization",
+    "methodology": "Parameterization of per-token gating design"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.03517",
+  "doi": null,
+  "title": "Understanding Self-Supervised Learning via Latent Distribution Matching",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "cd5e6fbd00641c3d32dd4cdd",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.03517v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.03517v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.03517",
+  "source_sha256": "94e72e6d8a0fa777c43b0fae8f42f27b7547adf50f0828750ae8a4467f9e5e63",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new approach to self-supervised learning that maximizes log-probability under an assumed latent model and maximizes latent entropy to prevent collapse."
+  }
+}

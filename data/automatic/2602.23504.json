@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.23504",
+  "doi": null,
+  "title": "FedDAG: Clustered Federated Learning via Global Data and Gradient Integration for Heterogeneous Environments",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "cac76f2ff0d754e46725a182",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.23504v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.23504v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.23504",
+  "source_sha256": "93f8c14094ff5f20d02b3f548231c1cd93d3bc9a8b3d933199ff27788da8d03f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A clustered FL framework that integrates both data and gradient information.",
+    "research_question": "A clustered FL framework",
+    "motivation": "to improve the performance of clustered FL"
+  }
+}

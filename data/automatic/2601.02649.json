@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2601.02649",
+  "doi": null,
+  "title": "Effective Online 3D Bin Packing with Lookahead Parcels Using Monte Carlo Tree Search",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "cc5d9937c358407eb82a2088",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.02649v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.02649v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.02649",
+  "source_sha256": "177954ab0f1396090c7b29179f2cbcda88ca0e86cc8d20302664ecbb3d7140aa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a model predictive control framework for online 3D bin packing with lookahead parcels.",
+    "research_problem": "Online 3D Bin Packing with lookahead parcels",
+    "key_insight": "Monte Carlo Tree Search",
+    "methodology": "Monte Carlo Tree Search"
+  }
+}

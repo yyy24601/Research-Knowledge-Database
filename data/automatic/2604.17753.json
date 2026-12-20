@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2604.17753",
+  "doi": null,
+  "title": "Evolutionary Negative Module Pruning for Better LoRA Merging",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "cfcae774c2ae42e6160e1ed5",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.17753v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.17753v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.17753",
+  "source_sha256": "58b429187a48f804fb07ecde6b8458ae99c6642c860933efd860ff8084607866",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a plug-and-play LoRA pruning method to locate and exclude negative modules prior to merging.",
+    "research_problem": "We propose a plug-and-play LoRA pruning method to locate and exclude negative modules prior to merging.",
+    "research_question": "We propose $textbfE$volutionary $textbfN$egative $textbfM$odule $textbfP$runing",
+    "motivation": "to improve the performance of existing merging algorithms",
+    "novelty": "We propose a plug-and-play LoRA pruning method to locate and exclude negative modules prior to merging.",
+    "conclusion": "We propose a plug-and-play LoRA pruning method to locate and exclude negative modules prior to merging.",
+    "research_gap": "a critical bottleneck in current merging paradigms",
+    "key_insight": "a plug-and-play LoRA pruning method",
+    "methodology": "a plug-and-play LoRA pruning method",
+    "key_findings": "We propose a plug-and-play LoRA pruning method to locate and exclude negative modules prior to merging."
+  }
+}

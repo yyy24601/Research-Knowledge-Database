@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2605.18993",
+  "doi": null,
+  "title": "Distilling Linearized Behavior into Non-Linear Fine-Tuning for Effective Task Arithmetic",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "caf5eee5cb9b62ab9727e859",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.18993v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.18993v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.18993",
+  "source_sha256": "abc1c3b3759652791d964bba44bbbe0853d0e2b0389997681eed82701f6cda02",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We bridge the gap between linear and non-linear fine-tuning.",
+    "research_problem": "We bridge the gap between linear and non-linear fine-tuning",
+    "motivation": "To bridge the gap between linear and non-linear fine-tuning",
+    "novelty": "We bridge the gap between linear and non-linear fine-tuning",
+    "conclusion": "We bridge the gap between linear and non-linear fine-tuning",
+    "research_gap": "We bridge the gap between linear and non-linear fine-tuning",
+    "key_insight": "We bridge the gap between linear and non-linear fine-tuning",
+    "contributions": "We bridge the gap between linear and non-linear fine-tuning",
+    "key_findings": "We bridge the gap between linear and non-linear fine-tuning"
+  }
+}

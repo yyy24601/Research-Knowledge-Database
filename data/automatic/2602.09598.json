@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2602.09598",
+  "doi": null,
+  "title": "Learning from the Irrecoverable: Error-Localized Policy Optimization for Tool-Integrated LLM Reasoning",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "ceac08ad96ca35bf0788d945",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.09598v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.09598v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.09598",
+  "source_sha256": "35a20f60afe407e24cfc5273265e54c7dcf4fa3b06910759bbc3ae31de4f5ef3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Error-Localized Policy Optimization",
+    "research_question": "Error-Localized Policy Optimization",
+    "motivation": "to improve tool-integrated reasoning",
+    "novelty": "Error-Localized Policy Optimization",
+    "conclusion": "Error-Localized Policy Optimization",
+    "research_gap": "Localization of the first irrecoverable step",
+    "key_insight": "Error-Localized Policy Optimization",
+    "contributions": "Error-Localized Policy Optimization",
+    "methodology": "Error-Localized Policy Optimization",
+    "key_findings": "Error-Localized Policy Optimization"
+  }
+}

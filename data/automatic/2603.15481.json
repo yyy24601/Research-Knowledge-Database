@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.15481",
+  "doi": "10.24963/ijcai.2026/526",
+  "title": "TabKD: Tabular Knowledge Distillation through Interaction Diversity of Learned Feature Bins",
+  "year": 2026,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "caefe6b1e0e633f80fd10695",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.15481v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.15481v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.15481",
+  "source_sha256": "6f843a31f8646d398574fca9b4157cabf9f56f6020530a7f497df1b41e755270",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to extract predictive knowledge"
+  }
+}

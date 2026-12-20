@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2607.03624",
+  "doi": null,
+  "title": "RADIO1D: Elastic Representations for Condensed Vision Modeling",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "cd04ae6a69db8fbfed9b3fd4",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2607.03624v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.03624v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.03624",
+  "source_sha256": "2ad85a3d2e011296d1b6e299818dae0c5882a2f2f41f11bfd4bc01c033bc1d92",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel representation-based vision encoder for vision-language models.",
+    "motivation": "A novel approach to a vision-language model",
+    "conclusion": "RADIO1D provides flexible accuracy-efficiency tradeoffs through adjustable token counts"
+  }
+}

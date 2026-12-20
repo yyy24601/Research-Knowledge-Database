@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2604.08133",
+  "doi": null,
+  "title": "Alloc-MoE: Budget-Aware Expert Activation Allocation for Efficient Mixture-of-Experts Inference",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "cb917b7a10dd3e0d5aae714a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.08133v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.08133v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.08133",
+  "source_sha256": "b5dcd3dac0cc4fd8bde8d763bf716f0135ec8726d8afaa1d1fde3e7336dd99b4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Alloc-MoE optimizes model performance under a constrained activation budget.",
+    "motivation": "Alloc-MoE maintains model performance under a constrained activation budget",
+    "novelty": "Alloc-MoE maintains model performance under a constrained activation budget",
+    "conclusion": "Alloc-MoE maintains model performance under a constrained activation budget",
+    "research_gap": "Alloc-MoE maintains model performance under a constrained activation budget",
+    "contributions": "Alloc-MoE maintains model performance under a constrained activation budget",
+    "key_findings": "Alloc-MoE maintains model performance under a constrained activation budget"
+  }
+}

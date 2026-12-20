@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.12113",
+  "doi": null,
+  "title": "Stop Unnecessary Reflection: Training LRMs for Efficient Reasoning with Adaptive Reflection and Length Coordinated Penalty",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "caa6e386b9e1083b2ff18c37",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.12113v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.12113v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.12113",
+  "source_sha256": "19db2e7ffe60c7311e91216740bdbc79e19cd306b995fbe4d0689b4a4b6de3cd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Adaptive Reflection and Length Coordinated Penalty",
+    "key_insight": "Adaptive Reflection and Length Coordinated Penalty",
+    "contributions": "Adaptive Reflection and Length Coordinated Penalty"
+  }
+}

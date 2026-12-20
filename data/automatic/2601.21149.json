@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.21149",
+  "doi": null,
+  "title": "Mobility-Embedded POIs: Learning What A Place Is and How It Is Used from Human Movement",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "ce5e69890277af0f8c9f564c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.21149v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.21149v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.21149",
+  "source_sha256": "7e66ac06d479cae05ec62f50af7cb4b602a96bb9af6057f9633b6aa24dbe66e6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We propose Mobility-Embedded POIs (ME-POIs)"
+  }
+}

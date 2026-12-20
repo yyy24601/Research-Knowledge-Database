@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.07005",
+  "doi": "10.1609/aaai.v40i2.37123",
+  "title": "MicLog: Towards Accurate and Efficient LLM-based Log Parsing via Progressive Meta In-Context Learning",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization",
+    "meta-learning"
+  ],
+  "paper_id": "ce9717531a0374c9fcf812b3",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.07005v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.07005v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.07005",
+  "source_sha256": "6b9e71b85035317783c542625a4cec4c20f5b71aa5cc10f46d8a316e1ce0b145",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "MicLog is the first progressive meta in-context learning log parsing framework for small open-source LLMs.",
+    "motivation": "MicLog is a meta-in-context learning log parser that combines meta-learning with ICL on small open-source LLMs."
+  }
+}

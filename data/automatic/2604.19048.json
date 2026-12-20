@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2604.19048",
+  "doi": null,
+  "title": "SAMoRA: Semantic-Aware Mixture of LoRA Experts for Task-Adaptive Learning",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "expert-routing",
+    "multi-task-learning",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "ca840c9b0820b3f95251d32d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.19048v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.19048v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.19048",
+  "source_sha256": "42407372559350fa6ccc8a2c0e8135b194623a8d0288371dc9177af7927aa611",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "SAMoRA is a novel parameter-efficient fine-tuning framework for task-adaptive learning.",
+    "motivation": "to improve multi-task learning capabilities of Large Language Models"
+  }
+}

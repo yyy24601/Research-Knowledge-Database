@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2608.23391",
+  "doi": null,
+  "title": "Cross-Domain, Multi-Task Data-to-Text Generation without In-Domain Training Data",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "domain-generalization",
+    "model-compression"
+  ],
+  "paper_id": "cc3e7015342ed73e52c0181e",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2608.23391v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.23391v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.23391",
+  "source_sha256": "e3cb4c4f53d8b3d64e7dc0d6e9274ab513dfc008ddc9bc5b6d096994e5f7dda5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We study cross-domain D2T generation in a setting where domains, generation goals, and input structures vary substantially.",
+    "research_problem": "Cross-domain D2T generation",
+    "motivation": "to improve cross-domain D2T generation",
+    "key_insight": "Data-driven knowledge distillation",
+    "methodology": "Data-driven knowledge distillation"
+  }
+}

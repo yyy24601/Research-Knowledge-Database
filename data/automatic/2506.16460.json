@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2506.16460",
+  "doi": null,
+  "title": "Black-Box Privacy Attacks on Shared Representations in Multitask Learning",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "cc869e6369ede7729ce3d9ce",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2506.16460v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.16460v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.16460",
+  "source_sha256": "02d5eb88ada1b96b01c5e76c68cff05aae4034a8a88fef831867a26932f77a45",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A black-box task-inference threat model for multitask learning",
+    "motivation": "A black-box task-inference threat model",
+    "key_insight": "A black-box task-inference threat model for multitask learning",
+    "contributions": "Black-box task-inference threat model",
+    "methodology": "A black-box task-inference threat model"
+  }
+}

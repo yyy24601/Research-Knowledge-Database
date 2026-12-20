@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2601.21841",
+  "doi": null,
+  "title": "Embodied Task Planning via Graph-Informed Action Generation with Large Language Models",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "ca15401c4e15b78b3223b131",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.21841v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.21841v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.21841",
+  "source_sha256": "7bfb69c1569e80d8505e91f2083151076c032f0c27624341655c8aa2189cb411",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a Graph-in-Graph architecture that enables embodied agents to ground current decisions in relevant past structural patterns.",
+    "motivation": "A Graph-in-Graph architecture"
+  }
+}
