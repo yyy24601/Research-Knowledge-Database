@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2605.00623",
+  "doi": null,
+  "title": "Recovering Hidden Reward in Diffusion-Based Policies",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "f4cf5e2837155b0c65c0362f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.00623v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.00623v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.00623",
+  "source_sha256": "fcbb7799320bdf8168b8c2adb0b2efb4f7a51dbccc150aa21e273f96779efb0d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for generative action modeling and inverse reinforcement learning.",
+    "research_question": "a scalar energy function whose gradient is the denoising field",
+    "motivation": "to unify generative action modeling with inverse reinforcement learning",
+    "novelty": "enables reward extraction without adversarial training"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2603.21886",
+  "doi": null,
+  "title": "ADaFuSE: Adaptive Diffusion-generated Image and Text Fusion for Interactive Text-to-Image Retrieval",
+  "year": 2026,
+  "venue": "SIGIR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "eeef89172bd54367b31d0170",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.21886v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.21886v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.21886",
+  "source_sha256": "7383b0432137bbf5a779ded50c93cd69106451dda2d5b533c09d30c6042d707e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a lightweight fusion model that enables generative augmentation and generative augmentation for interactive text-to-image retrieval.",
+    "conclusion": "We propose ADaFuSE (Adaptive Diffusion-Text Fusion with Semantic-aware Experts)"
+  }
+}

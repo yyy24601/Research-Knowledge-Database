@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2601.17449",
+  "doi": null,
+  "title": "DREAM: Dual-Standard Semantic Homogeneity with Dynamic Optimization for Graph Learning with Label Noise",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "ee1c86ea66c6d016beba5677",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.17449v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.17449v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.17449",
+  "source_sha256": "4cc034de2f44b2785af7ac582568184cb535b457d972e26cee6033dafffa5e99",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel method for relation-informed dynamic optimization on graphs with label noise.",
+    "research_problem": "Dual-Standard Semantic Homogeneity with Dynamic Optimization",
+    "research_question": "Dual-Standard Semantic Homogeneity with Dynamic Optimization",
+    "motivation": "to address the problem of graph learning with label noise",
+    "novelty": "Dual-Standard Semantic Homogeneity with Dynamic Optimization",
+    "conclusion": "A novel method, Dual-Standard Semantic Homogeneity with Dynamic Optimization, for reliable, relation-informed optimization on graphs with label noise.",
+    "research_gap": "A novel method, Dual-Standard Semantic Homogeneity with Dynamic Optimization",
+    "key_insight": "Dual-Standard Semantic Homogeneity with Dynamic Optimization",
+    "contributions": "Dual-Standard Semantic Homogeneity with Dynamic Optimization",
+    "methodology": "Dual-Standard Semantic Homogeneity with Dynamic Optimization",
+    "key_findings": "Dual-Standard Semantic Homogeneity with Dynamic Optimization"
+  }
+}

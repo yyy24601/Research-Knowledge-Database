@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2606.03723",
+  "doi": null,
+  "title": "Compress then Merge: From Multiple LoRAs into One Low-Rank Adapter",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "eff99ef9e91d4b14e8e23377",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.03723v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.03723v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.03723",
+  "source_sha256": "4c368718793271065ae91acafe44d9b05710bfa61b0001fdba499660eb780bd8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a reversed pipeline that enforces the rank-$r$ bottleneck before merging.",
+    "motivation": "We propose a reversed pipeline that enforces the rank-$r$ bottleneck before merging"
+  }
+}

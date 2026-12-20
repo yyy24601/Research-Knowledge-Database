@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2601.18984",
+  "doi": null,
+  "title": "Save the Good Prefix: Precise Error Penalization via Process-Supervised RL to Enhance LLM Reasoning",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "f500623d5d6a4cb3950ce1a1",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.18984v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.18984v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.18984",
+  "source_sha256": "cf03418f59ba99e97b7e2fb4b1f8b53b228be9c89662a0b52495aa8a6b106b55",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Verifiable Prefix Policy Optimization (VPPO) is a novel approach to detecting the first error in RL.",
+    "research_problem": "Verifiable Prefix Policy Optimization",
+    "research_question": "Verifiable Prefix Policy Optimization",
+    "motivation": "Verifiable Prefix Policy Optimization",
+    "novelty": "Verifiable Prefix Policy Optimization",
+    "conclusion": "Verifiable Prefix Policy Optimization (VPPO) is a novel approach to RL that uses PRMs only to localize the first error during RL.",
+    "research_gap": "Verifiable Prefix Policy Optimization",
+    "key_insight": "Verifiable Prefix Policy Optimization",
+    "contributions": "Verifiable Prefix Policy Optimization",
+    "methodology": "Verifiable Prefix Policy Optimization",
+    "key_findings": "Verifiable Prefix Policy Optimization"
+  }
+}

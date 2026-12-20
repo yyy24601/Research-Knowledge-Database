@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2605.27081",
+  "doi": null,
+  "title": "ReMoE: Boosting Expert Reuse through Router Fine-Tuning in Memory-Constrained MoE LLM Inference",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "ee1e156974feeb0c197b0366",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.27081v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.27081v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.27081",
+  "source_sha256": "321d167ebe14f3f6dd2dac44febeb797cdd1bf15e1e69f571b59897bc036c653",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "ReMoE improves expert reuse",
+    "novelty": "ReMoE improves expert reuse by 26% while maintaining downstream task performance",
+    "conclusion": "ReMoE improves expert reuse by 26% while maintaining downstream task performance",
+    "contributions": "ReMoE improves expert reuse",
+    "key_findings": "ReMoE improves expert reuse by 26% while maintaining downstream task performance"
+  }
+}

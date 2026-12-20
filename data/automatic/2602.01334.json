@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2602.01334",
+  "doi": null,
+  "title": "What Does Vision Tool-Use Reinforcement Learning Really Learn? Disentangling Tool-Induced and Intrinsic Effects for Crop-and-Zoom",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning",
+    "reinforcement-learning"
+  ],
+  "paper_id": "f49524d15a4b49c8f8753cb1",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.01334v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.01334v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.01334",
+  "source_sha256": "46c8ade159be174bd89b51e47956e3d42740428970ebc797a83488be3f87d56a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "Whether intrinsic capabilities change from tool-induced effects or evolving intrinsic capabilities",
+    "motivation": "to explore the evolution of intrinsic capabilities",
+    "conclusion": "MED (Measure--Explain--Diagnose)"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2602.22817",
+  "doi": null,
+  "title": "Hierarchy-of-Groups Policy Optimization for Long-Horizon Agentic Tasks",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "f39a2694c8e8f353a6fd2e2b",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.22817v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.22817v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.22817",
+  "source_sha256": "fa4124038255c205dffaef025607775d2c6bce0d6a29a571f0710c70b0c58bac",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Hierarchy-of-Groups Policy Optimization for Long-Handle Agentic Tasks",
+    "research_problem": "Hierarchy-of-Groups Policy Optimization",
+    "research_question": "Hierarchy-of-Groups Policy Optimization",
+    "motivation": "to achieve a favorable bias-variance trade-off in stepwise advantage estimation",
+    "novelty": "Hierarchy-of-Groups Policy Optimization",
+    "conclusion": "Hierarchy-of-Groups Policy Optimization for Long-Handle Agentic Tasks",
+    "research_gap": "Hierarchy-of-Groups Policy Optimization",
+    "key_insight": "Hierarchy-of-Groups Policy Optimization",
+    "contributions": "Hierarchy-of-Groups Policy Optimization",
+    "methodology": "Hierarchy-of-Groups Policy Optimization",
+    "key_findings": "Hierarchy-of-Groups Policy Optimization"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2602.18291",
+  "doi": null,
+  "title": "Diffusing to Coordinate: Efficient Online Multi-Agent Diffusion Policies",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "ed8a3fe24c1d7574ca96e428",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.18291v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.18291v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.18291",
+  "source_sha256": "0b53a63baf7ec33d8234568ae0b18e4d1e2eaefbf980c352f7e3fcfeed8721f3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "entropy-based exploration and coordination",
+    "research_question": "entropy-based exploration and coordination",
+    "motivation": "to optimize decentralized diffusion policies",
+    "novelty": "a relaxed policy objective that maximizes scaled joint entropy",
+    "conclusion": "We propose among the first underlineOnline off-policy underlineMARL framework using underlineDiffusion policies (textbfOMAD)",
+    "key_insight": "underlineOnline off-policy underlineMARL framework using underlineDiffusion policies (textbfOMAD) to orchestrate coordination",
+    "contributions": "entropy-based exploration and coordination",
+    "methodology": "underlineOnline off-policy underlineMARL framework using underlineDiffusion policies (textbfOMAD) to orchestrate coordination",
+    "key_findings": "We propose among the first underlineOnline off-policy underlineMARL framework using underlineDiffusion policies (textbfOMAD)"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2601.05899",
+  "doi": "10.1609/aaai.v40i31.39818",
+  "title": "TowerMind: A Tower Defence Game Learning Environment and Benchmark for LLM as Agents",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "efaec93cd22c9833ad6fb8a1",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.05899v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.05899v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.05899",
+  "source_sha256": "1e8e9d252bbd4bccb6beeaf7f0c4339a6879ad0120d54e7798cdf271c25beba0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We present TowerMind, a novel environment grounded in the tower defense subgenre of RTS games.",
+    "motivation": "To evaluate large language models",
+    "conclusion": "We present TowerMind, a novel environment grounded in the tower defense subgenre of RTS games.",
+    "research_gap": "A novel environment grounded in the tower defense subgenre of RTS games"
+  }
+}

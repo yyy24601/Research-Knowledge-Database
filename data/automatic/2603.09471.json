@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2603.09471",
+  "doi": null,
+  "title": "OmniEarth: A Benchmark for Evaluating Vision-Language Models in Geospatial Tasks",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "f094f848e333250218055d63",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.09471v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.09471v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.09471",
+  "source_sha256": "1bbd69f1c3cf6e141bb51923f1925628d6899d9568461532b9296203fcce7883",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "OmniEarth is a benchmark for evaluating remote sensing vision-language models.",
+    "motivation": "to address the gap in the literature",
+    "conclusion": "OmniEarth is a benchmark for evaluating RSVLMs under realistic Earth observation scenarios"
+  }
+}

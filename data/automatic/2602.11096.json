@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.11096",
+  "doi": null,
+  "title": "Safety Recovery in Reasoning Models Is Only a Few Early Steering Steps Away",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "ef31f59f7f434a345898d693",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.11096v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.11096v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.11096",
+  "source_sha256": "eaff0287504f6eb45dd685b2118a2d3a82a6f93a80d03d88784b3fc1a566b211",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Safety recovery is often only a few steering steps away",
+    "novelty": "SafeThink reduces attack success rates by 30-60%",
+    "conclusion": "SafeThink reduces attack success rates by 30-60%",
+    "contributions": "SafeThink reduces attack success rates by 30-60%",
+    "key_findings": "Safety recovery is often only a few steering steps away"
+  }
+}

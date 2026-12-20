@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.25463",
+  "doi": null,
+  "title": "CIAR: Interval-based Collaborative Decoding for Image Generation Acceleration",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "f36ac67279d1586f376e0f76",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.25463v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.25463v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.25463",
+  "source_sha256": "f4ec673d5a6c16fcd27cbad40bab031cec5770ccc3733e68be1d83d6f59566e1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve image quality"
+  }
+}

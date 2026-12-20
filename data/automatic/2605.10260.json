@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2605.10260",
+  "doi": null,
+  "title": "Meta-Black-Box Optimization Can Do Search Guidance for Expensive Constrained Multi-Objective Optimization",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "f26cecd94ab7975b2520f27b",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.10260v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.10260v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.10260",
+  "source_sha256": "b16e1088674abcaf2a3e753e686d8edb39acc890fca2e37d2c6fa55a86fb1b6f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Meta-Black-Box Optimization",
+    "motivation": "Meta-Black-Box Optimization",
+    "research_gap": "Meta-Black-Box Optimization",
+    "key_insight": "Meta-Black-Box Optimization",
+    "contributions": "Meta-Black-Box Optimization"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2603.23159",
+  "doi": null,
+  "title": "Conformal Cross-Modal Active Learning",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "f279ee5d54b52aa6114aa188",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.23159v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.23159v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.23159",
+  "source_sha256": "ac35e860f09d4c7099b67bd6a9ce48019e0588837defbeea8423b148fa2d4c62",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Conformal Cross-Modal Acquisition",
+    "research_question": "Conformal Cross-Modal Acquisition",
+    "motivation": "A novel adaptive learning framework that bridges vision and language modalities",
+    "novelty": "Conformal Cross-Modal Acquisition",
+    "conclusion": "Conformal Cross-Modal Acquisition (CCMA) achieves superior data efficiency across multiple benchmarks",
+    "research_gap": "Conformal Cross-Modal Acquisition",
+    "key_insight": "Conformal Cross-Modal Acquisition",
+    "contributions": "Conformal Cross-Modal Acquisition",
+    "methodology": "Conformal Cross-Modal Acquisition",
+    "key_findings": "Conformal Cross-Modal Acquisition"
+  }
+}

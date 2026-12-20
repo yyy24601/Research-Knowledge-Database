@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2602.09386",
+  "doi": null,
+  "title": "SMES: Towards Scalable Multi-Task Recommendation via Expert Sparsity",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "expert-routing",
+    "multi-task-learning"
+  ],
+  "paper_id": "f1808a0dafec5c5789602b43",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.09386v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.09386v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.09386",
+  "source_sha256": "5f5dfd3615d4e4e2e2cf4d086fc728316312b84fefd39c928e4671dcf7e1785e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "parameter sparsification as a principled scaling paradigm",
+    "conclusion": "SMES is a scalable sparse MoE framework with progressive expert routing"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2609.03342",
+  "doi": null,
+  "title": "Gradients Know What Outcomes Don't: Unlocking Reinforcement Learning for LLM Reasoning with Gradient-Aligned Rewards",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "f3524f746b277be8f2eea188",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2609.03342v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.03342v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.03342",
+  "source_sha256": "caaf420ddd9df153d42aa6470fe1b921b30abe5b510e963e2fc6197d6cec9199",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We propose Gradient-Aligned Reward (GAR)",
+    "motivation": "to improve reinforcement learning"
+  }
+}

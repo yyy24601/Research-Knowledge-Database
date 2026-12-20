@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2501.18864",
+  "doi": null,
+  "title": "Flatness Guided Test-Time Adaptation for Vision-Language Models",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "f018c16cca9fe8a7c207281f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2501.18864v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.18864v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.18864",
+  "source_sha256": "d5cf3b6c3d1d1d74b161000d12ff412a702a8ff5048f3819d829e4de68ae05cf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel Flatness-Guided Adaptation framework for Vision-Language Models.",
+    "research_problem": "A novel Flatness-Guided Adaptation framework for Vision-Language Models",
+    "research_question": "A novel Flatness-Guided Adaptation framework for Vision-Language Models",
+    "motivation": "A novel Flatness-Guided Adaptation framework for Vision-Language Models",
+    "novelty": "A novel Flatness-Guided Adaptation framework for Vision-Language Models",
+    "conclusion": "A novel Flatness-Guided Adaptation framework for Vision-Language Models",
+    "research_gap": "A novel Flatness-Guided Adaptation framework for Vision-Language Models",
+    "key_insight": "Flatness-Guided Adaptation framework",
+    "contributions": "Flatness-Guided Adaptation framework",
+    "methodology": "A novel Flatness-Guided Adaptation framework for Vision-Language Models",
+    "key_findings": "A novel Flatness-Guided Adaptation framework for Vision-Language Models"
+  }
+}

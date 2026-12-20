@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2606.22942",
+  "doi": null,
+  "title": "Understanding Knowledge Distillation in Post-Training: When It Helps and When It Fails",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "f34667de3403b84c62c4f116",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.22942v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.22942v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.22942",
+  "source_sha256": "7bf35e74b3447d9a69ece19d4f38d57a0bc43fb0943ea28e49a19d7ff2598be2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We conduct a systematic study of Knowledge Distillation in post-training using the large-scale Tulu 3 dataset.",
+    "motivation": "to improve student performance",
+    "key_findings": "Knowledge Distillation improves student performance"
+  }
+}

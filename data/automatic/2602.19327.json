@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2602.19327",
+  "doi": null,
+  "title": "Soft Sequence Policy Optimization",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "ef107eaca7b80a84f2f2a2ad",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.19327v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.19327v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.19327",
+  "source_sha256": "5eb0043db6384b2385044e52a7488044f985b4bc8a0cfdd412a554f7cdc83879",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Soft Sequence Policy Optimization",
+    "research_problem": "Soft Sequence Policy Optimization",
+    "research_question": "Soft Sequence Policy Optimization",
+    "motivation": "Soft Sequence Policy Optimization",
+    "novelty": "Soft Sequence Policy Optimization",
+    "conclusion": "Soft Sequence Policy Optimization improves training stability and performance",
+    "key_insight": "Soft Sequence Policy Optimization",
+    "contributions": "Soft Sequence Policy Optimization",
+    "methodology": "Soft Sequence Policy Optimization",
+    "key_findings": "Soft Sequence Policy Optimization improves training stability and performance"
+  }
+}

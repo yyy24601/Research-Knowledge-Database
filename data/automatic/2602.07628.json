@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.07628",
+  "doi": null,
+  "title": "SleepMaMi: A Universal Sleep Foundation Model for Integrating Macro- and Micro-structures",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "f41d4fc500bda9bbbbe60868",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.07628v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.07628v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.07628",
+  "source_sha256": "2b2da585bc0f04e2ec170e9cb885ffaed91c956945dce3ef9a1e0237fe5f4010",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve sleep medicine",
+    "novelty": "SleepMaMi outperforms existing foundation models across a diverse suite of downstream tasks",
+    "key_findings": "SleepMaMi outperforms existing foundation models across a diverse suite of downstream tasks"
+  }
+}

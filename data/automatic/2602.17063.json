@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2602.17063",
+  "doi": null,
+  "title": "Sign Lock-In: Randomly Initialized Weight Signs Persist and Bottleneck Sub-Bit Model Compression",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "f4854487fabe0a0ced329d96",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.17063v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.17063v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.17063",
+  "source_sha256": "e54d5134fe7f186ade82191c7154d6eee10077273430642d56d27a115db5a277",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a low-rank sign-template training method that prevents the emergence of a one-bit wall.",
+    "research_question": "A one-bit wall",
+    "motivation": "A low-rank sign-pattern randomness",
+    "novelty": "Low-rank sign-template training method prevents the emergence of this one-bit wall",
+    "key_insight": "Sign lock-in theory",
+    "contributions": "Sign lock-in theory",
+    "methodology": "from-scratch low-rank sign-template training method",
+    "key_findings": "Sign-pattern randomness is largely inherited from initialization"
+  }
+}

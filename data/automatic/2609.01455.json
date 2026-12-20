@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2609.01455",
+  "doi": null,
+  "title": "When Safety Routing Breaks: Understanding Alignment Fragility under Benign Fine-Tuning",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "f13098dc799576c5f64ceb2a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2609.01455v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.01455v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.01455",
+  "source_sha256": "b664a78913e9e65f829327ccd6c5a014e5a4bdde070a3bad038df1e576205083",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a fundamentally different Fisher-geometric explanation for the asymmetric fragility of safety.",
+    "research_question": "why refusal behavior is so fragile",
+    "motivation": "to understand why refusal behavior is fragile"
+  }
+}

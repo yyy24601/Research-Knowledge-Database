@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2601.21778",
+  "doi": null,
+  "title": "Error Amplification Limits ANN-to-SNN Conversion in Continuous Control",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "ef0bae93375e8994d8e16a84",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.21778v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.21778v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.21778",
+  "source_sha256": "d21da64ec3b605949260c0c01ccd45171760084cde2f8dbd35b9ca444c8f226e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Cross-Step Residual Potential Initialization",
+    "motivation": "to improve continuous control",
+    "novelty": "Cross-Step Residual Potential Initialization",
+    "key_insight": "Cross-Step Residual Potential Initialization",
+    "contributions": "Cross-Step Residual Potential Initialization",
+    "methodology": "Cross-Step Residual Potential Initialization",
+    "key_findings": "Cross-Step Residual Potential Initialization"
+  }
+}

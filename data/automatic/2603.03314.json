@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2603.03314",
+  "doi": null,
+  "title": "Towards Self-Robust LLMs: Intrinsic Prompt Noise Resistance via CoIPO",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "f272fcbce3302c68e48ea72d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.03314v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.03314v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.03314",
+  "source_sha256": "1f572cc987575d36d2868558f21a0113f8f0cd4e9ac195bc42ce46e0b7ec24ef",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Contrastive Learning-based Inverse Direct Preference Optimization",
+    "motivation": "to improve large language model performance",
+    "key_insight": "Contrastive Learning-based Inverse Direct Preference Optimization",
+    "contributions": "Contrastive Learning-based Inverse Direct Preference Optimization",
+    "methodology": "Contrastive Learning-based Inverse Direct Preference Optimization"
+  }
+}

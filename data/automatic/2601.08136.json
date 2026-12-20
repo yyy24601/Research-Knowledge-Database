@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2601.08136",
+  "doi": null,
+  "title": "Reverse Flow Matching: A Unified Framework for Online Reinforcement Learning with Diffusion and Flow Policies",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "f3c24e0df784570e083ba29e",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.08136v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.08136v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.08136",
+  "source_sha256": "432cebc87fac54f59abfdae391a0b5d14da3bcc74a9cda9b8cae41a504f87e85",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve training efficiency and stability of online reinforcement learning",
+    "methodology": "A unified framework, reverse flow matching"
+  }
+}

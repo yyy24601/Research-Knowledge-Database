@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.13362",
+  "doi": null,
+  "title": "Nonparametric Distribution Regression Re-calibration",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "ed868769e2121d567eaa43b4",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.13362v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.13362v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.13362",
+  "source_sha256": "7ad434b3922098c703a78cd5885b436c80da36e9a98666af66d89dec955fee22",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To address the problem of accuracy in probabilistic regression",
+    "key_insight": "Nonparametric re-calibration algorithm",
+    "methodology": "Nonparametric re-calibration algorithm"
+  }
+}

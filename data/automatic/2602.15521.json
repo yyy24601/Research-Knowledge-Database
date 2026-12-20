@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.15521",
+  "doi": null,
+  "title": "ExpertWeaver: Unlocking the Inherent MoE in Dense LLMs with GLU Activation Patterns",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing",
+    "model-compression"
+  ],
+  "paper_id": "f4d38404402404cd99f86960",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.15521v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.15521v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.15521",
+  "source_sha256": "62ec3d338ff31261ff930c6e139c2eb2fc55e3ada2ba965c2704606f1ffcd4b9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve model capacity",
+    "conclusion": "We propose a training-free dynamic structural pruning technique that outperforms existing methods for sparse MoE initialization."
+  }
+}

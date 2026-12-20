@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2608.31068",
+  "doi": null,
+  "title": "Wrong Prediction, Right Answer: Recovering Evidence from Collapsed LLM Sequence Scores",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "eed51dc670d572593f2d6d13",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2608.31068v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.31068v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.31068",
+  "source_sha256": "530da7ae1946f211988b6b964801193000db46b7dde75e412e81d920c634356e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A diagnostic protocol for a large language model fails a reasoning task.",
+    "research_problem": "A diagnostic protocol for a large language model that fails a reasoning task",
+    "research_question": "A diagnostic protocol using a minimal, target-label-free additive correction",
+    "motivation": "A diagnostic protocol for a large language model failure",
+    "novelty": "A minimal, target-label-free additive correction",
+    "conclusion": "A diagnostic protocol for a large language model fails a reasoning task",
+    "key_insight": "A diagnostic protocol for detecting a lexical overlap problem",
+    "contributions": "A diagnostic protocol for a large language model fails a reasoning task",
+    "methodology": "A diagnostic protocol using a minimal, target-label-free additive correction",
+    "key_findings": "A diagnostic protocol for a large language model fails a reasoning task"
+  }
+}

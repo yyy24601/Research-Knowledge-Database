@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.07144",
+  "doi": null,
+  "title": "Optimal Transport under Group Fairness Constraints",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "f41cad323ae86d3a4fed21f4",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.07144v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.07144v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.07144",
+  "source_sha256": "a73d006a8edf18638354a26896064a9b1b8b5b24da75c61b997234595f6dc6d2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve matching quality",
+    "key_insight": "A novel notion of group fairness",
+    "methodology": "A modified Sinkhorn algorithm"
+  }
+}

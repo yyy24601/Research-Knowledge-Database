@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2604.25975",
+  "doi": null,
+  "title": "Rethinking KV Cache Eviction via a Unified Information-Theoretic Objective",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "ef5f5f8c8117decdc1e7ce4c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.25975v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.25975v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.25975",
+  "source_sha256": "d187262579067e12b504c48627333e00443bf1caf13a025a98db664cf989a73e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to rethink KV cache eviction",
+    "novelty": "CapKV consistently outperforms prior methods"
+  }
+}

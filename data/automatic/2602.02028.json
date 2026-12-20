@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2602.02028",
+  "doi": null,
+  "title": "Edit Knowledge, Not Just Facts via Multi-Step Reasoning over Background Stories",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "efea11e57f5ba05dd4d65b77",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.02028v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.02028v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.02028",
+  "source_sha256": "054e641eb558f654e46247d07271e7538191a2c6bd1095a676b7386815345521",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A training strategy based on three principles.",
+    "motivation": "to train a model to update knowledge",
+    "novelty": "A training strategy based on three principles",
+    "conclusion": "We propose a training strategy based on three principles.",
+    "contributions": "Learning to update knowledge",
+    "methodology": "A training strategy based on three principles",
+    "key_findings": "Learning to update knowledge is a reasoning problem rather than a memorization problem."
+  }
+}

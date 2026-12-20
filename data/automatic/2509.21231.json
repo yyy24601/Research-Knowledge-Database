@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2509.21231",
+  "doi": null,
+  "title": "SEEC: Stable End-Effector Control with Model-Enhanced Residual Learning for Humanoid Loco-Manipulation",
+  "year": 2026,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "f28f19c0ff2d1c06cd297e9a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2509.21231v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.21231v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.21231",
+  "source_sha256": "2ef62746e4520bd2f70413308d14203f793c0fc40b96b7a9621caf49332d73a5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel stable end-effector control framework with model-enhanced residual learning",
+    "research_question": "A novel stable end-effector control framework with model-enhanced residual learning",
+    "motivation": "to improve end-effector control",
+    "research_gap": "A novel stable end-effector control framework with model-enhanced residual learning",
+    "key_insight": "A novel stable end-effector control framework with model-enhanced residual learning",
+    "contributions": "A novel stable end-effector control framework with model-enhanced residual learning",
+    "methodology": "A novel stable end-effector control framework with model-enhanced residual learning"
+  }
+}

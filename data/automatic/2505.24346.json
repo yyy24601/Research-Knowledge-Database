@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2505.24346",
+  "doi": null,
+  "title": "VUDG: A Dataset for Video Understanding Domain Generalization",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "f3d73576da938dad66031883",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2505.24346v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.24346v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.24346",
+  "source_sha256": "e3f44a9f489032251f376d2957ec3c4408da3aeec433303cd45e2f5083fea4d2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Video Understanding Domain Generalization (VUDG) is a novel dataset designed specifically for evaluating the domain generalization performance in video understanding.",
+    "research_problem": "Video Understanding Domain Generalization",
+    "research_question": "Video Understanding Domain Generalization",
+    "motivation": "Video Understanding Domain Generalization",
+    "novelty": "Video Understanding Domain Generalization",
+    "research_gap": "Video Understanding Domain Generalization",
+    "key_insight": "Video Understanding Domain Generalization",
+    "contributions": "Video Understanding Domain Generalization",
+    "methodology": "Video Understanding Domain Generalization",
+    "key_findings": "Video Understanding Domain Generalization (VUDG)",
+    "future_work": "Video Understanding Domain Generalization"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2605.30992",
+  "doi": null,
+  "title": "Eigenvectors of Experts are Training-free Non-collapsing Routers",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "f29cda6a866f92495fe2cb7e",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.30992v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.30992v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.30992",
+  "source_sha256": "06f580ae87b4ddec4f3c14437945c4c6c798c958cb228345ffcf622f5a011bb6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Singular Value Decomposition SMoE",
+    "research_question": "Singular Value Decomposition SMoE",
+    "motivation": "to improve model performance",
+    "novelty": "Singular Value Decomposition SMoE",
+    "conclusion": "Singular Value Decomposition SMoE",
+    "research_gap": "Singular Value Decomposition SMoE",
+    "key_insight": "Singular Value Decomposition SMoE",
+    "contributions": "Singular Value Decomposition SMoE",
+    "methodology": "Singular Value Decomposition SMoE",
+    "key_findings": "Singular Value Decomposition SMoE"
+  }
+}

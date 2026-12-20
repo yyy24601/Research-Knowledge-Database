@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2512.23707",
+  "doi": null,
+  "title": "Training AI Co-Scientists Using Rubric Rewards",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "f0c67039d6a3cbf1bbf8fd15",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2512.23707v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.23707v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.23707",
+  "source_sha256": "6979a1873eaeeca5b4b1dc22331e5a6114e719ea47b3a2f9cd863b30a3bbd2f5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We train language models that generate better research plans by automating the training process.",
+    "research_problem": "A scalable, automated training recipe for language models that generate better research plans",
+    "motivation": "to train language models that generate better research plans",
+    "novelty": "We train language models that generate better research plans by automating the training process.",
+    "conclusion": "We train language models that generate better research plans",
+    "research_gap": "We train language models that generate better research plans",
+    "key_insight": "We train language models that generate better research plans",
+    "contributions": "We train language models that generate better research plans",
+    "methodology": "Reinforcement learning with self-grading",
+    "key_findings": "We train language models that generate better research plans"
+  }
+}

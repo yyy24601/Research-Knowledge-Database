@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2603.02064",
+  "doi": null,
+  "title": "Never Saddle for Reparameterized Steepest Descent as Mirror Flow",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "ee1916093914411625ddf7e7",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.02064v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.02064v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.02064",
+  "source_sha256": "896852718627b2721d2e88fa80c92027e483482acef5e251671faf7d1858b229",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We introduce steepest mirror flows as a unifying theoretical framework for steepest descent methods.",
+    "research_problem": "A unifying theoretical framework",
+    "research_question": "A unifying theoretical framework",
+    "motivation": "A unifying theoretical framework",
+    "novelty": "A unifying theoretical framework",
+    "research_gap": "A unifying theoretical framework",
+    "key_insight": "A unifying theoretical framework",
+    "contributions": "A unifying theoretical framework",
+    "methodology": "A unifying theoretical framework",
+    "key_findings": "A unifying theoretical framework"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.03141",
+  "doi": null,
+  "title": "Short Chains, Deep Thoughts: Balancing Reasoning Efficiency and Intra-Segment Capability via Split-Merge Optimization",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "ef4b8d17e954f30653e7c617",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.03141v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.03141v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.03141",
+  "source_sha256": "aba9cbd52de74b62a2c7ee6e02cc42829be7698054600e4e26a084ffa3cf3a41",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose textbfCoSMo (textbfConsistency-Guided textbfSplit-textbfMerge",
+    "motivation": "To address structural redundancy",
+    "novelty": "CoSMo achieves superior performance, improving accuracy by textbf3.3 points while reducing segment usage by textbf28.7% on average compared to reasoning efficiency baselines",
+    "conclusion": "We propose textbfCoSMo (textbfConsistency-Guided textbfSplit-textbfMerge",
+    "key_findings": "We propose textbfCoSMo (textbfConsistency-Guided textbfSplit-textbfMerge"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2603.09117",
+  "doi": null,
+  "title": "Decoupling Reasoning and Confidence: Resurrecting Calibration in Reinforcement Learning from Verifiable Rewards",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "ee1a6747e30e3aa62c18998e",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.09117v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.09117v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.09117",
+  "source_sha256": "ccb66e642163cb42f9be79537b1a0080d146f7e9989cfd24c67c2fe86e226677",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework that systematically decouples reasoning and calibration objectives.",
+    "motivation": "to improve LLM reasoning",
+    "conclusion": "DCPO is a simple yet effective framework that systematically decouples reasoning and calibration objective"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2601.20327",
+  "doi": null,
+  "title": "CE-RM: A Pointwise Generative Reward Model Optimized via Two-Stage Rollout and Unified Criteria",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "ef4809875b2aa55a4992ec32",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.20327v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.20327v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.20327",
+  "source_sha256": "31166afeb019dafcf7174f7181aa822121dac773650569580c21e7d063327158",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve RL practice",
+    "key_findings": "A pointwise generative reward model trained with unified query-based criteria"
+  }
+}

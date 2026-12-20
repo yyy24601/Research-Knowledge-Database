@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2609.08115",
+  "doi": "10.18653/2026.findings-emnlp.2339",
+  "title": "Router Prior Bias: Preserving Base Routing Structure in MoE Post-Training",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "f4688c951747e5098ed01add",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2609.08115v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.08115v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.08115",
+  "source_sha256": "a2a64982b7ac307c241b0cd85d0386576221f5d36d66293243fd515debfc5204",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn a new way of learning"
+  }
+}

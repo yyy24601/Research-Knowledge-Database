@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2603.23140",
+  "doi": null,
+  "title": "DAK-UCB: Diversity-Aware Prompt Routing for LLMs and Generative Models",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "f28858991a91d3c3104fb2f0",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.23140v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.23140v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.23140",
+  "source_sha256": "13c03f3cd69db1f8f382cc5f3c547be900f96dd4f75f0e6db1315a9b1ca81379",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a framework for online selection of generative models with diversity considerations.",
+    "research_problem": "Diversity-Aware Kernelized Upper Confidence Bound",
+    "research_question": "Diversity-Aware Kernelized Upper Confidence Bound",
+    "motivation": "to identify the optimal generative AI model for an input prompt",
+    "novelty": "Diversity-Aware Kernelized Upper Confidence Bound",
+    "research_gap": "Diversity-Aware Kernelized Upper Confidence Bound",
+    "key_insight": "Diversity-Aware Kernelized Upper Confidence Bound",
+    "contributions": "Diversity-Aware Kernelized Upper Confidence Bound",
+    "methodology": "Diversity-Aware Kernelized Upper Confidence Bound",
+    "key_findings": "Diversity-Aware Kernelized Upper Confidence Bound"
+  }
+}

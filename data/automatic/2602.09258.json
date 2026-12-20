@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2602.09258",
+  "doi": "10.1145/3770855.3817952",
+  "title": "Generalizing GNNs with Tokenized Mixture of Experts",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "expert-routing",
+    "graph-learning"
+  ],
+  "paper_id": "eefcb7dc9ac88cb225c3f3da",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.09258v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.09258v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.09258",
+  "source_sha256": "e60c14320e0c66bfd42aac977e2492915c8eeb044db60575653302e6839d5728",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A pretrain-then-finetune framework for deployed graph neural networks",
+    "contributions": "Improves robustness to degree/homophily shifts and feature/edge corruptions while remaining competitive on clean graphs"
+  }
+}

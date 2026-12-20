@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2601.12664",
+  "doi": null,
+  "title": "Generalizable Hyperparameter Optimization for Federated Learning on Non-IID Cancer Images",
+  "year": 2026,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "eed2cc6305a5e33eb6c43a72",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.12664v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.12664v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.12664",
+  "source_sha256": "a15f37f5580677d8bf655404a83748d3434b310ef8870360e94ab594fbdad0c6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A simple cross-dataset aggregation heuristic for deep learning for cancer histopathology training.",
+    "research_problem": "federated learning for cancer histopathology training",
+    "motivation": "to improve the performance of federated learning for cancer histopathology training",
+    "novelty": "A simple cross-dataset aggregation heuristic",
+    "conclusion": "A simple cross-dataset aggregation heuristic",
+    "key_insight": "a simple cross-dataset aggregation heuristic",
+    "contributions": "a simple cross-dataset aggregation heuristic",
+    "methodology": "centralized Bayesian hyperparameter optimization",
+    "key_findings": "Combined configurations achieve a competitive classification performance"
+  }
+}

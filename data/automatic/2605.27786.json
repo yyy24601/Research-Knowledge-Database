@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2605.27786",
+  "doi": null,
+  "title": "Locality-Aware Redundancy Pruning for LLM Depth Compression",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "eef594ee91441f8062130be4",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.27786v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.27786v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.27786",
+  "source_sha256": "b21bc027547854130613e56ea4a5888d7df3a9438d429dd60b4195a65b4e791a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Locality-Aware Redundancy Pruning",
+    "research_question": "Locality-Aware Redundancy Pruning",
+    "motivation": "to improve inference efficiency",
+    "novelty": "Locality-Aware Redundancy Pruning",
+    "conclusion": "Locality-Aware Redundancy Pruning",
+    "research_gap": "Locality-Aware Redundancy Pruning",
+    "key_insight": "Locality-Aware Redundancy Pruning",
+    "contributions": "Locality-Aware Redundancy Pruning",
+    "methodology": "Locality-Aware Redundancy Pruning",
+    "key_findings": "Locality-Aware Redundancy Pruning"
+  }
+}
