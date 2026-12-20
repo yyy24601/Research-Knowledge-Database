@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2510.20644",
+  "doi": null,
+  "title": "Connecting Jensen-Shannon and Kullback-Leibler Divergences: A New Bound for Representation Learning",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "e3e6ceae3057998de5f8aa84",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2510.20644v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.20644v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.20644",
+  "source_sha256": "cb6ab7ab2b0a7800720f641c24a2bad945bbf26e1bec78ac2096abae4a0e280f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new, tight, and tractable lower bound on mutual information as a function of JSD in the general case.",
+    "research_problem": "We derivate a new, tight, and tractable lower bound on mutual information as a function of JSD in the general case.",
+    "research_question": "We deriv a new, tight, and tractable lower bound on mutual information as a function of JSD in the general case.",
+    "motivation": "We propose a new, tight, and tractable lower bound on mutual information as a function of JSD in the general case.",
+    "novelty": "We derivate a new, tight, and tractable lower bound on mutual information as a function of JSD in the general case.",
+    "research_gap": "We derivate a new, tight, and tractable lower bound on mutual information as a function of JSD in the general case.",
+    "key_insight": "We derivate a new, tight, and tractable lower bound on mutual information as a function of JSD in the general case.",
+    "contributions": "We derivate a new, tight, and tractable lower bound on mutual information as a function of JSD in the general case.",
+    "methodology": "We derivate a new, tight, and tractable lower bound on mutual information as a function of JSD in the general case.",
+    "key_findings": "We derivate a new, tight, and tractable lower bound on mutual information as a function of JSD in the general case."
+  }
+}

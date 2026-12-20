@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2501.02669",
+  "doi": null,
+  "title": "Generalizing from SIMPLE to HARD Visual Reasoning: Can We Mitigate Modality Imbalance in VLMs?",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "e1b00e0a2506bf0eadaa9f7f",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2501.02669v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.02669v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.02669",
+  "source_sha256": "08f6138c671cbd940fb390d33578f88beadaf724e34a329edc50628d955ba750",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A synthetic framework for assessing the ability of Vision Language Models to perform algorithmic visual reasoning.",
+    "research_problem": "A synthetic framework for assessing the ability of Vision Language Models to perform algorithmic visual reasoning",
+    "motivation": "A systematic study of visual reasoning",
+    "contributions": "A systematic study of VLMs' ability to perform algorithmic visual reasoning",
+    "methodology": "A synthetic framework for assessing the ability of Vision Language Models to perform algorithmic visual reasoning"
+  }
+}

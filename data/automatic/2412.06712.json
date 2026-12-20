@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2412.06712",
+  "doi": null,
+  "title": "How to Merge Your Multimodal Models Over Time?",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "dcb48cc5936bc8b930cb3715",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2412.06712v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2412.06712v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2412.06712",
+  "source_sha256": "37d2a9e61328bf5bc65d6c4f04a2f61e726a6535973d0172b0e8ea590f04ac64",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A unified framework called TIME - Temporal Integration of Model Expertise",
+    "research_question": "TIME - Temporal Integration of Model Expertise",
+    "motivation": "to understand current challenges and best practices for effective temporal model merging",
+    "novelty": "TIME - Temporal Integration of Model Expertise",
+    "conclusion": "TIME - Temporal Integration of Model Expertise",
+    "key_insight": "TIME - Temporal Integration of Model Expertise",
+    "contributions": "TIME - Temporal Integration of Model Expertise",
+    "key_findings": "TIME - Temporal Integration of Model Expertise"
+  }
+}

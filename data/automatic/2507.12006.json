@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2507.12006",
+  "doi": null,
+  "title": "Frequency-Dynamic Attention Modulation for Dense Prediction",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "db273c235a0d33c573d17731",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2507.12006v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.12006v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.12006",
+  "source_sha256": "e71d8f6f49b6ea4f986d170c58bc953a1612c624eabbad3e2f3e54267feaa8bc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Frequency-Dynamic Attention Modulation",
+    "motivation": "to improve performance across various tasks",
+    "novelty": "Frequency-Dynamic Attention Modulation",
+    "key_insight": "Frequency-Dynamic Attention Modulation",
+    "contributions": "Frequency-Dynamic Attention Modulation",
+    "methodology": "Frequency-Dynamic Attention Modulation"
+  }
+}

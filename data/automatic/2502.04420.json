@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2502.04420",
+  "doi": null,
+  "title": "KVTuner: Sensitivity-Aware Layer-Wise Mixed-Precision KV Cache Quantization for Efficient and Nearly Lossless LLM Inference",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "d7e9ab83dba1762e2b6ce316",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2502.04420v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.04420v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.04420",
+  "source_sha256": "d0e3be239e439b2a163fcb8212d3d0e7c874a234d6d799c5253d805de7346f0c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve large language models inference throughput and latency",
+    "contributions": "KV cache quantization can improve Large Language Models inference throughput and latency"
+  }
+}

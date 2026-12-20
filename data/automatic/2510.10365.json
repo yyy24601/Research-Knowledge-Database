@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2510.10365",
+  "doi": null,
+  "title": "PointMAC: Meta-Learned Adaptation for Robust Test-Time Point Cloud Completion",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "e1e55ff458c62e8d9e4adc24",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2510.10365v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.10365v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.10365",
+  "source_sha256": "fd8c1edce92b564e9bedc893239d8968cae7abf75a8c62e2ddd52d0b7e95e648",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the accuracy of point cloud completion",
+    "key_insight": "Meta-auxiliary test-time adaptation",
+    "contributions": "Meta-auxiliary test-time adaptation in point cloud completion",
+    "key_findings": "Meta-auxiliary test-time adaptation in point cloud completion"
+  }
+}

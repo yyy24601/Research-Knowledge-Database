@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2508.13104",
+  "doi": null,
+  "title": "Precise Action-to-Video Generation Through Visual Action Prompts",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "de6e1b82101dbae0528efd70",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2508.13104v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.13104v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.13104",
+  "source_sha256": "22ad5ac0504073ffc13c7c01c86642663e54757e2abc95ce69f95889a7da75aa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to balance action precision and dynamic transferability"
+  }
+}

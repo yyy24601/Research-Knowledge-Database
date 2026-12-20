@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2502.04891",
+  "doi": null,
+  "title": "GNNs Getting ComFy: Community and Feature Similarity Guided Rewiring",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "e230f24c804641368918d575",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2502.04891v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.04891v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.04891",
+  "source_sha256": "b6ac8ea1dc644359d71107e146b9d0c4a919ee02df326229623289c7137df4af",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "rewiring can benefit GNNs within the context of stochastic block models",
+    "motivation": "to optimize the spectral gap",
+    "novelty": "a hybrid approach (ComFy)",
+    "research_gap": "Spectral gap optimization primarily influences community strength",
+    "contributions": "Spectral gap optimization can improve generalization",
+    "key_findings": "rewiring can improve generalization"
+  }
+}

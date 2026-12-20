@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2507.03146",
+  "doi": null,
+  "title": "Set Valued Predictions For Robust Domain Generalization",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "e64a1c4985936e64e7f24241",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2507.03146v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.03146v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.03146",
+  "source_sha256": "26e40741d773c4b2db326fe015397c82c44237f41f52cb6e3008c0902be51aea",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "achieving robustness in Domain Generalization tasks",
+    "motivation": "To improve robustness in domain generalization tasks",
+    "key_insight": "A theoretical framework defining successful set prediction in the domain generalization setting",
+    "methodology": "A theoretical framework defining successful set prediction in the DG setting"
+  }
+}

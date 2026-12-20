@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2511.05509",
+  "doi": null,
+  "title": "Randomized-MLP Regularization Improves Domain Adaptation and Interpretability in DINOv2",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "d7a89960eccddfc913d77199",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2511.05509v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.05509v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.05509",
+  "source_sha256": "80a73af911020f338c6ba82ebc37dcab4fc0b85fa66f4aa8d3f80627a844aa77",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel method for reusing low-informative patch tokens to improve the interpretability of attention maps in contrastive learning.",
+    "research_problem": "A contrastive learning-based method that encourages semantically aligned representations",
+    "motivation": "A contrastive learning-based method"
+  }
+}

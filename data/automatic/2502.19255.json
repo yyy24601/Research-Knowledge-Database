@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2502.19255",
+  "doi": null,
+  "title": "Can RLHF be More Efficient with Imperfect Reward Models? A Policy Coverage Perspective",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning",
+    "transfer-learning"
+  ],
+  "paper_id": "e18021fe556058643c20e7b7",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2502.19255v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.19255v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.19255",
+  "source_sha256": "ebbca6ca2b99c8a81bc52a24309019ff5587b6ae8d1fc08e9d2b7467bd97f27a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose novel transfer learning principles and a theoretical algorithm with provable benefits compared to standard online learning.",
+    "research_problem": "A novel transfer learning principle and a theoretical algorithm",
+    "key_insight": "A novel transfer learning principle and a theoretical algorithm",
+    "contributions": "A novel transfer learning principle and a theoretical algorithm"
+  }
+}

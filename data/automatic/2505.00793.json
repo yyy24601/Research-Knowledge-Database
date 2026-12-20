@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2505.00793",
+  "doi": null,
+  "title": "Scalable Meta-Learning via Mixed-Mode Differentiation",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "dc9ce769efdbe2606e3014b1",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2505.00793v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.00793v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.00793",
+  "source_sha256": "06002735d4efb2f8b24b174368ba46c74d65f0ebb6837bc6fa0ea004fa7c9616",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose mixed-mode differentiation to construct more efficient and scalable computational graphs.",
+    "research_problem": "Mixed-Flow Meta-Gradients",
+    "motivation": "to improve the performance of meta-learning",
+    "novelty": "Mixed-Flow Meta-Gradients",
+    "conclusion": "Mixed-Flow Meta-Gradients",
+    "key_insight": "Mixed-Flow Meta-Gradients",
+    "contributions": "Mixed-Flow Meta-Gradients",
+    "methodology": "Mixed-Flow Meta-Gradients",
+    "key_findings": "Mixed-Flow Meta-Gradients"
+  }
+}

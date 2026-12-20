@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2503.01438",
+  "doi": null,
+  "title": "CAO-RONet: A Robust 4D Radar Odometry with Exploring More Information from Low-Quality Points",
+  "year": 2025,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "e54d829344fc37fdd90a899b",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.01438v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.01438v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.01438",
+  "source_sha256": "88719e27888b13f27f4b16c40a872fa76a5d2f32dcf8e11e8a4a57f6d908e0fc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a learning-based odometry framework for 4D radar odometry.",
+    "research_problem": "4D millimetre-wave radar",
+    "motivation": "to fully explore the potential of 4D radar",
+    "novelty": "50% performance improvement over previous approaches",
+    "research_gap": "low-quality radar points"
+  }
+}

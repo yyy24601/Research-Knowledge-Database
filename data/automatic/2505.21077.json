@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2505.21077",
+  "doi": null,
+  "title": "Efficient Large Language Model Inference with Neural Block Linearization",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "e10366355a57b6083239c103",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2505.21077v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.21077v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.21077",
+  "source_sha256": "d400af6e6338c65e7febd6c3440443c6d3dd5436d8b17bccf436ab3490c222e3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the inference efficiency of transformer-based Large Language Models"
+  }
+}

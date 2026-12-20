@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2507.07104",
+  "doi": null,
+  "title": "Vision-Language-Vision Auto-Encoder: Scalable Knowledge Distillation from Diffusion Models",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "dc5f3afb85c311b5dc5cf8fc",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2507.07104v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.07104v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.07104",
+  "source_sha256": "e2ee17d2859491df050ae80ab0bb2e117abd593794ea3c38dc4c972f2d2fde5e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A state-of-the-art auto-encoder framework for state-of-the-art vision-language models.",
+    "research_question": "A state-of-the-art captioner",
+    "motivation": "To build state-of-the-art Vision-Language Models",
+    "novelty": "The Vision-Language-Vision auto-encoder framework is a state-of-the-art model with a state-of-the-art captioning capability.",
+    "contributions": "Vision-Language-Vision auto-encoder framework"
+  }
+}

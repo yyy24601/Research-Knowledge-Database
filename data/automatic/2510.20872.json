@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2510.20872",
+  "doi": null,
+  "title": "MOBO-OSD: Batch Multi-Objective Bayesian Optimization via Orthogonal Search Directions",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "d6790ae6af905cb42fabaa1f",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2510.20872v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.20872v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.20872",
+  "source_sha256": "a8f5906b644a7315ca1866afb0af4de97987396649707e72d26fd567c673af41",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A multi-objective optimization problem",
+    "motivation": "to optimize expensive black-box objective functions",
+    "research_gap": "A multi-objective Bayesian optimization algorithm"
+  }
+}

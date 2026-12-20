@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2612.14726",
+  "doi": "10.1109/icmlcn64995.2025.11140474",
+  "title": "Message Passing GNN for Graph Based Wireless Communication Models",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "de76161213c003059660a6be",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2612.14726v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.14726v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.14726",
+  "source_sha256": "27503cf46b573ff7ed3a3113f3b65e246aac48060956b21fa4a279bc3763aa37",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel graph neural network for symbol estimation",
+    "research_question": "A novel graph neural network for symbol estimation",
+    "motivation": "A novel communication algorithm for symbol estimation",
+    "novelty": "A novel graph neural network for symbol estimation",
+    "conclusion": "A novel graph neural network for symbol estimation",
+    "key_insight": "A novel graph neural network for symbol estimation",
+    "contributions": "A novel graph neural network for symbol estimation",
+    "methodology": "A message passing Graph Neural Networks",
+    "key_findings": "A novel graph neural network for symbol estimation"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2503.00908",
+  "doi": null,
+  "title": "Patient-Level Anatomy Meets Scanning-Level Physics: Personalized Federated Low-Dose CT Denoising Empowered by Large Language Model",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "e6fd5266d71daca4221a3fee",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.00908v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.00908v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.00908",
+  "source_sha256": "ccf2bc8ac7054d6541d3e72d85bd7cce60dd96ad4f6caabc8fe78f14fab20f44",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address the challenge of unseen data"
+  }
+}

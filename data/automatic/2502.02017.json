@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2502.02017",
+  "doi": null,
+  "title": "Multi-Domain Graph Foundation Models: Robust Knowledge Transfer via Topology Alignment",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "d5d0dc21f799faf5e5bb3717",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2502.02017v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.02017v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.02017",
+  "source_sha256": "96fdce10ba3f29eb4354d57a5fb82c05346349d6273c8fe045bf4f36243c9890",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Multi-Domain Graph Foundation Model",
+    "motivation": "to bridge different domains",
+    "conclusion": "We propose the Multi-Domain Graph Foundation Model (MDGFM)",
+    "key_insight": "Multi-Domain Graph Foundation Model"
+  }
+}

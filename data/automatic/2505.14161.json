@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2505.14161",
+  "doi": null,
+  "title": "Personalized Bayesian Federated Learning with Wasserstein Barycenter Aggregation",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "bayesian-learning",
+    "federated-learning"
+  ],
+  "paper_id": "d7ab68a2b9d1ad872c8b7cf4",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2505.14161v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.14161v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.14161",
+  "source_sha256": "b831799da02a4666316dc1f8aa891d6ff88795dbb9f5551a0f6154d3b251f29c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose FedWBA, a novel PBFL method that enhances both local and global aggregation.",
+    "research_question": "We propose FedWBA, a novel PBFL method that enhances both local and global aggregation",
+    "motivation": "to overcome two limitations",
+    "novelty": "We propose FedWBA, a novel PBFL method that enhances both local and global aggregation",
+    "conclusion": "We propose FedWBA, a novel PBFL method that enhances both local and global aggregation.",
+    "research_gap": "We propose FedWBA, a novel PBFL method that enhances both local and global aggregation"
+  }
+}

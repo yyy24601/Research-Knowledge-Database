@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2506.09022",
+  "doi": null,
+  "title": "Do Multiple Instance Learning Models Transfer?",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "transfer-learning",
+    "transferability-estimation"
+  ],
+  "paper_id": "d8c346936811ca72f379165e",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2506.09022v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.09022v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.09022",
+  "source_sha256": "2376d88bc6f88f7c3300410b63f61e148412a4d07ce3fb80090e9a76c5a2866f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We evaluate the transfer learning capabilities of pretrained MIL models on 21 pretraining tasks for morphological and molecular subtype prediction.",
+    "motivation": "to improve clinical pathology",
+    "novelty": "Transfer learning of MIL models outperforms models trained from scratch",
+    "conclusion": "We show that pretrained MIL models outperform models trained from scratch.",
+    "research_gap": "Transfer learning of multiple Instance Learning models",
+    "key_findings": "We show that pretrained MIL models outperform models trained from scratch"
+  }
+}

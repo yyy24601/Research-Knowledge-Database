@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2603.02846",
+  "doi": null,
+  "title": "Learning Memory-Enhanced Improvement Heuristics for Flexible Job Shop Scheduling",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning",
+    "reinforcement-learning"
+  ],
+  "paper_id": "d842358827f5af396be4d888",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2603.02846v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.02846v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.02846",
+  "source_sha256": "0e5bd6181f7cf4864aa62c3cabd9c366d7d49be1dbe07639c4e24ac79e0a5551",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Memory-enhanced Improvement Search framework with heterogeneous graph representation.",
+    "research_problem": "Flexible job-shop scheduling problem",
+    "motivation": "A Memory-enhanced Improvement Search framework with heterogeneous graph representation",
+    "conclusion": "A Memory-enhanced Improvement Search framework with heterogeneous graph representation",
+    "research_gap": "A Memory-enhanced Improvement Search framework with heterogeneous graph representation",
+    "key_insight": "Memory-enhanced Improvement Search framework with heterogeneous graph representation",
+    "contributions": "Memory-enhanced Improvement Search",
+    "key_findings": "A Memory-enhanced Improvement Search framework with heterogeneous graph representation"
+  }
+}

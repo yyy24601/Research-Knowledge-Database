@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2506.11493",
+  "doi": null,
+  "title": "Preserving Clusters in Prompt Learning for Unsupervised Domain Adaptation",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "dfd8fb0d0d3dab18c7e80767",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2506.11493v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.11493v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.11493",
+  "source_sha256": "428c2e83635c0a7ac3280a7a6ac20ba46552373264b100de74ea7de9bebb127d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A new strategy to enforce the clustering property in text embeddings",
+    "research_question": "A new strategy to enforce the clustering property in text embeddings",
+    "motivation": "to improve target-prompt learning",
+    "research_gap": "A new strategy to enforce the clustering property in text embeddings",
+    "key_insight": "A new strategy to enforce the clustering property in text embeddings",
+    "contributions": "A new approach to reinforce pseudo-labels and facilitate target-prompt learning",
+    "methodology": "A new strategy to enforce the clustering property in text embeddings",
+    "key_findings": "A new strategy to enforce the clustering property in text embeddings"
+  }
+}
