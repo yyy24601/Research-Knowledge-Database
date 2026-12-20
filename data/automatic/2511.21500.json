@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2511.21500",
+  "doi": null,
+  "title": "Lost in Time? A Meta-Learning Framework for Time-Shift-Tolerant Physiological Signal Transformation",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "dfeda6264088d63e36a87a3e",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2511.21500v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.21500v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.21500",
+  "source_sha256": "5727a3277d5ec1de01255696eb3cefb7c4fce0535dd64197733599818daf5a86",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address temporal inconsistencies in multimodal physiological transformation"
+  }
+}

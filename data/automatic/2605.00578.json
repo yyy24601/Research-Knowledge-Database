@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2605.00578",
+  "doi": null,
+  "title": "Federated Distillation for Whole Slide Image via Gaussian-Mixture Feature Alignment and Curriculum Integration",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "distribution-alignment",
+    "federated-learning"
+  ],
+  "paper_id": "e3d8bacce2ed8058592cefc3",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.00578v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.00578v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.00578",
+  "source_sha256": "47ab75d75c24426430eaecd93eefe6a3c8b6c3687767ec388c2ec4a58395e92c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A novel federated learning framework for collaborative digital pathology",
+    "key_findings": "FedHD consistently outperforms state-of-the-art federated and distillation baselines"
+  }
+}

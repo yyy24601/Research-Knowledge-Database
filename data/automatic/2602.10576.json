@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2602.10576",
+  "doi": "10.1145/3770855.3818869",
+  "title": "LLM-Based Scientific Equation Discovery via Physics-Informed Token-Regularized Policy Optimization",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "df9326d43b5f9fded06bdf06",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.10576v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.10576v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.10576",
+  "source_sha256": "4e0071a2bacc6882007f5a43182f0497658696f16cab966971e77ac6627f903f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose PiT-PO, a unified framework that evolves large language models into adaptive generators via reinforcement learning.",
+    "motivation": "Physics-informed Token-regularized Policy Optimization",
+    "novelty": "PiT-PO is a unified framework that evolves Large Language Models into adaptive generators via reinforcement learning.",
+    "conclusion": "PiT-PO is a unified framework that evolves large language models into adaptive generators via reinforcement learning."
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2603.00573",
+  "doi": null,
+  "title": "CoMoL: Efficient Mixture of LoRA Experts via Dynamic Core Space Merging",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "df81cf1b2f2343327a34e168",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.00573v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.00573v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.00573",
+  "source_sha256": "67046cb90e5b26982a102e5fd3f9216392a4d69035136acbcc32cdbad8e4de7d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Core Space Mixture of LoRA",
+    "motivation": "to address parameter-efficient fine-tuning",
+    "novelty": "Core Space Mixture of LoRA",
+    "conclusion": "Core Space Mixture of LoRA",
+    "key_insight": "Core Space Mixture of LoRA",
+    "contributions": "Core Space Mixture of LoRA",
+    "methodology": "Core Space Mixture of LoRA",
+    "key_findings": "Core Space Mixture of LoRA"
+  }
+}

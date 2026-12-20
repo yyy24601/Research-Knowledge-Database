@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2606.27242",
+  "doi": null,
+  "title": "The Geometry of Updates: Fisher Alignment at Vocabulary Scale",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity",
+    "transferability-estimation"
+  ],
+  "paper_id": "e02a04af9bf98b6fb8756b89",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.27242v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.27242v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.27242",
+  "source_sha256": "377fd2d4f8edfc32faf3fabebe50576a8e711b135e0c362d964d151a2515af3c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "FisherSketch is a simple, non-identifiable representation-similarity tool for source selection for LLM families with shared vocabularies.",
+    "research_problem": "FisherSketch is a non-identifiable source selection for LLM families with shared vocabularies",
+    "research_question": "FisherSketch remains informative when activation similarity cannot distinguish tasks",
+    "motivation": "To identify the identity of LLM representations in shared-output head settings",
+    "novelty": "FisherSketch is a non-identifiable source selection for LLM families with shared vocabularies",
+    "conclusion": "FisherSketch is useful for source selection",
+    "contributions": "FisherSketch remains informative when activation similarity cannot distinguish tasks",
+    "key_findings": "FisherSketch is useful for detecting ambiguous LLM task similarity"
+  }
+}

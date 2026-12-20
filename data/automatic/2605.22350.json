@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2605.22350",
+  "doi": null,
+  "title": "Partial Fusion of Neural Networks: Efficient Tradeoffs Between Ensembles and Weight Aggregation",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "e373d496fcbfded9769d9226",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.22350v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.22350v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.22350",
+  "source_sha256": "9d500ec50be8c848f64854b49a70b56077296d22cd08128926d54528e535fe17",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Partial Fusion of Networks",
+    "motivation": "to provide a flexible tradeoff between computational cost and performance",
+    "novelty": "Partial fusion of networks yields similar benefits as partial fusion",
+    "key_insight": "partial fusion of networks",
+    "contributions": "Partial fusion of networks",
+    "methodology": "partial fusion of networks",
+    "key_findings": "Partial fusion of networks yields similar benefits as partial fusion"
+  }
+}

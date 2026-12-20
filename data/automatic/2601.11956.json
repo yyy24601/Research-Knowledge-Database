@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.11956",
+  "doi": null,
+  "title": "Double-Calibration: Towards Reliable LLMs via Calibrating Knowledge and Reasoning Confidence",
+  "year": 2026,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "e26ec3fd1d83b26596ae1cea",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.11956v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.11956v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.11956",
+  "source_sha256": "8a3f7601cf2671fb9ed41c84cc5935fd752b9b5483f753b0de591a0ec6b7f734",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "DoublyCal is a framework for enhancing large language models with Knowledge Graphs."
+  }
+}

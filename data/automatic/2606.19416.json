@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2606.19416",
+  "doi": null,
+  "title": "MortarBench: Evaluating Mortgage Loan Origination Agents",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "e166b760c81c8cc7a66af449",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.19416v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.19416v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.19416",
+  "source_sha256": "2f0f6c2cbf15c867653afe1612ed382fc9663a02ddf951d4a0754bbe0f42e81c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A benchmark for loan origination agents.",
+    "research_question": "A benchmark for loan origination agents",
+    "motivation": "A benchmark for loan origination",
+    "novelty": "A benchmark for loan origination",
+    "conclusion": "We introduce CRIT, a confidence calibration framework.",
+    "research_gap": "A benchmark for loan origination",
+    "key_insight": "A benchmark for loan origination agents",
+    "contributions": "A benchmark for loan origination"
+  }
+}

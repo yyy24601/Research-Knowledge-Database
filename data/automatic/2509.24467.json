@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2509.24467",
+  "doi": null,
+  "title": "Interpretable Self-Supervised Learning via Representer Landmarks and Nyström Approximation",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "dfd98acd1a50cec9167e4e1b",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2509.24467v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.24467v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.24467",
+  "source_sha256": "0447a25ee4376852c9ebfab8173af782e1efd273f20320ebce19894f5f4f3cd5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to provide a unified framework for learning self-supervised learning",
+    "novelty": "KREPES enables direct audit of the latent space without supervision",
+    "conclusion": "KREPES is a unified framework to analytically interpret the learned representations of self-supervised learning objectives, including SimCLR, BYOL, and VICReg."
+  }
+}

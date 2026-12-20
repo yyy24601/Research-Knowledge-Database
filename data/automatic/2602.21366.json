@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.21366",
+  "doi": null,
+  "title": "Environment-Aware Learning of Smooth GNSS Covariance Dynamics for Autonomous Racing",
+  "year": 2026,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "covariance-estimation"
+  ],
+  "paper_id": "de7963c049b98b60afcf29be",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.21366v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.21366v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.21366",
+  "source_sha256": "c5cb8bf32bc1c623fbd83071580bdb106150700deb0b34b7a665c47179204ab7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve state estimation"
+  }
+}

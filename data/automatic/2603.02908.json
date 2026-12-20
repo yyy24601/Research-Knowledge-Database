@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2603.02908",
+  "doi": null,
+  "title": "SAE as a Crystal Ball: Interpretable Features Predict Cross-domain Transferability of LLMs without Training",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning",
+    "transfer-learning"
+  ],
+  "paper_id": "e32e6e34f357347ddecaa6c2",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.02908v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.02908v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.02908",
+  "source_sha256": "23e880bb5b6575a628be841a9c3a277a62436246248f539c1a920ccb02e30ec1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new metric that leverages sparse autoencoders to forecast post-training transferability.",
+    "research_question": "The transferability of supervised fine-tuning",
+    "motivation": "to open up the black box",
+    "novelty": "SAE-based Transferability Score",
+    "conclusion": "We propose the SAE-based Transferability Score (STS)",
+    "methodology": "SAE-based Transferability Score",
+    "key_findings": "SAE-based Transferability Score"
+  }
+}

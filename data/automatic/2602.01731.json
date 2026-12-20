@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.01731",
+  "doi": null,
+  "title": "Uncertainty-Aware Non-Prehensile Manipulation with Mobile Manipulators under Object-Induced Occlusion",
+  "year": 2026,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "e1d6778933750f5c907e237e",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.01731v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.01731v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.01731",
+  "source_sha256": "70052a11d5f4a12adbcf881b2c717bae36345e1e096291b2871c8767ea958277",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "CURA-PPO is a reinforcement learning framework that addresses the challenge of non-prehensile manipulation using onboard sensing."
+  }
+}

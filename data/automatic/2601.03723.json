@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2601.03723",
+  "doi": null,
+  "title": "ETR: Outcome-Guided Elastic Trust Regions for Policy Optimization",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "e2f6aa90598b7f96130ae403",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.03723v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.03723v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.03723",
+  "source_sha256": "713dcb26d20272513b3fec2fda887100244557a738f883f5c2eb6fbfabce0beb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a dynamic mechanism that aligns optimization constraints with signal quality.",
+    "research_problem": "textbfElastic textbfTrust textbfRegions (textbfETR)",
+    "research_question": "We propose textbfElastic textbfTrust textbfRegions (textbfETR)",
+    "motivation": "to optimize signal quality",
+    "novelty": "We propose textbfElastic textbfTrust textbfRegions (textbfETR), a dynamic mechanism",
+    "conclusion": "We propose textbfElastic textbfTrust textbfRegions (textbfETR), a dynamic mechanism",
+    "key_insight": "textbfElastic textbfTrust textbfRegions (textbfETR)",
+    "contributions": "textbfElastic textbfTrust textbfRegions (textbfETR)",
+    "methodology": "textbfElastic textbfTrust textbfRegions (textbfETR)",
+    "key_findings": "We propose textbfElastic textbfTrust textbfRegions (textbfETR)"
+  }
+}

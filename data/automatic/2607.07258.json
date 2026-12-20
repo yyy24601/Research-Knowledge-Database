@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2607.07258",
+  "doi": "10.1109/mlise70044.2026.11607678",
+  "title": "FMMVCC: Fuzzy Mamba-based Multi-View Contrastive Clustering for Univariate Time Series",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "e08fd1103a8f8ed44080622c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2607.07258v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.07258v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.07258",
+  "source_sha256": "fd8fe74bf10a5bdd87a99ac070aca749136f71a7ff7009e7e05689fb6a8ed490",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A deep clustering framework for time series",
+    "motivation": "A deep clustering framework for time series",
+    "novelty": "FMMVCC consistently outperforms state-of-the-art baselines",
+    "conclusion": "A deep clustering framework for time series",
+    "key_findings": "FMMVCC consistently outperforms state-of-the-art baselines"
+  }
+}

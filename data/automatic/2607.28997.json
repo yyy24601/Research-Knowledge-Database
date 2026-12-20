@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2607.28997",
+  "doi": null,
+  "title": "Think2Go: Generative Next POI Recommendation with LLM Reasoning",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "df476fd5b151722b076c41e6",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2607.28997v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.28997v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.28997",
+  "source_sha256": "ee07d02405deae72191b93393fac22790bc19cec78278fd8d17ee78d69427aeb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel generative next POI recommendation framework that enhances the model's comprehension of semantic IDs and explores diverse spatial-temporal patterns.",
+    "research_problem": "Next Point-of-Interest (POI) recommendation task",
+    "motivation": "to improve the model's comprehension of semantic IDs"
+  }
+}

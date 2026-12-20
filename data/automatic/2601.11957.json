@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.11957",
+  "doi": null,
+  "title": "PEARL: Self-Evolving Assistant for Time Management with Reinforcement Learning",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "df101cc6f512d0c0b1c5c670",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.11957v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.11957v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.11957",
+  "source_sha256": "738269b4c06c6cdfd3c5a90d7936d04bfa97ac6057558e7a6c92f6411cb4d2f7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A benchmark for long-horizon calendar conflict resolution"
+  }
+}

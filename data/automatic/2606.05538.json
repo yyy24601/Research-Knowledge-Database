@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2606.05538",
+  "doi": null,
+  "title": "Less is MoE: Trimming Experts in Domain-Specialist Language Models",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "e14a415935d7a71356b4577e",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.05538v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.05538v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.05538",
+  "source_sha256": "9cde81d991231f6a35825acfc4f5db9c35c58383a2d0440037168bb0192c6f32",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Fisher-MoE is a novel compression approach that optimizes model performance and reduces weight memory."
+  }
+}

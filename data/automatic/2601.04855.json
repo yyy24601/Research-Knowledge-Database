@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.04855",
+  "doi": null,
+  "title": "Rethinking GNNs and Missing Features: Challenges, Evaluation and a Robust Solution",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "de412ec24ba89b230efb859a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.04855v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.04855v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.04855",
+  "source_sha256": "6f882cb654c52269b3dc0b6d846674294da3efa53be208105f6adcc31e09acba",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Handling missing node features",
+    "research_question": "Handling missing node features",
+    "motivation": "To overcome the limitations of MCAR and design evaluation protocols with more realistic missingness mechanisms."
+  }
+}

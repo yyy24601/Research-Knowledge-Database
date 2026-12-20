@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2611.24522",
+  "doi": null,
+  "title": "MECI: Multi-Element Collaborative Interaction for Multimodal Entity Linking",
+  "year": 2026,
+  "venue": "SIGIR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "df90a9d13ff18d0f6df239d7",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2611.24522v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.24522v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.24522",
+  "source_sha256": "1e006aace37f2bfd9fdd95095cd2907043d5adce4338f197dff5c2ca65cf8620",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose the Multi-Element Collaborative Interaction framework to capture multi-element mention-entity correspondences.",
+    "research_problem": "Multi-Element Collaborative Interaction",
+    "novelty": "We propose the Multi-Element Collaborative Interaction framework",
+    "conclusion": "We propose the Multi-Element Collaborative Interaction framework",
+    "research_gap": "a dynamic modality-aware weighting network",
+    "key_insight": "Multi-Element Collaborative Interaction",
+    "contributions": "Multi-Element Collaborative Interaction",
+    "methodology": "Multi-Element Collaborative Interaction",
+    "key_findings": "We propose the Multi-Element Collaborative Interaction framework"
+  }
+}

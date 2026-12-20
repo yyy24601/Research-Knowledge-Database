@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2603.01816",
+  "doi": null,
+  "title": "Voices, Faces, and Feelings: Multi-modal Emotion-Cognition Captioning for Mental Health Understanding",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning",
+    "transfer-learning"
+  ],
+  "paper_id": "e5222315ef7e33ea6c7d13e6",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.01816v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.01816v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.01816",
+  "source_sha256": "93cba75d5ec1b51e2cd49dfc55855337c1f68b51c72e41dbe9315e463b8efef0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "ECMC improves both the accuracy and interpretability of mental health assessments",
+    "key_findings": "ECMC improves both interpretability and accuracy of mental health assessments"
+  }
+}

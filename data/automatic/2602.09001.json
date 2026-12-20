@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.09001",
+  "doi": null,
+  "title": "DirMoE: Dirichlet-routed Mixture of Experts",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "e06e1d494bc718499587bf25",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.09001v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.09001v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.09001",
+  "source_sha256": "f7d3db31577b14389dc2e716cd83b35be8a59f999164fd11888b6281abcebc4e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "We introduce Dirichlet-Routed MoE (DirMoE)"
+  }
+}

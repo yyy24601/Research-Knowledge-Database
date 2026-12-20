@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2506.05346",
+  "doi": null,
+  "title": "Why LLM Safety Guardrails Collapse After Fine-tuning: A Similarity Analysis Between Alignment and Fine-tuning Datasets",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "e35d07cc5f001e585f481968",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2506.05346v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.05346v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.05346",
+  "source_sha256": "6e501af2a1ecf00748e745827c1401bd4eb2f7b715b862cfaa6d5ebfd2d97495",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new approach to addressing the vulnerability of large language models to safety alignment jailbreaks",
+    "motivation": "To improve the safety of large language models",
+    "methodology": "A comparison of safety guardrails and downstream fine-tuning tasks"
+  }
+}

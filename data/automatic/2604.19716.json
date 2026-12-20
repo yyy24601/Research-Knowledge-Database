@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2604.19716",
+  "doi": null,
+  "title": "Discovering a Shared Logical Subspace: Steering LLM Logical Reasoning via Alignment of Natural-Language and Symbolic Views",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "e307906d08574bee46ff4d01",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.19716v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.19716v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.19716",
+  "source_sha256": "ee34111077d544e907d5dc30a9393cd9e93db0bc2ff3203a15b68a9c5d243511",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a training-free approach to logical reasoning in large language models."
+  }
+}

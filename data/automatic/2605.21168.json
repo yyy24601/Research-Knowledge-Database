@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.21168",
+  "doi": null,
+  "title": "ScenePilot: Controllable Boundary-Driven Critical Scenario Generation for Autonomous Driving",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "df160642885a64e2a9cd910a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.21168v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.21168v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.21168",
+  "source_sha256": "d97c53f60243d75b4f8f2d9b049baa55675cc828d1ebf487dc08ec81441fa9ed",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A safety-critical scenario generation framework"
+  }
+}

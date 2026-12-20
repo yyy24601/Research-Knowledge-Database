@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.08241",
+  "doi": null,
+  "title": "Do MLLMs Really See It: Reinforcing Visual Attention in Multimodal LLMs",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "e1d595d32331e4b6a2a48a09",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.08241v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.08241v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.08241",
+  "source_sha256": "fa5bfb0ca2d884f9dc51449ce003b1e86f5f2018a438ecae30bc1309c40e640f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "SAYO is a visual reasoning model trained with a reinforcement learning framework that introduces a region-level visual attention-based reward.",
+    "motivation": "to improve multimodal reasoning"
+  }
+}

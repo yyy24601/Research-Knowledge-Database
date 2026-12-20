@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2604.19477",
+  "doi": null,
+  "title": "Deep Supervised Contrastive Learning of Pitch Contours for Robust Pitch Accent Classification in Seoul Korean",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "def175487e582b38e4fbb6e3",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.19477v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.19477v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.19477",
+  "source_sha256": "fc988d882cd267205fd42417e57b3af2886aff210b20daa6cb40388550413958",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A deep supervised contrastive learning framework to map fine-grained pitch accent patterns in Seoul Korean.",
+    "motivation": "A deep supervised contrastive learning framework to capture holistic structural features of continuous $F_0$ contours in Seoul Korean"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.18584",
+  "doi": null,
+  "title": "GIST: Targeted Data Selection for Instruction Tuning via Coupled Optimization Geometry",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "debedaf87cd5542688adad42",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.18584v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.18584v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.18584",
+  "source_sha256": "2b2d16d546a6caa5913b925519d6fca9dd49bb705a117f1bf5939dd87128b3c1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "GIST replaces axis-aligned scaling with robust subspace alignment.",
+    "motivation": "GIST (Gradient Isometric Subspace Transformation)",
+    "novelty": "GIST matches or outperforms the state-of-the-art baseline",
+    "conclusion": "GIST replaces axis-aligned scaling with robust subspace alignment",
+    "key_findings": "GIST matches or outperforms the state-of-the-art baseline"
+  }
+}

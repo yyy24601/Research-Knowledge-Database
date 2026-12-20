@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.01542",
+  "doi": null,
+  "title": "Mesh Based Simulations with Spatial and Temporal awareness",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "e1d28a20d821f6b6fb6c596d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.01542v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.01542v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.01542",
+  "source_sha256": "b29133db16ce8678eb52452bd778e9775cd815365219086ac306915484543872",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A framework for accelerating physics simulations"
+  }
+}

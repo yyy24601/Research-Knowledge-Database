@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2509.04685",
+  "doi": null,
+  "title": "Say More with Less: Variable-Frame-Rate Speech Tokenization via Adaptive Clustering and Implicit Duration Coding",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "e11e137c9de724505a7cc427",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2509.04685v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.04685v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.04685",
+  "source_sha256": "9b06da6935b99abfc50a8a25e19dfc5ec2a05bb4b86b63c2aca08aec0adbe5c4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "VARSTok is a speech tokenizer that adapts token allocation based on local feature similarity.",
+    "novelty": "VARSTok significantly outperforms strong fixed-frame-rate baselines",
+    "key_findings": "VARSTok significantly outperforms strong fixed-frame-rate baselines"
+  }
+}

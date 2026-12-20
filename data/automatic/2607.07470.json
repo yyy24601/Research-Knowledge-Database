@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2607.07470",
+  "doi": null,
+  "title": "A Theory of Contrastive Learning with Natural Images",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "e45455bb9be65761c6ba4947",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2607.07470v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.07470v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.07470",
+  "source_sha256": "e13a6c36d0da9c6fbd01e43315d865a3ce7572866be4616ff9b8a06212d4d933",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A CNN with sinusoids in its first layer can achieve the optimal representation for downstream tasks.",
+    "motivation": "to achieve the optimal representation",
+    "novelty": "The optimal weights in such CNNs are still sinusoids."
+  }
+}

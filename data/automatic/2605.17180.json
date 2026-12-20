@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.17180",
+  "doi": null,
+  "title": "The Geometry of Projection Heads: Conditioning, Invariance, and Collapse",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "e0df7056fa0dc028166674ba",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.17180v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.17180v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.17180",
+  "source_sha256": "e0276e51aad426358f61311223a733443c8aeb6e2d9e8795e46501ca27967194",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "methodology": "A geometric theory of projection heads in self-supervised learning"
+  }
+}

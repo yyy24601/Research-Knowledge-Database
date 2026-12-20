@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.29005",
+  "doi": null,
+  "title": "LoRe: Adaptive Interaction-Evaluation Routing with Per-Step Interaction Budgets for Iterative Graph Solvers",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "df0ff0239b20bd2226bd1bac",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.29005v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.29005v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.29005",
+  "source_sha256": "6e22a91337c8fcdc9d7a17c93050b0ce87e5ab7192165e8a033230130a161928",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "LoRe improves scalability on the Maximum Independent Set (MIS) problem",
+    "contributions": "LoRe improves scalability on the Maximum Independent Set (MIS) problem",
+    "key_findings": "LoRe improves scalability on the Maximum Independent Set (MIS) problem"
+  }
+}

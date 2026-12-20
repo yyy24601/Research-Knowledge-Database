@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2605.00392",
+  "doi": null,
+  "title": "RTPrune: Reading-Twice Inspired Token Pruning for Efficient DeepSeek-OCR Inference",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "deec79c965896935e216a0a1",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.00392v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.00392v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.00392",
+  "source_sha256": "446023ff48070a10e2ec0a4b228a6b6cc41dd0b017075a439b87d6d68ffda6aa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel two-stage pruning method for DeepSeek-OCR.",
+    "research_problem": "A novel two-stage pruning method for DeepSeek-OCR",
+    "research_question": "A novel two-stage pruning method for DeepSeek-OCR",
+    "motivation": "To improve the efficiency-accuracy trade-off between OCR and visual-text compression",
+    "novelty": "A novel two-stage pruning method for DeepSeek-OCR",
+    "research_gap": "A novel two-stage pruning method for DeepSeek-OCR",
+    "key_findings": "A novel two-stage pruning method for DeepSeek-OCR"
+  }
+}

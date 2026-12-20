@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2601.12389",
+  "doi": null,
+  "title": "NADIR: Differential Attention Flow for Non-Autoregressive Transliteration in Indic Languages",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "e5489521cd52911fe86193c6",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.12389v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.12389v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.12389",
+  "source_sha256": "34881d8e759d84115da4db4feee5fda1770a280732c39daef51ca983f941e83d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel non-autoregressive architecture for multilingual transliteration in Indic languages.",
+    "motivation": "to build fast and reliable NAR systems"
+  }
+}

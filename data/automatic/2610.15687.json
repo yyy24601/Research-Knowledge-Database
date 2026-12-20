@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2610.15687",
+  "doi": null,
+  "title": "Towards Autopilot Labeling for Short Video Content Governance",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "e246484fd43f4fd98ab0986c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2610.15687v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.15687v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.15687",
+  "source_sha256": "e137b2e494f172760ac93c53a293bc7a3e0c45ed1e4101e84424cab9a3d0e2a8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to increase the level of automation in short video content annotation",
+    "key_insight": "A multi-stage autopilot labeling framework",
+    "contributions": "A multi-stage autopilot labeling framework",
+    "methodology": "A multi-stage autopilot labeling framework"
+  }
+}

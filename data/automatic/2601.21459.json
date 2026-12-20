@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.21459",
+  "doi": null,
+  "title": "HER: Human-like Reasoning and Reinforcement Learning for LLM Role-playing",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "e135cd0cf90ff82033b166aa",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.21459v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.21459v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.21459",
+  "source_sha256": "21342be31931766499725d2a5d99b035ba96459540b31ed8ff9b34faf1c6a557",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose HER, a unified framework for cognitive-level persona simulation.",
+    "conclusion": "We propose HER, a unified framework for cognitive-level persona simulation.",
+    "key_findings": "We propose HER, a unified framework for cognitive-level persona simulation."
+  }
+}
