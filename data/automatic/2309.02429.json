@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2309.02429",
+  "doi": null,
+  "title": "Building a Winning Team: Selecting Source Model Ensembles using a Submodular Transferability Estimation Approach",
+  "year": 2023,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "5ab34d9544c0bbee6e166753",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2309.02429v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2309.02429v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2309.02429",
+  "source_sha256": "471f06f976ea7a69ea91848e3a44aecca0ca03f160bb4b51bd719530dc0bc071",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Optimal tranSport-based suBmOdular tRaNsferability metric",
+    "motivation": "To address the transferability gap in multi-source ensemble estimation",
+    "key_insight": "Optimal tranSport-based suBmOdular tRaNsferability metric",
+    "contributions": "Optimal tranSport-based suBmOdular tRaNsferability metric",
+    "methodology": "Optimal tranSport-based suBmOdular tRaNsferability metric"
+  }
+}

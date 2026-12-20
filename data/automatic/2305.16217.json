@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2305.16217",
+  "doi": null,
+  "title": "Beyond Reward: Offline Preference-guided Policy Optimization",
+  "year": 2023,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "2a8bf8808642d314d7e4c42e",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2305.16217v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.16217v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.16217",
+  "source_sha256": "44107842d07e3424d24a737f96cd11b8ec517a7da3b26f46132e08678ac71bea",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new approach to offline preference-based reinforcement learning (PbRL) is proposed.",
+    "research_problem": "Offline preference-based reinforcement learning",
+    "research_question": "A naive approach to reinforcement learning",
+    "motivation": "A naive approach to learning",
+    "novelty": "A naive approach to learning behavior",
+    "key_insight": "Offline preference-guided policy optimization",
+    "contributions": "Offline preference-guided policy optimization",
+    "methodology": "Offline preference-guided policy optimization"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2302.06832",
+  "doi": null,
+  "title": "Improved Learning-Augmented Algorithms for the Multi-Option Ski Rental Problem via Best-Possible Competitive Analysis",
+  "year": 2023,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "381f06c26b1eab155c471986",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2302.06832v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.06832v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.06832",
+  "source_sha256": "4998e546cebf50e0e1581e1fe6bd2c55aa90b15a0c2f8cb5bbd269e85cc6104d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We present a randomized learning-augmented algorithm for multi-option ski rental.",
+    "research_problem": "Multi-option ski rental",
+    "research_question": "A randomized learning-augmented algorithm for multi-option ski rental",
+    "motivation": "to improve the performance of multi-option ski rental algorithms",
+    "novelty": "We present the first randomized learning-augmented algorithm for the multi-option ski rental problem, surpassing previous performance guarantees given by deterministic algorithms.",
+    "research_gap": "randomized learning-augmented algorithms for multi-option ski rental",
+    "key_insight": "A randomized learning-augmented algorithm for multi-option ski rental",
+    "contributions": "Learning-augmented algorithms for multi-option ski rental",
+    "key_findings": "We present the first randomized learning-augmented algorithm for the multi-option ski rental problem, surpassing previous performance guarantees given by deterministic algorithms."
+  }
+}

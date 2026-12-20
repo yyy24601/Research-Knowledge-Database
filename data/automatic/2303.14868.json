@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2303.14868",
+  "doi": null,
+  "title": "The Resource Problem of Using Linear Layer Leakage Attack in Federated Learning",
+  "year": 2023,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "3a4005dda5a227b239148bfd",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2303.14868v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.14868v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.14868",
+  "source_sha256": "8ed0424018799d0b2376f1cfbc032933d36c09b5b5de6cf7857b7b677f786358",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a sparsity attack on an aggregate update that can scale and achieve a high leakage rate.",
+    "motivation": "a heightened level of privacy",
+    "contributions": "sparsity alleviates model size overhead"
+  }
+}

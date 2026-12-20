@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2305.18887",
+  "doi": null,
+  "title": "How Does Information Bottleneck Help Deep Learning?",
+  "year": 2023,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "31fe961d0a52944965b1c6a7",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2305.18887v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.18887v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.18887",
+  "source_sha256": "db77c7e4a94426a0cc6d36092545e10793c2bf7215aa7003ac2b9dd85d77c2c5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "the benefit of information bottleneck in deep learning",
+    "motivation": "to justify the benefit of information bottleneck in deep learning",
+    "novelty": "Theoretical basis for current and future methods through the lens of information bottleneck"
+  }
+}

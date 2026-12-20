@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2303.08446",
+  "doi": null,
+  "title": "Task-specific Fine-tuning via Variational Information Bottleneck for Weakly-supervised Pathology Whole Slide Image Classification",
+  "year": 2023,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "515a061c938261d00b3a32b2",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2303.08446v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.08446v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.08446",
+  "source_sha256": "a43a426b75c4deb5ab701a2e566a2c4616794571697bcc0636d93ee4e0f137ad",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to alleviate the dilemma of computation cost and performance"
+  }
+}

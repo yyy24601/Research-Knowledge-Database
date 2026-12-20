@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2302.07869",
+  "doi": null,
+  "title": "Improved Online Conformal Prediction via Strongly Adaptive Online Learning",
+  "year": 2023,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "5ecf36b45d143c86f5e0c25a",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2302.07869v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.07869v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.07869",
+  "source_sha256": "56f827df3aedff9de5548ba11c2cdc7ee2f07fcef1773e08867cc15f73415be5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We develop a novel highly efficient regret minimization algorithm for prediction sets that minimize strongly adaptive regret for all interval lengths simultaneously, and approximate coverage.",
+    "motivation": "to achieve near-optimal strongly adaptive regret",
+    "methodology": "Online conformal prediction methods"
+  }
+}

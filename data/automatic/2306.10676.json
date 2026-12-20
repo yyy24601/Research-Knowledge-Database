@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2306.10676",
+  "doi": null,
+  "title": "Dual-view Correlation Hybrid Attention Network for Robust Holistic Mammogram Classification",
+  "year": 2023,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "6ea9c373c6bf2bba5c287244",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2306.10676v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.10676v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.10676",
+  "source_sha256": "20aadbf7ad02156f67af42070a31393f348816861e0deb863827a7ef22909e19",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A dual-view correlation hybrid attention network for robust holistic mammogram classification",
+    "motivation": "to improve mammogram classification",
+    "research_gap": "A dual-view correlation hybrid attention network for robust holistic mammogram classification",
+    "key_insight": "A dual-view correlation hybrid attention network",
+    "contributions": "A dual-view correlation hybrid attention network for robust holistic mammogram classification"
+  }
+}

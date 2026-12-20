@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2305.06437",
+  "doi": null,
+  "title": "Self-Supervised Video Representation Learning via Latent Time Navigation",
+  "year": 2023,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "5ef8c00a58f456115d01e2d6",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2305.06437v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.06437v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.06437",
+  "source_sha256": "917891b8af392fcab20e352ecdaf58873ecf08dcf52320bbe355992ec34941dd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We propose Latent Time Navigation (LTN)",
+    "motivation": "To mitigate this limitation",
+    "conclusion": "We propose Latent Time Navigation (LTN)",
+    "research_gap": "We propose Latent Time Navigation (LTN)",
+    "key_findings": "We propose Latent Time Navigation (LTN)"
+  }
+}

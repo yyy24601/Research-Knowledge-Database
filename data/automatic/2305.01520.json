@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2305.01520",
+  "doi": null,
+  "title": "Conditional Graph Information Bottleneck for Molecular Relational Learning",
+  "year": 2023,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "6deb23c3da17fa74173cc166",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2305.01520v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.01520v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.01520",
+  "source_sha256": "8c3515bf193283e81677829a6aeedb062b0f162cfd3f99231763b0bd99e244bd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn the interaction behavior between molecular pairs",
+    "conclusion": "CGIB mimics the nature of chemical reactions"
+  }
+}

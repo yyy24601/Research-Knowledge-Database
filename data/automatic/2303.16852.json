@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2303.16852",
+  "doi": null,
+  "title": "Diffusion Schrödinger Bridge Matching",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "30348045db4831485eb71aaa",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2303.16852v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.16852v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.16852",
+  "source_sha256": "c525b11073852a76a2ed172e2c443ee46e0e3a43d740228500cc76afe0baa284",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We introduce iterative Markovian Fitting (IMF) and Diffusion Schrödinger Bridge Matching (DSBM) to solve mass transport problems.",
+    "research_problem": "Diffusion Schrödinger Bridge Matching",
+    "conclusion": "We demonstrate the performance of DSBM on a variety of problems.",
+    "key_insight": "Diffusion Schrödinger Bridge Matching",
+    "methodology": "Diffusion Schrödinger Bridge Matching"
+  }
+}

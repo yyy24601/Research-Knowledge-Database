@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2311.05046",
+  "doi": null,
+  "title": "On the Consistency of Maximum Likelihood Estimation of Probabilistic Principal Component Analysis",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "covariance-estimation"
+  ],
+  "paper_id": "470ddd465050da463c8b6b5c",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2311.05046v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.05046v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.05046",
+  "source_sha256": "9b9a80de313b56596553dfd827a601ef14323fbde26964ee49277dfe14ccd7e3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach to the quotient topological space of probabilistic principal component analysis.",
+    "research_problem": "A novel approach using quotient topological spaces",
+    "research_question": "The quotient topological space of the maximum likelihood estimation",
+    "motivation": "to solve the ambiguity of the maximum likelihood estimation",
+    "novelty": "Consistency of the ML estimate",
+    "key_insight": "A novel approach using quotient topological spaces",
+    "key_findings": "Consistency of the maximum likelihood solution"
+  }
+}

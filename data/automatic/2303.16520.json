@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2303.16520",
+  "doi": null,
+  "title": "Fair Federated Medical Image Segmentation via Client Contribution Estimation",
+  "year": 2023,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "430a5d1a06bc98a7efb98ac8",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2303.16520v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.16520v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.16520",
+  "source_sha256": "245a9060713f36f70f3a794ce66a8af642850c60de01c56b1fd985fd6c9ee71c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_insight": "A novel method to optimize both types of fairness simultaneously",
+    "contributions": "federated learning via contribution estimation",
+    "methodology": "federated learning via contribution estimation"
+  }
+}

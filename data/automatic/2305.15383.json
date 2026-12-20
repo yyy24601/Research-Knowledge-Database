@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2305.15383",
+  "doi": null,
+  "title": "On the Minimax Regret for Online Learning with Feedback Graphs",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "2d0397c86f6ff57a46478df5",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2305.15383v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.15383v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.15383",
+  "source_sha256": "1de6337df995330de50a9103dbab99b2b968c03fa58cdf011f712750a22e101c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "contributions": "Improved upper and lower bounds for regret of online learning"
+  }
+}

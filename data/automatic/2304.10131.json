@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2304.10131",
+  "doi": null,
+  "title": "Learning Bottleneck Concepts in Image Classification",
+  "year": 2023,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "651ba6a420ab5ef345579d85",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2304.10131v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.10131v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.10131",
+  "source_sha256": "19573be687c1d10fa49061f597e944827c13a103d7bfac07c078ad8c211a7b34",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A concept-based framework for explaining deep neural networks."
+  }
+}

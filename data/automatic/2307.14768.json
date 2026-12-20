@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2307.14768",
+  "doi": null,
+  "title": "Gloss-free Sign Language Translation: Improving from Visual-Language Pretraining",
+  "year": 2023,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "43d962629e98fdcc69823283",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2307.14768v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2307.14768v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2307.14768",
+  "source_sha256": "3a7203d49d5e1467741e935191774d5623b1299ecc15cafbf0f91798e5bf3f55",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Gloss-Free Sign Language Translation",
+    "research_question": "A novel Gloss-Free SLT based on Visual-Language Pretraining",
+    "motivation": "to improve sign language translation",
+    "novelty": "A novel Gloss-Free SLT based on Visual-Language Pretraining",
+    "research_gap": "A novel Gloss-Free SLT based on Visual-Language Pretraining",
+    "key_insight": "A novel Gloss-Free SLT based on Visual-Language Pretraining",
+    "contributions": "Improves sign language translation by inheriting language-oriented prior knowledge from pre-trained models"
+  }
+}

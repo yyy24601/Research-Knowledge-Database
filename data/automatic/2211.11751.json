@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2211.11751",
+  "doi": null,
+  "title": "Denoising Multi-Similarity Formulation: A Self-paced Curriculum-Driven Approach for Robust Metric Learning",
+  "year": 2023,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "metric-learning"
+  ],
+  "paper_id": "63bea9b1ac58ab61cd97170e",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2211.11751v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2211.11751v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2211.11751",
+  "source_sha256": "3b1803c2a0f036464f1a6d44606604c28e5f974e2719970e4c8a5254828e1c0b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a doubly stochastic projection coordinate gradient algorithm for deep metric learning.",
+    "research_problem": "A Denoising Multi-Similarity Formulation for Deep Metric Learning",
+    "research_question": "We propose a doubly stochastic projection coordinate gradient algorithm",
+    "motivation": "A new method for deep learning",
+    "novelty": "We propose a doubly stochastic projection coordinate gradient algorithm with a denoising multi-similarity formulation",
+    "research_gap": "A Denoising Multi-Similarity Formulation for Deep Metric Learning",
+    "key_insight": "A Denoising Multi-Similarity Formulation for Deep Metric Learning",
+    "methodology": "A dual stochastic projection coordinate gradient algorithm"
+  }
+}

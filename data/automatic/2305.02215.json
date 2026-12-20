@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2305.02215",
+  "doi": "10.18653/v1/2023.findings-emnlp.963",
+  "title": "Exploring Linguistic Properties of Monolingual BERTs with Typological Classification among Languages",
+  "year": 2023,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "39bb73c751c32ab679e735fb",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2305.02215v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.02215v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.02215",
+  "source_sha256": "78d0788786b6bd5046b94e11c2837fe8d39797dc05f1c5ecc61061a7ac7d70e9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel approach to studying the structure of natural language using a new approach to examining the semantics of language.",
+    "research_problem": "A novel standpoint to investigate how these models represent the underlying structure of natural language",
+    "motivation": "A novel standpoint to investigate how these models represent the underlying structure of natural language",
+    "key_insight": "A novel standpoint to investigate how these models represent the underlying structure of natural language",
+    "contributions": "A novel standpoint to investigate how these models represent the underlying structure of natural language"
+  }
+}

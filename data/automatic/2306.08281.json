@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2306.08281",
+  "doi": null,
+  "title": "3-Dimensional Sonic Phase-invariant Echo Localization",
+  "year": 2023,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "2ebc5f77ddd065ac690d75b7",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2306.08281v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.08281v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.08281",
+  "source_sha256": "7423bd4caae53cf6eeda16775e33aa9d21809c7e40f570b6b78e792faa213dd4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Parallax among Corresponding Echoes (PaCE) is a novel round-trip reflection model that triangulates acoustic ToF pulses from arbitrary sensor positions in 3-D space",
+    "research_problem": "Parallax among Corresponding Echoes",
+    "research_question": "Parallax among Corresponding Echoes",
+    "motivation": "Parallax among Corresponding Echoes",
+    "novelty": "Parallax among Corresponding Echoes",
+    "conclusion": "Parallax among Corresponding Echoes",
+    "research_gap": "Parallax among Corresponding Echoes",
+    "key_insight": "Parallax among Corresponding Echoes",
+    "contributions": "Parallax among Corresponding Echoes",
+    "methodology": "Parallax among Corresponding Echoes",
+    "key_findings": "Parallax among Corresponding Echoes"
+  }
+}
