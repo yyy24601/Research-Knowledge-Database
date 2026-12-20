@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2502.14889",
+  "doi": null,
+  "title": "Narrowing Information Bottleneck Theory for Multimodal Image-Text Representations Interpretability",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "a9610acde06d91485f15591a",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2502.14889v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.14889v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.14889",
+  "source_sha256": "7e958a12d14facd267a6d331c208aef335e3481e61a452c77b6d523b8485515d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Narrowing Information Bottleneck Theory",
+    "research_problem": "Narrowing Information Bottleneck Theory",
+    "research_question": "Narrowing Information Bottleneck Theory",
+    "motivation": "to overcome current attribution axioms",
+    "novelty": "Narrowing Information Bottleneck Theory",
+    "conclusion": "Narrowing Information Bottleneck Theory",
+    "research_gap": "Narrowing Information Bottleneck Theory",
+    "key_insight": "Narrowing Information Bottleneck Theory",
+    "contributions": "Narrowing Information Bottleneck Theory",
+    "methodology": "Narrowing Information Bottleneck Theory",
+    "key_findings": "Narrowing Information Bottleneck Theory"
+  }
+}

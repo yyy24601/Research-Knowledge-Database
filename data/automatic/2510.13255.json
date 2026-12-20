@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2510.13255",
+  "doi": null,
+  "title": "Hierarchical Frequency Tagging Probe (HFTP): A Unified Approach to Investigate Syntactic Structure Representations in Large Language Models and the Human Brain",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "a5451df0d8feb1a845534109",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2510.13255v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.13255v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.13255",
+  "source_sha256": "a3b394e89104374e6baeab7e490503bcde80f5afcf12c2234eb5052952bfd7b9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Hierarchical Frequency Tagging Probe (HFTP) identifies neuron-wise components of large language models (e.g., individual Multilayer Perceptron neurons) and cortical regions (via intra",
+    "research_problem": "Hierarchical Frequency Tagging Probe",
+    "motivation": "to understand the interpretability of LLM behavioral improvements",
+    "conclusion": "Hierarchical Frequency Tagging Probe",
+    "key_insight": "Hierarchical Frequency Tagging Probe",
+    "contributions": "Hierarchical Frequency Tagging Probe",
+    "methodology": "Hierarchical Frequency Tagging Probe",
+    "key_findings": "Hierarchical Frequency Tagging Probe"
+  }
+}

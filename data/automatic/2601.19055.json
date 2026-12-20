@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2601.19055",
+  "doi": null,
+  "title": "Principled Fine-tuning of LLMs from User-Edits: A Medley of Preference, Supervision, and Reward",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "ad008057a3c21d9cf567ac2b",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2601.19055v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.19055v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.19055",
+  "source_sha256": "d310c68cf5d51d16f723edb023796ea9bc980ba21b63002ac2e1902bb517c496",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a simple ensembling procedure to jointly learn from user edits.",
+    "research_problem": "We propose a simple ensembling procedure to jointly learn from user edits.",
+    "research_question": "We propose a simple ensembling procedure to jointly learn from user edits.",
+    "motivation": "We propose a simple ensembling procedure to jointly learn from user edits.",
+    "novelty": "We propose a simple ensembling procedure to jointly learn from user edits.",
+    "conclusion": "We propose a simple ensembling procedure to jointly learn from user edits.",
+    "key_insight": "We propose a simple ensembling procedure to jointly learn from user edits.",
+    "contributions": "We propose a simple ensembling procedure to jointly learn from user edits.",
+    "methodology": "We propose a simple ensembling procedure to jointly learn from user edits.",
+    "key_findings": "We propose a simple ensembling procedure to jointly learn from user edits."
+  }
+}

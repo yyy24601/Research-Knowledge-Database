@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2503.09675",
+  "doi": null,
+  "title": "Accelerating Diffusion Sampling via Exploiting Local Transition Coherence",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "a555143e554a20bf293255d0",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.09675v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.09675v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.09675",
+  "source_sha256": "2bfa024d3ab0039ed221b6064373168c4e6dda280035b3a97a4c77b7e4faef6a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A new statistical relationship in the transition operator between adjacent steps",
+    "motivation": "To address the bottleneck in practical applications"
+  }
+}

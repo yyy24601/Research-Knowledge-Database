@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2502.18706",
+  "doi": null,
+  "title": "Differentially Private Federated Learning With Time-Adaptive Privacy Spending",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "a9593cacdb1d62a9d762d8c4",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2502.18706v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.18706v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.18706",
+  "source_sha256": "cd239d97e34549e594e770c9124e5854905b88a6d2eaaa0b8ab09ae51266cd96",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the privacy-utility trade-offs",
+    "methodology": "DF-FL with differential privacy"
+  }
+}

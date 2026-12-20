@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2506.18463",
+  "doi": null,
+  "title": "DIP: Unsupervised Dense In-Context Post-training of Visual Representations",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "a7a928846ca10e24a4e26418",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2506.18463v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.18463v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.18463",
+  "source_sha256": "db0bf16667fabd369e98346b7a156cf0613caa2dbad2cda825f08bf92041f2de",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to enhance dense image representations",
+    "novelty": "DIP is simple, unsupervised, and computationally efficient",
+    "conclusion": "DIP is simple, unsupervised, and computationally efficient",
+    "key_findings": "DIP outperforms both the initial vision encoder and prior methods"
+  }
+}

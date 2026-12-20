@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2503.22309",
+  "doi": null,
+  "title": "A Dataset for Semantic Segmentation in the Presence of Unknowns",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "aa537488e24dfe36ab4ebba7",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.22309v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.22309v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.22309",
+  "source_sha256": "9cda6925793b635ee4b0c5bdcaa4ea96f1e253643ea3b5ea5c0235ca46f5b6ca",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel anomaly segmentation dataset, ISSU, is proposed to bridge the gap between knowns and unknowns in deep neural networks.",
+    "research_gap": "existing anomaly segmentation datasets",
+    "key_findings": "A novel anomaly segmentation dataset, ISSU"
+  }
+}

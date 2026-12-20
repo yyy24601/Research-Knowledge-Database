@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2503.10412",
+  "doi": null,
+  "title": "dFLMoE: Decentralized Federated Learning via Mixture of Experts for Medical Data Analysis",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "b1b1fdf1ecbc736b6acd7758",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.10412v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.10412v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.10412",
+  "source_sha256": "3a0a860608f15539b10e7eaae8cd0f7a78b7f1fa21c8b372426f85108cd0f0ab",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A decentralized federated learning framework for a decentralized learning framework.",
+    "research_question": "A decentralized federated learning framework named dFLMoE",
+    "motivation": "to improve the robustness of the framework",
+    "conclusion": "We propose a decentralized federated learning framework named dFLMoE.",
+    "key_findings": "We propose a decentralized federated learning framework named dFLMoE"
+  }
+}

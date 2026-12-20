@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2505.22458",
+  "doi": null,
+  "title": "Universal Domain Adaptation for Semantic Segmentation",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "a926f1687ad1b38ed107f727",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2505.22458v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.22458v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.22458",
+  "source_sha256": "cb62d1bb4ccd8d84e9fad8b2eed66189b75abc46e73c78deb0e079fae1baaa5a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "UniMAP: UniDA-SS with Image Matching and Prototype-based Distinction",
+    "research_problem": "Universal Domain Adaptation for Semantic Segmentation",
+    "research_question": "UniMAP: UniDA-SS with Image Matching and Prototype-based Distinction",
+    "motivation": "to transfer knowledge from labeled source data to unlabeled target data",
+    "novelty": "UniMAP: UniDA-SS with Image Matching and Prototype-based Distinction",
+    "conclusion": "UniMAP: UniDA-SS with Image Matching and Prototype-based Distinction",
+    "research_gap": "UniMAP: UniDA-SS with Image Matching and Prototype-based Distinction",
+    "key_insight": "Universal Domain Adaptation for Semantic Segmentation",
+    "contributions": "UniMAP: UniDA-SS with Image Matching and Prototype-based Distinction",
+    "key_findings": "UniMAP significantly outperforms baselines"
+  }
+}

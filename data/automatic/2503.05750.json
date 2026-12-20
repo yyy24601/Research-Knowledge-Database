@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2503.05750",
+  "doi": "10.18653/v1/2025.findings-acl.1360",
+  "title": "CSTRL: Context-Driven Sequential Transfer Learning for Abstractive Radiology Report Summarization",
+  "year": 2025,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "b2a8284f44fe8e2ee7b7d290",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.05750v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.05750v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.05750",
+  "source_sha256": "01f5eda5622a485df991f4e2bade92b9771b892475dd36c75e56fe1ae7e32234",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A sequential transfer learning model for a radiology report",
+    "research_problem": "CSTRL - Context-driven Sequential TRansfer Learning",
+    "motivation": "to improve diagnostic accuracy",
+    "conclusion": "CSTRL - Context-driven Sequential TRansfer Learning",
+    "contributions": "CSTRL - Context-driven Sequential TRansfer Learning"
+  }
+}

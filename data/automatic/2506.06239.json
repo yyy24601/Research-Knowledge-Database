@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2506.06239",
+  "doi": "10.1145/3711896.3737255",
+  "title": "Optimizing Recall or Relevance? A Multi-Task Multi-Head Approach for Item-to-Item Retrieval in Recommendation",
+  "year": 2025,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "ae00a2bd90bd83d00fd7d775",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2506.06239v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.06239v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.06239",
+  "source_sha256": "51ab40f2fe69352a0d1421425848ce8a6a66a8054af87b0f5e671cc59d77eeec",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the overall performance of recommendation systems",
+    "novelty": "MTMH achieves both high recall and semantic relevance"
+  }
+}

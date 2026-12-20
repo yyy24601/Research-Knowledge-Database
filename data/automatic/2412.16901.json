@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2412.16901",
+  "doi": null,
+  "title": "Learning to Generate Gradients for Test-Time Adaptation via Test-Time Training Layers",
+  "year": 2025,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "b12922fe5616e388faa6dfc3",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2412.16901v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2412.16901v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2412.16901",
+  "source_sha256": "37865a2d7f6888c1d6f0c074f6a4c7f23e5646e889441c5f30e9a5e06d1663c9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a learning-to-optimize approach to optimize a test-time adapter using unlabeled testing data.",
+    "research_question": "We propose a learning-to-optimize approach to optimize an optimizer, called Meta Gradient Generator (MGG).",
+    "motivation": "to optimize a trained model online using unlabeled testing data",
+    "conclusion": "We propose a learning-to-optimize approach to optimize a test-time adapter using unlabeled testing data.",
+    "key_findings": "We propose a learning-to-optimize approach to optimize a test-time adapter using unlabeled testing data."
+  }
+}

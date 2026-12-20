@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2503.06361",
+  "doi": null,
+  "title": "Adversarial Robustness of Discriminative Self-Supervised Learning in Vision",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "b184afa96daf0f9828d91bf0",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.06361v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.06361v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.06361",
+  "source_sha256": "14f1c36cbb926e77e78604a05dc16f6abf2fb28d220bb148ef674fb9c4b82e8d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A study of adversarial robustness in visual self-supervised representation systems.",
+    "research_question": "Affective robustness of self-supervised learning",
+    "motivation": "Aim to explore adversarial robustness in visual self-supervised representation systems",
+    "novelty": "A comparison of self-supervised and supervised models",
+    "conclusion": "We propose that discriminative self-supervised learning models exhibit better robustness to adversarial attacks than supervised models.",
+    "research_gap": "A comprehensive evaluation of adversarial robustness in visual self-supervised representation systems",
+    "key_insight": "A new adversarial robustness model for self-supervised learning",
+    "contributions": "A review of adversarial robustness in self-supervised representation learning",
+    "key_findings": "A robustness advantage diminishes in segmentation and detection tasks."
+  }
+}

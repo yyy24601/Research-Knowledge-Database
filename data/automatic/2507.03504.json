@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2507.03504",
+  "doi": null,
+  "title": "Information-Bottleneck Driven Binary Neural Network for Change Detection",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "ac9285b295011620122b7669",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2507.03504v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.03504v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.03504",
+  "source_sha256": "39499663fc372bcce1860c1b6a68f687cf78e584264e23eda2dc5f12a50f5bf3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Binarized Change Detection (BiCD), the first binary neural network designed specifically for change detection.",
+    "research_question": "We propose Binarized Change Detection (BiCD), the first binary neural network designed specifically for change detection.",
+    "motivation": "To improve representational power and feature separability of BNNs",
+    "novelty": "We propose Binarized Change Detection (BiCD), the first binary neural network designed specifically for change detection.",
+    "conclusion": "We propose Binarized Change Detection (BiCD), the first binary neural network designed specifically for change detection.",
+    "research_gap": "We propose Binarized Change Detection (BiCD), the first binary neural network designed specifically for change detection.",
+    "key_findings": "We propose Binarized Change Detection (BiCD), the first binary neural network designed specifically for change detection."
+  }
+}

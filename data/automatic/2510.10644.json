@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2510.10644",
+  "doi": null,
+  "title": "Hierarchical Optimization via LLM-Guided Objective Evolution for Mobility-on-Demand Systems",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "b59c56bc696bdeffc19bbe20",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2510.10644v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.10644v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.10644",
+  "source_sha256": "08b5df3c88a02588b0db89320f5fa8d0a2ec7d458937f53f26236a6e9e550792",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel hybrid framework that integrates large language model with mathematical optimization in a dynamic hierarchical system",
+    "motivation": "to bridge cognitive limitations caused by problem decomposition",
+    "key_insight": "A novel hybrid framework that integrates large language model with mathematical optimization in a dynamic hierarchical system",
+    "contributions": "A novel hybrid framework that integrates large language model with mathematical optimization in a dynamic hierarchical system",
+    "methodology": "A novel hybrid framework that integrates large language model with mathematical optimization in a dynamic hierarchical system"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2505.01874",
+  "doi": null,
+  "title": "Towards Trustworthy Federated Learning with Untrusted Participants",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "aeef1651c627b5858b2f00a1",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2505.01874v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.01874v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.01874",
+  "source_sha256": "a7b77aad5c66d309dfeb9d69b3ed265b0ede58ce8d3f5a460da3a939e0bfdbe5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To achieve robustness and data privacy"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2405.20791",
+  "doi": null,
+  "title": "MetaGS: A Meta-Learned Gaussian-Phong Model for Out-of-Distribution 3D Scene Relighting",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "addecb47083ba15c51fb8c4b",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2405.20791v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.20791v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.20791",
+  "source_sha256": "067b33dd47bf5e8016f7755a98b5f62b0ee252d75e1cada59f1540a8ec5b1eb2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "MetaGS is a meta-learning approach to train 3D Gaussian splatting"
+  }
+}

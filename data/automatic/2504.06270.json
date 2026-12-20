@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2504.06270",
+  "doi": null,
+  "title": "Addressing Cold-start Problem in Click-Through Rate Prediction via Supervised Diffusion Modeling",
+  "year": 2025,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "ad3568866a684d5535aaac4b",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2504.06270v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.06270v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.06270",
+  "source_sha256": "3d3b1662c5de7bd6f531e87c3bc1444d31db390b39a170999a5181e696ac5ab9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel diffusion model to generate warmed-up embeddings for new items.",
+    "motivation": "to generate warmed-up embeddings for new items",
+    "key_insight": "a novel diffusion model",
+    "key_findings": "The cold-start problem hampers the performance of new items"
+  }
+}

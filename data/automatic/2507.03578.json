@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2507.03578",
+  "doi": null,
+  "title": "SciVid: Cross-Domain Evaluation of Video Models in Scientific Applications",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "af7532863ffafe77eeafc430",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2507.03578v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.03578v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.03578",
+  "source_sha256": "87c9a4c23fb2d0ea00155eb7fbc3f7a0ae3e2849dbf4d16f1962d56ffd30ed10",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to develop generalizable models for high-impact scientific applications"
+  }
+}

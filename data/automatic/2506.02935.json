@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2506.02935",
+  "doi": null,
+  "title": "MTL-KD: Multi-Task Learning Via Knowledge Distillation for Generalizable Neural Vehicle Routing Solver",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "a7fecab1a84132b3f9bbb1db",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2506.02935v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.02935v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.02935",
+  "source_sha256": "7100d6def361d118cba99d70cc8330df52e105d149d18cf5291e8cb822d0e952",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel multi-task learning method driven by knowledge distillation",
+    "research_question": "A novel multi-task learning method driven by knowledge distillation",
+    "novelty": "A novel multi-task learning method driven by knowledge distillation",
+    "research_gap": "A novel multi-task learning method driven by knowledge distillation",
+    "key_insight": "A novel multi-task learning method driven by knowledge distillation",
+    "contributions": "A novel multi-task learning method driven by knowledge distillation",
+    "methodology": "A novel multi-task learning method driven by knowledge distillation",
+    "key_findings": "A novel multi-task learning method driven by knowledge distillation"
+  }
+}

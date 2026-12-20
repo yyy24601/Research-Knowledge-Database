@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2506.13613",
+  "doi": null,
+  "title": "Variational Inference with Mixtures of Isotropic Gaussians",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "ac6c9ca75319a68a5cf35650",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2506.13613v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.13613v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.13613",
+  "source_sha256": "3f5fd93de7e6bbf4cd3f5a7ccd8126f3f0996620d07dbda6c10a21c5efa6b306",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We develop a variational framework for the isotropic Gaussians and provide efficient algorithms for the variational family.",
+    "motivation": "A variational framework for Bayesian inference"
+  }
+}

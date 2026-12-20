@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2503.10100",
+  "doi": null,
+  "title": "SOLA-GCL: Subgraph-Oriented Learnable Augmentation Method for Graph Contrastive Learning",
+  "year": 2025,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning",
+    "transfer-learning"
+  ],
+  "paper_id": "a5a5d11fe12d438bc9469f17",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.10100v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.10100v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.10100",
+  "source_sha256": "f8528eed38ec688f6dd66100c0ffd1bd816c942cd35d3a143b61a911019952fa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel subgraph-oriented learnable augmentation method for graph contrastive learning",
+    "research_question": "A novel subgraph-oriented learnable augmentation method for graph contrastive learning",
+    "motivation": "A novel subgraph-oriented learnable augmentation method for graph contrastive learning",
+    "novelty": "A novel subgraph-oriented learnable augmentation method for graph contrastive learning",
+    "conclusion": "A novel subgraph-oriented learnable augmentation method for graph contrastive learning",
+    "contributions": "A novel subgraph-oriented learnable augmentation method for graph contrastive learning",
+    "key_findings": "A novel subgraph-oriented learnable augmentation method for graph contrastive learning"
+  }
+}

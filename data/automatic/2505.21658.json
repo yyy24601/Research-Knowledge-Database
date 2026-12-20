@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2505.21658",
+  "doi": null,
+  "title": "STACI: Spatio-Temporal Aleatoric Conformal Inference",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "ac3a2cf07c6c1fb1094034f5",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2505.21658v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.21658v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.21658",
+  "source_sha256": "f6a44f4d77ddccb5fb49b225452db846727de884efa9d619b8a9557d1bf0119d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "STACI is highly scalable"
+  }
+}

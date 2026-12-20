@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2502.19648",
+  "doi": null,
+  "title": "Spectral Analysis of Representational Similarity with Limited Neurons",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "b5cdec4c94ef92c4d4de0aaa",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2502.19648v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.19648v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.19648",
+  "source_sha256": "7978d6a83ead18e51315b094d4825175abe4641605598c686830e087d668b48f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To understand representational similarity between neural recordings and computational models"
+  }
+}

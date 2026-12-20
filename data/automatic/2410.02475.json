@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2410.02475",
+  "doi": null,
+  "title": "Efficient Residual Learning with Mixture-of-Experts for Universal Dexterous Grasping",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "a5a564b77fa8496b0dc41ffe",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2410.02475v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.02475v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.02475",
+  "source_sha256": "ff84b3c63ac26e45921b39f526ab05c994415a2f07c672790a70fc72a61d45d3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to overcome critical limitations"
+  }
+}

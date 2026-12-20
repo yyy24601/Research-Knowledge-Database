@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2503.00174",
+  "doi": null,
+  "title": "Optimal Transfer Learning for Missing Not-at-Random Matrix Completion",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "b464e35951b84d899aa29bfc",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.00174v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.00174v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.00174",
+  "source_sha256": "0435a735d1c729376be9c32245102bf07fdd62f4512fb45b7c9141c9292d0a85",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We use a noisy and incomplete source matrix $P$ to approximate the approximate estimation error in both active and passive sampling settings.",
+    "motivation": "to improve the accuracy of transfer learning for matrix completion"
+  }
+}

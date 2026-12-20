@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2510.08797",
+  "doi": null,
+  "title": "TAPAS: Datasets for Learning the Learning with Errors Problem",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "b2ebb4590845fea484202f10",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2510.08797v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.08797v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.08797",
+  "source_sha256": "5fcd4e97a29c989720176bc883ea1102a3de96be85b7ef8af902cb65077d2935",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "TAPAS datasets are a toolkit for analysis of post-quantum cryptography using AI systems.",
+    "motivation": "to accelerate AI research on LWE attacks"
+  }
+}
