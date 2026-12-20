@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2608.24386",
+  "doi": null,
+  "title": "Equivariant Covariance Tensors: Guaranteed SPD Uncertainty for Tensor-Valued Geometric Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "d06683e7b70be23d7f5702b1",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2608.24386v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.24386v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.24386",
+  "source_sha256": "df48c749103fbd63048af75ba14896eccd33a119452f7c533e021ede54e65ddc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A framework for E(3)-equivariant UQ",
+    "methodology": "A framework for E(3)-equivariant UQ"
+  }
+}

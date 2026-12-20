@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.05052",
+  "doi": null,
+  "title": "DeepWeightFlow: Re-Basined Flow Matching for Generating Neural Network Weights",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "dd46e3daaee019d98843ad5c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.05052v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.05052v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.05052",
+  "source_sha256": "73551150710c9f5212b3b8d461e26d1cc19a002f00088f4a21f7209c4512c409",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to generate diverse and high-accuracy neural network weights"
+  }
+}

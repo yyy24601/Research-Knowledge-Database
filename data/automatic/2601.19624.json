@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.19624",
+  "doi": null,
+  "title": "Tracking Drift: Variation-Aware Entropy Scheduling for Non-Stationary Reinforcement Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "d9aa2e0f939546c2ff229485",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.19624v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.19624v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.19624",
+  "source_sha256": "432cfcf46e24e737cd572f234833dde86f07516ffb9b408be019893530ee5a53",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose adaptive entropy scheduling in non-stationary maximum-entropy RL using observable drift proxies during training."
+  }
+}

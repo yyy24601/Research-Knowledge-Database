@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2510.10981",
+  "doi": null,
+  "title": "In-Context Learning Is Provably Bayesian Inference: A Generalization Theory for Meta-Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "de3172bd39c98f6f33fb1041",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2510.10981v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.10981v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.10981",
+  "source_sha256": "acebbe228889fe23f120d1dd04232807fccd5ae8ab10d4ab98c37c89498871fa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A finite-sample statistical theory for in-context learning.",
+    "research_problem": "A finite-sample statistical theory for in-context learning",
+    "research_question": "A finite-sample statistical theory for in-context learning",
+    "motivation": "A finite-sample statistical theory for in-context learning",
+    "novelty": "A finite-sample statistical theory for in-context learning",
+    "conclusion": "A finite-sample statistical theory for in-context learning",
+    "key_insight": "A finite-sample statistical theory for in-context learning",
+    "contributions": "A finite-sample statistical theory for in-context learning",
+    "methodology": "A finite-sample statistical theory for in-context learning",
+    "key_findings": "A finite-sample statistical theory for in-context learning"
+  }
+}

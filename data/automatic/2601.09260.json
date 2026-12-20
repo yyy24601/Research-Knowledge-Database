@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.09260",
+  "doi": null,
+  "title": "Efficient Paths and Dense Rewards: Probabilistic Flow Reasoning for Large Language Models",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "cfd83439e4383be9efff0c51",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.09260v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.09260v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.09260",
+  "source_sha256": "af4edcaa7e288e93b87bd964e9f0b072c6078479b61d773d4a8083d35fc13c43",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve reasoning performance"
+  }
+}

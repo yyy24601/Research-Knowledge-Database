@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.06733",
+  "doi": null,
+  "title": "Pairwise is Not Enough: Hypergraph Neural Networks for Multi-Agent Pathfinding",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "dd7966911e86f6a12440c5aa",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.06733v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.06733v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.06733",
+  "source_sha256": "a668eb011004c5c231aa29a132788d2d0b9eb08a40f69e109ef6e1f78665b633",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Multi-Agent Path Finding",
+    "motivation": "to alleviate the online computational burden"
+  }
+}

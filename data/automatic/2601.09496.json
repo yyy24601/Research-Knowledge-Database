@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2601.09496",
+  "doi": null,
+  "title": "Unifying Search and Recommendation in LLMs via Gradient Multi-Subspace Tuning",
+  "year": 2026,
+  "venue": "SIGIR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "da9fa9466acdcb74b4b5a66f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.09496v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.09496v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.09496",
+  "source_sha256": "e6973e224615a49ff7876a9fdc9067d1fa34494b7707f5b82dc7ea1b78dbe66d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Unifying search and recommendation",
+    "research_question": "We propose Gradient Multi-Subspace Tuning (GEMS)",
+    "motivation": "A novel framework that unifies search and recommendation",
+    "conclusion": "Gradient Multi-Subspace Tuning (GEMS)",
+    "research_gap": "Parameter-efficient fine-tuning",
+    "key_insight": "Gradient Multi-Subspace Tuning",
+    "contributions": "Gradient Multi-Subspace Tuning",
+    "methodology": "GRADENT Multi-Subspace Tuning",
+    "key_findings": "Gradient Multi-Subspace Tuning"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2601.19257",
+  "doi": null,
+  "title": "PCEvo: Path-Consistent Molecular Representation via Virtual Evolutionary",
+  "year": 2026,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "dc993c57f22df5d354e86aac",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.19257v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.19257v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.19257",
+  "source_sha256": "e9297e4839ee4be58219ebd2fc3597e50d03f35aaa4f07a83b98c3c16d5ce51e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "path-consistent representation method",
+    "research_question": "path-consistent representation method",
+    "novelty": "PCEvo significantly improves the few-shot generalization performance of baseline methods",
+    "conclusion": "PCEvo substantially improves the few-shot generalization performance of baseline methods",
+    "key_insight": "path-consistent representation method",
+    "methodology": "path-consistent representation method",
+    "key_findings": "PCEvo substantially improves the few-shot generalization performance of baseline methods"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2607.24779",
+  "doi": "10.1145/3770855.3818435",
+  "title": "HOBA: Hierarchical On-Policy Bidding Agents for Adaptive Online Advertising",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "da6ee4007ccf49440aff12da",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2607.24779v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.24779v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.24779",
+  "source_sha256": "5ab00eb2829a800cff90013d29534fb92669b3bb652d01ca475a5f2339df512c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "HOBA (Hierarchical On-policy Bidding Agents)",
+    "novelty": "HOBA (Hierarchical On-policy Bidding Agents)",
+    "conclusion": "HOBA delivers substantial business value, achieving a +3.6% increase in target cost",
+    "contributions": "HOBA delivers substantial business value",
+    "methodology": "Hierarchical reinforcement learning framework"
+  }
+}

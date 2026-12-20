@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2606.06855",
+  "doi": null,
+  "title": "Stability beyond Bounded Differences: Sharp Generalization Bounds under Finite $L_p$ Moments",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "dc8b2c166baa350941059383",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.06855v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.06855v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.06855",
+  "source_sha256": "1bb651a1bb8183eaab518b4ba8da348db538ee5acd0f402098200fa75235fa5c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We develop a stable framework that requires only a finite $L_p$ moment condition.",
+    "methodology": "A stability-based framework"
+  }
+}

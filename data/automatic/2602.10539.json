@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.10539",
+  "doi": null,
+  "title": "What Makes Value Learning Efficient in Residual Reinforcement Learning?",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "db43c372b6de7f0a32c26ac3",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.10539v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.10539v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.10539",
+  "source_sha256": "91ac5d992aa3bf4abcb8f4f3d88542b9a34d746e1c3971d8e21346458e58d361",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a minimal approach to address the bottlenecks of residual RL value learning.",
+    "research_problem": "Value learning in residual RL",
+    "research_question": "The cold start pathology and structural scale mismatch",
+    "motivation": "to address the bottlenecks",
+    "conclusion": "We propose DAWN (Data-Anchored Warmup and Normalization) to address the bottlenecks in residual RL."
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2504.02996",
+  "doi": null,
+  "title": "Noise-Aware Generalization: Robustness to In-Domain Noise and Out-of-Domain Generalization",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "dae43217d13bff7de9bb0459",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2504.02996v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.02996v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.02996",
+  "source_sha256": "be1e05af39600adb7240424d015502d60e8195415c43e8d1c85730c274aa0d2e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Domain Labels for Noise Detection (DL4ND) to improve noise detection in noisy domains.",
+    "novelty": "Domain Labels for Noise Detection",
+    "key_insight": "Domain Labels for Noise Detection",
+    "contributions": "Domain Labels for Noise Detection",
+    "methodology": "Domain Labels for Noise Detection"
+  }
+}

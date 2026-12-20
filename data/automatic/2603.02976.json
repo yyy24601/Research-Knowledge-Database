@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2603.02976",
+  "doi": null,
+  "title": "DreamFlow: Local Navigation Beyond Observation via Conditional Flow Matching in the Latent Space",
+  "year": 2026,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "d96b48ad8e9f57fd8bff2419",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.02976v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.02976v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.02976",
+  "source_sha256": "d0617e0c69999ec352b5e4cd530a838f70d0ecc7a86d8ea670236d4436d63598",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A DRL-based local navigation framework",
+    "research_gap": "DRL-based local navigation framework"
+  }
+}

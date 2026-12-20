@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2605.15916",
+  "doi": null,
+  "title": "LoCO: Low-rank Compositional Rotation Fine-tuning",
+  "year": 2026,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "dbf4c3859bd19c597df6662c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.15916v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.15916v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.15916",
+  "source_sha256": "2306321d2edaaf735b9849529c168f9d8e704d830d912213b1953fd19ce5b4c8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Low-rank Compositional Orthogonal fine-tuning",
+    "research_question": "We introduce Low-rank Compositional Orthogonal fine-tuning (LoCO)",
+    "novelty": "Low-rank Compositional Orthogonal fine-tuning",
+    "research_gap": "We introduce Low-rank Compositional Orthogonal fine-tuning (LoCO)",
+    "key_insight": "Low-rank Compositional Orthogonal fine-tuning",
+    "contributions": "Low-rank Compositional Orthogonal fine-tuning",
+    "methodology": "Low-rank Compositional Orthogonal fine-tuning",
+    "key_findings": "Low-rank Compositional Orthogonal fine-tuning"
+  }
+}

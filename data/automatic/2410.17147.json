@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2410.17147",
+  "doi": null,
+  "title": "Covariance estimation using Markov chain Monte Carlo",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "covariance-estimation"
+  ],
+  "paper_id": "dc0eaf9947a45232e8306c72",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2410.17147v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.17147v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.17147",
+  "source_sha256": "83fa385c1274ef85006d42e332a0cf6c4716451ce41084c44a4df5ecdad73b0d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new method for estimating Gibbs distributions using dependent samples from a Markov chain."
+  }
+}

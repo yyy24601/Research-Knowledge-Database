@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2605.21558",
+  "doi": null,
+  "title": "From Parameters to Data: A Task-Parameter-Guided Fine-Tuning Pipeline for Efficient LLM Alignment",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "d06048fe859d6eef7bce6a39",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.21558v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.21558v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.21558",
+  "source_sha256": "aedb302b4ed3a6470641608b86f12953f147e578aaf09f7a9eb4d983942e3b30",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "From Parameters to Data",
+    "research_question": "From Parameters to Data",
+    "motivation": "To optimize the performance of large language models",
+    "novelty": "From Parameters to Data",
+    "research_gap": "From Parameters to Data",
+    "key_insight": "From Parameters to Data",
+    "contributions": "From Parameters to Data",
+    "methodology": "From Parameters to Data",
+    "key_findings": "From Parameters to Data (P2D)"
+  }
+}

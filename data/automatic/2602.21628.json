@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2602.21628",
+  "doi": null,
+  "title": "RuCL: Stratified Rubric-Based Curriculum Learning for Multimodal Large Language Model Reasoning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "dbfc8a63bceace4713378df3",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.21628v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.21628v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.21628",
+  "source_sha256": "8e346c5a1cf08e4f0e0541974239afce281c12c6c03948befdfdfa4394c4d774",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Stratified Rubric-based Curriculum Learning",
+    "research_question": "Stratified Rubric-based Curriculum Learning",
+    "motivation": "Stratified Rubric-based Curriculum Learning",
+    "novelty": "Stratified Rubric-based Curriculum Learning",
+    "conclusion": "Stratified Rubric-based Curriculum Learning",
+    "research_gap": "Stratified Rubric-based Curriculum Learning",
+    "key_insight": "Stratified Rubric-based Curriculum Learning",
+    "contributions": "Stratified Rubric-based Curriculum Learning",
+    "methodology": "Stratified Rubric-based Curriculum Learning",
+    "key_findings": "Stratified Rubric-based Curriculum Learning"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2604.18493",
+  "doi": null,
+  "title": "Too Correct to Learn: Reinforcement Learning on Saturated Reasoning Data",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization",
+    "meta-learning"
+  ],
+  "paper_id": "de36474e2a5183434761c137",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.18493v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.18493v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.18493",
+  "source_sha256": "aa6f97342a7c39c39cf638e58f00fd5012e976151d9ca56bdc02c42a2ea97d13",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Constrained Uniform Top-K Sampling (CUTS) to improve out-of-domain generalization.",
+    "research_problem": "Constrained Uniform Top-K Sampling",
+    "research_question": "We propose Constrained Uniform Top-K Sampling (CUTS)",
+    "motivation": "To improve reinforcement learning",
+    "novelty": "Constrained Uniform Top-K Sampling",
+    "conclusion": "Constrained Uniform Top-K Sampling (CUTS) improves out-of-domain generalization",
+    "key_insight": "Constrained Uniform Top-K Sampling",
+    "contributions": "Constrained Uniform Top-K Sampling (CUTS)",
+    "methodology": "Constrained Uniform Top-K Sampling",
+    "key_findings": "Constrained Uniform Top-K Sampling (CUTS)"
+  }
+}

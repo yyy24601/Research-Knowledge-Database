@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2603.13358",
+  "doi": null,
+  "title": "Not All Prefills Are Equal: PPD Disaggregation for Multi-turn LLM Serving",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "d04a16e484897cbaaba1308d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.13358v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.13358v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.13358",
+  "source_sha256": "470bf472992ca0db2150a4611c192a4442db3a0be8d7b2dceeb7e981b71821e0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to alleviate the interference of two distinctive workloads",
+    "novelty": "Prefill Prefill-capable Decode (PPD) disaggregation",
+    "key_insight": "Prefill Prefill-capable Decode"
+  }
+}

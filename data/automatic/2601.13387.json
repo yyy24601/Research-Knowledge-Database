@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2601.13387",
+  "doi": null,
+  "title": "Confidence over Time: Confidence Calibration with Temporal Logic for Large Language Model Reasoning",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "d0231ca5ead6b926f6ccdd28",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.13387v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.13387v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.13387",
+  "source_sha256": "899d71181c6faf2395e9e39ef072f6c48684d223ebcb07724166c21ba426290a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new approach to characterize the stepwise confidence signal using Signal Temporal Logic.",
+    "research_problem": "Characterize the stepwise confidence signal using Signal Temporal Logic",
+    "motivation": "A method for identifying confidence signals",
+    "novelty": "We propose a confidence estimation approach that informs STL blocks with parameter hypernetworks.",
+    "conclusion": "We propose a confidence estimation approach that informs STL blocks with parameter hypernetworks.",
+    "research_gap": "A new approach to identifying confidence signals",
+    "contributions": "We propose a confidence estimation approach that informs STL blocks with parameter hypernetworks",
+    "methodology": "A method for identifying stepwise confidence signals"
+  }
+}

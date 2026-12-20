@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2604.19186",
+  "doi": "10.1145/3805712.3809673",
+  "title": "Inductive Subgraphs as Shortcuts: Causal Disentanglement for Heterophilic Graph Learning",
+  "year": 2026,
+  "venue": "SIGIR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "d8cfe71c847a5cad4e46c950",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.19186v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.19186v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.19186",
+  "source_sha256": "f60e15a281adb9934f521dbde9de0f39bb54c7578abf9de762ce340b8230c2c9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the robustness and accuracy of node classification in heterophilic graphs"
+  }
+}

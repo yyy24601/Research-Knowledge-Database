@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2603.05900",
+  "doi": null,
+  "title": "Reference-guided Policy Optimization for Molecular Optimization via LLM Reasoning",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "dad625794b3ae74a8de4d81e",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.05900v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.05900v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.05900",
+  "source_sha256": "3d62b4a86b994ac09b9e218bab01b9ea3d0984f114b5cf028c0e2e598b7e5a5a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel approach to supervised fine-tuning and reinforcement learning with verifiable rewards for large language models.",
+    "research_problem": "Reference-guided Policy Optimization",
+    "research_question": "Reference-guided Policy Optimization",
+    "novelty": "RePO outperforms SFT and RLVR baselines",
+    "research_gap": "Learning from reference molecules without trajectory data",
+    "key_insight": "Reference-guided Policy Optimization",
+    "methodology": "Reference-guided Policy Optimization",
+    "key_findings": "We propose Reference-guided Policy Optimization (RePO) to improve the optimization metric (Success Rate $times$ Similarity) and generalize better to unseen instruction styles."
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2601.07806",
+  "doi": null,
+  "title": "The Confidence Trap: Gender Bias and Predictive Certainty in LLMs",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "d0cb0e21e98457687f047a44",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.07806v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.07806v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.07806",
+  "source_sha256": "41ba0a3d9e78010b1848825ab4154a8435f20d80988781676212cdb20b17bb97",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A fairness-aware evaluation of LLMs' confidence calibration",
+    "research_question": "The alignment between LLM-predicted confidence and human-annotated bias judgments",
+    "motivation": "Fairness-aware evaluation of LLMs' confidence calibration",
+    "novelty": "The results show that Gemma-2 demonstrates the worst calibration according to gender bias benchmark.",
+    "conclusion": "The results show that LLMs' confidence calibration is the worst according to gender bias benchmark.",
+    "contributions": "Fairness-aware evaluation of LLMs' confidence calibration",
+    "methodology": "A new calibration metric, Gender-ECE",
+    "key_findings": "The lowest confidence calibration in LLMs"
+  }
+}

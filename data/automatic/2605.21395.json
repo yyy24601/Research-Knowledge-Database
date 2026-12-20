@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2605.21395",
+  "doi": null,
+  "title": "Towards Resilient and Autonomous Networks: A BlueSky Vision on AI-Native 6G",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict",
+    "model-compression"
+  ],
+  "paper_id": "d8f3b5f21aec2cee46f8fdee",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.21395v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.21395v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.21395",
+  "source_sha256": "d4bbb597d111f26aa195f4209812d754c6d5735b469f9ae988f9135dfd34cc8b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A vision for 6G",
+    "motivation": "to be more resilient and autonomous",
+    "novelty": "a foundation model and and orchestrated via collaborative multi-agent systems",
+    "conclusion": "a vision on how Artificial Intelligence will be natively integrated into 6G"
+  }
+}

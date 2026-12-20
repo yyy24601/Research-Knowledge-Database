@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2605.00353",
+  "doi": null,
+  "title": "Negative Data Mining for Contrastive Learning in Dense Retrieval at IKEA.com",
+  "year": 2026,
+  "venue": "SIGIR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "dda5cd4645e8222868dab385",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.00353v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.00353v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.00353",
+  "source_sha256": "5d00ffd74c6c21aa277747ecc2e5c1566a0ed7ce1913c1e9bc60d585d5f259ba",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A systematic approach to improving dense retrieval for IKEA product search",
+    "contributions": "Improved dense retrieval for IKEA product search"
+  }
+}

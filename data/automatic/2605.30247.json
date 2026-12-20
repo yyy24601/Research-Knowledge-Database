@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2605.30247",
+  "doi": null,
+  "title": "OOD-GraphLLM: Graph Large Language Model for Out-of-Distribution Generalized Drug Synergy Prediction",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "dce83962366bc6d37d85b7f3",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.30247v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.30247v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.30247",
+  "source_sha256": "8d8b1637871d86fbd54c1798328a1148536264d61a16eeb4ccab665c84e9edbb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "A novel graph large language model for drug synergy prediction",
+    "research_gap": "rely on in-distribution (I.D.) assumption"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.12984",
+  "doi": null,
+  "title": "SciAgentGym: Benchmarking Multi-Step Scientific Tool-use in LLM Agents",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "d8d67e53123ff38d3cee2e6c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.12984v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.12984v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.12984",
+  "source_sha256": "3f8bbbbefcb41a62bbbf634d47a292dfd68ac47ff92d1ee29f4dea0bd5aa1648",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A tiered evaluation suite for agentic capabilities",
+    "motivation": "to bridge the gap",
+    "contributions": "SciAgent-8B outperforms the significantly larger Qwen3-VL-235B-Instruct"
+  }
+}

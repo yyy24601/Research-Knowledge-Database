@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.19343",
+  "doi": null,
+  "title": "What Makes a Representation Good for Single-Cell Perturbation Prediction?",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "ddee747ba6599134bb122ee4",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.19343v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.19343v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.19343",
+  "source_sha256": "acafd7c90c502daafb6d4a32529f868c206e64548cb6274e2e58be72bc0ad977",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "PerturbedVAE is a general framework designed to address the problem of signal imbalance in single-cell perturbation modeling."
+  }
+}

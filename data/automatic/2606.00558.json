@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2606.00558",
+  "doi": null,
+  "title": "Semi-Supervised Noise Adaptation: Transferring Knowledge from Noise Domain",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "daf577a331707d6854c33c47",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.00558v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.00558v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.00558",
+  "source_sha256": "2a259e4c3c850dd3c711d9727f6f083027f6406f5a7fef8ec6bc22a10e070529",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Semi-Supervised Noise Adaptation",
+    "motivation": "to improve the generalization of the target domain",
+    "conclusion": "We propose a Noise Adaptation Framework (NAF)"
+  }
+}

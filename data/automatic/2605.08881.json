@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2605.08881",
+  "doi": null,
+  "title": "ALM-MTA:Front-Door Causal Multi-Touch Attribution Method for Creator-Ecosystem Optimization",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "d8b1bbe13d008363ab5adfbb",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.08881v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.08881v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.08881",
+  "source_sha256": "c5d7dfaeb631e59724fde7912a47b6d29dbda11607de07b58c4c8f38781ede71",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Adversarial Learning Mediator based Multi-Touch Attribution",
+    "research_problem": "Adversarial Learning Mediator based Multi-Touch Attribution",
+    "motivation": "Adversarial Learning Mediator based Multi-Touch Attribution",
+    "novelty": "Adversarial Learning Mediator based Multi-Touch Attribution",
+    "conclusion": "Adversarial Learning Mediator based Multi-Touch Attribution",
+    "key_insight": "Adversarial Learning Mediator based Multi-Touch Attribution",
+    "contributions": "Adversarial Learning Mediator based Multi-Touch Attribution",
+    "methodology": "Adversarial Learning Mediator based Multi-Touch Attribution",
+    "key_findings": "Adversarial Learning Mediator based Multi-Touch Attribution"
+  }
+}

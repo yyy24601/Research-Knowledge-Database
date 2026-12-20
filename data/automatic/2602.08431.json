@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2602.08431",
+  "doi": null,
+  "title": "USBD: Universal Structural Basis Distillation for Source-Free Graph Domain Adaptation",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "ddfa563e871e891f342cd8e1",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.08431v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.08431v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.08431",
+  "source_sha256": "aabc06dd96759e64abbf5d9b917e8870bb1a1e162044f4729b3dfe8900cd8b8c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Universal Structural Basis Distillation",
+    "research_question": "Universal Structural Basis Distillation",
+    "motivation": "to learn a universal structural basis for SF-GDA",
+    "novelty": "Universal Structural Basis Distillation",
+    "conclusion": "Universal Structural Basis Distillation",
+    "key_insight": "Universal Structural Basis Distillation",
+    "contributions": "Universal Structural Basis Distillation",
+    "methodology": "Universal Structural Basis Distillation",
+    "key_findings": "Universal Structural Basis Distillation"
+  }
+}

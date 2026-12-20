@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2604.07808",
+  "doi": null,
+  "title": "GRASS: Gradient-based Adaptive Layer-wise Importance Sampling for Memory-efficient Large Language Model Fine-tuning",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "db0809abef735a52fdfd89ed",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.07808v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.07808v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.07808",
+  "source_sha256": "8df13e2e16370cbe6801a0b7aa4dab6ef8e8354a3984fcaf346d2e4f9eb697d4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A gradient-based adaptive layer-wise importance sampling framework",
+    "novelty": "GRASS, a gradient-based adaptive layer-wise importance sampling framework",
+    "conclusion": "GRASS is a gradient-based adaptive layer-wise importance sampling framework",
+    "key_findings": "GRASS, a gradient-based adaptive layer-wise importance sampling framework"
+  }
+}

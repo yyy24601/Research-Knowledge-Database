@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2606.19185",
+  "doi": "10.1145/3770855.3817789",
+  "title": "AGDN: Learning to Solve Traveling Salesman Problem with Anisotropic Graph Diffusion Network",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "dc8db153c991e4edf997b852",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.19185v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.19185v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.19185",
+  "source_sha256": "c7d751224f665030341c5bef0c8e94be2ed771e7ca696f7cf7354c2431da7e32",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "The Traveling Salesman Problem",
+    "research_question": "The Traveling Salesman Problem",
+    "novelty": "A new Graph Neural Network framework designed to solve TSP",
+    "conclusion": "We present the Anisotropic Graph Diffusion Network (AGDN)",
+    "research_gap": "A new Graph Neural Network framework designed to solve TSP",
+    "key_insight": "Anisotropic Graph Diffusion Network",
+    "contributions": "Anisotropic Graph Diffusion Network",
+    "methodology": "A new Graph Neural Network framework designed to solve TSP",
+    "key_findings": "A new Graph Neural Network framework designed to solve TSP"
+  }
+}

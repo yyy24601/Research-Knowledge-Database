@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.01455",
+  "doi": null,
+  "title": "From Verbatim to Gist: Distilling Pyramidal Multimodal Memory via Semantic Information Bottleneck for Long-Horizon Video Agents",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "dbe1a1f5f72c50564a7e8506",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.01455v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.01455v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.01455",
+  "source_sha256": "bb46840e3beac39d03037cab7d400149abe9994f19af4e45efd46593788b763a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "MM-Mem is a pyramidal multimodal memory architecture grounded in Fuzzy-Trace Theory."
+  }
+}

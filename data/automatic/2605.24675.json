@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.24675",
+  "doi": "10.1145/3770855.3817631",
+  "title": "VaaWIT: Visual-Aware Adaptation of Large Language Models for Multilingual Web Image Translation",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "d97747a1ec8721abcb17baed",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.24675v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.24675v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.24675",
+  "source_sha256": "b24791beae1e4cb8605eaa26b09854aed7cf2c0bec0e7b15b4e308249cb63a39",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for multilingual Web image translation that integrates visual cues into LLMs.",
+    "motivation": "to improve content accessibility and cross-lingual information retrieval",
+    "research_gap": "A framework that adapts Large Language Models for multilingual Web image translation"
+  }
+}

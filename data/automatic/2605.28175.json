@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2605.28175",
+  "doi": "10.1145/3770855.3817630",
+  "title": "Mixture-of-Experts Knowledge Graph Retrieval-Augmented Generation for Multi-Agent LLM-based Recommendation",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "expert-routing",
+    "self-supervised-learning"
+  ],
+  "paper_id": "d14ebf015ec0726816472bee",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.28175v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.28175v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.28175",
+  "source_sha256": "30b6657cfb09faf8a6a76b30aff7605ba49a81ff4a6b6958e9a182a1335391ae",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A cooperative multi-agent framework for knowledge graph retrieval-augmented generation.",
+    "motivation": "to ground recommendations on structured, up-to-date KGs",
+    "conclusion": "MixRAGRec is a cooperative multi-agent framework for KG-RAG recommendations"
+  }
+}
