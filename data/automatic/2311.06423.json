@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2311.06423",
+  "doi": null,
+  "title": "Transferability Bound Theory: Exploring Relationship between Adversarial Transferability and Flatness",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "c2d54ce6091209a12d4a2feb",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2311.06423v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.06423v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.06423",
+  "source_sha256": "991187cd524f0de0a28f87d01da2eaa685d138d3a21b9e1440bfa2d9c9259784",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A theoretical analysis of the transferability of adversarial examples with few practical assumptions.",
+    "research_problem": "Theoretical bound for the transferability of adversarial examples",
+    "motivation": "To bridge this gap",
+    "novelty": "Theoretical bound for the transferability of adversarial examples",
+    "conclusion": "Theoretical bound for the transferability of adversarial examples",
+    "contributions": "Theoretical bound for the transferability of adversarial examples",
+    "key_findings": "Theoretical bound for the transferability of adversarial examples"
+  }
+}

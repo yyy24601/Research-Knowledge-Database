@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2405.12615",
+  "doi": null,
+  "title": "Learning Causal Dynamics Models in Object-Oriented Environments",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "c650af1d09c41e2fc2537064",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2405.12615v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.12615v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.12615",
+  "source_sha256": "6c47633b65e5f7d66a8dfa0b98d220de49c56d15b09595c32a802f103fc40d37",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A Learning Method for Object-Oriented Causal Dynamics Models",
+    "motivation": "to learn large-scale object-oriented dynamics models",
+    "novelty": "A Learning Method for Object-Oriented Causal Dynamics Models",
+    "research_gap": "A Learning Method for Object-Oriented Causal Dynamics Models",
+    "key_insight": "A Learning Method for Object-Oriented Causal Dynamics Models",
+    "contributions": "Learning of Causal Dynamics Models",
+    "methodology": "Learning for Object-Oriented Causal Dynamics Models",
+    "key_findings": "A Learning Method for Object-Oriented Causal Dynamics Models"
+  }
+}

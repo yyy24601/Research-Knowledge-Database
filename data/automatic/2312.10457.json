@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2312.10457",
+  "doi": null,
+  "title": "Semantic-Aware Autoregressive Image Modeling for Visual Representation Learning",
+  "year": 2024,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "c366820e14ef5f3b11f84731",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2312.10457v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2312.10457v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2312.10457",
+  "source_sha256": "cfbe16171ebc91a4d3f4afd3da13fae7653e8ee8063691cf1b2fcdf1e61722b2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a semantic-aware autoregressive image modeling method to tackle the challenge of focusing on the main object first.",
+    "research_problem": "A semantic-aware autoregressive image modeling method",
+    "research_question": "We present a semantic-aware autoregressive image modeling method to tackle this challenge.",
+    "motivation": "A semantic-aware autoregressive image modeling method",
+    "novelty": "A semantic-aware autoregressive image modeling method",
+    "conclusion": "We present a semantic-aware autoregressive image modeling method to tackle this challenge.",
+    "research_gap": "A semantic-aware autoregressive image modeling method",
+    "key_insight": "A semantic-aware autoregressive image modeling method",
+    "contributions": "Semantic-aware autoregressive image modeling",
+    "key_findings": "A semantic-aware autoregressive image modeling method"
+  }
+}

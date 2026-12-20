@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2406.04216",
+  "doi": null,
+  "title": "What Do Language Models Learn in Context? The Structured Task Hypothesis",
+  "year": 2024,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "c380333cb247e956a55d39be",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2406.04216v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.04216v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.04216",
+  "source_sha256": "ff27ff8b7d8efedb1ae2316d78de9475ab98590a662d8b8cd976eccfd3b5065f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A suite of experiments derived from common text classification tasks",
+    "motivation": "to explore the theories underpinning in-context learning",
+    "contributions": "We validate the first two hypotheses and provide evidence in support of the last hypothesis."
+  }
+}

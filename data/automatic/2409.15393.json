@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2409.15393",
+  "doi": null,
+  "title": "Approximated Orthogonal Projection Unit: Stabilizing Regression Network Training Using Natural Gradient",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "beddf64d5504e3c911f58bdd",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2409.15393v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.15393v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.15393",
+  "source_sha256": "387fb8069982feae576599c215af6ca49206b1906d32a268e40ebbf9cc86fca4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel neural network named the Approximated Orthogonal Projection Unit",
+    "motivation": "A novel neural network",
+    "key_insight": "Approximated Orthogonal Projection Unit",
+    "contributions": "A novel neural network",
+    "methodology": "A novel neural network named the Approximated Orthogonal Projection Unit"
+  }
+}

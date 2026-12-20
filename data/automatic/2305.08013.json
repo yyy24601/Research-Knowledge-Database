@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2305.08013",
+  "doi": null,
+  "title": "Information Bottleneck Analysis of Deep Neural Networks via Lossy Compression",
+  "year": 2024,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "bc877fe711a28ed5311a169f",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2305.08013v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.08013v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.08013",
+  "source_sha256": "49754523643c1f16693f9b43ef3461e25d84c77e4c8d617ab0be489617e85b6a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a framework for conducting IB analysis of general NNs.",
+    "research_problem": "A framework for conducting IB analysis of general NNs",
+    "research_question": "We introduce a framework for conducting IB analysis of general NNs",
+    "motivation": "to provide a theoretical framework for analyzing the training process of deep neural networks",
+    "novelty": "We introduce a framework for conducting IB analysis of general NNs.",
+    "conclusion": "We introduce a framework for conducting IB analysis of general NNs.",
+    "key_insight": "The Information Bottleneck principle",
+    "contributions": "The Information Bottleneck principle",
+    "methodology": "A framework for conducting IB analysis of general NNs",
+    "key_findings": "We introduce a framework for conducting IB analysis of general NNs"
+  }
+}

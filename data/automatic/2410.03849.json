@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2410.03849",
+  "doi": null,
+  "title": "Sequential Probability Assignment with Contexts: Minimax Regret, Contextual Shtarkov Sums, and Contextual Normalized Maximum Likelihood",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "ca11875693af630f2c9d1fd9",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2410.03849v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.03849v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.03849",
+  "source_sha256": "74cd4882a2a23bc83a9592a0f7e9e36832e269da146d37e1ddad1daeb9ee2d39",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new upper bound for regret in terms of sequential $ell_infty$ entropy.",
+    "research_problem": "The fundamental problem of sequential probability assignment",
+    "novelty": "We propose a new regret upper bound in terms of sequential $ell_infty$ entropy, unifying and sharpening state-of-the-art bounds",
+    "key_insight": "A new regret upper bound in terms of sequential $ell_infty$ entropy",
+    "contributions": "A new regret upper bound in terms of sequential $ell_infty$ entropy",
+    "methodology": "A novel complexity measure for the hypothesis class that characterizes the minimax regret",
+    "key_findings": "We propose a new regret upper bound in terms of sequential $ell_infty$ entropy, unifying and sharpening state-of-the-art bounds"
+  }
+}
