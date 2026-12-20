@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.12687",
+  "doi": null,
+  "title": "Trust the uncertain teacher: distilling dark knowledge via calibrated uncertainty",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "9be09c92d0595504dfb5f792",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.12687v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.12687v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.12687",
+  "source_sha256": "e452f098e981024901917719fcda9ccc3f07bed976b7d1ac638caada7580971a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a framework to make dark knowledge more faithfully accessible.",
+    "motivation": "To make dark knowledge more faithfully accessible"
+  }
+}

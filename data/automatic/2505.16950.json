@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2505.16950",
+  "doi": null,
+  "title": "Bottlenecked Transformers: Periodic KV Cache Consolidation for Generalised Reasoning",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "9e7645f78bceefc1ea969f77",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2505.16950v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.16950v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.16950",
+  "source_sha256": "450870efe30e4c5764ffb0b25f17ddddae9447d386bd107350262e6683f6bd23",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a bottlenecked transformer architecture that enhances the robustness of transformer LLMs.",
+    "research_problem": "Auxiliary Latent-Space Computation",
+    "research_question": "We evaluate our Bottlenecked Transformer architecture on math reasoning benchmarks",
+    "conclusion": "We evaluate our Bottlenecked Transformer architecture on math reasoning benchmarks.",
+    "key_findings": "We evaluate our Bottlenecked Transformer architecture on math reasoning benchmarks"
+  }
+}

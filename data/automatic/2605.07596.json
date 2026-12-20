@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.07596",
+  "doi": null,
+  "title": "A Refined Generalization Analysis for Extreme Multi-class Supervised Contrastive Representation Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "a19a2dfd72188cb8218e229f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.07596v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.07596v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.07596",
+  "source_sha256": "f55e5aa6fcb4d00b550e6242573f632cb800de0fc53656e6ab5b6b34dcefdae8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the theoretical sample complexity"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2602.01624",
+  "doi": null,
+  "title": "PISCES: Annotation-free Text-to-Video Post-Training via Optimal Transport-Aligned Rewards",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "distribution-alignment",
+    "reinforcement-learning"
+  ],
+  "paper_id": "9b352a3978a0f472227d6931",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.01624v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.01624v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.01624",
+  "source_sha256": "09d0794d48447a8bf5bc33f5c2bed1d9ef1be908c6efd19b0926f5c6f0ac4873",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Dual Optimal Transport (OT)-aligned Rewards module",
+    "motivation": "to improve the quality and semantic alignment of generated videos",
+    "novelty": "Dual Optimal Transport (OT)-aligned Rewards module",
+    "research_gap": "Dual Optimal Transport (OT)-aligned Rewards module",
+    "key_insight": "Dual Optimal Transport (OT)-aligned Rewards module",
+    "contributions": "Dual Optimal Transport (OT)-aligned Rewards module",
+    "methodology": "Dual Optimal Transport (OT)-aligned Rewards module"
+  }
+}

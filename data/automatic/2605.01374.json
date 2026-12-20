@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2605.01374",
+  "doi": null,
+  "title": "MTA: Multi-Granular Trajectory Alignment for Large Language Model Distillation",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "9d71e65c494164f3e00d535c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.01374v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.01374v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.01374",
+  "source_sha256": "59e84c06d75291626f4b06dc3665d2585ff3fe2564bd8699c3b862f16aeed042",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Multi-Granular Trajectory Alignment",
+    "research_question": "Multi-Granular Trajectory Alignment",
+    "motivation": "Multi-Granular Trajectory Alignment",
+    "novelty": "Multi-Granular Trajectory Alignment",
+    "conclusion": "Multi-Granular Trajectory Alignment",
+    "research_gap": "Multi-Granular Trajectory Alignment",
+    "key_insight": "Multi-Granular Trajectory Alignment",
+    "contributions": "Multi-Granular Trajectory Alignment",
+    "methodology": "Multi-Granular Trajectory Alignment",
+    "key_findings": "Multi-Granular Trajectory Alignment"
+  }
+}

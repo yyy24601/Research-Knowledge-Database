@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2607.20434",
+  "doi": null,
+  "title": "Break Through the Compression Bottleneck: From Theory to Practice",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "9d028b58d893bc52a22af03a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2607.20434v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.20434v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.20434",
+  "source_sha256": "8b7b07a203507f29b8220df08369bb2427b276696282aa0058deb53808aead81",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We prove that low-rank decomposition and quantization are non-orthogonal, and their combination leads to significant performance degradation.",
+    "research_problem": "Low-rank decomposition and quantization are non-orthogonal",
+    "motivation": "to improve model compression",
+    "novelty": "The results demonstrate that low-rank decomposition and quantization are non-orthogonal.",
+    "conclusion": "The results demonstrate that low-rank decomposition and quantization are non-orthogonal.",
+    "methodology": "Low-rank decomposition and quantization"
+  }
+}

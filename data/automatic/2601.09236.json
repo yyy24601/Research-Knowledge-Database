@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2601.09236",
+  "doi": null,
+  "title": "Reward Learning through Ranking Mean Squared Error",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "9cc6e58c231ee3c5533ffd7d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.09236v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.09236v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.09236",
+  "source_sha256": "cff41dd2ffc5da4ecccc9ba72d10bb4b9264adf60b2d33e9e321dc60f5c3d255",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Ranked Return Regression for RL",
+    "research_problem": "Ranked Return Regression for RL",
+    "research_question": "Ranked Return Regression for RL",
+    "novelty": "Ranked Return Regression for RL",
+    "conclusion": "Ranked Return Regression for RL",
+    "research_gap": "Reward design remains a significant bottleneck in applying reinforcement learning to real-world problems",
+    "key_insight": "Ranked Return Regression for RL",
+    "contributions": "Ranked Return Regression for RL",
+    "methodology": "Ranked Return Regression for RL",
+    "key_findings": "Ranked Return Regression for RL"
+  }
+}

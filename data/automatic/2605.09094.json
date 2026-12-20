@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2605.09094",
+  "doi": null,
+  "title": "A Tale of Two Problems: Multi-Task Bilevel Learning Meets Equality Constrained Multi-Objective Optimization",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "9c76a51b3f45f9bd3e048465",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.09094v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.09094v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.09094",
+  "source_sha256": "1e914f63984239c86ab99224857b5c372f3a2e78163ca4de52157476b9d1ef5e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new weighted Chebyshev-penalty algorithm for ECMO optimization.",
+    "methodology": "A weighted Chebyshev-penalty algorithm"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2502.00204",
+  "doi": null,
+  "title": "Nearly-Optimal Bandit Learning in Stackelberg Games with Side Information",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "9a3bf28bf99ad224fd6942bc",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2502.00204v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.00204v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.00204",
+  "source_sha256": "5cc3430def46b2ae02543218553e9bc1612147eb82df14d47fe66e89595b0df6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a learning algorithm for the leader which achieves $O(T1/2)$ regret under bandit feedback.",
+    "key_insight": "We provide learning algorithms for the leader which achieve $O(T1/2)$ regret under bandit feedback",
+    "contributions": "We provide learning algorithms for the leader which achieve $O(T1/2)$ regret under bandit feedback",
+    "methodology": "We provide learning algorithms for the leader which achieve $O(T1/2)$ regret under bandit feedback",
+    "key_findings": "We provide learning algorithms for the leader which achieve $O(T1/2)$ regret under bandit feedback"
+  }
+}

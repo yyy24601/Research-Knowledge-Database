@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.08097",
+  "doi": null,
+  "title": "AdaJudge: Adaptive Multi-Perspective Judging for Reward Modeling",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "9d643dd321fffdb1ec36bf08",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.08097v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.08097v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.08097",
+  "source_sha256": "5230d00c532f350ebf3475912e4c4a34ec9015dd7a50b0263d92c2b2883a69a7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "AdaJudge is a unified framework that jointly adapts representation and aggregation."
+  }
+}

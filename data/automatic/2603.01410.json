@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.01410",
+  "doi": null,
+  "title": "GraphScout: Empowering Large Language Models with Intrinsic Exploration Ability for Agentic Graph Reasoning",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "9eb4981d6f0143beb8a607f1",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.01410v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.01410v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.01410",
+  "source_sha256": "0e2e651499b8e1349532e5cc035880a11989fe2f6f71253a0bb0b8bebd532242",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_findings": "GraphScout outperforms baseline methods built on leading LLMs by an average of 16.7%"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2606.15278",
+  "doi": null,
+  "title": "RECTOR: Masked Region-Channel-Temporal Modeling for Affective and Cognitive Representation Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "9c6c5b631058c5b134c06ebd",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.15278v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.15278v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.15278",
+  "source_sha256": "331682d22a112919ca11eadfdcfccdf03606a90aeda7c4a16d97793a17a1afc4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "RECTOR is a self-supervised framework for neural network representation learning.",
+    "novelty": "RECTOR sets a new state-of-the-art in EEG/sEEG task-engagement classification",
+    "conclusion": "RECTOR sets a new state-of-the-art in EEG/sEEG task-engagement classification",
+    "key_findings": "RECTOR sets a new state-of-the-art in EEG/sEEG task-engagement classification"
+  }
+}

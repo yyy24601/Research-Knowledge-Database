@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2606.06615",
+  "doi": null,
+  "title": "FIGMA: Towards FIne-Grained Music retrievAl",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "9ffdbcf0a73638676f3221c9",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.06615v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.06615v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.06615",
+  "source_sha256": "2a34f8b79ee5132fa64145f3f79771468061bb9f9c5c99d1c1de1ecd0ace1bfa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose FIGMA (FIne-Grained Music RetrievAl) to improve the performance of CLAP-based music retrieval models.",
+    "research_problem": "We propose FIGMA (FIne-Grained Music RetrievAl)",
+    "motivation": "A multi-view contrastive architecture that addresses the contrastive learning objective"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2606.01934",
+  "doi": null,
+  "title": "HMPO: Hybrid Median-length Policy Optimization for Chain-of-Thought Compression",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "a1593b3eff08d54cf74f7dfe",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.01934v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.01934v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.01934",
+  "source_sha256": "41a43a5939409663656198d30d77866b46a9e12e4d473acba5a83ac92aeff300",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "HMPO is a cost-effective, single-stage reinforcement learning framework that efficiently compresses CoT via three synergistic components: adaptive median-based budget, a cosine-decay token reward",
+    "research_problem": "HMPO (Hybrid Median-length Policy Optimization)",
+    "motivation": "HMPO is a cost-effective, single-stage reinforcement learning framework"
+  }
+}

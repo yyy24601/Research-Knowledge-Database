@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2605.24545",
+  "doi": null,
+  "title": "Rethinking Federated Unlearning via the Lens of Memorization",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "a018a6fbe00e0680dc6040c2",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.24545v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.24545v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.24545",
+  "source_sha256": "13b6abbee037e3103537a627baf9c38682ea3165e5c4c1b500b2c069e24f5d00",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a pruning-based unlearning approach that eliminates memorization and preserves overlapping patterns.",
+    "research_problem": "We revisit federated unlearning through the lens of memorization",
+    "research_question": "We revisit federated unlearning through the lens of memorization",
+    "contributions": "We revisit federated unlearning through the lens of memorization"
+  }
+}

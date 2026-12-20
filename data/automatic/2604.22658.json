@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2604.22658",
+  "doi": null,
+  "title": "PASR: Pose-Aware 3D Shape Retrieval from Occluded Single Views",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "a0705a618d5e6c70e61223c4",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.22658v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.22658v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.22658",
+  "source_sha256": "59d722b867b91cab338526e88d113521474517bb154775f56e1ae7851e7ce02c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Pose-Aware 3D Shape Retrieval",
+    "research_problem": "Pose-Aware 3D Shape Retrieval",
+    "research_question": "Pose-Aware 3D Shape Retrieval",
+    "motivation": "to bridge the gap between real-world images and synthetic meshes",
+    "novelty": "Pose-Aware 3D Shape Retrieval",
+    "conclusion": "Pose-Aware 3D Shape Retrieval",
+    "key_insight": "Pose-Aware 3D Shape Retrieval",
+    "contributions": "Pose-Aware 3D Shape Retrieval",
+    "methodology": "Pose-Aware 3D Shape Retrieval",
+    "key_findings": "Pose-Aware 3D Shape Retrieval"
+  }
+}

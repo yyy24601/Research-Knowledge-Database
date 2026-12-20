@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.06034",
+  "doi": null,
+  "title": "V-Retrver: Evidence-Driven Agentic Reasoning for Universal Multimodal Retrieval",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "a09155c7309ababa91ed827d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.06034v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.06034v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.06034",
+  "source_sha256": "7623752937eb70e773affca5fcc486547c1e3bfdfef6cf844dea6242040c4636",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "V-Retrver is an evidence-driven retrieval framework"
+  }
+}

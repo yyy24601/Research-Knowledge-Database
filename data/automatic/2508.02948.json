@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2508.02948",
+  "doi": null,
+  "title": "Sample-Efficient Distributionally Robust Multi-Agent Reinforcement Learning via Online Interaction",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "a0e0891ed4915cc040e035eb",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2508.02948v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.02948v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.02948",
+  "source_sha256": "d7adece37989f555dfa97e16c765c40ac2be17e5e66d45464105df5a8d70978a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We introduce the Multiplayer Optimistic Robust Nash Value Iteration algorithm and provide the first provable guarantees for this setting.",
+    "research_problem": "Multiplayer Optimistic Robust Nash Value Iteration",
+    "research_question": "A new, practical path toward developing truly robust multi-agent systems",
+    "motivation": "to improve multi-agent systems",
+    "conclusion": "We introduce the Multiplayer Optimistic Robust Nash Value Iteration algorithm and provide the first provable guarantees for this setting.",
+    "key_insight": "Multiplayer Optimistic Robust Nash Value Iteration",
+    "contributions": "The Multiplayer Optimistic Robust Nash Value Iteration algorithm",
+    "methodology": "Multiplayer Optimistic Robust Nash Value Iteration",
+    "key_findings": "A new, practical path toward developing truly robust multi-agent systems"
+  }
+}

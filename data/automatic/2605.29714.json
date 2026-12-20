@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.29714",
+  "doi": null,
+  "title": "Leveraging Routing Dynamics in Mixture-of-Experts Models for Efficient Language Adaptation",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "9e16701225d2990929526354",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.29714v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.29714v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.29714",
+  "source_sha256": "615143878c3af6f23d166449c18d21f40ce2e9655af2793acb184889aa8a6c0e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to explore language specialization in multilingual models"
+  }
+}

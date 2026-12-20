@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.10917",
+  "doi": null,
+  "title": "Optimal and Scalable MAPF via Multi-Marginal Optimal Transport and Schrödinger Bridges",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "a0ce8ebaf1eee2fb133367a3",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.10917v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.10917v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.10917",
+  "source_sha256": "200efba61ddc58a3f767330887f384eb8b441ae6fb9a5fa5593201c358b3a207",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a probabilistic framework for the MMOT-MMOT problem.",
+    "motivation": "to solve a large-scale problem",
+    "key_insight": "A probabilistic framework for multi-agent path finding"
+  }
+}

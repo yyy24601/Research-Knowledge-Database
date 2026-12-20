@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.00827",
+  "doi": null,
+  "title": "Over-Alignment vs Over-Fitting: The Role of Feature Learning Strength in Generalization",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "9bd1cfc50e1d1baea19b0686",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.00827v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.00827v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.00827",
+  "source_sha256": "d02407a15bcd0ebe47b1257b2d203e85d65974645d6031b7a4093b7823e27408",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The impact of feature learning strength on generalization in deep networks",
+    "motivation": "to understand the impact of feature learning strength on generalization",
+    "novelty": "A \"textit\"optimal FLS\"",
+    "contributions": "The existence of an optimal FLS",
+    "key_findings": "The existence of an optimal FLS"
+  }
+}

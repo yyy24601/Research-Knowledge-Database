@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2606.22429",
+  "doi": null,
+  "title": "Enhancing LLMs for Graph Tasks via Graph-aware LoRA Generation",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "graph-learning",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "9bd951fa9cc542def38a4532",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.22429v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.22429v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.22429",
+  "source_sha256": "0b37322d4e8a47e4c402148ac85f204db3d87cd3beab4202cf9876d7a5d0fc08",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel weight-level information injection paradigm for adapting language models to graph tasks.",
+    "research_problem": "We propose a novel weight-level information injection paradigm for adapting language models to graph tasks.",
+    "motivation": "Graph neural networks adapt to graph tasks",
+    "novelty": "We propose a novel weight-level information injection paradigm for adapting language models to graph tasks.",
+    "conclusion": "We propose a novel weight-level information injection paradigm for adapting language models to graph tasks.",
+    "research_gap": "A novel weight-level information injection paradigm for adapting language models to graph tasks",
+    "key_insight": "We propose a novel weight-level information injection paradigm for adapting language models to graph tasks.",
+    "contributions": "A novel weight-level information injection paradigm for adapting language models to graph tasks",
+    "key_findings": "We propose a novel weight-level information injection paradigm for adapting language models to graph tasks."
+  }
+}

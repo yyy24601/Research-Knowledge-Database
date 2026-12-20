@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2603.14773",
+  "doi": null,
+  "title": "HO-SFL: Hybrid-Order Split Federated Learning with Backprop-Free Clients and Dimension-Free Aggregation",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "9de57e4e05f6cc285a578392",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.14773v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.14773v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.14773",
+  "source_sha256": "d768b3a1e3532594e025642d32b6a481d2977024511ce7274571dfbe8cc0ffc2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Hybrid-Order Split Federated Learning",
+    "research_question": "Hybrid-Order Split Federated Learning",
+    "motivation": "To resolve the dilemma of decoupling the optimization landscape",
+    "novelty": "Hybrid-Order Split Federated Learning",
+    "conclusion": "Hybrid-Order Split Federated Learning mitigates the dimension-dependent convergence slowdown of zeroth-order optimization",
+    "key_insight": "Hybrid-Order Split Federated Learning",
+    "contributions": "Hybrid-Order Split Federated Learning",
+    "methodology": "Hybrid-Order Split Federated Learning",
+    "key_findings": "Hybrid-Order Split Federated Learning"
+  }
+}

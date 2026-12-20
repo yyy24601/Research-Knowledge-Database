@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.12890",
+  "doi": null,
+  "title": "Efficient Code Analysis via Graph Representation Learning-Guided Large Language Models",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "graph-learning",
+    "representation-learning"
+  ],
+  "paper_id": "a15df69a48a6392da938105f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.12890v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.12890v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.12890",
+  "source_sha256": "e3c8230a61fd2a622b018871042a1bdeb8be8f6348b8731f4311b7aba6427120",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "methodology": "A graph-centric attention acquisition pipeline"
+  }
+}

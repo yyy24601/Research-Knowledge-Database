@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2611.28001",
+  "doi": null,
+  "title": "Social-Qwen: From Individual Nonverbal Cues and Emotion to Multiparty Social Dynamics Understanding with Instruction Tuning",
+  "year": 2026,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "9b55f534e9a51c93e2fae519",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2611.28001v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.28001v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.28001",
+  "source_sha256": "cc726be2ba962f810090c367d89850ae3a39c1040500227a7e7bebf15f3df91e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve the performance of multiparty interaction models"
+  }
+}

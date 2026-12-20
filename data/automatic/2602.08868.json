@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2602.08868",
+  "doi": null,
+  "title": "AnomSeer: Reinforcing Multimodal LLMs to Reason for Time-Series Anomaly Detection",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "distribution-alignment",
+    "reinforcement-learning"
+  ],
+  "paper_id": "9e3759182a906dc52cbb5edb",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.08868v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.08868v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.08868",
+  "source_sha256": "b139efaae9a789f4af1e4c4422333016f521ccbd4963c0fe245914060a71986f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "AnomSeer is a time-series anomaly detection model that combines a time-series grounded advantage with a time-series grounded advantage to improve classification and localization accuracy.",
+    "motivation": "AnomSeer to ground its reasoning in precise, structural details of time series"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2601.06810",
+  "doi": null,
+  "title": "WFR-FM: Simulation-Free Dynamic Unbalanced Optimal Transport",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "9ec4b322afa2359a77b0bc31",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.06810v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.06810v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.06810",
+  "source_sha256": "da69c0f21f63da0e85f290ebf9eb910f3c981eeb22ea7de77ce15bb0af631581",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a simulation-free training algorithm for flow matching with dynamic unbalanced OT.",
+    "motivation": "to learn dynamical systems from unbalanced snapshot dynamics"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.20399",
+  "doi": null,
+  "title": "GeoPT: Scaling Physics Simulation via Lifted Geometric Pre-Training",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "9fa8c058a60d4dcca84f4906",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.20399v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.20399v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.20399",
+  "source_sha256": "551d308c3e5ec1cefc3a9bc2823f25ddacea6a52576341529bc348aa71db793d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "GeoPT bridges the geometry-physics gap"
+  }
+}

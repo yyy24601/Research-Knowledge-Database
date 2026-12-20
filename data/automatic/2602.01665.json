@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2602.01665",
+  "doi": null,
+  "title": "TABX: A High-Throughput Sandbox Battle Simulator for Multi-Agent Reinforcement Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "9f9c917bbc5232b9ae1d1f58",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.01665v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.01665v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.01665",
+  "source_sha256": "9024420192559b789050aed65596ed56732193c1e28860cf7b6862e7eace3221",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Totally Accelerated Battle Simulator in JAX",
+    "research_question": "Totally Accelerated Battle Simulator in JAX",
+    "motivation": "Totally Accelerated Battle Simulator in JAX",
+    "novelty": "Totally Accelerated Battle Simulator in JAX",
+    "conclusion": "Totally Accelerated Battle Simulator in JAX",
+    "key_insight": "Totally Accelerated Battle Simulator in JAX",
+    "contributions": "Totally Accelerated Battle Simulator in JAX",
+    "methodology": "Totally Accelerated Battle Simulator in JAX",
+    "key_findings": "Totally Accelerated Battle Simulator in JAX",
+    "future_work": "Totally Accelerated Battle Simulator in JAX"
+  }
+}
