@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2604.19565",
+  "doi": null,
+  "title": "Detecting Hallucinations in SpeechLLMs at Inference Time Using Attention Maps",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "ec9ec8d9d93627d51303f390",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.19565v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.19565v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.19565",
+  "source_sha256": "52b1a838a2b4616647b813765b93a1ab78142ef35dc96e98120cd2773b5fc8f2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new attention-derived metric for speech hallucination detection in speech large language models.",
+    "research_problem": "Attention patterns provide a valuable tool for hallucination detection in Speech Large Language Models",
+    "research_question": "Attention patterns provide a valuable tool for hallucination detection in Speech Large Language Models",
+    "motivation": "Attention patterns provide a valuable tool for hallucination detection in Speech Large Language Models",
+    "novelty": "Attention patterns provide a valuable tool for hallucination detection in Speech Large Language Models",
+    "conclusion": "Attention patterns provide a valuable tool for hallucination detection in Speech Large Language Models",
+    "research_gap": "Attention patterns provide a valuable tool for hallucination detection in Speech Large Language Models",
+    "key_insight": "Attention patterns provide a valuable tool for hallucination detection in Speech Large Language Models",
+    "contributions": "Attention patterns provide a valuable tool for hallucination detection in Speech Large Language Models",
+    "methodology": "Attention patterns provide a valuable tool for hallucination detection in Speech Large Language Models",
+    "key_findings": "Attention patterns provide a valuable tool for hallucination detection in Speech Large Language Models"
+  }
+}

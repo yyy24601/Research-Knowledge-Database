@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.02014",
+  "doi": null,
+  "title": "MIRA: A Score for Conditional Distribution Accuracy and Model Comparison",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "e9f90e5e9995cfb4a1c574ea",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.02014v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.02014v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.02014",
+  "source_sha256": "767149421242a82de5bab29c593d8b70063410df72e6624e67d3a9be5157f737",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A sampling-based score for assessing the accuracy of a candidate conditional distribution"
+  }
+}

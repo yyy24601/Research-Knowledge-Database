@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2501.01849",
+  "doi": null,
+  "title": "A Multi-Agent Conversational Bandit Approach to Online Evaluation and Selection of User-Aligned LLM Responses",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "e630a70bb83b69e4cb4fb2e4",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2501.01849v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.01849v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.01849",
+  "source_sha256": "2b0fa8a852ac4962467a7089a58f8e2a083e2ff76ea34955b6f900ed64ef34e1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "MACO achieves near-optimal regret bounds",
+    "contributions": "MACO, Multi-Agent Conversational Online Learning"
+  }
+}

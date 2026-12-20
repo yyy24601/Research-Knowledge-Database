@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2604.03314",
+  "doi": null,
+  "title": "CoLA: Cross-Modal Low-rank Adaptation for Multimodal Downstream Tasks",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "ec02e8fb3a017820480f5ec4",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.03314v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.03314v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.03314",
+  "source_sha256": "15917c313f7c6f6ffd47b6ba4ffd2531fe60d2648c35ec31e64431ca26eea5fd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Cross-Modal LowRank Adaptation",
+    "motivation": "bridging a key gap in efficient multimodal adaptation",
+    "novelty": "Cross-Modal LowRank Adaptation",
+    "conclusion": "Cross-Modal LowRank Adaptation (CoLA) bridging a key gap in efficient multimodal adaptation",
+    "research_gap": "Cross-Modal LowRank Adaptation",
+    "key_insight": "Cross-Modal LowRank Adaptation",
+    "contributions": "Cross-Modal LowRank Adaptation",
+    "methodology": "Cross-Modal LowRank Adaptation"
+  }
+}

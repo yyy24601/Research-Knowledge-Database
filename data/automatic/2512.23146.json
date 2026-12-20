@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2512.23146",
+  "doi": null,
+  "title": "A Network of Biologically Inspired Rectified Spectral Units (ReSUs) Learns Hierarchical Features Without Error Backpropagation",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "e58f07888c0a513941ae6df8",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2512.23146v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.23146v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.23146",
+  "source_sha256": "74a95398aec738e0f41d0685a707656ab2bea4d698868e22b2179f179a10a93d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A biologically inspired, multilayer neural architecture composed of Rectified Spectral Units",
+    "contributions": "Bio-inspired, multilayer neural architecture composed of Rectified Spectral Units",
+    "key_findings": "A biologically inspired, multilayer neural architecture composed of Rectified Spectral Units"
+  }
+}

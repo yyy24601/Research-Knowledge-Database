@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2601.02998",
+  "doi": null,
+  "title": "Multi-Distribution Robust Conformal Prediction",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "e8acb53cf61e1878fbb50367",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.02998v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.02998v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.02998",
+  "source_sha256": "5ba1a8499163dc2362a936f030ca947bd3c20ad9f5033348dfb83526258ce55b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_insight": "Max-p aggregation scheme",
+    "methodology": "Max-p aggregation scheme"
+  }
+}

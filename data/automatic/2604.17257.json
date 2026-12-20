@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2604.17257",
+  "doi": null,
+  "title": "REZE: Representation Regularization for Domain-adaptive Text Embedding Pre-finetuning",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "e964da250c9a95e096ac3b70",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.17257v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.17257v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.17257",
+  "source_sha256": "223a5b9c4eab8e966afdfeee21a17c57164f3affdf8dbbf3dfb4d13fa5fc1720",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Resolving the problem of uncontrolled representation shift during pre-finetuning in text embedding models."
+  }
+}

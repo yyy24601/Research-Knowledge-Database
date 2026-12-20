@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.02710",
+  "doi": null,
+  "title": "Maximum Likelihood Reinforcement Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "ed27f32f4936d833df5f3c09",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.02710v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.02710v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.02710",
+  "source_sha256": "50f074621f580238affbaeb8527f3f0f09de0be56d3d5773810bbaacf06c0f46",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to remedy the non-differentiability",
+    "novelty": "Maximum Likelihood Reinforcement Learning",
+    "key_insight": "Maximum Likelihood Reinforcement Learning",
+    "contributions": "Maximum Likelihood Reinforcement Learning",
+    "key_findings": "Maximum Likelihood Reinforcement Learning"
+  }
+}

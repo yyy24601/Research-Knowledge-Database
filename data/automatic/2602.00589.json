@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.00589",
+  "doi": null,
+  "title": "SEER: Transformer-based Robust Time Series Forecasting via Automated Patch Enhancement and Replacement",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "ed3102ff24157e3adbfa6aa9",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.00589v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.00589v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.00589",
+  "source_sha256": "9e38a2a36e13831b4ac0d0fea834b5ff739b631ab1a8c84dcca64c30e29980e8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A robust time series forecasting framework called SEER.",
+    "research_question": "A robust time series forecasting framework called SEER",
+    "motivation": "A robust time series forecasting framework",
+    "conclusion": "SEER improves forecasting robustness and model accuracy",
+    "research_gap": "A robust time series forecasting framework called SEER"
+  }
+}

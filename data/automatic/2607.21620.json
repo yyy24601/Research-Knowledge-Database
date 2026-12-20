@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2607.21620",
+  "doi": null,
+  "title": "From Profiles to Steering Vectors: Global Sparse Priors and Local Semantic Calibration for Personalized Text Generation",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "e6afb833281c658957d0f45b",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2607.21620v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.21620v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.21620",
+  "source_sha256": "7ccf508afa6c792bc90533c60cdf956bd8451971c3b7dc3dc621b6948121335a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "GLASS is a training-free framework for personalized text generation via Global-Local Activation Steering with Sparse priors."
+  }
+}

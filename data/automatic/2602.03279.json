@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.03279",
+  "doi": null,
+  "title": "Agentic Proposing: Enhancing Large Language Model Reasoning via Compositional Skill Synthesis",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "e5cd033e14386e12b9fccc35",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.03279v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.03279v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.03279",
+  "source_sha256": "0cd13b0d8b57fc79bf8fb4fbd44a869d39821fbdbf3473b8539f6942c74052e7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve synthesis paradigms",
+    "key_findings": "91.6% accuracy on AIME25"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2601.13572",
+  "doi": null,
+  "title": "Behavior Knowledge Merge in Reinforced Agentic Models",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "model-merging",
+    "reinforcement-learning"
+  ],
+  "paper_id": "e8fb12b3ea4492373a155a7e",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.13572v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.13572v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.13572",
+  "source_sha256": "9495c15e4c5f745d315129b5d25bfaaa6664abeafa80e94f8be14e66c63910dc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Reinforced Agent Merging (RAM) is a distribution-aware merging framework designed for RL-trained agentic models.",
+    "motivation": "to improve the performance of RL-trained agentic models",
+    "key_findings": "Reinforced Agent Merging (RAM)"
+  }
+}

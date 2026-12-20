@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2605.23144",
+  "doi": null,
+  "title": "SLIP-RS: Structured-Attribute Language-Image Pre-Training for Remote Sensing Object Detection",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "domain-generalization",
+    "self-supervised-learning",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "ea9a071f6863fc46c69de18a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.23144v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.23144v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.23144",
+  "source_sha256": "f921623b8fa88c67c2aca181b20242ddf175f79b655d1b05c3ba3c81619e6c58",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_insight": "Structured-Attribute Contrastive Learning",
+    "methodology": "Structured-Attribute Contrastive Learning"
+  }
+}

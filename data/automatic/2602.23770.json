@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.23770",
+  "doi": null,
+  "title": "MAGE: Multi-scale Autoregressive Generation for Offline Reinforcement Learning",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "ed2ea1f0a4cf175ec4b91f42",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.23770v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.23770v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.23770",
+  "source_sha256": "3ac1272fe2035fcd4bd07c0d6e25a3ced90b4e66335fb9fccc36c44940b0ef6c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "MAGE is a Multi-scale Autoregressive GEneration-based offline RL method",
+    "conclusion": "MAGE is a Multi-scale Autoregressive GEneration-based offline RL method",
+    "key_findings": "MAGE integrates multi-scale trajectory modeling with conditional guidance"
+  }
+}

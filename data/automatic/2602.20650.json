@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.20650",
+  "doi": null,
+  "title": "Dataset Color Quantization: A Training-Oriented Framework for Dataset-Level Compression",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "e7656513eb628d3576b830f4",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.20650v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.20650v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.20650",
+  "source_sha256": "90c18a9a8eff74e6356a3d29dfad57a304d4ca47e7853ef0c5e58da96b5f7084",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to reduce dataset size",
+    "conclusion": "Dataset Color Quantization significantly improves training performance under aggressive compression",
+    "key_findings": "Dataset Color Quantization significantly improves training performance under aggressive compression"
+  }
+}

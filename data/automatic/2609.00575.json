@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2609.00575",
+  "doi": null,
+  "title": "Residual Sparsification via Output Importance for Compressing Mixture-of-Experts LLMs",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "ea2380c515905bc439190dc9",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2609.00575v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.00575v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.00575",
+  "source_sha256": "44b81d617caa2318335d88f6a4a1d2792aab6c9c6eeb9e79f519c56f2e3ffa0b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to reduce model memory footprint"
+  }
+}

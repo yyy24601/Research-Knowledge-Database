@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.10109",
+  "doi": null,
+  "title": "NumColBERT: Non-Intrusive Numeracy Injection for Late-Interaction Retrieval Models",
+  "year": 2026,
+  "venue": "SIGIR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "e6dd09a4b833e4d91532e31f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.10109v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.10109v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.10109",
+  "source_sha256": "3565de624619e98fe99582c757f03ddace66fe3c894644f5c67bd1ce367462e7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "NumColBERT improves numerically conditioned retrieval while preserving the original late-interaction mechanism.",
+    "motivation": "To overcome the limitations of standard late-interaction retrieval models",
+    "conclusion": "NumColBERT improves numerically conditioned retrieval while preserving the original late-interaction mechanism"
+  }
+}

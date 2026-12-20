@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.16548",
+  "doi": null,
+  "title": "RIDER: 3D RNA Inverse Design with Reinforcement Learning-Guided Diffusion",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "e6255b4dad73a1bccde34338",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.16548v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.16548v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.16548",
+  "source_sha256": "6912793fb74e070f7c303da1c7e06abc8eb37708510dc15994a13a02afec6010",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "RIDER is a RNA Inverse DEsign framework with Reinforcement learning that directly optimizes structural similarity.",
+    "motivation": "RNA Inverse DEsign framework with Reinforcement learning",
+    "novelty": "RIDER improves structural similarity by over 100% across all metrics",
+    "contributions": "RIDER improves structural similarity by over 100% across all metrics",
+    "key_findings": "RIDER improves structural similarity by over 100% across all metrics"
+  }
+}

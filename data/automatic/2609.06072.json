@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2609.06072",
+  "doi": "10.18653/2026.emnlp-main.2580",
+  "title": "ACE: Adapter Consolidation across Experts for Parameter-Efficient Fine-Tuning of MoE LLMs",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "e954263f110a54e6ddcb4815",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2609.06072v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.06072v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.06072",
+  "source_sha256": "3a7a1f26d885f987b9c1b4fa3c31d27b0bc9e266ac4ccd3a1b86a2d0971af942",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new approach to parameter-efficient fine-tuning of mixture-of-experts models by combining expert-wise adapters with group-shared LoRA modules.",
+    "research_problem": "Adapter Consolidation across Experts",
+    "motivation": "Adapter consolidation across Experts",
+    "key_findings": "ACE (Adapter Consolidation across Experts)"
+  }
+}

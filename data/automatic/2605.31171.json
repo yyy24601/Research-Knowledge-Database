@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2605.31171",
+  "doi": null,
+  "title": "MIMO: Multilingual Information Retrieval via Monolingual Objectives",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "model-compression",
+    "self-supervised-learning"
+  ],
+  "paper_id": "ecf2617706cf4ddb798b761f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.31171v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.31171v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.31171",
+  "source_sha256": "aa728f10237be82c8f961b9e7e12d54eca052fe136f4968c403a9ebd6f3acb1b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "MIMO: Multilingual Information Retrieval via Monolingual Objectives",
+    "research_question": "MIMO: Multilingual Information Retrieval via Monolingual Objectives",
+    "motivation": "to improve cross-lingual embedding and embedding uniformity",
+    "novelty": "MIMO: Multilingual Information Retrieval via Monolingual Objectives",
+    "conclusion": "MIMO: Multilingual Information Retrieval via Monolingual Objectives",
+    "research_gap": "MIMO: Multilingual Information Retrieval via Monolingual Objectives",
+    "key_insight": "MIMO: Multilingual Information Retrieval via Monolingual Objectives",
+    "contributions": "MIMO: Multilingual Information Retrieval via Monolingual Objectives",
+    "methodology": "MIMO: Multilingual Information Retrieval via Monolingual Objectives",
+    "key_findings": "MIMO: Multilingual Information Retrieval via Monolingual Objectives"
+  }
+}

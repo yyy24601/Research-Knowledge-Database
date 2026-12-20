@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2609.01100",
+  "doi": null,
+  "title": "Beyond Magnitude: Contrastive Routing for Modular Mixture-of-Experts",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "e8700009f324f5dea4e20918",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2609.01100v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.01100v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.01100",
+  "source_sha256": "51c4d0e350c83a650fbbf771a997c1850c721a1d9ef8829241a8e66cad4f5354",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel method for comparing the routing signal to a low-dimensional, highly separable subspace.",
+    "motivation": "To improve zero-shot reasoning accuracy",
+    "contributions": "CoRM improves zero-shot reasoning accuracy"
+  }
+}

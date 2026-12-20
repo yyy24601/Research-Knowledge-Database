@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2507.23390",
+  "doi": null,
+  "title": "FMIP: Joint Continuous-Integer Flow For Mixed-Integer Linear Programming",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "e91cc90337f47fa1f4236d13",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2507.23390v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.23390v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.23390",
+  "source_sha256": "f0e58e3353f30f3edd76f60f545f3a9c4de4261425b7a6a5d9eba1a600af87c2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Joint Continuous-Integer Flow for Mixed-Integer Linear Programming",
+    "research_problem": "Joint Continuous-Integer Flow for Mixed-Integer Linear Programming",
+    "research_question": "Joint Continuous-Integer Flow for Mixed-Integer Linear Programming",
+    "novelty": "Joint Continuous-Integer Flow for Mixed-Integer Linear Programming",
+    "conclusion": "Joint Continuous-Integer Flow for Mixed-Integer Linear Programming",
+    "research_gap": "Joint Continuous-Integer Flow for Mixed-Integer Linear Programming",
+    "key_insight": "Joint Continuous-Integer Flow for Mixed-Integer Linear Programming",
+    "contributions": "Joint Continuous-Integer Flow for Mixed-Integer Linear Programming",
+    "methodology": "Joint Continuous-Integer Flow for Mixed-Integer Linear Programming",
+    "key_findings": "Joint Continuous-Integer Flow for Mixed-Integer Linear Programming"
+  }
+}

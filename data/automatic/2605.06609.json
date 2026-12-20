@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2605.06609",
+  "doi": null,
+  "title": "Transformers Efficiently Perform In-Context Logistic Regression via Normalized Gradient Descent",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "e9523c9629a59b7790de7fe4",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.06609v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.06609v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.06609",
+  "source_sha256": "fdc8071f4cde2e170faee41144f42504777fe52a90603f65a8d520e92cb4b5a8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to demonstrate the strong ICL performance of transformers",
+    "contributions": "We show that softmax transformers can effectively act as in-context learners"
+  }
+}

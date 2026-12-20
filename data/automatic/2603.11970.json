@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2603.11970",
+  "doi": null,
+  "title": "Statistical and structural identifiability in representation learning",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "e6d63570dab7a3a6652e1eee",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.11970v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.11970v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.11970",
+  "source_sha256": "c9a2d54d71c792a4150d78bb4c1239ecb02ef5a4c5a5b6c35a5aceaaa07d915a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "We prove a statistical $$-near-identifiability result for the representations of models with nonlinear decoders to near-identifiability of the intermediate representations of a broad class",
+    "key_findings": "We prove a statistical $$-near-identifiability result for the representations of models with nonlinear decoders"
+  }
+}

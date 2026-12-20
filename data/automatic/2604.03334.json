@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2604.03334",
+  "doi": "10.5220/0014289900004084",
+  "title": "Bridging the Dimensionality Gap: A Taxonomy and Survey of 2D Vision Model Adaptation for 3D Analysis",
+  "year": 2026,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "eb07296ca71686aff92fb713",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.03334v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.03334v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.03334",
+  "source_sha256": "63dce84daa293cf234e63392ec952a9e6d77ec2876954c44d632f9b492cb9615",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive review of the three families of adaptive strategies for 3D analysis."
+  }
+}

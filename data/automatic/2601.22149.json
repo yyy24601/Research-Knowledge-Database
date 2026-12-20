@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.22149",
+  "doi": null,
+  "title": "DynaWeb: Model-Based Reinforcement Learning of Web Agents",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "e692eb3a2cfd24ca8bff5b6d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.22149v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.22149v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.22149",
+  "source_sha256": "aedb5ed90c91d72f62f5ab60be5374b6f431f887425bc760883ce3fb85a46d43",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A novel model-based reinforcement learning framework"
+  }
+}

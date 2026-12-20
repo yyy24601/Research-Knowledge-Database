@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2606.05413",
+  "doi": "10.1145/3770855.3817641",
+  "title": "CausalPOI: Spatio-Temporal Graph-Based Causal Modeling for Cold-Start POI Check-in Forecasting",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "graph-learning",
+    "representation-learning"
+  ],
+  "paper_id": "ea055087667d8b40e80477e9",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.05413v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.05413v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.05413",
+  "source_sha256": "3d5d371299d4dd4d8f5428c66bba43480cd8c469097fe4e707f0216d4d38ab53",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "CausalPOI is a spatio-temporal graph-based causal representation learning framework."
+  }
+}

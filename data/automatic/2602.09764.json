@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.09764",
+  "doi": null,
+  "title": "Self-Supervised Learning as Discrete Communication",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "e848015ae8047dc3a3cb2fe1",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.09764v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.09764v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.09764",
+  "source_sha256": "32faa64bbce10a35c00a529883dc63f0ee3ecb3b3cfb38fe1c57ea42c1b042c5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Visual self-supervised learning",
+    "motivation": "A discrete communication process between a teacher and a student network",
+    "key_findings": "We propose a discrete language for self-supervised learning that is compact and informative."
+  }
+}

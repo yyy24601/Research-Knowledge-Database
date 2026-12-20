@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2410.14843",
+  "doi": null,
+  "title": "Predictive variational inference: Learn the predictively optimal posterior distribution",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "e939a7c0d6535c52375f1054",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2410.14843v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.14843v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.14843",
+  "source_sha256": "afb3f1486c7b01fa1551441d4f6c25d36e85738c38e0805740143714ce53b3a7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve model accuracy"
+  }
+}

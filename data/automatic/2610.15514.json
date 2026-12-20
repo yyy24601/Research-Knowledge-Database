@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2610.15514",
+  "doi": null,
+  "title": "SARATHI: Decoupled Data-Free Probing and Adaptive Reconstruction for Structured LLM Pruning",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "e6533764b8955b9f0e9ee4d7",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2610.15514v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.15514v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.15514",
+  "source_sha256": "286919c9c95fdd9fdb58c882a574457772785ef31cdfc77046f486aa0880e1dd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "SARATHI is a framework that decouples the two stages of structured pruning."
+  }
+}

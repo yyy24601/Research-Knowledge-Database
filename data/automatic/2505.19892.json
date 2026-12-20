@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2505.19892",
+  "doi": null,
+  "title": "OptMerge: Unifying Multimodal LLM Capabilities and Modalities via Model Merging",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "e789006c7d523577d2edcb9f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2505.19892v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.19892v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.19892",
+  "source_sha256": "5d859798054b8127fa048d25c13a5c79de224764068497567700b6c9a5c156d0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "We introduce a model merging benchmark for Multimodal LLMs",
+    "research_question": "We introduce a model merging benchmark for Multimodal LLMs",
+    "motivation": "We introduce a model merging benchmark for Multimodal LLMs",
+    "research_gap": "We introduce a model merging benchmark for Multimodal LLMs",
+    "key_insight": "We introduce a model merging benchmark for Multimodal LLMs",
+    "contributions": "We introduce a model merging benchmark for Multimodal LLMs",
+    "methodology": "We introduce a model merging benchmark for Multimodal LLMs",
+    "key_findings": "We introduce a model merging benchmark for Multimodal LLMs"
+  }
+}

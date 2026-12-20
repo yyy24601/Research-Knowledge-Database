@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.07495",
+  "doi": null,
+  "title": "Learning Brain Representation with Hierarchical Visual Embeddings",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "e9bfb2ff84fb151d970aad15",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.07495v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.07495v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.07495",
+  "source_sha256": "ccce248ee21927d81d67c5954a1e02002ff30f1b69e3a87e9acd8d46d6efaa17",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A brain-image alignment strategy",
+    "methodology": "A brain-image alignment strategy"
+  }
+}

@@ -2,7 +2,7 @@
 
 Machine candidates are not reviewed. Missing fields are unknown.
 
-Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 631; minimum screening fields: 1643.
+Distinct cards: 12579; focus-topic candidates: 10523; intersection candidates: 631; minimum screening fields: 1643.
 
 [Detailed progress and field coverage](data/progress.json)
 
@@ -4895,6 +4895,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | Mind the Gap Between Prototypes and Images in Cross-domain Finetuning | abstract | machine_candidate_unreviewed | 7 | [Abstract](http://arxiv.org/abs/2410.12474v2) |
 | SeQuiFi: Mitigating Catastrophic Forgetting in Speech Emotion Recognition with Sequential Class-Finetuning | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2410.12567v1) |
 | Task Consistent Prototype Learning for Incremental Few-shot Semantic Segmentation | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/2410.13094v1) |
+| Predictive variational inference: Learn the predictively optimal posterior distribution | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2410.14843v4) |
 | A Prompt Refinement-based Large Language Model for Metro Passenger Flow Forecasting under Delay Conditions | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/2410.15111v1) |
 | MELT: Materials-aware Continued Pre-training for Language Model Adaptation to Materials Science | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2410.15126v1) |
 | UoMo: A Universal Model of Mobile Traffic Forecasting for Wireless Network Optimization | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://arxiv.org/abs/2410.15322v4) |
@@ -5107,6 +5108,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | Difficult Examples Hurt Unsupervised Contrastive Learning: A Theoretical Perspective | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://arxiv.org/abs/2501.01317v2) |
 | Few-shot Implicit Function Generation via Equivariance | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://arxiv.org/abs/2501.01601v1) |
 | Online Meta-Learning Channel Autoencoder for Dynamic End-to-end Physical Layer Optimization | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://arxiv.org/abs/2501.01608v1) |
+| A Multi-Agent Conversational Bandit Approach to Online Evaluation and Selection of User-Aligned LLM Responses | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2501.01849v2) |
 | Fresh-CL: Feature Realignment through Experts on Hypersphere in Continual Learning | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://arxiv.org/abs/2501.02198v2) |
 | Asynchronous Hebbian/anti-Hebbian networks | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/2501.02402v1) |
 | Generalization-Enhanced Few-Shot Object Detection in Remote Sensing | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://arxiv.org/abs/2501.02474v1) |
@@ -6063,6 +6065,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | Cut out and Replay: A Simple yet Versatile Strategy for Multi-Label Online Continual Learning | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2505.19680v1) |
 | MOLE: Metadata Extraction and Validation in Scientific Papers Using LLMs | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2505.19800v2) |
 | Light distillation for Incremental Graph Convolution Collaborative Filtering | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2505.19810v1) |
+| OptMerge: Unifying Multimodal LLM Capabilities and Modalities via Model Merging | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://arxiv.org/abs/2505.19892v3) |
 | Sparse Tuning Enhances Plasticity in PTM-based Continual Learning | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://arxiv.org/abs/2505.19943v2) |
 | SaSi: A Self-augmented and Self-interpreted Deep Learning Approach for Few-shot Cryo-ET Particle Detection | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2505.19948v1) |
 | Mixture of LoRA Experts for Low-Resourced Multi-Accent Automatic Speech Recognition | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2505.20006v1) |
@@ -6552,6 +6555,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | Efficient Machine Unlearning via Influence Approximation | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/2507.23257v1) |
 | Forgetting of task-specific knowledge in model merging-based continual learning | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://arxiv.org/abs/2507.23311v1) |
 | SWE-Exp: Experience-Driven Software Issue Resolution | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2507.23361v2) |
+| FMIP: Joint Continuous-Integer Flow For Mixed-Integer Linear Programming | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://arxiv.org/abs/2507.23390v3) |
 | H-RDT: Human Manipulation Enhanced Bimanual Robotic Manipulation | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2507.23523v2) |
 | Continual Learning with Support Boundary Experience Blending | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2507.23534v4) |
 | Efficient Masked Attention Transformer for Few-Shot Classification and Segmentation | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://arxiv.org/abs/2507.23642v1) |
@@ -6995,6 +6999,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | Continual Learning to Generalize Forwarding Strategies for Diverse Mobile Wireless Networks | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2509.23913v1) |
 | ASTROCO: Self-Supervised Conformer-Style Transformers for Light-Curve Embeddings | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/2509.24134v1) |
 | ViReSkill: Vision-Grounded Replanning with Skill Memory for LLM-Based Planning in Lifelong Robot Learning | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2509.24219v1) |
+| Model Merging Scaling Laws in Large Language Models | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2509.24244v4) |
 | PAME-AI: Patient Messaging Creation and Optimization using Agentic AI | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2509.24263v2) |
 | Uni-X: Mitigating Modality Conflict with a Two-End-Separated Architecture for Unified Multimodal Models | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/2509.24365v3) |
 | Interpretable Self-Supervised Learning via Representer Landmarks and Nyström Approximation | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2509.24467v5) |
@@ -7702,6 +7707,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | MetaCD: A Meta Learning Framework for Cognitive Diagnosis based on Continual Learning | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://arxiv.org/abs/2512.22904v1) |
 | Prompt engineering does not universally improve Large Language Model performance across clinical decision-making tasks | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://arxiv.org/abs/2512.22966v2) |
 | YOLO-IOD: Towards Real Time Incremental Object Detection | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2512.22973v2) |
+| A Network of Biologically Inspired Rectified Spectral Units (ReSUs) Learns Hierarchical Features Without Error Backpropagation | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2512.23146v1) |
 | Task-oriented Learnable Diffusion Timesteps for Universal Few-shot Learning of Dense Tasks | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2512.23210v2) |
 | Eliminating Inductive Bias in Reward Models with Information-Theoretic Guidance | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/2512.23461v2) |
 | End-to-End Test-Time Training for Long Context | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2512.23675v2) |
@@ -7740,6 +7746,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | SAFE-QAQ: End-to-End Slow-Thinking Audio-Text Fraud Detection via Reinforcement Learning | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2601.01392v1) |
 | PartImageNet++ Dataset: Enhancing Visual Models with High-Quality Part Annotations | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/2601.01454v1) |
 | Accelerating Storage-Based Training for Graph Neural Networks | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2601.01473v2) |
+| Multi-Subspace Multi-Modal Modeling for Diffusion Models: Estimation, Convergence and Mixture of Experts | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://arxiv.org/abs/2601.01475v1) |
 | SGD-Based Knowledge Distillation with Bayesian Teachers: Theory and Guidelines | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://arxiv.org/abs/2601.01484v2) |
 | DemoBot: Efficient Learning of Bimanual Manipulation with Dexterous Hands From Third-Person Human Videos | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://arxiv.org/abs/2601.01651v1) |
 | FALCON: Few-Shot Adversarial Learning for Cross-Domain Medical Image Segmentation | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2601.01687v1) |
@@ -7774,6 +7781,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | Batch-of-Thought: Cross-Instance Learning for Enhanced LLM Reasoning | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2601.02950v4) |
 | Few-shot learning for security bug report identification | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2601.02971v1) |
 | Correct, Concise and Complete: Multi-stage Training for Adaptive Reasoning | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2601.02972v2) |
+| Multi-Distribution Robust Conformal Prediction | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2601.02998v2) |
 | Dementia-R1: Reinforced Pretraining and Reasoning from Unstructured Clinical Notes for Real-World Dementia Prognosis | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2601.03018v3) |
 | NorwAI's Large Language Models: Technical Report | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2601.03034v2) |
 | IBISAgent: Reinforcing Pixel-Level Visual Reasoning in MLLMs for Universal Biomedical Object Referring and Segmentation | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2601.03054v4) |
@@ -7792,6 +7800,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | Understanding Reward Hacking in Text-to-Image Reinforcement Learning | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/2601.03468v2) |
 | CALM: Culturally Self-Aware Language Models | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2601.03483v1) |
 | Bootstrapping Code Translation with Weighted Multilanguage Exploration | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2601.03512v2) |
+| Beyond Binary: Turning Partial Success into Dense Verifiable Rewards for Reinforcement Learning in Code Generation | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2601.03525v3) |
 | FEA-SLT: A Gloss-Free End-to-End Framework for Facial-Expression-Aware Sign Language Translation | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2601.03549v3) |
 | How Do Large Language Models Learn Concepts During Continual Pre-Training? | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://arxiv.org/abs/2601.03570v3) |
 | Interleaved Tool-Call Reasoning for Protein Function Understanding | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2601.03604v2) |
@@ -7988,6 +7997,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | Evidence-Augmented Policy Optimization with Reward Co-Evolution for Long-Context Reasoning | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://arxiv.org/abs/2601.10306v2) |
 | We Need a More Robust Classifier: Dual Causal Learning Empowers Domain-Incremental Time Series Classification | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2601.10312v1) |
 | Urban Socio-Semantic Segmentation with Vision-Language Reasoning | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2601.10477v2) |
+| Convex Efficient Coding | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://arxiv.org/abs/2601.10482v3) |
 | MERGETUNE: Continued Fine-Tuning of Vision-Language Models | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2601.10497v3) |
 | PERM: Psychology-grounded Empathetic Reward Modeling for Large Language Models | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://arxiv.org/abs/2601.10532v2) |
 | Be Your Own Red Teamer: Safety Alignment via Self-Play and Reflective Experience Replay | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2601.10589v1) |
@@ -8019,6 +8029,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | Evaluating Large Language Models for Time Series Anomaly Detection in Aerospace Software | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2601.12448v2) |
 | Incentivizing In-depth Reasoning over Long Contexts with Process Advantage Shaping | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://arxiv.org/abs/2601.12465v1) |
 | Knowing When to Abstain: Medical LLMs Under Clinical Uncertainty | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2601.12471v2) |
+| MemeLens: Multilingual Multitask VLMs for Memes | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2601.12539v4) |
 | SSVD-O: Parameter-Efficient Fine-Tuning with Structured SVD for Speech Recognition | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2601.12600v1) |
 | P2L-CA: An Effective Parameter Tuning Framework for Rehearsal-Free Multi-Label Class-Incremental Learning | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2601.12714v1) |
 | Fisher-Orthogonal Projected Natural Gradient Descent for Continual Learning | abstract | machine_candidate_unreviewed | 11 | [Abstract](https://arxiv.org/abs/2601.12816v2) |
@@ -8036,6 +8047,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | TrustEnergy: A Unified Framework for Accurate and Reliable User-level Energy Usage Prediction | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2601.13422v1) |
 | Federated Learning Under Temporal Drift -- Mitigating Catastrophic Forgetting via Experience Replay | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://arxiv.org/abs/2601.13456v1) |
 | Diff-MN: Diffusion Parameterized MoE-NCDE for Continuous Time Series Generation with Irregular Observations | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2601.13534v3) |
+| Behavior Knowledge Merge in Reinforced Agentic Models | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2601.13572v1) |
 | Dr. Assistant: Enhancing Clinical Diagnostic Inquiry via Structured Diagnostic Reasoning Data and Reinforcement Learning | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://arxiv.org/abs/2601.13690v2) |
 | DistilMOS: Layer-Wise Self-Distillation For Self-Supervised Learning Model-Based MOS Prediction | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2601.13700v1) |
 | IGAA: Intent-Driven General Agentic AI for Edge Services Scheduling using Generative Meta Learning | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://arxiv.org/abs/2601.13702v1) |
@@ -8093,6 +8105,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | Breaking Task Impasses Quickly: Adaptive Neuro-Symbolic Learning for Open-World Robotics | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://arxiv.org/abs/2601.16985v1) |
 | Physics-Encoded Inverse Modeling for Arctic Snow Depth Estimation | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://arxiv.org/abs/2601.17074v5) |
 | E2PL: Effective and Efficient Prompt Learning for Incomplete Multi-view Multi-Label Class Incremental Learning | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2601.17076v1) |
+| Least-Loaded Expert Parallelism: Load Balancing An Imbalanced Mixture-of-Experts | abstract | machine_candidate_unreviewed | 11 | [Abstract](https://arxiv.org/abs/2601.17111v1) |
 | Learning to Collaborate: An Orchestrated-Decentralized Framework for Peer-to-Peer LLM Federation | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2601.17133v1) |
 | Beyond Outcome Verification: Verifiable Process Reward Models for Structured Reasoning | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://arxiv.org/abs/2601.17223v1) |
 | Latent-Space Contrastive Reinforcement Learning for Stable and Efficient LLM Reasoning | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://arxiv.org/abs/2601.17275v1) |
@@ -8126,6 +8139,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | Just-In-Time Reinforcement Learning: Continual Learning in LLM Agents Without Gradient Updates | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://arxiv.org/abs/2601.18510v4) |
 | Exploring Fine-Tuning for In-Context Retrieval and Efficient KV-Caching in Long-Context Language Models | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/2601.18527v1) |
 | Adaptive Domain Shift in Diffusion Models for Cross-Modality Image Translation | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://arxiv.org/abs/2601.18623v2) |
+| AdaReasoner: Dynamic Tool Orchestration for Iterative Visual Reasoning | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2601.18631v2) |
 | FadeMem: Biologically-Inspired Forgetting for Efficient Agent Memory | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2601.18642v2) |
 | Mechanistic Analysis of Catastrophic Forgetting in Large Language Models During Continual Fine-tuning | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://arxiv.org/abs/2601.18699v2) |
 | One Adapts to Any: Meta Reward Modeling for Personalized LLM Alignment | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2601.18731v2) |
@@ -8244,6 +8258,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | Quantifying the Uncertainty of Foundation Models with Singular Value Ensembles | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2601.22068v2) |
 | ECO: Quantized Training without Full-Precision Master Weights | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2601.22101v1) |
 | Value-Based Pre-Training With Downstream Feedback: Meta-Learn Your Pre-Training Objectives | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://arxiv.org/abs/2601.22108v3) |
+| DynaWeb: Model-Based Reinforcement Learning of Web Agents | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2601.22149v2) |
 | Exploring Reasoning Reward Model for Agents | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://arxiv.org/abs/2601.22154v2) |
 | Hybrid Linear Attention Done Right: Efficient Distillation and Effective Architectures for Extremely Long Contexts | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2601.22156v1) |
 | RedSage: A Cybersecurity Generalist LLM | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/2601.22159v2) |
@@ -8256,6 +8271,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | SPLA: Block Sparse Plus Linear Attention for Long Context Modeling | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://arxiv.org/abs/2601.22379v1) |
 | Graph is a Substrate Across Data Modalities | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2601.22384v2) |
 | Tuning the Implicit Regularizer of Masked Diffusion Language Models: Enhancing Generalization via Insights from $k$-Parity | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2601.22450v2) |
+| RulePlanner: All-in-One Reinforcement Learner for Unifying Design Rules in 3D Floorplanning | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2601.22476v2) |
 | Action-Sufficient Goal Representations | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://arxiv.org/abs/2601.22496v2) |
 | Keep Rehearsing and Refining: Lifelong Learning Vehicle Routing under Continually Drifting Tasks | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2601.22509v2) |
 | Mock Worlds, Real Skills: Building Small Agentic Language Models with Synthetic Tasks, Simulated Environments, and Rubric-Based Rewards | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2601.22511v2) |
@@ -8274,6 +8290,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | OOVDet: Low-Density Prior Learning for Zero-Shot Out-of-Vocabulary Object Detection | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://arxiv.org/abs/2601.22685v1) |
 | Gated Relational Alignment via Confidence-based Distillation for Efficient VLMs | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2601.22709v5) |
 | TSPO: Breaking the Double Homogenization Dilemma in Multi-turn Search Policy Optimization | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://arxiv.org/abs/2601.22776v2) |
+| Float8@2bits: Entropy Coding Enables Data-Free Model Compression | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2601.22787v2) |
 | CVeDRL: An Efficient Code Verifier via Difficulty-aware Reinforcement Learning | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://arxiv.org/abs/2601.22803v1) |
 | Offline Reinforcement Learning of High-Quality Behaviors Under Robust Style Alignment | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://arxiv.org/abs/2601.22823v2) |
 | Decomposing and Composing: Towards Efficient Vision-Language Continual Learning via Rank-1 Expert Pool in a Single LoRA | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2601.22828v1) |
@@ -8286,6 +8303,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | From Absolute to Relative: Rethinking Reward Shaping in Group-Based Reinforcement Learning | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://arxiv.org/abs/2601.23058v1) |
 | HierLoc: Hyperbolic Entity Embeddings for Hierarchical Visual Geolocation | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://arxiv.org/abs/2601.23064v2) |
 | RN-D: Discretized Categorical Actors for On-Policy Reinforcement Learning | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2601.23075v2) |
+| Omni-fMRI: A Universal Atlas-Free fMRI Foundation Model | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2601.23090v1) |
 | SPICE: Submodular Penalized Information-Conflict Selection for Efficient Large Language Model Training | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2601.23155v2) |
 | Unsupervised Hierarchical Skill Discovery | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2601.23156v2) |
 | Learning to Execute Graph Algorithms Exactly with Graph Neural Networks | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://arxiv.org/abs/2601.23207v2) |
@@ -8306,6 +8324,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | Forget by Uncertainty: Orthogonal Entropy Unlearning for Quantized Neural Networks | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/2602.00567v2) |
 | When Classes Evolve: A Benchmark and Framework for Stage-Aware Class-Incremental Learning | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2602.00573v2) |
 | MAUGen: A Unified Diffusion Approach for Multi-Identity Facial Expression and AU Label Generation | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2602.00583v1) |
+| SEER: Transformer-based Robust Time Series Forecasting via Automated Patch Enhancement and Replacement | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/2602.00589v1) |
 | Kernelized Edge Attention: Addressing Semantic Attention Blurring in Temporal Graph Neural Networks | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2602.00596v1) |
 | From Associations to Activations: Comparing Behavioral and Hidden-State Semantic Geometry in LLMs | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://arxiv.org/abs/2602.00628v3) |
 | Action-Free Offline-to-Online RL via Discretised State Policies | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://arxiv.org/abs/2602.00629v1) |
@@ -8403,6 +8422,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | CryoLVM: Self-supervised Learning from Cryo-EM Density Maps with Large Vision Models | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2602.02620v2) |
 | Rethinking Test-Time Training: Tilting The Latent Distribution For Few-Shot Source-Free Adaptation | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2602.02633v1) |
 | Benchmarking Large Language Models for Zero-shot and Few-shot Phishing URL Detection | abstract | machine_candidate_unreviewed | 11 | [Abstract](https://arxiv.org/abs/2602.02641v1) |
+| Maximum Likelihood Reinforcement Learning | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/2602.02710v3) |
 | Hierarchical Entity-centric Reinforcement Learning with Factored Subgoal Diffusion | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://arxiv.org/abs/2602.02722v1) |
 | Provable Effects of Data Replay in Continual Learning: A Feature Learning Perspective | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://arxiv.org/abs/2602.02767v1) |
 | CALIBURN: Self-Calibrated LLM Unlearning Alignment | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2602.02824v3) |
@@ -8428,6 +8448,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | ForesightKV: Optimizing KV Cache Eviction for Reasoning Models by Learning Long-Term Contribution | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2602.03203v2) |
 | FARTrack: Fast Autoregressive Visual Tracking with High Performance | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2602.03214v2) |
 | Beyond Quantity: Trajectory Diversity Scaling for Code Agents | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2602.03219v2) |
+| Agentic Proposing: Enhancing Large Language Model Reasoning via Compositional Skill Synthesis | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2602.03279v1) |
 | Global Geometry Is Not Enough for Vision Representations | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://arxiv.org/abs/2602.03282v3) |
 | A3-TTA: Adaptive Anchor Alignment Test-Time Adaptation for Image Segmentation | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2602.03292v1) |
 | POP: Prefill-Only Pruning for Efficient Large Model Inference | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2602.03295v2) |
@@ -8486,6 +8507,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | Contrastive Continual Learning for Model Adaptability in Internet of Things | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://arxiv.org/abs/2602.04881v1) |
 | Comparing Euclidean and Hyperbolic K-Means for Generalized Category Discovery | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2602.04932v1) |
 | Privileged Information Distillation for Language Models | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2602.04942v3) |
+| Laplacian Representations for Decision-Time Planning | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://arxiv.org/abs/2602.05031v2) |
 | UniTrack: Differentiable Graph Representation Learning for Multi-Object Tracking | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2602.05037v1) |
 | ReFORM: Reflected Flows for On-support Offline RL via Noise Manipulation | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2602.05051v1) |
 | Uncertainty Quantification in LLM Agents: Foundations, Emerging Challenges, and Opportunities | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://arxiv.org/abs/2602.05073v3) |
@@ -8504,6 +8526,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | Semantic Purification for Conditional Representation Learning | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://arxiv.org/abs/2602.05464v2) |
 | Transport and Merge: Cross-Architecture Merging for Large Language Models | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2602.05495v2) |
 | TOLEBI: Learning Fault-Tolerant Bipedal Locomotion via Online Status Estimation and Fallibility Rewards | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/2602.05596v2) |
+| HiCrowd: Hierarchical Crowd Flow Alignment for Dense Human Environments | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2602.05608v3) |
 | Accelerating Benchmarking of Functional Connectivity Modeling via Structure-aware Core-set Selection | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://arxiv.org/abs/2602.05667v1) |
 | Consensus-Aligned Neuron Efficient Fine-Tuning Large Language Models for Multi-Domain Machine Translation | abstract | machine_candidate_unreviewed | 11 | [Abstract](https://arxiv.org/abs/2602.05694v1) |
 | OmniMoE: An Efficient MoE by Orchestrating Atomic Experts at Scale | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2602.05711v3) |
@@ -8545,6 +8568,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | Vision Transformer Finetuning Benefits from Non-Smooth Components | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2602.06883v3) |
 | When RL Meets Adaptive Speculative Training: A Unified Training-Serving System | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2602.06932v5) |
 | Attractor Patch Networks: Reducing Catastrophic Forgetting with Routed Low-Rank Patch Experts | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/2602.06993v1) |
+| MAU-GPT: Enhancing Multi-type Industrial Anomaly Understanding via Anomaly-aware and Generalist Experts Adaptation | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2602.07011v2) |
 | Condition Errors Refinement in Autoregressive Image Generation with Diffusion Loss | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/2602.07022v1) |
 | Neural Sabermetrics with World Model: Play-by-play Predictive Modeling with Large Language Model | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://arxiv.org/abs/2602.07030v1) |
 | Neural Sentinel: Unified Vision Language Model (VLM) for License Plate Recognition with Human-in-the-Loop Continual Learning | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2602.07051v1) |
@@ -8564,6 +8588,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | SpatialReward: Bridging the Perception Gap in Online RL for Image Editing via Explicit Spatial Reasoning | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/2602.07458v4) |
 | SED-SFT: Selectively Encouraging Diversity in Supervised Fine-Tuning | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2602.07464v1) |
 | Toward Vision-Language Assistants for Radio Astronomical Source Analysis | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://arxiv.org/abs/2602.07469v1) |
+| Learning Brain Representation with Hierarchical Visual Embeddings | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2602.07495v1) |
 | From Native Memes to Global Moderation: Cross-Cultural Evaluation of Vision-Language Models for Hateful Meme Detection | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2602.07497v2) |
 | MDL: A Unified Multi-Distribution Learner in Large-scale Industrial Recommendation through Tokenization | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://arxiv.org/abs/2602.07520v2) |
 | MSN: A Memory-based Sparse Activation Scaling Framework for Large-scale Industrial Recommendation | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2602.07526v2) |
@@ -8633,6 +8658,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | Resilient Class-Incremental Learning: on the Interplay of Drifting, Unlabelled and Imbalanced Data Streams | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://arxiv.org/abs/2602.09681v1) |
 | Is Knowledge Distillation Actually Greener? A Case Study in Machine Translation | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2602.09691v2) |
 | Continual Learning for non-stationary regression via Memory-Efficient Replay | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2602.09720v1) |
+| Self-Supervised Learning as Discrete Communication | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2602.09764v2) |
 | ATTNPO: Attention-Guided Process Supervision for Efficient Reasoning | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2602.09953v2) |
 | ADORA: Training Reasoning Models with Dynamic Advantage Estimation on Reinforcement Learning | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://arxiv.org/abs/2602.10019v1) |
 | Agent World Model: Infinity Synthetic Environments for Agentic Reinforcement Learning | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2602.10090v3) |
@@ -8644,6 +8670,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | Autonomous Continual Learning for Environment Adaptation of Computer-Use Agents | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2602.10356v2) |
 | Theoretical Analysis of Contrastive Learning under Imbalanced Data: From Training Dynamics to a Pruning Solution | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2602.10357v1) |
 | Modular Multi-Task Learning for Chemical Reaction Prediction | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2602.10404v1) |
+| Learning Adaptive Distribution Alignment with Neural Characteristic Function for Graph Domain Adaptation | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2602.10489v2) |
 | Towards Long-Lived Robots: Continual Learning VLA Models via Reinforcement Fine-Tuning | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2602.10503v2) |
 | Learning Structure-Semantic Evolution Trajectories for Graph Domain Adaptation | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2602.10506v1) |
 | Prioritize the Process, Not Just the Outcome: Rewarding Latent Thought Trajectories Improves Reasoning in Looped Language Models | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2602.10520v3) |
@@ -8785,6 +8812,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | MultiCW: A Large-Scale Balanced Benchmark Dataset for Training Robust Check-Worthiness Detection Models | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2602.16298v1) |
 | BAT: Better Audio Transformer Guided by Convex Gated Probing | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2602.16305v2) |
 | Improved Bounds for Reward-Agnostic and Reward-Free Exploration | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://arxiv.org/abs/2602.16363v2) |
+| RIDER: 3D RNA Inverse Design with Reinforcement Learning-Guided Diffusion | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/2602.16548v2) |
 | Optimizer choice matters for the emergence of Neural Collapse | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2602.16642v4) |
 | A Few-Shot LLM Framework for Extreme Day Classification in Electricity Markets | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://arxiv.org/abs/2602.16735v1) |
 | DeepVision-103K: A Visually Diverse, Broad-Coverage, and Verifiable Mathematical Dataset for Multimodal Reasoning | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2602.16742v1) |
@@ -8867,9 +8895,11 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | Cross-lingual Matryoshka Representation Learning across Speech and Text | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2602.19991v2) |
 | A Theory of How Pretraining Shapes Inductive Bias in Fine-Tuning | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2602.20062v2) |
 | Talking to Yourself: Defying Forgetting in Large Language Models | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2602.20162v1) |
+| Controllable Exploration in Hybrid-Policy RLVR for Multi-Modal Reasoning | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2602.20197v2) |
 | Learning During Detection: Continual Learning for Neural OFDM Receivers via DMRS | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://arxiv.org/abs/2602.20361v2) |
 | GeoPT: Scaling Physics Simulation via Lifted Geometric Pre-Training | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2602.20399v2) |
 | CLIPoint3D: Language-Grounded Few-Shot Unsupervised 3D Point Cloud Domain Adaptation | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2602.20409v2) |
+| Dataset Color Quantization: A Training-Oriented Framework for Dataset-Level Compression | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2602.20650v2) |
 | Buffer Matters: Unleashing the Power of Off-Policy Reinforcement Learning in Large Language Model Reasoning | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://arxiv.org/abs/2602.20722v2) |
 | PyVision-RL: Forging Open Agentic Vision Models via RL | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2602.20739v1) |
 | SPP-SCL: Semi-Push-Pull Supervised Contrastive Learning for Image-Text Sentiment Analysis and Beyond | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/2602.20767v1) |
@@ -8939,6 +8969,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | Moment Matters: Mean and Variance Causal Graph Discovery from Heteroscedastic Observational Data | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2602.23602v2) |
 | SleepLM: Natural-Language Intelligence for Human Sleep | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2602.23605v2) |
 | Unsupervised Causal Prototypical Networks for De-biased Interpretable Dermoscopy Diagnosis | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2602.23752v1) |
+| MAGE: Multi-scale Autoregressive Generation for Offline Reinforcement Learning | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2602.23770v1) |
 | Reasoning-Driven Multimodal LLM for Domain Generalization | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://arxiv.org/abs/2602.23777v1) |
 | See, Act, Adapt: Active Perception for Unsupervised Cross-Domain Visual Adaptation via Personalized VLM-Guided Agent | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://arxiv.org/abs/2602.23806v1) |
 | Footprint-Guided Exemplar-Free Continual Histopathology Report Generation | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://arxiv.org/abs/2602.23817v1) |
@@ -8948,6 +8979,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | Towards Efficient and Generalizable Retrieval: Adaptive Semantic Quantization and Residual Knowledge Transfer | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://arxiv.org/abs/2602.23978v2) |
 | InfoNCE Induces Gaussian Distribution | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://arxiv.org/abs/2602.24012v2) |
 | GuardAlign: Test-time Safety Alignment in Multimodal Large Language Models | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2602.24027v1) |
+| Curriculum Reinforcement Learning for Quadrotor Racing with Random Obstacles | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2602.24030v1) |
 | Task Complexity Matters: An Empirical Study of Reasoning in LLMs for Sentiment Analysis | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://arxiv.org/abs/2602.24060v1) |
 | Learning Flexible Job Shop Scheduling under Limited Buffers and Material Kitting Constraints | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://arxiv.org/abs/2602.24180v1) |
 | DARE-bench: Evaluating Modeling and Instruction Fidelity of LLMs in Data Science | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2602.24288v1) |
@@ -9067,6 +9099,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | When and Where to Reset Matters for Long-Term Test-Time Adaptation | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://arxiv.org/abs/2603.03796v1) |
 | Pretrained Vision-Language-Action Models are Surprisingly Resistant to Forgetting in Continual Learning | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://arxiv.org/abs/2603.03818v2) |
 | GIPO: Gaussian Importance Sampling Policy Optimization | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2603.03955v3) |
+| Tuning Just Enough: Lightweight Backdoor Attacks on Multi-Encoder Diffusion Models | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2603.04064v1) |
 | Swimming Under Constraints: A Safe Reinforcement Learning Framework for Quadrupedal Bio-Inspired Propulsion | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://arxiv.org/abs/2603.04073v1) |
 | Any2Any: Unified Arbitrary Modality Translation for Remote Sensing | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2603.04114v2) |
 | SPRINT: Semi-supervised Prototypical Representation for Few-Shot Class-Incremental Tabular Learning | abstract | machine_candidate_unreviewed | 1 | [Abstract](http://arxiv.org/abs/2603.04321v1) |
@@ -9129,6 +9162,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | Chart Deep Research in LVLMs via Parallel Relative Policy Optimization | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2603.06677v1) |
 | Soft Equivariance Regularization for Invariant Self-Supervised Learning | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2603.06693v1) |
 | Stabilizing Reinforcement Learning for Diffusion Language Models | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2603.06743v1) |
+| Multi-Agent Reinforcement Learning with Submodular Reward | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://arxiv.org/abs/2603.06810v1) |
 | Reinforcing the World's Edge: A Continual Learning Problem in the Multi-Agent-World Boundary | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://arxiv.org/abs/2603.06813v3) |
 | PICS: Pairwise Image Compositing with Spatial Interactions | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2603.06873v1) |
 | Reforming the Mechanism: Editing Reasoning Patterns in LLMs with Circuit Reshaping | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2603.06923v1) |
@@ -9184,6 +9218,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | Dreaming improves memorization in a Hopfield model with bounded synaptic strength | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2603.09384v1) |
 | MetaDAT: Generalizable Trajectory Prediction via Meta Pre-training and Data-Adaptive Test-Time Updating | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2603.09419v1) |
 | Class-Incremental Motion Forecasting | abstract | machine_candidate_unreviewed | 11 | [Abstract](https://arxiv.org/abs/2603.09420v3) |
+| Variational Routing: A Scalable Bayesian Framework for Calibrated Mixture-of-Experts Transformers | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://arxiv.org/abs/2603.09453v3) |
 | Routing without Forgetting | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/2603.09576v1) |
 | PRECEPT: Planning Resilience via Experience, Context Engineering & Probing Trajectories A Unified Framework for Test-Time Adaptation with Compositional Rule Learning and Pareto-Guided Prompt Evolution | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2603.09641v1) |
 | EsoLang-Bench: Evaluating Genuine Reasoning in Large Language Models via Esoteric Programming Languages | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2603.09678v2) |
@@ -9202,6 +9237,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | Interleaving Scheduling and Motion Planning with Incremental Learning of Symbolic Space-Time Motion Abstractions | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://arxiv.org/abs/2603.10651v2) |
 | Riemannian MeanFlow for One-Step Generation on Manifolds | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2603.10718v3) |
 | CUPID: A Plug-in Framework for Joint Aleatoric and Epistemic Uncertainty Estimation with a Single Model | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2603.10745v1) |
+| Bio-Inspired Self-Supervised Learning for Wrist-worn Accelerometer Data | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2603.10961v2) |
 | GeNeX: Genetic Network eXperts framework for addressing Validation Overfitting | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2603.11056v1) |
 | Graph Tokenization for Bridging Graphs and Transformers | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2603.11099v1) |
 | Group Resonance Network: Learnable Prototypes and Multi-Subject Resonance for EEG Emotion Recognition | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2603.11119v2) |
@@ -9221,6 +9257,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | A Collaborative and Pattern-Based Training Approach to Knowledge Acquisition and Decision-Making During the Design of Software Architectures Courses: A Case Study | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/2603.11904v1) |
 | Causal Representation Learning with Optimal Compression under Complex Treatments | abstract | machine_candidate_unreviewed | 11 | [Abstract](https://arxiv.org/abs/2603.11907v2) |
 | CHiL(L)Grader: Calibrated Human-in-the-Loop Short-Answer Grading | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2603.11957v1) |
+| Statistical and structural identifiability in representation learning | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2603.11970v1) |
 | Continual Learning with Vision-Language Models via Semantic-Geometry Preservation | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://arxiv.org/abs/2603.12055v3) |
 | Cross-Domain Policy Optimization via Bellman Consistency and Hybrid Critics | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://arxiv.org/abs/2603.12087v1) |
 | Integrated Online Monitoring and Adaptation of Process Model Predictive Controllers | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2603.12187v2) |
@@ -9228,6 +9265,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | Temporal Straightening for Latent Planning | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://arxiv.org/abs/2603.12231v3) |
 | Aligning Language Models from User Interactions | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2603.12273v1) |
 | GONE: Structural Knowledge Unlearning via Neighborhood-Expanded Distribution Shaping | abstract | machine_candidate_unreviewed | 11 | [Abstract](https://arxiv.org/abs/2603.12275v2) |
+| Maximizing Incremental Information Entropy for Contrastive Learning | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2603.12594v1) |
 | Beyond Static Models: An Evolving Framework for Continual Learning in Large Language Models across Training Stages | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://arxiv.org/abs/2603.12658v2) |
 | AVION: Aerial Vision-Language Instruction from Offline Teacher to Prompt-Tuned Network | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2603.12659v1) |
 | Residual SODAP: Residual Self-Organizing Domain-Adaptive Prompting with Structural Knowledge Preservation for Continual Learning | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2603.12816v1) |
@@ -9478,6 +9516,8 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | ProtoGDA: Target-Conditioned Graph Prototype Distillation for Graph Domain Adaptation | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://arxiv.org/abs/2604.03154v2) |
 | ProtoFlow: Mitigating Forgetting in Class-Incremental Remote Sensing Segmentation via Low-Curvature Prototype Flow | abstract | machine_candidate_unreviewed | 2 | [Abstract](http://arxiv.org/abs/2604.03212v4) |
 | Scaling Teams or Scaling Time? Memory Enabled Lifelong Learning in LLM Multi-Agent Systems | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2604.03295v1) |
+| CoLA: Cross-Modal Low-rank Adaptation for Multimodal Downstream Tasks | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://arxiv.org/abs/2604.03314v3) |
+| Bridging the Dimensionality Gap: A Taxonomy and Survey of 2D Vision Model Adaptation for 3D Analysis | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2604.03334v1) |
 | Unveiling Language Routing Isolation in Multilingual MoE Models for Interpretable Subnetwork Adaptation | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2604.03592v2) |
 | ProtoGuard-SL: Prototype Consistency Based Backdoor Defense for Vertical Split Learning | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2604.03595v1) |
 | A Generative Foundation Model for Multimodal Histopathology | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2604.03635v1) |
@@ -9576,6 +9616,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | CLSGen: A Dual-Head Fine-Tuning Framework for Joint Probabilistic Classification and Verbalized Explanation | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2604.11801v1) |
 | OmniShow: Unifying Multimodal Conditions for Human-Object Interaction Video Generation | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2604.11804v2) |
 | A Layer-wise Analysis of Supervised Fine-Tuning | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://arxiv.org/abs/2604.11838v2) |
+| Polynomial Expansion Rank Adaptation: Enhancing Low-Rank Fine-Tuning with High-Order Interactions | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://arxiv.org/abs/2604.11841v1) |
 | The Second Challenge on Cross-Domain Few-Shot Object Detection at NTIRE 2026: Methods and Results | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://arxiv.org/abs/2604.11998v1) |
 | SOLARIS: Speculative Offloading of Latent-bAsed Representation for Inference Scaling | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2604.12110v2) |
 | ViLL-E: Video LLM Embeddings for Retrieval | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2604.12148v1) |
@@ -9625,6 +9666,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | CobwebTM: Probabilistic Concept Formation for Lifelong and Hierarchical Topic Modeling | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2604.14489v2) |
 | CI-CBM: Class-Incremental Concept Bottleneck Model for Interpretable Continual Learning | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://arxiv.org/abs/2604.14519v1) |
 | Fact4ac at the Financial Misinformation Detection Challenge Task: Reference-Free Financial Misinformation Detection via Fine-Tuning and Few-Shot Prompting of Large Language Models | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/2604.14640v1) |
+| CURA: Clinical Uncertainty Risk Alignment for Language Model-Based Risk Prediction | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://arxiv.org/abs/2604.14651v2) |
 | DETR-ViP: Detection Transformer with Robust Discriminative Visual Prompts | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2604.14684v2) |
 | HAMSA: Scanning-Free Vision State Space Models via SpectralPulseNet | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2604.14724v1) |
 | Continued Pretraining of FinBERT on Finnish Histopathological Reports: Train-Time Signals and Proxy Downstream Correlations | abstract | machine_candidate_unreviewed | 11 | [Abstract](https://arxiv.org/abs/2604.14815v2) |
@@ -9657,6 +9699,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | Beyond the Basics: Leveraging Large Language Model for Fine-Grained Medical Entity Recognition | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2604.17214v1) |
 | Continual Safety Alignment via Gradient-Based Sample Selection | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/2604.17215v1) |
 | GaLa: Hypergraph-Guided Visual Language Models for Procedural Planning | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2604.17241v1) |
+| REZE: Representation Regularization for Domain-adaptive Text Embedding Pre-finetuning | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2604.17257v2) |
 | LLaTiSA: Towards Difficulty-Stratified Time Series Reasoning from Visual Perception to Semantics | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2604.17295v1) |
 | Chaos-Enhanced Prototypical Networks for Few-Shot Medical Image Classification | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/2604.17300v1) |
 | SkillFlow:Benchmarking Lifelong Skill Discovery and Evolution for Autonomous Agents | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2604.17308v1) |
@@ -9702,6 +9745,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | Lost in Translation: Do LVLM Judges Generalize Across Languages? | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2604.19405v1) |
 | LePREC: Reasoning as Classification over Structured Factors for Assessing Relevance of Legal Issues | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2604.19464v1) |
 | Deep Supervised Contrastive Learning of Pitch Contours for Robust Pitch Accent Classification in Seoul Korean | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2604.19477v1) |
+| Detecting Hallucinations in SpeechLLMs at Inference Time Using Attention Maps | abstract | machine_candidate_unreviewed | 11 | [Abstract](https://arxiv.org/abs/2604.19565v1) |
 | Discovering a Shared Logical Subspace: Steering LLM Logical Reasoning via Alignment of Natural-Language and Symbolic Views | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2604.19716v1) |
 | Safe Continual Reinforcement Learning in Non-stationary Environments | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://arxiv.org/abs/2604.19737v1) |
 | EvoForest: A Novel Machine-Learning Paradigm via Open-Ended Evolution of Computational Graphs | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2604.19761v1) |
@@ -9808,6 +9852,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | Decouple before Integration: Test-time Synthesis of SFT and RLVR Task Vectors | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://arxiv.org/abs/2605.00610v1) |
 | A Replicability Study of XTR | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2605.00646v1) |
 | Robust Multimodal Recommendation via Graph Retrieval-Enhanced Modality Completion | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2605.00670v1) |
+| Aitchison Embeddings for Learning Compositional Graph Representations | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2605.00716v3) |
 | Let ViT Speak: Generative Language-Image Pre-training | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://arxiv.org/abs/2605.00809v3) |
 | Physiology-Aware Masked Cross-Modal Reconstruction for Biosignal Representation Learning | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2605.00973v1) |
 | Continual Learning of Feedback-based Molecular Communication | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2605.01020v1) |
@@ -9830,6 +9875,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | Adaptive Estimation and Inference in Semi-parametric Heterogeneous Clustered Multitask Learning via Neyman Orthogonality | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2605.01907v1) |
 | MER-DG: Modality-Entropy Regularization for Multimodal Domain Generalization | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/2605.01967v1) |
 | Learn-To-Learn on Arbitrary Textual Conditioning: A Hypernetwork-Driven Meta-Gated LLM | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2605.01973v4) |
+| MIRA: A Score for Conditional Distribution Accuracy and Model Comparison | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2605.02014v1) |
 | Sharpness-Aware Pretraining Mitigates Catastrophic Forgetting | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2605.02105v1) |
 | Statistical Consistency and Generalization of Contrastive Representation Learning | abstract | machine_candidate_unreviewed | 11 | [Abstract](https://arxiv.org/abs/2605.02116v3) |
 | FedQueue: Queue-Aware Federated Learning for Cross-Facility HPC Training | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2605.02125v3) |
@@ -9905,6 +9951,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | Estimate Level Adjustment For Inference With Proxies Under Random Distribution Shifts | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://arxiv.org/abs/2605.06484v1) |
 | Operator-Guided Invariance Learning for Continuous Reinforcement Learning | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://arxiv.org/abs/2605.06500v1) |
 | On the Implicit Reward Overfitting and the Low-rank Dynamics in RLVR | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://arxiv.org/abs/2605.06523v1) |
+| Transformers Efficiently Perform In-Context Logistic Regression via Normalized Gradient Descent | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2605.06609v1) |
 | State Representation and Termination for Recursive Reasoning Systems | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2605.06690v1) |
 | CASCADE: Case-Based Continual Adaptation for Large Language Models During Deployment | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2605.06702v1) |
 | From Storage to Experience: A Survey on the Evolution of LLM Agent Memory Mechanisms | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://arxiv.org/abs/2605.06716v1) |
@@ -9967,6 +10014,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | Learning Graph Foundation Models on Riemannian Graph-of-Graphs | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2605.09993v1) |
 | Hystar: Hypernetwork-driven Style-adaptive Retrieval via Dynamic SVD Modulation | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://arxiv.org/abs/2605.10009v1) |
 | Medical Incident Causal Factors and Preventive Measures Generation Using Tag-based Example Selection in Few-shot Learning | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/2605.10025v1) |
+| NumColBERT: Non-Intrusive Numeracy Injection for Late-Interaction Retrieval Models | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2605.10109v1) |
 | Joint sparse coding and temporal dynamics support context reconfiguration | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2605.10178v1) |
 | One-Step Graph-Structured Neural Flows for Irregular Multivariate Time Series Classification | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://arxiv.org/abs/2605.10179v1) |
 | ProteinOPD: Towards Effective and Efficient Preference Alignment for Protein Design | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2605.10189v1) |
@@ -10203,6 +10251,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | Anytime Training with Schedule-Free Spectral Optimization | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/2605.23061v2) |
 | GEMQ: Global Expert-Level Mixed-Precision Quantization for MoE LLMs | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://arxiv.org/abs/2605.23078v1) |
 | The Implicit Bias of Depth: From Neural Collapse to Softmax Codes | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://arxiv.org/abs/2605.23087v1) |
+| SLIP-RS: Structured-Attribute Language-Image Pre-Training for Remote Sensing Object Detection | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2605.23144v1) |
 | Turning Adaptation into Assets: Cross-Domain Bridging for Online Vision-Language Navigation | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://arxiv.org/abs/2605.23257v1) |
 | Parametric Prior Mapping Framework for Non-stationary Probabilistic Time Series Forecasting | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2605.23402v1) |
 | ARES: Automated Rubric Synthesis for Scalable LLM Reinforcement Learning | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/2605.23454v2) |
@@ -10305,6 +10354,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | Where LLM Annotators Fail: Label-Free Learning on Graphs with LLMs | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://arxiv.org/abs/2605.27913v2) |
 | Continual Learning in Modern Hopfield Networks with an Application to Diffusion Models | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://arxiv.org/abs/2605.27975v2) |
 | PromptEmbedder: Efficient and Transferable Text Embedding via Dual-LLM Soft Prompting | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2605.28066v2) |
+| SMILE-Next: Teaching Large Language Models to Detect, Classify, and Reason about Laughter | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2605.28084v1) |
 | Long Live The Balance: Information Bottleneck Driven Tree-based Policy Optimization | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2605.28109v1) |
 | A Wolf in Sheep's Clothing: Targeted Routing Hijacking in Federated RAG | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2605.28112v2) |
 | Adaptive Reservoir Computing for Multi-Scenario Chaotic System Forecasting | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/2605.28145v1) |
@@ -10371,6 +10421,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | UniRTL: Unifying Code and Graph for Robust RTL Representation Learning | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2605.31040v1) |
 | Remembering by Reconstructing: Domain Incremental Learning With Test-Time Training on Video Streams | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2605.31108v1) |
 | Learning Hyperspherical Time-Frequency Representations for Time-Series Out-of-Distribution Detection | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://arxiv.org/abs/2605.31155v1) |
+| MIMO: Multilingual Information Retrieval via Monolingual Objectives | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://arxiv.org/abs/2605.31171v2) |
 | Spectral Reach: Understanding Neural Scaling as Progress into the Spectral Tail | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2605.31244v2) |
 | LVCG: Learning ECG Representations in the Latent Vectorcardiogram Space | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2605.31249v2) |
 | Graph Neural Networks Are Not Continuous Across Graph Resolutions | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2605.31315v1) |
@@ -10401,6 +10452,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | SORA: Free Second-Order Attacks in Fast Adversarial Training | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2606.00738v1) |
 | RADE: Random Add-Drop Edge as a Regularizer | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://arxiv.org/abs/2606.00757v2) |
 | PRISM: Gauge-Invariant Tangent-Space Differentially Private LoRA | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2606.00944v1) |
+| Silent Failures in Federated Personalization of Foundation Models | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2606.00947v2) |
 | From Reward-Free Representations to Preferences: Rethinking Offline Preference-Based Reinforcement Learning | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2606.01123v1) |
 | Deft Scheduling of Dynamic Cloud Workflows with Varying Deadlines via Mixture-of-Experts | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/2606.01162v2) |
 | What Makes a Strong Model? A Unified Spectral Analysis of Knowledge Transfer over High-dimensional Linear Regression | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2606.01292v1) |
@@ -10456,6 +10508,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | CDPM-Align: Multi-Scale Guidance-Aligned Diffusion Pretraining for Robust Few-Shot Anatomical Landmark Detection | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2606.04898v1) |
 | Continual Visual and Verbal Learning Through a Child's Egocentric Input | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2606.05115v1) |
 | Multimarginal flow matching with optimal transport potentials | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2606.05327v2) |
+| CausalPOI: Spatio-Temporal Graph-Based Causal Modeling for Cold-Start POI Check-in Forecasting | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2606.05413v2) |
 | Disentangled Fine-Grained Prototype Learning for Incomplete Image-Tabular Classification | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2606.05455v1) |
 | Less is MoE: Trimming Experts in Domain-Specialist Language Models | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2606.05538v2) |
 | Conformal Risk-Averse Decision Making with Action Conditional Guarantee | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://arxiv.org/abs/2606.05551v2) |
@@ -10491,6 +10544,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | Scaling by Diversified Experience for Vision-Language-Action Models | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2606.09009v1) |
 | Proposal Refinement for Few-Shot Object Detection | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://arxiv.org/abs/2606.09245v1) |
 | Parameter-Efficient Continual Learning for Automatic Speech Recognition | abstract | machine_candidate_unreviewed | 11 | [Abstract](https://arxiv.org/abs/2606.09342v1) |
+| Benchmarking Empirical Privacy Protection for Adaptations of Large Language Models | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2606.09401v1) |
 | Training-Free Generalized Few-Shot Segmentation through Open-Vocabulary Semantic Arbitration | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2606.09474v1) |
 | Evaluating the Representation Space of Diffusion Models via Self-Supervised Principles | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2606.09718v1) |
 | Preserving Plasticity in Continual Learning via Dynamical Isometry | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://arxiv.org/abs/2606.09762v1) |
@@ -10502,6 +10556,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | PADD: Path-Aligned Decompression Distillation for Non-Router Teacher to Guide MoE Student Learning | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://arxiv.org/abs/2606.10369v1) |
 | ERAlign: Energy-based Representation Alignment of GNNs and LLMs on Text-attributed Graphs | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2606.10461v1) |
 | Cross-Modal Knowledge Distillation without Paired Data: Theoretical Foundation and Algorithm | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://arxiv.org/abs/2606.10504v1) |
+| Small Data, Big Noise: Adversarial Training for Robust Parameter-Efficient Fine-Tuning | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2606.10610v1) |
 | SSR-Merge: Subspace Signal Routing for Training-Free LoRA Merging in Diffusion Models | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2606.10617v1) |
 | One Step Closer to Ground Truth: A Multi-Scale Residual-Aware Representation Learning Pipeline for Predicting Time Series Data | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2606.10678v2) |
 | Flexible Kernels for Protein Property Prediction | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2606.11057v1) |
@@ -10533,6 +10588,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | CAP: Towards PPG Universal Representation Learning with Patient-level Supervision | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://arxiv.org/abs/2606.15284v1) |
 | When Generator Replay Degrades: Projected Rehearsal Orchestration for Heterogeneous Federated Class-Incremental Learning | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2606.15695v1) |
 | How to Score Experts for One-Shot MoE Expert Pruning: A Systematic Formulation and Selection Principle | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2606.15716v2) |
+| Retrievable Gradients: Continual Post-Training Without Cumulative Weight Drift | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2606.15734v2) |
 | Acoustic Prompting via Stage-wise Modulation for Few-Shot Learning in Audio Language Models | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://arxiv.org/abs/2606.15751v1) |
 | One Sequential Recommendation Model Pretrained from Synthetic Priors Predicts Multiple Datasets | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2606.15752v1) |
 | VL2Spike: Spike-driven Distillation from VLMs for Low-Power Visual Perception in Embodied AI | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2606.15898v1) |
@@ -10571,6 +10627,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | Detecting Hallucinations for Large Language Model-based Knowledge Graph Reasoning | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2606.19351v1) |
 | MortarBench: Evaluating Mortgage Loan Origination Agents | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://arxiv.org/abs/2606.19416v3) |
 | ImProNCDE: Impulse-Corrected Neural Controlled Differential Equations with Prototype Learning for Longitudinal Prognosis Prediction | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/2606.19680v1) |
+| Federated Bilevel Performative Prediction | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://arxiv.org/abs/2606.19734v1) |
 | HypOProto: Hyperbolic Ordinal Prototypes for Left Ventricular Filling Pressure Classification | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2606.19804v1) |
 | SpatialSV: Internalizing Interpretable 3D Spatial Awareness in MLLMs via Task-Oriented Visual Supervision | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2606.19915v1) |
 | FUSE: Frequency-domain Unification and Spectral Energy Alignment for Multi-modal Object Re-Identification | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2606.20044v1) |
@@ -10814,6 +10871,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | Construction and Dynamic Update of Channel Gain Maps via 3D Gaussian Splatting | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://arxiv.org/abs/2607.21099v1) |
 | SHIFT: Self-reconstruction Harnesses Implicit Fine-grained Thinking for Retrieval | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2607.21333v1) |
 | AXIS: A Growable Community-Driven Data Engine for Scalable Robot Manipulation | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2607.21588v1) |
+| From Profiles to Steering Vectors: Global Sparse Priors and Local Semantic Calibration for Personalized Text Generation | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2607.21620v2) |
 | MA-DAR: Manifold-Aligned Dynamic Adaptive Routing for Continual Temporal Knowledge Graph Reasoning | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2607.21949v1) |
 | When Machines Lie Differently: Detecting AI vs Human Fake News | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://arxiv.org/abs/2607.21967v2) |
 | Enough is as good as a feast: A Comprehensive Analysis of How Reinforcement Learning Mitigates Task Conflicts in LLMs | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://arxiv.org/abs/2607.22039v1) |
@@ -10872,6 +10930,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | A comparative analysis of automated techniques for security bug report identification | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2607.27893v1) |
 | IndustryForge-27B: A Domain-Enhanced Multimodal Foundation Model for Industrial CAD | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2607.28050v2) |
 | FinSMART: Financial Sentiment Analysis for Algorithmic Trading through Market-Aligned Reinforcement Learning | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2607.28127v1) |
+| TopoFormer: Topology Meets Attention for Graph Learning | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2607.28259v1) |
 | CACHE-UK: A Stability-Aware Memory Editor for Sequentially Updated Quantized LLMs in Finance | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2607.28292v1) |
 | Semi-Supervised Learning for Molecular Graphs via Ensemble Consensus | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://arxiv.org/abs/2607.28304v1) |
 | QAdapt: Noise-Adaptive Neural Pre-Decoding for Surface-Code Quantum Error Correction | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2607.28422v3) |
@@ -11178,10 +11237,12 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | Hypotheses-Guided Self Distillation for Continual Personalization | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2609.00251v1) |
 | DUPIN: Attack Learning Is Still Needed! Demonstrating Few-Shot after Unsupervised Pretraining Is A Nimble Forensics Learner | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2609.00259v1) |
 | Expert-like Bone Ultrasound Segmentation through Expert-in-the-loop Mask-conditioned Progressive Learning | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2609.00473v1) |
+| Residual Sparsification via Output Importance for Compressing Mixture-of-Experts LLMs | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2609.00575v2) |
 | Breaking the Structural Identity: Personalized Federated LoRA Fine-tuning under Rank Heterogeneity | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2609.00632v1) |
 | Frozen Cores Need Task Signal: Fisher-Whitened Cross-Covariance for Low-Resource LLM Adaptation | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://arxiv.org/abs/2609.00762v1) |
 | HarnessEvolve: Learning from Reference Trajectories for Reliable Agent Self-Evolution | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2609.00829v1) |
 | PCoMoE: Shifting MoE Inference from Monolithic Expert Selection to Fine-Grained Path Composition | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2609.01024v1) |
+| Beyond Magnitude: Contrastive Routing for Modular Mixture-of-Experts | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2609.01100v1) |
 | Probing Factual Knowledge Transfer with Training Data Interventions | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/2609.01341v1) |
 | A Sensor-Adaptive Incremental Learning Framework for Artifact Detection in Satellite Precipitation Data | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2609.01514v1) |
 | From Confusion to Clarity: Confusion-Aware Retrieval and Knowledge Injection for Text Classification | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2609.01564v1) |
@@ -11231,6 +11292,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | One Rate Is Not Enough: Adaptive Anisotropic Learning Rates for LoRA Fine-Tuning | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2609.05885v1) |
 | Neuron-Guided Fine-Tuning: Unlocking Efficient Alignment Mechanisms for Large Language Models | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://arxiv.org/abs/2609.05913v1) |
 | Alignment by Stereotyping: How LLMs Sacrifice Individual Distinctiveness for Cultural Adaptation | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/2609.05993v1) |
+| ACE: Adapter Consolidation across Experts for Parameter-Efficient Fine-Tuning of MoE LLMs | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2609.06072v1) |
 | FedSubMuon: Communication-Efficient Federated LLM Fine-Tuning via Structured Subspace Muon | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2609.06073v1) |
 | Rethinking One-Shot Federated Graph Learning: Training-Free Statistical Estimation | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2609.06154v4) |
 | Robust Dynamic Expansion for Continual Learning under Backdoor Attacks via Purification and Selective Recovery | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2609.06346v1) |
@@ -11612,6 +11674,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | A Sovereign, Indic-First, Reasoning Model | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2610.15371v1) |
 | In-Place Indic Tokenizer Expansion and Continual Pretraining of Nemotron-3-Nano-30B-A3B | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2610.15373v1) |
 | When Skills Remain But Access Fails: Factorized Skill Memory for Continual Skill Internalization | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2610.15492v1) |
+| SARATHI: Decoupled Data-Free Probing and Adaptive Reconstruction for Structured LLM Pruning | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2610.15514v1) |
 | Knowledge Interaction in Hypernetwork-based Continual Learning: Conflict and Composition | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/2610.15677v2) |
 | Towards Autopilot Labeling for Short Video Content Governance | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2610.15687v1) |
 | Beyond the greenwash: do LLMs' ecologically sound decisions hold up under pressure? | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://arxiv.org/abs/2610.16043v1) |
@@ -11683,6 +11746,7 @@ Distinct cards: 12515; focus-topic candidates: 10523; intersection candidates: 6
 | DROD: Dual-Ratio Ordered Dropout for Federated Continual Learning on Heterogeneous Devices | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2610.25220v1) |
 | Vector-Quantized World Model: Latent Feedback Motion Planning for Robot Manipulation | abstract | machine_candidate_unreviewed | 11 | [Abstract](https://arxiv.org/abs/2610.25600v3) |
 | MT-CC: Multi-Group Temperature Scaling for Asymmetric Calibration Behavior in Class-Incremental Learning | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://arxiv.org/abs/2610.25689v1) |
+| Cognitively Decoupled Meta-Induction for Out-of-Distribution Generalization | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2610.25749v1) |
 | NADS: Navigator-Guided Data Selection for Mitigating Catastrophic Forgetting in Fine-Tuning | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://arxiv.org/abs/2610.25751v2) |
 | Communication-Efficient Federated Domain Generalization in Edge Networks via Dynamic Prototype Regulation | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2610.25810v1) |
 | Are Self-Evolving Agents Continual Learners? | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://arxiv.org/abs/2610.25858v1) |

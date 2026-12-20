@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.20197",
+  "doi": null,
+  "title": "Controllable Exploration in Hybrid-Policy RLVR for Multi-Modal Reasoning",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "eb6a2662529ab470b4641782",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.20197v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.20197v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.20197",
+  "source_sha256": "e14dfbdc274c75b938ef60045a98fa05cd63808e87783aa96f30b1065dd20660",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the reasoning capabilities of multi-modal large language models"
+  }
+}

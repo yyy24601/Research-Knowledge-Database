@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2601.01475",
+  "doi": null,
+  "title": "Multi-Subspace Multi-Modal Modeling for Diffusion Models: Estimation, Convergence and Mixture of Experts",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "ec2f9a05c5f3a0597627ff26",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.01475v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.01475v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.01475",
+  "source_sha256": "e16d9e9f52ffd5b9a09fb9fee27796856156c731ae26be675802a4cda8569f0d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a mixture subspace of low-rank mixture of Gaussian modeling, which models the target data as a union of linear subspaces with Gaussian latent ($n_k$ modals with dimension",
+    "research_problem": "MoLR-MoG modeling, we propose a solution to the estimation error of diffusion models.",
+    "research_question": "MoLR-MoG modeling, we propose a solution to the problem of estimation error of diffusion models.",
+    "motivation": "MoLR-MoG modeling, we achieve a better estimation error than MoE-latent Gaussian score.",
+    "novelty": "MoLR-MoG modeling, the estimation error of diffusion models is much better than MoE-latent Gaussian score.",
+    "conclusion": "MoLR-MoG modeling is a good choice for real-world data.",
+    "contributions": "MoLR-MoG modeling, we prove the convergence guarantee",
+    "methodology": "MoLR-MoG modeling, we prove the convergence guarantee under the MoLR-MoG modeling.",
+    "key_findings": "MoLR-MoG modeling, the estimation error of diffusion models is much better than MoE-latent Gaussian score."
+  }
+}

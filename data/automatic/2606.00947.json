@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2606.00947",
+  "doi": null,
+  "title": "Silent Failures in Federated Personalization of Foundation Models",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "ed3c06f13190d0ab765cdda5",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.00947v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.00947v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.00947",
+  "source_sha256": "b2e1dd926763c8a05f655236e563df51cd15a8fc1775595a1fc4a9498b8754ab",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to identify silent failures",
+    "novelty": "Privacy-preserving training alone is insufficient for trustworthy deployment"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.00716",
+  "doi": null,
+  "title": "Aitchison Embeddings for Learning Compositional Graph Representations",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "e9a296e2420707751eb2c1aa",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.00716v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.00716v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.00716",
+  "source_sha256": "219821e028c0bdc28eca27520761cd798eec9c3dd4a8c5ee394ed144fa79b722",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "contributions": "A compositional graph embedding framework grounded in Aitchison geometry"
+  }
+}

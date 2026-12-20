@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.07011",
+  "doi": null,
+  "title": "MAU-GPT: Enhancing Multi-type Industrial Anomaly Understanding via Anomaly-aware and Generalist Experts Adaptation",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "e65dc54a89af45f87c82be6b",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.07011v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.07011v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.07011",
+  "source_sha256": "ff0bd04328faa8b7500fa3f55f8d690d34cc543dedff470aff0454e138a89a2e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a comprehensive multimodal large model for multi-type industrial anomaly understanding.",
+    "motivation": "to address the challenges of multimodal industrial anomaly understanding"
+  }
+}

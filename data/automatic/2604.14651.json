@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2604.14651",
+  "doi": null,
+  "title": "CURA: Clinical Uncertainty Risk Alignment for Language Model-Based Risk Prediction",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "e9890cc408ef1b57fbb11109",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.14651v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.14651v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.14651",
+  "source_sha256": "50e00133e3297901414a58136966577eda6361dbb9ca0fdd2343925c7d31f7ac",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Clinical Uncertainty Risk Alignment (CURA) to improve accuracy and reliability of clinical language models.",
+    "research_problem": "Clinical Uncertainty Risk Alignment",
+    "research_question": "Clinical Uncertainty Risk Alignment",
+    "motivation": "To improve accuracy and reliability of clinical language models",
+    "novelty": "Clinical Uncertainty Risk Alignment",
+    "conclusion": "Clinical Uncertainty Risk Alignment",
+    "key_insight": "Clinical Uncertainty Risk Alignment",
+    "contributions": "Clinical Uncertainty Risk Alignment",
+    "methodology": "Clinical Uncertainty Risk Alignment",
+    "key_findings": "Clinical Uncertainty Risk Alignment"
+  }
+}

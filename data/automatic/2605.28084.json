@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.28084",
+  "doi": null,
+  "title": "SMILE-Next: Teaching Large Language Models to Detect, Classify, and Reason about Laughter",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "e6bd9c6b55915253e9a0fa13",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.28084v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.28084v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.28084",
+  "source_sha256": "3f0406fc9ddc9a8ffd45ae966d9a3860c18221b5bb67eddb4a5333ef37eb850b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "SMILE-Next is a large language model for real-world laughter understanding."
+  }
+}

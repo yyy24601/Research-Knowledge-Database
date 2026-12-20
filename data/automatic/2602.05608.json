@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2602.05608",
+  "doi": null,
+  "title": "HiCrowd: Hierarchical Crowd Flow Alignment for Dense Human Environments",
+  "year": 2026,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "eb082bfcd58e6bf740f69c81",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.05608v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.05608v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.05608",
+  "source_sha256": "042ad49316521c4cbb9d4dfa4595112e3d2570e24b0a1066c4ec2477effa96c4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "HiCrowd is a hierarchical framework that integrates reinforcement learning and model predictive control.",
+    "research_question": "Navigating through dense human crowds",
+    "motivation": "to address the freezing robot problem",
+    "key_findings": "HiCrowd outperforms in navigation efficiency and safety, while reducing freezing behaviors"
+  }
+}

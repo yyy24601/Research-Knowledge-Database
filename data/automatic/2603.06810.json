@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2603.06810",
+  "doi": null,
+  "title": "Multi-Agent Reinforcement Learning with Submodular Reward",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "e9e66f3771a8c26345510611",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.06810v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.06810v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.06810",
+  "source_sha256": "0e2c6a1b10539a5a7d63f8b7011a70ed143bcb04b90ed2dba5ee37b8f658167b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a greedy policy optimization algorithm for cooperative multi-agent reinforcement learning where the joint reward exhibits submodularity.",
+    "research_question": "We develop algorithms with provable guarantees on sample efficiency and regret bound.",
+    "motivation": "We propose a greedy policy optimization algorithm achieving a $1/2$-regret of $O(H2KSsqrtAT)$ over $T$ episodes.",
+    "novelty": "We propose a greedy policy optimization algorithm achieving a $1/2$-regret of $O(H2KSsqrtAT)$ over $T$ episodes.",
+    "conclusion": "We propose a greedy policy optimization algorithm achieving a $1/2$-regret of $O(H2KSsqrtAT)$ over $T$ episodes.",
+    "contributions": "We propose a greedy policy optimization algorithm achieving a $1/2$-regret of $O(H2KSsqrtAT)$ over $T$ episodes",
+    "methodology": "A UCB-based learning algorithm",
+    "key_findings": "We propose a greedy policy optimization algorithm achieving a $1/2$-regret of $O(H2KSsqrtAT)$ over $T$ episodes."
+  }
+}

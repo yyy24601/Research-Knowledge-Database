@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2601.10482",
+  "doi": null,
+  "title": "Convex Efficient Coding",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "e8e18751db85e9b10edb2eaf",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.10482v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.10482v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.10482",
+  "source_sha256": "694c30a700e976274a3694c4f97bef5f4259a35b00316aef4b8ad2f0594f732f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We identify a large family of convex problems, and use them to derive neural coding results.",
+    "research_problem": "A large family of interesting optimisation problems are convex",
+    "motivation": "A set of tractable but flexible normative representational theories",
+    "novelty": "We identify a large family of interesting optimisation problems are convex",
+    "research_gap": "We identify a large family of interesting optimisation problems are convex",
+    "key_insight": "We identify a large family of interesting optimisation problems are convex",
+    "key_findings": "We identify a large family of interesting optimisation problems are convex"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2604.11841",
+  "doi": null,
+  "title": "Polynomial Expansion Rank Adaptation: Enhancing Low-Rank Fine-Tuning with High-Order Interactions",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "e904ba3608eb6d2c366a41ad",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.11841v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.11841v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.11841",
+  "source_sha256": "4fc1f6a87441300c71cc9626325adda1f1b8630c0c3c3830f9b9a751f6e6611f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Polynomial Expansion Rank Adaptation",
+    "research_question": "Polynomial Expansion Rank Adaptation",
+    "motivation": "to improve expressive capacity",
+    "novelty": "Polynomial Expansion Rank Adaptation",
+    "conclusion": "Polynomial Expansion Rank Adaptation",
+    "research_gap": "Polynomial Expansion Rank Adaptation",
+    "key_insight": "Polynomial Expansion Rank Adaptation",
+    "contributions": "Polynomial Expansion Rank Adaptation",
+    "methodology": "Polynomial Expansion Rank Adaptation",
+    "key_findings": "Polynomial Expansion Rank Adaptation"
+  }
+}
