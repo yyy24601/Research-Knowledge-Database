@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2412.00054",
+  "doi": null,
+  "title": "Less is More: Efficient Model Merging with Binary Task Switch",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "1631dd6b4700ef81f62f5ad7",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2412.00054v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2412.00054v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2412.00054",
+  "source_sha256": "ad9afe8a60aabb2828715e84d43ad3824ac19922bf79495d27b96c4bdff65d66",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve model merging performance",
+    "novelty": "Binarizing task vectors eliminates parameter conflicts and improves model merging performance.",
+    "conclusion": "Binarizing task vectors alleviates parameter conflicts while ensuring efficient task parameter storage.",
+    "key_findings": "Binarizing task vectors alleviates parameter conflicts and improves model merging performance"
+  }
+}

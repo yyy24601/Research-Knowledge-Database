@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1177/10775463261516259",
+  "title": "Intelligent motor fault diagnosis under unseen operating conditions via multi-representation feature extraction and prototype-based meta-learning",
+  "year": 2026,
+  "venue": "Journal of Vibration and Control",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "domain-generalization",
+    "meta-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "c7a21913df185d5af423d069",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://doi.org/10.1177/10775463261516259",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1177/10775463261516259",
+  "source_provider": "crossref",
+  "source_identifier": "10.1177/10775463261516259",
+  "source_sha256": "79a84952f561c25a80c21cbb98cc06cf2da1ca66a47887ca3715ba022c24e9d4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for generalization of fault diagnosis models trained under limited conditions.",
+    "research_problem": "A framework for generalization of fault diagnosis models trained under a limited set of conditions.",
+    "motivation": "A framework for generalization of fault diagnosis models trained under a limited set of conditions.",
+    "conclusion": "A framework for generalization of fault diagnosis models trained under a limited set of conditions.",
+    "contributions": "A framework for generalization of fault diagnosis models trained under limited conditions.",
+    "key_findings": "A framework for generalization of fault diagnosis models trained under limited conditions."
+  }
+}

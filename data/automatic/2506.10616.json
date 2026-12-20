@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2506.10616",
+  "doi": null,
+  "title": "Non-stationary Online Learning for Curved Losses: Improved Dynamic Regret via Mixability",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "16a09c91a8fe4efc8013ebbf",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2506.10616v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.10616v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.10616",
+  "source_sha256": "f91cfc7cd231145e92f66bcf39991c79c90eedf763c7159f55fb37edb711d06d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a simple yet powerful analytical framework that exploits the mixability of loss curvature.",
+    "motivation": "to improve the model",
+    "novelty": "A simple yet powerful analytical framework that exploits the mixability",
+    "key_insight": "A simple yet powerful analytical framework that exploits the mixability",
+    "contributions": "A simple yet powerful analytical framework that exploits the mixability",
+    "methodology": "A simple yet powerful analytical framework that exploits the mixability",
+    "key_findings": "A simple yet powerful analytical framework that exploits the mixability"
+  }
+}

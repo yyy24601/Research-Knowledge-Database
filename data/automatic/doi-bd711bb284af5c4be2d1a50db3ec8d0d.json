@@ -1,0 +1,36 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1142/s2196888826500132",
+  "title": "Addressing Catastrophic Forgetting in Continual Learning Using Multihead Approach and Latent Alignment via Energy-based Model",
+  "year": 2026,
+  "venue": "Vietnam Journal of Computer Science",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "1d648cdbf3359fd83da96f65",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://doi.org/10.1142/s2196888826500132",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1142/s2196888826500132",
+  "source_provider": "crossref",
+  "source_identifier": "10.1142/s2196888826500132",
+  "source_sha256": "f34a705d710e74a8e29b522692b18d2c96da0bd39930703cbeb62fd560bfafba",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A comprehensive replay-based approach built upon the OnPro model",
+    "motivation": "To improve the performance of continuous learning models",
+    "novelty": "A comprehensive replay-based approach built upon the OnPro model",
+    "conclusion": "A comprehensive replay-based approach built upon the OnPro model",
+    "key_insight": "A comprehensive replay-based approach built upon the OnPro model",
+    "contributions": "A comprehensive replay-based approach built upon the OnPro model",
+    "methodology": "A comprehensive replay-based approach built upon the OnPro model",
+    "key_findings": "A comprehensive replay-based approach built upon the OnPro model"
+  }
+}

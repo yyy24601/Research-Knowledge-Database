@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.64336/001c.165645",
+  "title": "Navigating parameter space: mitigating catastrophic forgetting in continual learning",
+  "year": 2026,
+  "venue": "Journal of High School Science",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "fcdb252a33f2fbf400cf2bf9",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://doi.org/10.64336/001c.165645",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.64336/001c.165645",
+  "source_provider": "crossref",
+  "source_identifier": "10.64336/001c.165645",
+  "source_sha256": "02617414efde416c125b32c1c5eb97845346ac2d6d4e5613c0fff5f59ffee215",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new parameter regularization strategy for continuous learning.",
+    "research_problem": "A novel parameter regularization strategy",
+    "research_question": "The influence of fully connected layer architecture on parameter regularization in the class incremental learning setting",
+    "motivation": "A novel parameter regularization strategy",
+    "novelty": "Range Matrix improves memory retention and reduces catastrophic forgetting",
+    "research_gap": "A novel parameter regularization strategy",
+    "key_insight": "A novel parameter regularization strategy",
+    "contributions": "A novel parameter regularization strategy",
+    "key_findings": "Range Matrix improves memory retention and reduces catastrophic forgetting"
+  }
+}

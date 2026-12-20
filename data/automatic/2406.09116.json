@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2406.09116",
+  "doi": null,
+  "title": "Injective flows for star-like manifolds",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "1762d52c0a51d9c6ed97c099",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2406.09116v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.09116v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.09116",
+  "source_sha256": "a7e98db5550502a39642127551d2fbe13aa5ccb59c186a6626ac0e076abba415",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the accuracy of density estimation",
+    "key_insight": "injective flows for star-like manifolds"
+  }
+}

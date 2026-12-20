@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.3390/geographies6030070",
+  "title": "Comparison of Methods for Temporal Correspondence of Spectral Clusters: A Case Study of Post-Catastrophic Landscape Dynamics",
+  "year": 2026,
+  "venue": "Geographies",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "fbe527af733e019865edc415",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://doi.org/10.3390/geographies6030070",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.3390/geographies6030070",
+  "source_provider": "crossref",
+  "source_identifier": "10.3390/geographies6030070",
+  "source_sha256": "e51700453faf2cd9221ba669389eaae87a806c53c515aefdfe80ef21c470cc93",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Geometrically oriented approaches to temporal correspondence of spectral point clouds preserve spatial stability despite phenological and interannual variability.",
+    "research_problem": "Temporal correspondence of independently derived spectral clusters",
+    "motivation": "Achieved temporal correspondence between landscape-cover states",
+    "conclusion": "The geometry of spectral point clouds provides a promising foundation for monitoring dynamic post-catastrophic landscape systems.",
+    "key_insight": "Geometrically oriented approaches for temporal correspondence of spectral point clouds",
+    "contributions": "Geometrically oriented approaches preserve temporal correspondence among landscape-cover states"
+  }
+}

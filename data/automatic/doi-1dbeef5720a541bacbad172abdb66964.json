@@ -1,0 +1,29 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1093/mnras/stag1316",
+  "title": "The catastrophic consequences of agnosticism for life searches and a possible workaround",
+  "year": 2026,
+  "venue": "Monthly Notices of the Royal Astronomical Society",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "140943a1a05958157c9d1429",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://doi.org/10.1093/mnras/stag1316",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1093/mnras/stag1316",
+  "source_provider": "crossref",
+  "source_identifier": "10.1093/mnras/stag1316",
+  "source_sha256": "d179d67ca24abda4af6633c0ccbfc55742ed853bd55043cfe5b7146b696e3e7b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "Agnostic approach to life detection",
+    "motivation": "to test the effectiveness of agnostic priors"
+  }
+}

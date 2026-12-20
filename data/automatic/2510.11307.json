@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2510.11307",
+  "doi": null,
+  "title": "FOSSIL: Harnessing Feedback on Suboptimal Samples for Data-Efficient Generalisation with Imitation Learning for Embodied Vision-and-Language Tasks",
+  "year": 2025,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "157db4f605a022df4ecac7d5",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2510.11307v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.11307v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.11307",
+  "source_sha256": "1392f959f77809694a003abad0440e78245fffd899aa662044d0fa47e842e9e0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel language-based reinforcement learning approach for embodied speech recognition.",
+    "research_question": "A novel approach to embodied AI",
+    "motivation": "to contextualise different modes of behaviour",
+    "conclusion": "We propose a novel approach to embodied speech-based learning that can learn robust representations from both optimal and suboptimal demonstrations.",
+    "key_findings": "A data-efficient method for embodied speech-and-language learning"
+  }
+}

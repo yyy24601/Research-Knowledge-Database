@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2503.08085",
+  "doi": null,
+  "title": "PRISM: Privacy-Preserving Improved Stochastic Masking for Federated Generative Models",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "1791c54d3fb36695b61da443",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.08085v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.08085v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.08085",
+  "source_sha256": "d9f7e32071be4d84aa0e9e5a5d3d05b5166111c552361bf7a50d96c0434cedc9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "PRISM is a generative model framework that provides a stable and robust generative model without requiring additional pruning or quantization."
+  }
+}

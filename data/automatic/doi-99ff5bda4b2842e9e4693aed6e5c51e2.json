@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.3389/fclim.2026.1872705",
+  "title": "Geospatial investigation of natural disaster through climatic parameters over the higher Himalayan region: a case study for Dharali Uttarkashi catastrophic event (2025)",
+  "year": 2026,
+  "venue": "Frontiers in Climate",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7f3d028aff89c3540d7b9e8a",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://doi.org/10.3389/fclim.2026.1872705",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.3389/fclim.2026.1872705",
+  "source_provider": "crossref",
+  "source_identifier": "10.3389/fclim.2026.1872705",
+  "source_sha256": "6d2444d4955f93b3dfb8fa24d06fff9df773abd029a8870d578a946f8602d6a0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "The influence of monsoon circulation patterns on precipitation variability in the Himalayan region.",
+    "research_problem": "precipitation variability is not uniform and is influenced by spatial gradients",
+    "research_question": "precipitation variability is not uniform and is influenced by spatial gradients",
+    "motivation": "The interdependent role of precipitation variability in the Himalayan region",
+    "novelty": "The influence of monsoon circulation patterns on precipitation variability in the Himalayan region.",
+    "key_insight": "The interdependent role of precipitation variability in the Himalayan region",
+    "contributions": "The interdependent role of precipitation variability in the Himalayan region",
+    "methodology": "The influence of monsoon circulation patterns on precipitation variability in the Himalayan region."
+  }
+}

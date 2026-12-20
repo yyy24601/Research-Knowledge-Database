@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1007/s35834-026-00590-0",
+  "title": "Teachers’ voices in TALIS 2024: A human-in-the-loop approach to machine-assisted qualitative analysis",
+  "year": 2026,
+  "venue": "Zeitschrift für Bildungsforschung",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "81fa662bd12678495a1aa51d",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://doi.org/10.1007/s35834-026-00590-0",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1007/s35834-026-00590-0",
+  "source_provider": "crossref",
+  "source_identifier": "10.1007/s35834-026-00590-0",
+  "source_sha256": "404a0b64688903d774328e7f9c25b29466acd0520559ed3668b7b0fafcc57093",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A mixed-methods, human-in-the-loop approach to the TALIS 2024 international survey of teachers.",
+    "motivation": "A mixed-methods, human-in-the-loop approach to qualitative educational research",
+    "novelty": "A mixed-methods, human-in-the-loop approach",
+    "conclusion": "A mixed-methods, human-in-the-loop approach to qualitative educational research",
+    "research_gap": "A mixed-methods, human-in-the-loop approach",
+    "key_insight": "A mixed-methods, human-in-the-loop approach",
+    "contributions": "A mixed-methods, human-in-the-loop approach to qualitative educational research",
+    "methodology": "A mixed-methods, human-in-the-loop approach",
+    "key_findings": "A mixed-methods, human-in-the-loop approach"
+  }
+}

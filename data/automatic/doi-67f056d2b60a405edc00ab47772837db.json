@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1136/bmjgh-2025-022894",
+  "title": "Catastrophic health expenditures associated with single admission for paediatric surgery in a low-resource setting: a multicentre study",
+  "year": 2026,
+  "venue": "BMJ Global Health",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "398b99da2f6c549e51d97ac1",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://doi.org/10.1136/bmjgh-2025-022894",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1136/bmjgh-2025-022894",
+  "source_provider": "crossref",
+  "source_identifier": "10.1136/bmjgh-2025-022894",
+  "source_sha256": "ddc6021c961f6395dffe9babe25a63538c803d59e84c6e6411b2dbf460c9957e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A prospective, multicentre, cross-sectional study in 25 hospitals with paediatric surgery in Nigeria.",
+    "research_problem": "Catastrophic healthcare expenditure is highly prevalent among families of children who underwent surgery in Nigeria",
+    "motivation": "CHE is highly prevalent among families of children who underwent surgery in Nigeria",
+    "contributions": "Catastrophic healthcare expenditure is highly prevalent among families of children who underwent surgery in Nigeria",
+    "key_findings": "Catastrophic healthcare expenditure is highly prevalent among families of children who underwent surgery in Nigeria"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2607.11906",
+  "doi": null,
+  "title": "In-Context Reinforcement Learning under Non-Stationarity: A Survey",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "survey"
+  ],
+  "paper_id": "aff904a7682cff23917af189",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2607.11906v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.11906v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.11906",
+  "source_sha256": "0a1fe051284562872930e36ccdd8719e057cebca6198950f8612b35c1f5461b6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A survey of ICRL in a deployment setting independent of the training algorithm.",
+    "research_question": "When accumulated context remains valid for the decision at hand",
+    "motivation": "to understand when context remains valid for the decision at hand",
+    "conclusion": "Integrated assessment of context management effects",
+    "key_findings": "Integrated evaluation of context management effects"
+  }
+}

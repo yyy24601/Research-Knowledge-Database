@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2506.19144",
+  "doi": null,
+  "title": "Posterior Contraction for Sparse Neural Networks in Besov Spaces with Intrinsic Dimensionality",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "1693735d66866f4735bfdd6a",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2506.19144v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.19144v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.19144",
+  "source_sha256": "ef4d9427c390026a39e1a57699f0cf91678714683b26a39ad491d75a66784b6e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the theoretical foundations of Bayesian neural networks",
+    "novelty": "The optimal posterior contraction rates are dependent on the intrinsic dimension of the true structures.",
+    "conclusion": "The optimal posterior contraction rates are dependent on the intrinsic dimension of the true structures.",
+    "research_gap": "sparse or continuous shrinkage priors",
+    "contributions": "Theoretical foundations of Bayesian neural networks",
+    "methodology": "Sparse Bayesian neural networks",
+    "key_findings": "Bayesian neural networks achieve optimal posterior contraction rates"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2505.19700",
+  "doi": null,
+  "title": "Leveraging Importance Sampling to Detach Alignment Modules from Large Language Models",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "1405b722fca297aca4a0efc0",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2505.19700v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.19700v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.19700",
+  "source_sha256": "b01a41ffd6f47a988bd165ffbb73b0870254d1cd7cffd381906d6840eca2c166",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel textitResidual Alignment Model (textitRAM) that formalizes the alignment process as a type of importance sampling.",
+    "research_problem": "A novel textitResidual Alignment Model",
+    "research_question": "We propose a novel textitResidual Alignment Model (textitRAM) that formalizes the alignment process as a type of importance sampling",
+    "motivation": "A novel textitResidual Alignment Model",
+    "novelty": "A novel textitResidual Alignment Model",
+    "conclusion": "We propose a novel textitResidual Alignment Model (textitRAM) that formalizes the alignment process as a type of importance sampling.",
+    "research_gap": "A novel textitResidual Alignment Model",
+    "contributions": "A novel textitResidual Alignment Model",
+    "key_findings": "A novel textitResidual Alignment Model"
+  }
+}

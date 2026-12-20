@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2505.15496",
+  "doi": null,
+  "title": "Fast Rate Bounds for Multi-Task and Meta-Learning with Different Sample Sizes",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "167f033a3cc79eae9a50024c",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2505.15496v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.15496v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.15496",
+  "source_sha256": "cc5480610ab4a9065c334f34e8f5f6911c9ea76002c615e81f55463b07ac8155",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "methodology": "Fast-rate PAC-Bayesian generalization bounds"
+  }
+}

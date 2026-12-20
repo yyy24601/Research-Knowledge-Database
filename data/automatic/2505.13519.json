@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2505.13519",
+  "doi": null,
+  "title": "Continuous Domain Generalization",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "179ff6bfce8c3a6cf18326a8",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2505.13519v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.13519v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.13519",
+  "source_sha256": "182abaaa4aeb65cf2c6875df2c7fb277f39a699ef4c66a25e49ae7aa75aa6031",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Continuous Domain Generalization (CDG) is a framework for a continuous domain generalization approach to real-world data distributions."
+  }
+}

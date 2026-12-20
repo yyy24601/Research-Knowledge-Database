@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1002/qre.70571",
+  "title": "Prior‐Enhanced Multi‐Task Uncertainty‐Weighted Prototypical Network for Few‐Shot Gearbox Fault Diagnosis",
+  "year": 2026,
+  "venue": "Quality and Reliability Engineering International",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "b7e1b4d0a4df8478ee716e03",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://doi.org/10.1002/qre.70571",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1002/qre.70571",
+  "source_provider": "crossref",
+  "source_identifier": "10.1002/qre.70571",
+  "source_sha256": "3203277961387f16d70b1d714de6baa2353b72ded363bd607dd73efc5fd3a73a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A PriorEnhanced Multitask Uncertaintyweighted Prototypical Network (PEMUProtoNet)",
+    "research_question": "A PriorEnhanced Multitask Uncertaintyweighted Prototypical Network (PEMUProtoNet)",
+    "novelty": "A priorEnhanced Multitask Uncertaintyweighted Prototypical Network (PEMUProtoNet)",
+    "conclusion": "A priorEnhanced Multitask Uncertaintyweighted Prototypical Network (PEMUProtoNet)",
+    "research_gap": "A priorEnhanced Multitask Uncertaintyweighted Prototypical Network",
+    "key_insight": "A PriorEnhanced Multitask Uncertaintyweighted Prototypical Network (PEMUProtoNet)",
+    "contributions": "A PriorEnhanced Multitask Uncertaintyweighted Prototypical Network",
+    "methodology": "A PriorEnhanced Multitask Uncertaintyweighted Prototypical Network (PEMUProtoNet)",
+    "key_findings": "A priorEnhanced Multitask Uncertaintyweighted Prototypical Network (PEMUProtoNet)"
+  }
+}

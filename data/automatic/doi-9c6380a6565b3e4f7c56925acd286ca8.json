@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.3390/app16147168",
+  "title": "Optimizing EEG-Based Motor Imagery Decoding for Neurorehabilitation: A Deep Learning Framework with Catastrophic Forgetting Mitigation",
+  "year": 2026,
+  "venue": "Applied Sciences",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "2718657c11ebd96085eb755b",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://doi.org/10.3390/app16147168",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.3390/app16147168",
+  "source_provider": "crossref",
+  "source_identifier": "10.3390/app16147168",
+  "source_sha256": "3e550e3d83148250922c2f0def6f53732039a7194c83989dc62ecda2a770acca",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A deep learning pipeline for motor imagery analysis via electroencephalography.",
+    "research_problem": "A deep learning pipeline for motor imagery analysis via electroencephalography",
+    "research_question": "A deep learning pipeline for motor imagery analysis via electroencephalography",
+    "motivation": "A deep learning pipeline for motor imagery analysis via electroencephalography",
+    "conclusion": "A deep learning pipeline for motor imagery analysis via electroencephalography",
+    "contributions": "A deep learning pipeline for motor imagery analysis via electroencephalography"
+  }
+}

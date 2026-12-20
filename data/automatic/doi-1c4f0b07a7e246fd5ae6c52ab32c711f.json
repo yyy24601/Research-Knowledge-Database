@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.67334/cds31202628",
+  "title": "A Multi-Stage Fuzzy Decision Analytics Framework for Evaluating Climate-Induced Risk Factors of Catastrophic Healthcare Expenditure",
+  "year": 2026,
+  "venue": "Journal of Contemporary Decision Science",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e43f3e09e4fd2b2088c407dc",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://doi.org/10.67334/cds31202628",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.67334/cds31202628",
+  "source_provider": "crossref",
+  "source_identifier": "10.67334/cds31202628",
+  "source_sha256": "f8876e8fda661d66ad137b6dba3a572f8c0c765f33512b355e1b13623dbdc898",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for assessing climate-induced healthcare risk factors in rural communities.",
+    "research_problem": "A framework for assessing climate-induced healthcare risk factors",
+    "research_question": "Identifying and prioritizing the most critical climate-induced risk factors of catastrophic healthcare expenditure",
+    "motivation": "to identify and prioritize climate-induced risk factors of catastrophic healthcare expenditure",
+    "conclusion": "A framework for assessing climate-induced healthcare risk factors",
+    "research_gap": "A framework to evaluate climate-related determinants of catastrophic healthcare expenditure",
+    "key_insight": "A framework to evaluate climate-related determinants of catastrophic healthcare expenditure",
+    "contributions": "A framework to evaluate climate-induced risk factors of catastrophic healthcare expenditure",
+    "methodology": "A framework to evaluate climate-related determinants of catastrophic healthcare expenditure",
+    "key_findings": "A framework to evaluate climate-related determinants of catastrophic healthcare expenditure"
+  }
+}
