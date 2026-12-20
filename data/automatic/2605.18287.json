@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2605.18287",
+  "doi": null,
+  "title": "StableVLA: Towards Robust Vision-Language-Action Models without Extra Data",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "bb6c241e00e730cdfbd4eca3",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.18287v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.18287v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.18287",
+  "source_sha256": "15596478f63182b9af4cde32c3c6ceedfd9ad68b29bc3631b879b3e2f142b417",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an adapter module grounded in information theory to mitigate the performance loss when visual disturbances are absent from training data.",
+    "research_question": "The robustness of Vision-Language-Action models when encountering unseen real-world visual disturbances",
+    "motivation": "to mitigate the impact of visual disturbances",
+    "contributions": "Improves performance when visual disturbances are absent from training data",
+    "methodology": "A lightweight adapter module grounded in information theory"
+  }
+}

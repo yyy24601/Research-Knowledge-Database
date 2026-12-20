@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2604.25166",
+  "doi": null,
+  "title": "Towards Training Transformers as a Universal Computer",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "be918e55d2c80718bc8cc5c1",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.25166v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.25166v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.25166",
+  "source_sha256": "7c52094f2fe0e968c40650522ebab879e0fb7c75c1c17c7d828403b1ee2938ba",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A small transformer can learn to execute programs in MicroPy",
+    "motivation": "to learn to execute programs in MicroPy"
+  }
+}

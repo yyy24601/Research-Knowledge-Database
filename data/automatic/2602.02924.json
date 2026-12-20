@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2602.02924",
+  "doi": null,
+  "title": "How Does the Lagrangian Guide Safe Reinforcement Learning through Diffusion Models?",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "bfbc7d215c4c7f405073322a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.02924v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.02924v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.02924",
+  "source_sha256": "c0fc327fc2a3ef5d41c0b0747ce4379e7bf4d7f81212113505ff26b8431bfbf2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Augmented Lagrangian-Guided Diffusion (ALGD) is a novel algorithm for off-policy safe RL.",
+    "research_problem": "Augmented Lagrangian-Guided Diffusion",
+    "research_question": "Augmented Lagrangian-Guided Diffusion",
+    "motivation": "To address the gap in diffusion-based RL methods",
+    "novelty": "Augmented Lagrangian-Guided Diffusion",
+    "conclusion": "We propose Augmented Lagrangian-Guided Diffusion (ALGD)",
+    "key_insight": "Augmented Lagrangian-Guided Diffusion",
+    "contributions": "Augmented Lagrangian-Guided Diffusion",
+    "methodology": "Augmented Lagrangian-Guided Diffusion",
+    "key_findings": "We propose Augmented Lagrangian-Guided Diffusion (ALGD)"
+  }
+}

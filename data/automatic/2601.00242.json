@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2601.00242",
+  "doi": null,
+  "title": "Neural Minimum Weight Perfect Matching for Quantum Error Codes",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "b97352d3c73a2fbab3af8b85",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.00242v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.00242v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.00242",
+  "source_sha256": "bd5ec9433f5e039bfa59645b6fec00c0ba70a5d6ef66f1e63f9f1fd098f1e590",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A data-driven decoder",
+    "motivation": "To improve the quality of quantum computation",
+    "key_insight": "A data-driven decoder named Neural Minimum Weight Perfect Matching",
+    "methodology": "A data-driven decoder named Neural Minimum Weight Perfect Matching"
+  }
+}

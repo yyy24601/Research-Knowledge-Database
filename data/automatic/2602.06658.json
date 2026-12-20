@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.06658",
+  "doi": null,
+  "title": "Gromov-Wasserstein at Scale, Beyond Squared Norms",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "bfd8cb99e7b9ad87e32bb503",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.06658v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.06658v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.06658",
+  "source_sha256": "dcf66b22c2a5ffb2eabec638eb2e65af1b54282332cb08eb906ef143a02a91b7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to match disparate point sets"
+  }
+}

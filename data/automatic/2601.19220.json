@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2601.19220",
+  "doi": null,
+  "title": "Accelerated Multiple Wasserstein Gradient Flows for Multi-objective Distributional Optimization",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "c0eb1742717fef4b29386558",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.19220v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.19220v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.19220",
+  "source_sha256": "cb4ed10f7f9eaf941572dea78cc85a156cd3e373bed2de6c34782b61855bc716",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We study multi-objective optimization over probability distributions in Wasserstein space",
+    "novelty": "A-MWGraD achieves a convergence rate of O(1/t2) for geodesically convex objectives and O(e-sqrtt) for $$-strongly"
+  }
+}

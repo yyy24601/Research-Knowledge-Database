@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2410.10258",
+  "doi": null,
+  "title": "Revisiting Matrix Sketching in Linear Bandits: Achieving Sublinear Regret via Dyadic Block Sketching",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "bfcc71961112faba969b4abc",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2410.10258v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.10258v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.10258",
+  "source_sha256": "1bc615eb592c93ee1850ff39ca759f4e193161e2acf5bd4afff433177b26a32b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to achieve computational efficiency"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2601.05607",
+  "doi": null,
+  "title": "Orchestrating Tokens and Sequences: Dynamic Hybrid Policy Optimization for RLVR",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "bea18412c6ddaec114c7deef",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.05607v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.05607v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.05607",
+  "source_sha256": "e02d738397970a201c1babc52763274e6075fd1d2be575cca2385e9f0721e11c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Dynamic Hybrid Policy Optimization",
+    "research_question": "Dynamic Hybrid Policy Optimization",
+    "motivation": "to bridge GRPO and GSPO",
+    "novelty": "Dynamic Hybrid Policy Optimization",
+    "conclusion": "Dynamic Hybrid Policy Optimization",
+    "research_gap": "Dynamic Hybrid Policy Optimization",
+    "key_insight": "Dynamic Hybrid Policy Optimization",
+    "contributions": "Dynamic Hybrid Policy Optimization",
+    "methodology": "Dynamic Hybrid Policy Optimization",
+    "key_findings": "Dynamic Hybrid Policy Optimization"
+  }
+}

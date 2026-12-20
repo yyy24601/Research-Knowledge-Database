@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2602.01649",
+  "doi": null,
+  "title": "Contribution-aware Token Compression for Efficient Video Understanding via Reinforcement Learning",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "bef34e92fef8106d7e72a6c5",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.01649v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.01649v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.01649",
+  "source_sha256": "7fd88f49ba2c3aa76734cb92d70c38a3af62b0ca9c9b955a9a9f48c071084053",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel textbfContribution-textbfaware token textbfCompression algorithm for textbfVIDe",
+    "research_problem": "A novel textbfContribution-textbfaware token textbfCompression algorithm for textbfVIDeo understanding (",
+    "research_question": "A novel textbfContribution-textbfaware token textbfCompression algorithm for textbfVIDeo understanding (",
+    "motivation": "To address the above limitation",
+    "novelty": "We propose a novel textbfContribution-textbfaware token textbfCompression algorithm for textbfVIDe",
+    "conclusion": "We propose a novel textbfContribution-textbfaware token textbfCompression algorithm for textbfVIDe",
+    "research_gap": "A novel textbfContribution-textbfaware token textbfCompression algorithm for textbfVIDeo understanding (",
+    "contributions": "optimization of the token selection policy",
+    "key_findings": "We propose a novel textbfContribution-textbfaware token textbfCompression algorithm for textbfVIDe"
+  }
+}

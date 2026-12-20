@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2606.04300",
+  "doi": null,
+  "title": "Argus-Retriever: Vision-LLM Late-Interaction Retrieval with Region-Aware Query-Conditioned MoE for Visual Document Retrieval",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "bbaed032f6bca691625c9bc2",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.04300v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.04300v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.04300",
+  "source_sha256": "526c1002865e0fc360d782511d1340a8c1db1915beff43474516aedf474f6dbf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the performance of a query-conditioned late-interaction retriever",
+    "conclusion": "Argus-9B improves its NDCG@10 from 60.28 to textbf64.80 over public tasks",
+    "key_findings": "Argus-9B further improves its NDCG@10 from 60.28 to textbf64.80 over public tasks"
+  }
+}

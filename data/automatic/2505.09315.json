@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2505.09315",
+  "doi": null,
+  "title": "TransDiffuser: Diverse Trajectory Generation with Decorrelated Multi-modal Representation for End-to-end Autonomous Driving",
+  "year": 2026,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "bc614b291ed8b33e368b610a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2505.09315v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.09315v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.09315",
+  "source_sha256": "0a2c4bc3955431c6bf5dfb976d4198665a5e9b1980144359292e1995bf16e0e5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to tackle mode collapse",
+    "research_gap": "Pre-defined trajectory vocabulary or scene priors",
+    "methodology": "encoder-decoder based generative trajectory planning model"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2506.03674",
+  "doi": null,
+  "title": "Out-of-Distribution Graph Models Merging",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "b97b2639cabc40bbfc591a2f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2506.03674v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.03674v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.03674",
+  "source_sha256": "f46ea49ddbbfb13c683d8f4126b04cc41f3608e4d315a1df05a397176d8861aa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel problem of out-of-distribution graph models merging.",
+    "research_problem": "A novel problem of out-of-distribution graph models merging",
+    "research_question": "A novel problem of out-of-distribution graph models merging",
+    "novelty": "A novel problem of out-of-distribution graph models merging",
+    "key_insight": "A novel problem of out-of-distribution graph models merging",
+    "contributions": "A novel problem of out-of-distribution graph models merging",
+    "key_findings": "A novel problem of out-of-distribution graph models merging"
+  }
+}

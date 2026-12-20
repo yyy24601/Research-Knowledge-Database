@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2603.11790",
+  "doi": null,
+  "title": "Disentangled Representation Learning through Unsupervised Symmetry Group Discovery",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "b977fcb66656ac97e053d6c1",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.11790v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.11790v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.11790",
+  "source_sha256": "d61696d31a1c540f3645a7579b025195279a63c665b4615eaed41a391a0f1c2d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a method for identifying the group structure of an action space through unsupervised interaction with the environment.",
+    "research_problem": "A method for discovering the group structure of its action space",
+    "research_question": "A method for discovering the group decomposition of its action space",
+    "motivation": "A method for identifying the group structure of a disentanglement",
+    "novelty": "Identifiability of the true symmetry group decomposition under minimal assumptions",
+    "key_insight": "A method for discovering the group structure of its action space",
+    "contributions": "A method for discovering the group structure of its action space",
+    "key_findings": "A method for discovering the group decomposition of its action space"
+  }
+}

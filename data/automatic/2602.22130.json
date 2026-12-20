@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.22130",
+  "doi": null,
+  "title": "Sample Complexity Bounds for Robust Mean Estimation with Mean-Shift Contamination",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "covariance-estimation"
+  ],
+  "paper_id": "ba0977e574187a6c8e3e492d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.22130v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.22130v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.22130",
+  "source_sha256": "b3815377ee3d4008e6ebea9e198133c6dae15f114c3cf80f5026027018ae3199",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A sampling-efficient algorithm for mean estimation in the presence of mean-shift contamination",
+    "research_question": "A sampling-efficient algorithm that estimates the target mean to any desired accuracy",
+    "motivation": "A sampling-efficient algorithm for mean estimation in the presence of mean-shift contamination",
+    "conclusion": "We study and essentially resolve this open question",
+    "key_insight": "A sampling-efficient algorithm that estimates the target mean to any desired accuracy"
+  }
+}

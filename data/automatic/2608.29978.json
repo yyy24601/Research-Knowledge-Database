@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2608.29978",
+  "doi": null,
+  "title": "Evolutionary Soups: Evolving Mixture-of-Experts for Multi-Objective LLM Alignment",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "bcd5f5cc437d0774147c704f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2608.29978v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.29978v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.29978",
+  "source_sha256": "10a7d2565149d54cafcd780efc0cd6899d2d648a6fc8c56ebc7d34c9b8fc003d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to achieve consistent improvements on large and noisy training datasets",
+    "novelty": "Evolutionary Soups achieves the best hypervolume, linear utility, and Tchebyshev utility among controllable methods on all tasks",
+    "conclusion": "Evolutionary Soups achieves the best hypervolume, linear utility, and Tchebyshev utility among controllable methods on all tasks",
+    "key_findings": "Evolutionary Soups achieves the best hypervolume, linear utility, and Tchebyshev utility among controllable methods on all tasks"
+  }
+}

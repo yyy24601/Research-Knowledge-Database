@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.08564",
+  "doi": null,
+  "title": "M-Loss: Quantifying Model Merging Compatibility with Limited Unlabeled Data",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "bdc035c5db9bad4ed72c15f6",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.08564v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.08564v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.08564",
+  "source_sha256": "e8735508b5fc3288ac20f24d6a2cab6bc8deb7fd5f23a01b42199b5074085755",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the alignment between merged models and model ensembling",
+    "conclusion": "Merging-ensembling loss improves the alignment between merged models and model ensembling",
+    "research_gap": "theoretical evidence and evaluation metrics remain lacking"
+  }
+}

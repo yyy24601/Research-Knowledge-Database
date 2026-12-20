@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2604.12110",
+  "doi": null,
+  "title": "SOLARIS: Speculative Offloading of Latent-bAsed Representation for Inference Scaling",
+  "year": 2026,
+  "venue": "SIGIR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "b95309963dcaa8b394bf732b",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.12110v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.12110v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.12110",
+  "source_sha256": "1ac7b152bde30a1110585f14bf2ec302e1a1ea84496a2925e263027e18c412cd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address the challenge of relying on knowledge distillation-compromising serving quality for efficiency",
+    "novelty": "SOLARIS achieves 0.67% revenue-driving top-line metrics gain",
+    "key_findings": "SOLARIS achieves 0.67% revenue-driving top-line metrics gain"
+  }
+}

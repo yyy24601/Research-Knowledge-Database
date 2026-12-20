@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2604.17647",
+  "doi": null,
+  "title": "Prosody as Supervision: Bridging the Non-Verbal--Verbal for Multilingual Speech Emotion Recognition",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "c054111c640d16198026765d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.17647v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.17647v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.17647",
+  "source_sha256": "6e8523215c74f069dbf8d58cf206b5475b699b7e53bb201bba31daf5c7be73a2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A paralinguistic supervision paradigm for low-resource multilingual speech emotion recognition",
+    "motivation": "A paralinguistic supervision paradigm for low-resource multilingual speech emotion recognition",
+    "key_insight": "A paralinguistic supervision paradigm for low-resource multilingual speech emotion recognition",
+    "contributions": "Paralinguistic supervision for low-resource multilingual speech emotion recognition"
+  }
+}

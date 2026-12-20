@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.03454",
+  "doi": null,
+  "title": "Contextualized Visual Personalization in Vision-Language Models",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "b90f4ccccb5256b998a660c9",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.03454v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.03454v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.03454",
+  "source_sha256": "1ac2856cdfb3862027c18ebd462b82e8155dbd50a8d05dfbec2cf760d0086c71",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "CoViP is a unified framework that improves personalized image captioning and improves caption-augmented generation.",
+    "conclusion": "CoViP is a crucial stage for enabling robust and generalizable contextualized visual personalization",
+    "key_findings": "CoViP is a crucial stage for enabling robust and generalizable contextualized visual personalization"
+  }
+}

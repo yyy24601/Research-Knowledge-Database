@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2602.02722",
+  "doi": null,
+  "title": "Hierarchical Entity-centric Reinforcement Learning with Factored Subgoal Diffusion",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "ba8484f2a0acb1a962c11d0f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.02722v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.02722v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.02722",
+  "source_sha256": "907896f13789adfc5bc0a637570afaa02dfe2ab131c695c1e53954ec908853c9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A hierarchical entity-centric framework for offline Goal-Conditioned Reinforcement Learning",
+    "research_problem": "Goal-Conditioned Reinforcement Learning",
+    "research_question": "Achieving long-horizon goals in complex environments",
+    "motivation": "Achieving long-horizon goals in complex environments",
+    "key_insight": "Hierarchical entity-centric framework for offline Goal-Conditioned Reinforcement Learning",
+    "contributions": "A hierarchical entity-centric framework for offline Goal-Conditioned Reinforcement Learning",
+    "methodology": "A hierarchical entity-centric framework for offline Goal-Conditioned Reinforcement Learning"
+  }
+}

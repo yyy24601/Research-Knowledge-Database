@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2603.22527",
+  "doi": null,
+  "title": "Learning Sidewalk Autopilot from Multi-Scale Imitation with Corrective Behavior Expansion",
+  "year": 2026,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "bbbd8dcc931a5c1ca1d0cc0e",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.22527v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.22527v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.22527",
+  "source_sha256": "6e65c8ea83075d14f483813a0726e354dc30148de7f7d5338c1f7c8d6722f7ea",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a framework that advances imitation learning through corrective behavior expansion and multi-scale imitation learning.",
+    "motivation": "to improve robustness and generalization",
+    "conclusion": "We propose a framework that advances Imitation learning through corrective behavior expansion and multi-scale imitation learning.",
+    "contributions": "A framework that advances Imitation learning"
+  }
+}

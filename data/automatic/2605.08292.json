@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2605.08292",
+  "doi": null,
+  "title": "Hierarchical Mixture-of-Experts with Two-Stage Optimization",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "bab96b6b66da0cce12892ce4",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.08292v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.08292v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.08292",
+  "source_sha256": "d55b8d2047d6c848a383bcf7f582aa05ad51d199c67ef183dac0e437d817e8f1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "Hi-MoE improves routing control",
+    "key_findings": "Hi-MoE improves routing control"
+  }
+}

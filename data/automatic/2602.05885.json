@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2602.05885",
+  "doi": null,
+  "title": "Dr. Kernel: Reinforcement Learning Done Right for Triton Kernel Generations",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "be955a17614cbcd1a0f9125f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.05885v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.05885v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.05885",
+  "source_sha256": "ef15483dcbac88e6a9de01d7112e24b6926f9bc92a56c1d8d67e929aae508365",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "We systematically study reinforcement learning for kernel generation",
+    "research_question": "We systematically study reinforcement learning for kernel generation",
+    "motivation": "We systematically study reinforcement learning for kernel generation.",
+    "novelty": "We systematically study reinforcement learning for kernel generation.",
+    "conclusion": "We systematically study reinforcement learning for kernel generation.",
+    "research_gap": "We systematically study reinforcement learning for kernel generation.",
+    "key_insight": "We systematically study reinforcement learning for kernel generation",
+    "contributions": "We systematically study reinforcement learning for kernel generation",
+    "methodology": "We systematically study reinforcement learning for kernel generation.",
+    "key_findings": "We systematically study reinforcement learning for kernel generation."
+  }
+}

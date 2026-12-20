@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.08372",
+  "doi": null,
+  "title": "Dynamic Regret via Discounted-to-Dynamic Reduction with Applications to Curved Losses and Adam Optimizer",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "bcc0c22bd8ae76d394f42c33",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.08372v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.08372v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.08372",
+  "source_sha256": "aeb32e65619c384e7012e7c0b9dff36f538cc7024f02eff88d42e6f8abe3fbb7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a modular approach to obtaining dynamic regret bounds of non-stationary online learning problems.",
+    "research_problem": "Dynamic regret minimization in non-stationary online learning",
+    "key_findings": "We use the discounted-to-dynamic reduction to obtain dynamic regret bounds of non-stationary online learning."
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2601.21484",
+  "doi": null,
+  "title": "ETS: Energy-Guided Test-Time Scaling for Training-Free RL Alignment",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "b90bd345906a6564505c7296",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.21484v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.21484v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.21484",
+  "source_sha256": "3259e59b5ae79236e47b92efca7e8753035191b09aa4a40c724680052c3be181",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Energy-Guided Test-Time Scaling",
+    "motivation": "to improve generation quality",
+    "novelty": "Energy-Guided Test-Time Scaling",
+    "conclusion": "Energy-Guided Test-Time Scaling",
+    "key_insight": "Energy-Guided Test-Time Scaling",
+    "contributions": "Energy-Guided Test-Time Scaling",
+    "methodology": "Energy-Guided Test-Time Scaling",
+    "key_findings": "Energy-Guided Test-Time Scaling"
+  }
+}

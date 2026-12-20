@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2605.04058",
+  "doi": null,
+  "title": "MP-ISMoE: Mixed-Precision Interactive Side Mixture-of-Experts for Efficient Transfer Learning",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "expert-routing",
+    "transfer-learning"
+  ],
+  "paper_id": "bb32d5ece3d1dafb88c77a18",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.04058v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.04058v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.04058",
+  "source_sha256": "217db370b2b41f88d5258050d8a94ecc6d25b8d4c5644cc2dea7aee6ad04bb08",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Mixed-Precision Interactive Side Mixture-of-Experts framework",
+    "motivation": "A novel Mixed-Precision Interactive Side Mixture-of-Experts framework",
+    "research_gap": "Parameter-efficient transfer learning",
+    "key_insight": "Mixed-Precision Interactive Side Mixture-of-Experts framework",
+    "contributions": "Mixed-Precision Interactive Side Mixture-of-Experts framework",
+    "methodology": "Mixed-Precision Interactive Side Mixture-of-Experts framework"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2601.06224",
+  "doi": null,
+  "title": "Ground What You See: Hallucination-Resistant MLLMs via Caption Feedback, Diversity-Aware Sampling, and Conflict Regularization",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "bf973e5c24396819c1e05933",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.06224v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.06224v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.06224",
+  "source_sha256": "6b09bc88b4b3ac4eed1c385c0c50f7fc169345539dfb5ed29b137e17512a7b7e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for Reinforcement Learning optimization that addresses the root causes of hallucinations in multimodal large language models.",
+    "research_problem": "A comprehensive framework for Reinforcement Learning optimization",
+    "research_question": "A comprehensive framework for Reinforcement Learning optimization",
+    "motivation": "A comprehensive framework for Reinforcement Learning optimization",
+    "novelty": "A comprehensive framework for Reinforcement Learning optimization",
+    "conclusion": "We propose a comprehensive framework that addresses the root causes of hallucinations in multimodal large language models under Reinforcement Learning optimization.",
+    "research_gap": "A comprehensive framework for Reinforcement Learning optimization",
+    "key_insight": "A comprehensive framework for Reinforcement Learning optimization",
+    "contributions": "A comprehensive framework for Reinforcement Learning optimization",
+    "key_findings": "A framework for Reinforcement Learning optimization that significantly reduces hallucination rates and effectively enhances the inference accuracy of multimodal large language models"
+  }
+}

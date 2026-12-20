@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.21399",
+  "doi": null,
+  "title": "FedVG: Gradient-Guided Aggregation for Enhanced Federated Learning",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "bf391ea4fe207318d9785e72",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.21399v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.21399v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.21399",
+  "source_sha256": "d0307460e80c196c480eb27bbee35f4e3f71f8c8820dc07770dd50b0469539e7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve generalization performance of federated learning",
+    "conclusion": "FedVG consistently improves performance, particularly in highly heterogeneous settings",
+    "key_findings": "FedVG consistently improves performance, particularly in highly heterogeneous settings"
+  }
+}

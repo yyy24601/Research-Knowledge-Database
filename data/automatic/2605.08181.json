@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2605.08181",
+  "doi": null,
+  "title": "Text-Guided Multi-Scale Frequency Representation Adaptation",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "c0380c2da9655507f7637433",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.08181v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.08181v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.08181",
+  "source_sha256": "5ac071d315c5eaf42449718c5faeae4712f8b28dc263e9fb028b44f9f792a20b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Multi-Scale Frequency Adapter",
+    "research_question": "Multi-Scale Frequency Adapter",
+    "motivation": "to improve both performance and efficiency",
+    "novelty": "Multi-Scale Frequency Adapter",
+    "research_gap": "Parameter-efficient fine-tuning methods",
+    "key_insight": "Multi-Scale Frequency Adapter",
+    "contributions": "Multi-Scale Frequency Adapter",
+    "methodology": "Multi-Scale Frequency Adapter",
+    "key_findings": "Multi-Scale Frequency Adapter"
+  }
+}

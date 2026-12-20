@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2605.28920",
+  "doi": null,
+  "title": "Conf-Gen: Conformal Uncertainty Quantification for Generative Models",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "c1526fa47879a47b005842c3",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.28920v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.28920v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.28920",
+  "source_sha256": "8ee6850bddb434b3fa3a414d7f0c415f85a138356ba702422c1ea801f93e66db",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the quality of AI",
+    "conclusion": "We introduce conformal generation (Conf-Gen)"
+  }
+}

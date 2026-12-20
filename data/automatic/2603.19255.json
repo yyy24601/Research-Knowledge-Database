@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2603.19255",
+  "doi": null,
+  "title": "LARFT: Closing the Cognition-Action Gap for Length Instruction Following in Large Language Models",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "c00d5b1edc112beeec656a89",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.19255v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.19255v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.19255",
+  "source_sha256": "f03ba90daef0cabc724b4460e05714edb5a241314f75a7b7c7b8b066cf71782e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "LARFT is a training framework that aligns length cognition with its action.",
+    "motivation": "LARFT (Length-Aware Reinforcement Fine-Tuning)",
+    "novelty": "LARFT integrates length-oriented reinforcement learning with a hindsight length awareness",
+    "conclusion": "LARFT outperforms existing baselines",
+    "key_findings": "LARFT outperforms existing baselines"
+  }
+}

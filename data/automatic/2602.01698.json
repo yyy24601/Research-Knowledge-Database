@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.01698",
+  "doi": null,
+  "title": "Restoring Exploration after Post-Training: Latent Exploration Decoding for Large Reasoning Models",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "bdd4b7d94e444f0929b8ae3f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.01698v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.01698v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.01698",
+  "source_sha256": "21adc0708e82aeb26d4f21256a0fa3456e914dc3e9db6a2eda92cfb3b8f0cc0e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Latent Exploration Decoding (LED) is a depth-conditioned decoding strategy for large reasoning models."
+  }
+}

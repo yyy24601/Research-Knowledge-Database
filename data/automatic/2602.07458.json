@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.07458",
+  "doi": null,
+  "title": "SpatialReward: Bridging the Perception Gap in Online RL for Image Editing via Explicit Spatial Reasoning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "be5112fe5b4f42e9bddead73",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.07458v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.07458v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.07458",
+  "source_sha256": "ff3289631105e3b73ed51024a967a1665578b9c06d14ce93bc79f3ed9d1f5646",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "SpatialReward is a reward model that enforces precise verification via explicit spatial reasoning.",
+    "motivation": "To improve RL performance",
+    "novelty": "SpatialReward is a reward model that enforces precise verification via explicit spatial reasoning",
+    "conclusion": "SpatialReward is essential for unlocking effective alignment in image editing",
+    "key_findings": "SpatialReward is essential for unlocking effective alignment in image editing"
+  }
+}
