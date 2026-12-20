@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2503.11328",
+  "doi": null,
+  "title": "TransiT: Transient Transformer for Non-line-of-sight Videography",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "f8b37aca4a606b49a0fa9332",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.11328v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.11328v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.11328",
+  "source_sha256": "6dd5c554fbf94a3b22626d49fbfb25f49278745ea2c69f117f0ac73a1e906a36",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to achieve real-time NLOS recovery under fast scans"
+  }
+}

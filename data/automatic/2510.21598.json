@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2510.21598",
+  "doi": null,
+  "title": "Fisher meets Feynman: score-based variational inference with a product of experts",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "f4da21db755f4091f2f84671",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2510.21598v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.21598v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.21598",
+  "source_sha256": "aa1e2aec563a7836e735ddf23139def0d975569889686918fd740292d43d5f27",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "We prove that this approach converges exponentially fast to a near-optimal weighting of experts"
+  }
+}

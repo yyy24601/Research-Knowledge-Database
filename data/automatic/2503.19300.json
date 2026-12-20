@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2503.19300",
+  "doi": null,
+  "title": "UniMoMo: Unified Generative Modeling of 3D Molecules for De Novo Binder Design",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "f1b6034e2174f1235710609a",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.19300v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.19300v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.19300",
+  "source_sha256": "29161512b1fb0e95f9642d28a25cf40f96f2956985fc3c26346991fc60bdc57e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Unified generative Modeling of 3D Molecules",
+    "motivation": "to design binders of multiple molecular domains",
+    "key_insight": "Unified generative Modeling of 3D Molecules",
+    "contributions": "Unified generative Modeling of 3D Molecules",
+    "methodology": "Unified generative Modeling of 3D Molecules"
+  }
+}

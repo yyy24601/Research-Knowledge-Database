@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2505.21943",
+  "doi": null,
+  "title": "Point-to-Region Loss for Semi-Supervised Point-Based Crowd Counting",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "f4d2b68f3958dedeaec38e33",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2505.21943v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.21943v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.21943",
+  "source_sha256": "f9a50a0a3bddc9b5da588bd6ef4c4cd6d9246fdbfe761ab10e6258ba147111b5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A point-to-point (P2P) system for semi-supervised counting",
+    "research_question": "A point-specific activation map",
+    "motivation": "to improve the accuracy of point detection",
+    "novelty": "A point-specific activation map",
+    "research_gap": "A point-specific activation map",
+    "key_insight": "A point-to-region (P2R) scheme to substitute P2P",
+    "contributions": "A point-specific activation map",
+    "key_findings": "A point-specific activation map"
+  }
+}

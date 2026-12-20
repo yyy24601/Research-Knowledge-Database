@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2403.04099",
+  "doi": null,
+  "title": "Many-Objective Multi-Solution Transport",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "gradient-conflict",
+    "multi-task-learning"
+  ],
+  "paper_id": "f4b3b3cb912d619eb9d2f2a3",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2403.04099v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.04099v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.04099",
+  "source_sha256": "881216e71f7eba19b7527dbec6af5e8bf0901092a922e836f33ea858012fd93a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Many-objective multi-solution Transport",
+    "research_question": "We introduce Many-objective multi-solution Transport (MosT)",
+    "motivation": "to optimize the performance of many objectives jointly with a few Pareto stationary solutions",
+    "conclusion": "We introduce Many-objective multi-solution Transport (MosT)",
+    "key_insight": "Many-objective multi-solution Transport",
+    "contributions": "Many-objective multi-solution Transport",
+    "methodology": "Many-objective multi-solution Transport"
+  }
+}

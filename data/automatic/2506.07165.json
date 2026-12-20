@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2506.07165",
+  "doi": null,
+  "title": "AMoPO: Adaptive Multi-objective Preference Optimization without Reward Models and Reference Models",
+  "year": 2025,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "e98c0752187bef362b7a4818",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2506.07165v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.07165v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.07165",
+  "source_sha256": "8692434e8cd8f45565a516bd85fc23d2ff8af97725d788b2dc186e39490bddab",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Adaptive Multi-objective Preference Optimization (AMoPO) is a novel framework that achieves dynamic balance across preference dimensions.",
+    "research_problem": "Adaptive Multi-objective Preference Optimization",
+    "research_question": "Adaptive Multi-objective Preference Optimization",
+    "motivation": "Adaptive Multi-objective Preference Optimization",
+    "novelty": "Adaptive Multi-objective Preference Optimization",
+    "conclusion": "Adaptive Multi-objective Preference Optimization",
+    "research_gap": "Adaptive Multi-objective Preference Optimization",
+    "key_insight": "Adaptive Multi-objective Preference Optimization",
+    "contributions": "Adaptive Multi-objective Preference Optimization",
+    "methodology": "Adaptive Multi-objective Preference Optimization",
+    "key_findings": "Adaptive Multi-objective Preference Optimization"
+  }
+}

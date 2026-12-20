@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2405.12001",
+  "doi": null,
+  "title": "Scrutinize What We Ignore: Reining In Task Representation Shift Of Context-Based Offline Meta Reinforcement Learning",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "e8ba410ac741b0187643fec2",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2405.12001v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.12001v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.12001",
+  "source_sha256": "128ff7e52119a30ad8b6538b6dd196fe9329c86dcaad458b4a9c47560624fd61",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "Theoretical justification of performance improvements for such intuition remains underexplored",
+    "motivation": "to improve the task representation",
+    "contributions": "Theoretical justification of performance improvements for such intuition remains underexplored"
+  }
+}

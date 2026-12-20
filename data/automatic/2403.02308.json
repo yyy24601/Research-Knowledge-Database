@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2403.02308",
+  "doi": null,
+  "title": "Vision-RWKV: Efficient and Scalable Visual Perception with RWKV-Like Architectures",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "fa38fd603ba6e91e56b774e8",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2403.02308v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.02308v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.02308",
+  "source_sha256": "8249a4301d433bea8becb1acf8ff0c9a3e95217d9329e7782bb174c5f5bcb228",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Vision-RWKV (VRWKV) is a model adapted from the Vision Transformer (ViT) with necessary modifications for vision tasks."
+  }
+}

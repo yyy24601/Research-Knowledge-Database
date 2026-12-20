@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2503.15676",
+  "doi": null,
+  "title": "High Temporal Consistency through Semantic Similarity Propagation in Semi-Supervised Video Semantic Segmentation for Autonomous Flight",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "f0c27b404f27df8467630a2c",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.15676v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.15676v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.15676",
+  "source_sha256": "5f96b46ea4416e5211af4f1ca1048ade3dc9107fbb5c06e01fb072487dd48d01",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A lightweight video semantic segmentation approach",
+    "research_question": "A lightweight video semantic segmentation approach",
+    "motivation": "to achieve high temporal consistency on aerial data",
+    "research_gap": "A lightweight video semantic segmentation approach",
+    "key_findings": "A lightweight video semantic segmentation approach"
+  }
+}

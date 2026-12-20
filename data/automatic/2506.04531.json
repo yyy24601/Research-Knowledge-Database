@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2506.04531",
+  "doi": null,
+  "title": "HALoS: Hierarchical Asynchronous Local SGD over Slow Networks for Geo-Distributed Large Language Model Training",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "f1fd3aa7c909643b8522ee0c",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2506.04531v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.04531v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.04531",
+  "source_sha256": "87d519f250c690d867891deb3bff1fb2aa9fae771efa7c4d2e6649f621bef3e6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Hierarchical asynchronous optimization framework for large language models",
+    "research_problem": "Hierarchical asynchronous optimization framework",
+    "research_question": "Hierarchical asynchronous optimization framework",
+    "novelty": "Hierarchical asynchronous optimization framework",
+    "conclusion": "Hierarchical asynchronous optimization framework",
+    "research_gap": "Hierarchical asynchronous optimization framework",
+    "key_insight": "Hierarchical asynchronous optimization framework",
+    "contributions": "Hierarchical asynchronous optimization framework",
+    "methodology": "Hierarchical asynchronous optimization framework",
+    "key_findings": "Hierarchical asynchronous optimization framework"
+  }
+}

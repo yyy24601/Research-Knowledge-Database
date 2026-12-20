@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2503.21780",
+  "doi": null,
+  "title": "Semantic Library Adaptation: LoRA Retrieval and Fusion for Open-Vocabulary Semantic Segmentation",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "e709936a9b96223c6a671e3d",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.21780v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.21780v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.21780",
+  "source_sha256": "354baa6f3bc764a09f943e132235bc9f57cd704bf0ff661a89fb0b384e0708c0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Semantic Library Adaptation (SemLA) is a novel framework for training-free, test-time domain adaptation.",
+    "motivation": "to improve the performance of open-vocabulary semantic segmentation models"
+  }
+}

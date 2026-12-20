@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2506.04749",
+  "doi": null,
+  "title": "Variational Transdimensional Inference",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "ea9eb34ff3667f025cdd62f5",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2506.04749v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.04749v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.04749",
+  "source_sha256": "393b7bb52818e15a1983d364b9c283fe176a4214932d44c25abd29e0b469148a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to train CoSMIC flows",
+    "contributions": "A neural autoregressive conditional normalizing flow architecture",
+    "methodology": "A combined stochastic variational transdimensional inference approach"
+  }
+}

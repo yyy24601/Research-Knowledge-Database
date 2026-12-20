@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2502.00264",
+  "doi": null,
+  "title": "Beyond the Permutation Symmetry of Transformers: The Role of Rotation for Model Fusion",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "f55ee526990fa59c5b7b6795",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2502.00264v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.00264v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.00264",
+  "source_sha256": "edaae088a654ee07e03053b42987c6cbfdd57462263303e1d6d912d8b3e0da5e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a parameter space symmetry-based matching algorithm to enhance model fusion.",
+    "motivation": "to improve model fusion"
+  }
+}

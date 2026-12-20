@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2510.17099",
+  "doi": null,
+  "title": "On the Universal Near Optimality of Hedge in Combinatorial Settings",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "fbd6041416a52cdeeef56aef",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2510.17099v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.17099v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.17099",
+  "source_sha256": "b8f63ed8f65ce74b8677126f0957e01279e0339ed641de661f6f5ad4abfba6e9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Hedge is optimal for online multitask learning.",
+    "research_problem": "Hedge is optimal across all combinatorial settings",
+    "research_question": "We study the classical Hedge algorithm in combinatorial settings.",
+    "motivation": "Hedge is optimal for online multitask learning",
+    "novelty": "Hedge is optimal for online multitask learning",
+    "conclusion": "We show that Hedge is optimal for online multitask learning",
+    "contributions": "Hedge is optimal across all combinatorial settings",
+    "key_findings": "We show that for any $X subseteq 0,1d$, Hedge is near-optimal--specifically, up to a $sqrtlog d"
+  }
+}

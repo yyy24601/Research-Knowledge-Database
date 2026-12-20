@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2502.11223",
+  "doi": null,
+  "title": "Asymmetric Conflict and Synergy in Post-training for LLM-based Multilingual Machine Translation",
+  "year": 2025,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "f8f72f240fa8c6484724fa2c",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2502.11223v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.11223v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.11223",
+  "source_sha256": "ea79ada18057bc3be86699f6989869e0b597a20a46a7db86ca9768f745976200",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address asymmetry in linguistic conflicts and synergy",
+    "research_gap": "asymmetric phenomenon in linguistic conflicts and synergy",
+    "methodology": "asymmetric phenomenon in linguistic conflicts and synergy"
+  }
+}

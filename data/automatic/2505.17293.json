@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2505.17293",
+  "doi": null,
+  "title": "Graph Data Selection for Domain Adaptation: A Model-Free Approach",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "f4e7f9210a82466a2394b39c",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2505.17293v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.17293v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.17293",
+  "source_sha256": "9e34b6649edbc95a24f007c526f62de997b5a8240e2c74f5bbf72dd6fbdbc6c0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve existing model-centric GDA approaches"
+  }
+}

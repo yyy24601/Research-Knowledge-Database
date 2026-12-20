@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2502.19148",
+  "doi": null,
+  "title": "Amulet: ReAlignment During Test Time for Personalized Preference Adaptation of LLMs",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "f709b7d99d9caf38028c41af",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2502.19148v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.19148v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.19148",
+  "source_sha256": "90ae8854f23a32a322bf2dd73a78fc1e58fcf9e5485c6d0576e22892c158ee09",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve user preferences"
+  }
+}

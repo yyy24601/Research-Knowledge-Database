@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2508.04682",
+  "doi": null,
+  "title": "TurboTrain: Towards Efficient and Balanced Multi-Task Learning for Multi-Agent Perception and Prediction",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "gradient-conflict",
+    "multi-task-learning"
+  ],
+  "paper_id": "efa209ba7e8fc1a06e41f206",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2508.04682v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.04682v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.04682",
+  "source_sha256": "5991a8af0b5e835adeed0f69b9ce03615ac106eab49513574eaf9e39ddb8f6df",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve multi-task performance",
+    "contributions": "TurboTrain improves multi-agent perception and prediction"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2406.16971",
+  "doi": null,
+  "title": "Flexible Tails for Normalizing Flows",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "e7c9532e5c7feaa4ca6adf0f",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2406.16971v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.16971v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.16971",
+  "source_sha256": "e063bf8eea73c1411df40dd10c93c0a982845bd5e8cf3e401685feff7687d597",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new approach to normalizing flows is proposed."
+  }
+}

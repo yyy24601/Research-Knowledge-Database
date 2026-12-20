@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2502.20162",
+  "doi": null,
+  "title": "Gradient-Guided Annealing for Domain Generalization",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "domain-generalization",
+    "gradient-conflict"
+  ],
+  "paper_id": "e8df38ba71dffb80dde048bb",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2502.20162v7",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.20162v7",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.20162",
+  "source_sha256": "f28efaffab72c5693f852164cd50c2f706618d83a23e52c041c1f3519221289b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Iteratively annealing parameter values in model training",
+    "novelty": "Iteratively annealing parameter values in model training and searching for points where gradients align between domains",
+    "research_gap": "Iteratively annealing parameter values in model training",
+    "contributions": "Iteratively annealing parameter values in model training and searching for points where gradients align between domains",
+    "key_findings": "Iteratively annealing parameter values in model training"
+  }
+}

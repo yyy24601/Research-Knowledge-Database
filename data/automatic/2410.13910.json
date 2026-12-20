@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2410.13910",
+  "doi": null,
+  "title": "Mitigating the Backdoor Effect for Multi-Task Model Merging via Safety-Aware Subspace",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "f470ef06dfb73f0bdc37ba06",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2410.13910v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.13910v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.13910",
+  "source_sha256": "5ed2aedd979d745b57c4b893e843bcd856462f7d3027ee11d0e1704d40b59029",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To address two critical challenges: backdoor succession and backdoor transfer",
+    "novelty": "A novel Defense-Aware Merging approach that simultaneously mitigates task interference and backdoor vulnerabilities"
+  }
+}

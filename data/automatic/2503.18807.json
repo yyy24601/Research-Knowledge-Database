@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2503.18807",
+  "doi": null,
+  "title": "Streaming Federated Learning with Markovian Data",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "efbd503f783a1e0af664c8bf",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.18807v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.18807v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.18807",
+  "source_sha256": "1882983023eabd4a9e8d7dd21b1f45e1338b4fa0760004361726264dd16f4487",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We investigate the performance of federated learning with Markovian data streams.",
+    "research_problem": "Whether federated learning can still support collaborative learning with Markovian data streams.",
+    "research_question": "Whether FL can still support collaborative learning with Markovian data streams",
+    "motivation": "to explore the performance of federated learning with Markovian data streams",
+    "novelty": "The performance of FL with Markovian data streams remains poorly understood",
+    "conclusion": "The sample complexity for Markovian data streams remains higher than for standard i.i.d. sampling",
+    "research_gap": "The performance of federated learning with Markovian data streams remains poorly understood",
+    "contributions": "The performance of federated learning with Markovian data streams remains poorly understood"
+  }
+}

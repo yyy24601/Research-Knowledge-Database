@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2505.22254",
+  "doi": "10.1145/3711896.3736824",
+  "title": "A Unified Online-Offline Framework for Co-Branding Campaign Recommendations",
+  "year": 2025,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "fc33f55def5ae941c1355561",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2505.22254v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.22254v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.22254",
+  "source_sha256": "6a224a3b3edabf09042d366b84f595a2fe9530455b7815b3b7083ea2d416349e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a unified online-offline framework to enable co-branding recommendations.",
+    "research_question": "We propose a unified online-offline framework to enable co-branding recommendations",
+    "motivation": "to improve the effectiveness of co-branding recommendations",
+    "novelty": "A unified online-offline framework to enable co-branding recommendations",
+    "conclusion": "We propose a unified online-offline framework to enable co-branding recommendations.",
+    "research_gap": "A unified online-offline framework to enable co-branding recommendations",
+    "key_insight": "A unified online-offline framework to enable co-branding recommendations",
+    "contributions": "A unified online-offline framework to enable co-branding recommendations",
+    "methodology": "A unified online-offline framework to enable co-branding recommendations",
+    "key_findings": "A unified online-offline framework to enable co-branding recommendations"
+  }
+}

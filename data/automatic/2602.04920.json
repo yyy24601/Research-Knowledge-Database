@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.04920",
+  "doi": null,
+  "title": "CyIN: Cyclic Informative Latent Space for Bridging Complete and Incomplete Multimodal Learning",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "f6bc7d2721c1e1a7c63ab599",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2602.04920v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.04920v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.04920",
+  "source_sha256": "d56f0e54736f8885827d485935a73eae04e9f205a2f05dddf0f2dc17e5a752c3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel Cyclic INformative Learning framework to bridge the gap between complete and incomplete multimodal learning.",
+    "motivation": "to bridge the gap between complete and incomplete multimodal learning",
+    "key_insight": "A novel Cyclic INformative Learning framework",
+    "contributions": "A novel Cyclic INformative Learning framework",
+    "methodology": "Cyclic INformative Learning framework"
+  }
+}

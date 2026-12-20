@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2505.12453",
+  "doi": null,
+  "title": "SecEmb: Sparsity-Aware Secure Federated Learning of On-Device Recommender System with Large Embedding",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "ed7d0b29421723fa2c1060cb",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2505.12453v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.12453v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.12453",
+  "source_sha256": "f74e2047f618917417cd98979f5323461e586e3c976dff88309293c627708f6d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A lossless secure recommender systems on sparse embedding updates",
+    "research_question": "A lossless secure recommender systems on sparse embedding updates",
+    "motivation": "A lossless secure recommender system on sparse embedding updates",
+    "novelty": "A lossless secure recommender systems on sparse embedding updates",
+    "research_gap": "A lossless secure recommender systems on sparse embedding updates",
+    "key_insight": "A lossless secure recommender systems on sparse embedding updates",
+    "contributions": "A lossless secure recommender system on sparse embedding updates"
+  }
+}
