@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2507.13364",
+  "doi": null,
+  "title": "OmniVec2 -- A Novel Transformer based Network for Large Scale Multimodal and Multitask Learning",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "3279640ae51c08424359f470",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2507.13364v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.13364v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.13364",
+  "source_sha256": "9af931559c66fc0d824f9c1937de89a5e38b72b3a56b7a3a4285c50cfe939162",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel multimodal multitask network and associated training algorithm.",
+    "research_problem": "A novel multimodal multitask network and associated training algorithm",
+    "motivation": "A novel multimodal multitask network and associated training algorithm",
+    "novelty": "A novel multimodal multitask network and associated training algorithm",
+    "conclusion": "We present a novel multimodal multitask network and associated training algorithm.",
+    "key_insight": "A novel multimodal multitask network and associated training algorithm",
+    "contributions": "A novel multimodal multitask network and associated training algorithm",
+    "methodology": "A novel multimodal multitask network and associated training algorithm",
+    "key_findings": "A novel multimodal multitask network and associated training algorithm"
+  }
+}

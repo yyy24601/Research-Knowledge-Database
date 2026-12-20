@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2406.01414",
+  "doi": null,
+  "title": "CE-NAS: An End-to-End Carbon-Efficient Neural Architecture Search Framework",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "267ebc8fad75089ce4613fd4",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2406.01414v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.01414v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.01414",
+  "source_sha256": "eef4f48db55284eaed7599cfad74de58447b9f336b1340da7e76cd28c241ca7a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel framework for neural architecture search that aims to increase carbon efficiency for the model design process.",
+    "motivation": "to increase carbon efficiency for the model design process",
+    "contributions": "CE-NAS reduces carbon emissions while achieving SOTA results"
+  }
+}

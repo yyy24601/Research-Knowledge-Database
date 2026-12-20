@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2407.13887",
+  "doi": null,
+  "title": "Learning Goal-Conditioned Representations for Language Reward Models",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "475a1d814f5f10762f519ada",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2407.13887v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.13887v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.13887",
+  "source_sha256": "ec2948edd8a4ecb170bff215b96c82fac348fdadd4f11f7c2a462a1492e06661",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "contributions": "Improves RL performance by up to 0.09 AUROC"
+  }
+}

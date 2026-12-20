@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2310.02611",
+  "doi": null,
+  "title": "Analyzing and Improving Optimal-Transport-based Adversarial Networks",
+  "year": 2024,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "3c6c965e15c91cce47a761fb",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2310.02611v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2310.02611v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2310.02611",
+  "source_sha256": "a9ea6b12180a744551086b86d41ae180bbfd2a3f44ca3830e06d85202ce5d27b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel adversarial training approach that improves the previously best-performing OT-based model.",
+    "research_problem": "Optimal Transport (OT) problem",
+    "motivation": "To improve the previously best-performing OT-based model.",
+    "methodology": "OT-based adversarial approaches"
+  }
+}

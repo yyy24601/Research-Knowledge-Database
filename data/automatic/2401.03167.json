@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2401.03167",
+  "doi": "10.1609/aaai.v38i1.27775",
+  "title": "PosDiffNet: Positional Neural Diffusion for Point Cloud Registration in a Large Field of View with Perturbations",
+  "year": 2024,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "3f3bc0e4b0fd7378b2f41a82",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2401.03167v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.03167v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.03167",
+  "source_sha256": "6c7f8fbc40f42770c41140554d78bcd5ec2c883c82b0f9ff62161fad96ba7b3e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "PosDiffNet is a point cloud registration model based on window-level, patch-level, and point-level correspondence.",
+    "motivation": "to address the challenge of point cloud registration in 3D computer vision"
+  }
+}

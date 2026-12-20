@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2405.18395",
+  "doi": null,
+  "title": "MC-GTA: Metric-Constrained Model-Based Clustering using Goodness-of-fit Tests with Autocorrelations",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "43ce25c5a94a1522941ea993",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2405.18395v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.18395v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.18395",
+  "source_sha256": "e7a2f6725a173949a7e846db39df9ccda7f7f223a7effd72ee23ff019550ee9b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel clustering algorithm, MC-GTA, which incorporates metric autocorrelation and metric similarity.",
+    "motivation": "MC-GTA is a novel clustering algorithm"
+  }
+}

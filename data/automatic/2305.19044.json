@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2305.19044",
+  "doi": null,
+  "title": "Exploring the Promise and Limits of Real-Time Recurrent Learning",
+  "year": 2024,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "44aa1530ea1f20cc0974d825",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2305.19044v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.19044v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.19044",
+  "source_sha256": "3b4821390c084a98bbb4ba0b6ff0dec793320ddc66f450d2b80820062ad69c00",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We explore the practical promise of RTRL in more realistic settings.",
+    "research_problem": "Real-time recurrent learning",
+    "research_question": "We explore the practical promise of RTRL in more realistic settings.",
+    "motivation": "to explore the practical promise of RTRL in more realistic settings",
+    "novelty": "Real-time recurrent learning",
+    "conclusion": "We explore the practical promise of RTRL in more realistic settings.",
+    "key_insight": "Real-time recurrent learning",
+    "contributions": "Real-time recurrent learning",
+    "key_findings": "We explore the practical promise of RTRL in more realistic settings."
+  }
+}

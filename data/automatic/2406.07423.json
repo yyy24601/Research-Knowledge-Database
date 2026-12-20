@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2406.07423",
+  "doi": null,
+  "title": "Beyond ELBOs: A Large-Scale Evaluation of Variational Methods for Sampling",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "2c45811f55a1059be7e0bf32",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2406.07423v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.07423v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.07423",
+  "source_sha256": "62d379081204559dbffbcd1af46e039d771492b4278422ab097827b343a5447c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A benchmark for sampling methods",
+    "research_problem": "a unified evaluation framework",
+    "research_question": "a unified evaluation framework",
+    "motivation": "to evaluate sampling methods",
+    "novelty": "a unified evaluation framework",
+    "research_gap": "a unified evaluation framework",
+    "key_insight": "a unified evaluation framework",
+    "key_findings": "a standardized task suite and a broad range of performance criteria"
+  }
+}

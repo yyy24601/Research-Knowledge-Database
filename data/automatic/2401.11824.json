@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2401.11824",
+  "doi": null,
+  "title": "Rethinking Centered Kernel Alignment in Knowledge Distillation",
+  "year": 2024,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "3ca0f84238fe290bd84fe31a",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2401.11824v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.11824v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.11824",
+  "source_sha256": "91267463dc0e31d7a2587ab3788ff4bb9b7622989a15bf1a140d5cc040b58318",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel Relation-Centered Kernel Alignment framework, which practically establishes a connection between CKA and MMD. We dynamically customize the application of CKA based on the characteristics",
+    "research_question": "How to use CKA to achieve simple and effective distillation properly",
+    "motivation": "to demonstrate the effectiveness of CKA",
+    "contributions": "The effectiveness of CKA"
+  }
+}

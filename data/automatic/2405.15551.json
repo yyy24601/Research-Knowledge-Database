@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2405.15551",
+  "doi": null,
+  "title": "Thinking Forward: Memory-Efficient Federated Finetuning of Language Models",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "4ca2bed75e52b255df6fdb65",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2405.15551v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.15551v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.15551",
+  "source_sha256": "fb8663f0074547454a347a639e375a186bd2012db37f9f50d1c670414fc9e27f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve FL settings",
+    "novelty": "Spry achieves a low memory footprint, high accuracy, and fast convergence",
+    "conclusion": "Spry achieves a low memory footprint, high accuracy, and fast convergence",
+    "contributions": "Spry achieves a low memory footprint, high accuracy, and fast convergence"
+  }
+}

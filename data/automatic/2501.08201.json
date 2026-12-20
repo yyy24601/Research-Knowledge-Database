@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2501.08201",
+  "doi": null,
+  "title": "Globally Convergent Variational Inference",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "3cf9e717b47d41459f47c6cd",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2501.08201v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.08201v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.08201",
+  "source_sha256": "df1c83dc3335d6035b8cffb1a7c6401cad75a51894a4929431dd52d70348a332",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a neural posterior estimation method for variational inference.",
+    "research_question": "We establish the global convergence of a particular VI method",
+    "motivation": "to achieve convergence to a local optimum",
+    "novelty": "We show that neural posterior estimation outperforms ELBO-based optimization",
+    "conclusion": "We show that neural posterior estimation outperforms ELBO-based optimization",
+    "contributions": "We show that neural posterior estimation outperforms ELBO-based optimization",
+    "key_findings": "We show that neural posterior estimation outperforms ELBO-based optimization"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2405.14066",
+  "doi": null,
+  "title": "Online Classification with Predictions",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "36359fce11787a6d5a6a6aa7",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2405.14066v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.14066v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.14066",
+  "source_sha256": "a8c6041c47febb536f6302b1c14c765a8b6df19c6ec1e13831d3924b44d6c015",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve online learning"
+  }
+}

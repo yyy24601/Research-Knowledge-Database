@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2405.20231",
+  "doi": null,
+  "title": "The Empirical Impact of Neural Parameter Symmetries, or Lack Thereof",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning",
+    "model-merging"
+  ],
+  "paper_id": "356653a17e8165b57503dcd0",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2405.20231v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.20231v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.20231",
+  "source_sha256": "af559e2e3e788a830fb9f95a558c6986e1fea8ba7c89744117b25a33785f911b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose two methods for modifying standard neural networks to reduce parameter space symmetries.",
+    "motivation": "empirically investigate the impact of neural parameter symmetries",
+    "contributions": "empirically investigate the impact of neural parameter symmetries",
+    "methodology": "modifying standard neural networks to reduce parameter space symmetries"
+  }
+}

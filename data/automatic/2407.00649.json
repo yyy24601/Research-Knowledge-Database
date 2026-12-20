@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2407.00649",
+  "doi": null,
+  "title": "Particle Semi-Implicit Variational Inference",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "426a6c129c62f1484274397b",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2407.00649v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.00649v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.00649",
+  "source_sha256": "e8a375388a4cd5fa289082f045ea0068281c12968e242667fec2a328f20b1875",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Particle Variational Inference (PVI) is a novel method for semi-implicit variational inference.",
+    "motivation": "A novel method for SIVI"
+  }
+}

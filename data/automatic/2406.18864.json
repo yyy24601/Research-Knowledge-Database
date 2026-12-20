@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2406.18864",
+  "doi": null,
+  "title": "Learning Modality Knowledge Alignment for Cross-Modality Transfer",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "3ad047e66fece8de4e105ca4",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2406.18864v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.18864v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.18864",
+  "source_sha256": "1da36064e2b8930c36a2aef5d142119ed785b42b08fb9f903c6a1371cdcb29e8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A meta-learning approach to improve knowledge reuse in cross-modality transfer.",
+    "research_question": "The influence of modality gap on the transfer",
+    "motivation": "to improve the transfer of knowledge"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2410.23601",
+  "doi": null,
+  "title": "Stabilizing Linear Passive-Aggressive Online Learning with Weighted Reservoir Sampling",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "270059abff2419148dde6ec9",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2410.23601v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.23601v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.23601",
+  "source_sha256": "f75a79e04b8ce10e5ae1f09dee9fdf83681c873ab99262ba449a67d0b566e9e4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "We demonstrate our WRS approach on the Passive-Aggressive Classifier and First-Order Sparse Online Learning (FSOL)."
+  }
+}

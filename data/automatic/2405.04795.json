@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2405.04795",
+  "doi": null,
+  "title": "Variational Schrödinger Diffusion Models",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "443926af5c37c9ba156bb4d9",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2405.04795v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.04795v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.04795",
+  "source_sha256": "ecf8bb72e6221a821e3ac29fbe1b297c300a7a0ce549778aa251a2947a850d04",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose the variational Schrödinger diffusion model (VSDM) for efficient transport.",
+    "research_question": "We propose the variational Schrödinger diffusion model (VSDM)",
+    "conclusion": "We propose the variational Schrödinger diffusion model (VSDM) and demonstrate its scalability in training large-scale experiments.",
+    "key_insight": "variational Schrödinger diffusion model",
+    "contributions": "VSDM improves the scalability while preserving efficient transport",
+    "methodology": "variational Schrödinger diffusion model",
+    "key_findings": "We propose the variational Schrödinger diffusion model (VSDM)"
+  }
+}

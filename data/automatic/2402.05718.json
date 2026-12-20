@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2402.05718",
+  "doi": null,
+  "title": "REMEDI: Corrective Transformations for Improved Neural Entropy Estimation",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "33c512d1c939abfec6cd9fbb",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2402.05718v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.05718v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.05718",
+  "source_sha256": "37ef1cfbe769d2e54bbf47d4fef9b9b69410300e4acf96fea2124e99dc0bd9f8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We introduce a novel information theoretic estimation framework for information theoretic supervised learning models.",
+    "research_problem": "A framework for efficient and accurate estimation of differential entropy",
+    "motivation": "to address the need for accurate estimation of differential entropy",
+    "research_gap": "A novel information theoretic quantity estimation framework",
+    "key_insight": "A novel information theoretic quantity estimation framework",
+    "contributions": "A novel information theoretic quantity estimation framework",
+    "methodology": "A novel information theoretic estimation framework"
+  }
+}

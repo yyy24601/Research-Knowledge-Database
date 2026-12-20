@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2405.18520",
+  "doi": null,
+  "title": "Offline-Boosted Actor-Critic: Adaptively Blending Optimal Historical Behaviors in Deep Off-Policy RL",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "4198d20f03c640b5cc4c9aa7",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2405.18520v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.18520v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.18520",
+  "source_sha256": "5ef053af94970bb7ba288daa834648f84be7e88634facbfecf56e90083d12022",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Offline-Boosted Actor-Critic",
+    "research_question": "A model-free online RL framework that effectively identifies the outperforming offline policy through value comparison",
+    "key_insight": "Offline-Boosted Actor-Critic",
+    "contributions": "Offline-Boosted Actor-Critic",
+    "methodology": "Offline-Boosted Actor-Critic"
+  }
+}

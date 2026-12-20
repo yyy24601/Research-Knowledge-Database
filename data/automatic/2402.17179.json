@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2402.17179",
+  "doi": null,
+  "title": "Molecule Design by Latent Prompt Transformer",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "2f53ad0053a8b31425162602",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2402.17179v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.17179v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.17179",
+  "source_sha256": "b0b888751034e477241f8384f8a88da3cdea99aafbb34f09e18fca0160ae6f6c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "The Latent Prompt Transformer",
+    "research_question": "The challenge of molecule design",
+    "motivation": "A novel generative modeling task",
+    "key_findings": "We propose the Latent Prompt Transformer (LPT)"
+  }
+}

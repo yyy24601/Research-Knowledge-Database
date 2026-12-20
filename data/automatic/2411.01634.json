@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2411.01634",
+  "doi": null,
+  "title": "Multiclass Transductive Online Learning",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "2a8c1d74b0c039f807c325dc",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2411.01634v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2411.01634v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2411.01634",
+  "source_sha256": "ce36ea98ed8cf460d7e914e34100080e3e6eda602e4548f1bf19a0bd65bb28bb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new dimension, the Level-constrained Littlestone dimension, to characterize online learning in unbounded label spaces.",
+    "research_question": "characterizing the optimal mistake bound for unbounded label spaces",
+    "motivation": "to characterize the optimal mistake bound for unbounded label spaces",
+    "research_gap": "We provide a new dimension, the Level-constrained Littlestone dimension, which characterizes online learnability in this setting.",
+    "methodology": "Learning algorithms that can handle extremely large or unbounded label spaces"
+  }
+}

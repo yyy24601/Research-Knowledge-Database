@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2401.14953",
+  "doi": null,
+  "title": "Learning Universal Predictors",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "4c7dd36758c32c2606579f11",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2401.14953v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.14953v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.14953",
+  "source_sha256": "83f18d83ea420a33e3b5dff0168e76ac8fee9c926159bbcae7d03f1a20051af6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We explore the potential of amortizing the most powerful universal predictor, Solomonoff Induction, into neural networks via leveraging meta-learning to its limits.",
+    "motivation": "to train neural networks capable of learning universal prediction strategies",
+    "contributions": "Meta-learning to its limits"
+  }
+}

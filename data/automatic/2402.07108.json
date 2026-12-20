@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2402.07108",
+  "doi": null,
+  "title": "Decoupling Learning and Decision-Making: Breaking the $\\mathcal{O}(\\sqrt{T})$ Barrier in Online Resource Allocation with First-Order Methods",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "29379beb130ac2e8bde3f58e",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2402.07108v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.07108v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.07108",
+  "source_sha256": "0a50a20b7249c6ebf74bd5d227649c3051cd23bc34a5bb6bfa168f68ac2d3cf3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new algorithmic framework that decouples learning from decision-making.",
+    "research_problem": "A new algorithmic framework that decouples learning from decision-making",
+    "research_question": "A new algorithmic framework that decouples learning from decision-making",
+    "motivation": "to address the challenge of first-order methods to achieve beyond $mathcalO(sqrtT)$ regret",
+    "novelty": "A new algorithmic framework that decouples learning from decision-making",
+    "key_insight": "A new algorithmic framework that decouples learning from decision-making",
+    "contributions": "A new algorithmic framework that decouples learning from decision-making",
+    "key_findings": "A new algorithmic framework that decouples learning from decision-making"
+  }
+}

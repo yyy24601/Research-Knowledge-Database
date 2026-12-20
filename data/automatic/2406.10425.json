@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2406.10425",
+  "doi": "10.1145/3637528.3671829",
+  "title": "Multi-source Unsupervised Domain Adaptation on Graphs with Transferability Modeling",
+  "year": 2024,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "456276ce1dcf2486003f6a99",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2406.10425v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.10425v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.10425",
+  "source_sha256": "f5c17c3a502b319a4fff16397c568769e558975d24a468975ec35c101086a564",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A new problem of textitmulti-source unsupervised domain adaptation (MSUDA) for graphs",
+    "research_question": "A new problem of textitmulti-source unsupervised domain adaptation (MSUDA) for graphs",
+    "motivation": "A new problem of textitmulti-source unsupervised domain adaptation for graphs",
+    "novelty": "A graph-modeling-based domain selector, sub-graph node selector, and bi-level alignment objective for the adaptation",
+    "conclusion": "We present a framework for selective multi-source adaptation for graphs.",
+    "research_gap": "A graph-modeling-based domain selector, sub-graph node selector, and bi-level alignment objective for the adaptation",
+    "key_insight": "A graph-modeling-based domain selector, sub-graph node selector, and bi-level alignment objective for the adaptation",
+    "contributions": "A method for a new problem of textitmulti-source unsupervised domain adaptation for graphs",
+    "key_findings": "A graph-modeling-based domain selector, sub-graph node selector, and bi-level alignment objective for the adaptation"
+  }
+}

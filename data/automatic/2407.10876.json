@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2407.10876",
+  "doi": null,
+  "title": "RepVF: A Unified Vector Fields Representation for Multi-task 3D Perception",
+  "year": 2024,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "2644d1200d01d552561111c3",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2407.10876v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.10876v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.10876",
+  "source_sha256": "1eadaaa1841db4d6ad117f7fa203fde43b784d95da0ec74ac4102ec9941bba5f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "RepVF is a novel unified representation that harmonizes the representation of various perception tasks within a single framework.",
+    "motivation": "to improve the efficiency and effectiveness of multi-task perception in autonomous driving"
+  }
+}

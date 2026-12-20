@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2411.12786",
+  "doi": null,
+  "title": "Off-policy estimation with adaptively collected data: the power of online learning",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "3614d09e72d02800a03ca628",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2411.12786v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2411.12786v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2411.12786",
+  "source_sha256": "fe73bdbac52f4fba1421696881844e10cc265c8b12ee7f11a654c620387d9926",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "AIPW estimators with adaptively collected data",
+    "motivation": "Aim to minimize the sequentially weighted estimation error"
+  }
+}

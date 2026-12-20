@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2406.14743",
+  "doi": null,
+  "title": "A General Online Algorithm for Optimizing Complex Performance Metrics",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "48c75950974433e8c5000cdc",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2406.14743v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.14743v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.14743",
+  "source_sha256": "7ceac530ff30bb699c34c4807da26fac02c38132b5885888805dedf0fd7fa7e3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a general online algorithm for maximizing performance metrics in binary, multi-class, and multi-label classification problems.",
+    "research_problem": "A general online algorithm for classification problems",
+    "motivation": "to optimize performance metrics",
+    "methodology": "A general online algorithm",
+    "key_findings": "The algorithm achieves $mathcalO(fracln nn)$ regret for concave and smooth metrics"
+  }
+}

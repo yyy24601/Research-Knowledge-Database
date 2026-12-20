@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2402.11317",
+  "doi": null,
+  "title": "Debiased Offline Representation Learning for Fast Online Adaptation in Non-stationary Dynamics",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "454b15d1402b61ab677d776c",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2402.11317v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.11317v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.11317",
+  "source_sha256": "5c11fdebf44c0f81613e0070468628c8d7237f05304461fcf1e823a90f5e7f46",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel approach to learning adaptive policies in offline settings.",
+    "research_problem": "Learning such adaptable policies in offline settings",
+    "research_question": "A novel approach called Debiased Offline Representation for Fast Online Adaptation",
+    "motivation": "to improve the performance of reinforcement learning",
+    "novelty": "A novel approach called Debiased Offline Representation for Fast Online Adaptation",
+    "key_insight": "Debiased Offline Representation for Fast Online Adaptation",
+    "contributions": "Debiased Offline Representation for Fast Online Adaptation",
+    "methodology": "DEBASED Offline Representation for Fast Online Adaptation",
+    "key_findings": "A novel approach called Debiased Offline Representation for Fast Online Adaptation"
+  }
+}

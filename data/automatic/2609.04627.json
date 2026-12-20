@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2609.04627",
+  "doi": "10.1007/978-3-031-73464-9_5",
+  "title": "Leveraging Imperfect Restoration for Data Availability Attack",
+  "year": 2024,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "33662013bce8d86794bdc239",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2609.04627v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.04627v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.04627",
+  "source_sha256": "e7fcf55c7f7d2cf825a5e2129e96aa72b77ef786ed83351b1b68a85840064e54",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel poisoning method aiming to preserve high image quality while achieving strong poisoning effects.",
+    "motivation": "to protect image quality",
+    "research_gap": "CUDA's effectiveness against SSL"
+  }
+}
