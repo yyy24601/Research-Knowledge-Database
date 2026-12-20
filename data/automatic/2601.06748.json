@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2601.06748",
+  "doi": null,
+  "title": "On-the-Fly VLA Adaptation via Test-Time Reinforcement Learning",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "aa97f2aea77452dfb9ccba74",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.06748v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.06748v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.06748",
+  "source_sha256": "b076cca236ec89a247c4c70b0fde0da2372903723fb218cde1bbaaeb9e36ba3d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for on-the-fly policy adaptation during inference.",
+    "motivation": "to improve on-the-fly policy adaptation during inference",
+    "novelty": "TT-VLA provides on-the-fly policy adaptation during inference",
+    "contributions": "TT-VLA provides a principled step toward self-improving, deployment-ready VLAs"
+  }
+}

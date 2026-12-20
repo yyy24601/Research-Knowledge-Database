@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.01639",
+  "doi": null,
+  "title": "Learning to Draft: Adaptive Speculative Decoding with Reinforcement Learning",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "a61ef2047957a973f54e0a6c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.01639v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.01639v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.01639",
+  "source_sha256": "af5dd1eed2714d51ba48dae61bb50cff06acc1c424af0035eb55c8eec55053a8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Speculative decoding accelerates large language model inference"
+  }
+}

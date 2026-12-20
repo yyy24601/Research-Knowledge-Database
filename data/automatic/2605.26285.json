@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2605.26285",
+  "doi": null,
+  "title": "Two-Parameter Flows for Learning Population Dynamics of Physical Systems",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "a5bc1c244f119f56a761f1f6",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.26285v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.26285v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.26285",
+  "source_sha256": "ef53d99c1524d4b07696c3bd74927a071307825826fba9a7a4f27993c7542fcc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn dynamics of high-dimensional probability densities over time using unlabeled samples",
+    "key_findings": "The resulting dynamics are unique and inherit regularity from the sampling-time transports"
+  }
+}

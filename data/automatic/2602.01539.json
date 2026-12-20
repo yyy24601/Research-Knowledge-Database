@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.01539",
+  "doi": null,
+  "title": "MAGIC: A Co-Evolving Attacker-Defender Adversarial Game for Robust LLM Safety",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "a5ac9b6d1e01660e666bf18e",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.01539v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.01539v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.01539",
+  "source_sha256": "51798fe2c3caebfd5729af40bd7f6d8aaaa97051e81fd36fef61c8f30117f88d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to provide insights into a more robust game equilibrium"
+  }
+}

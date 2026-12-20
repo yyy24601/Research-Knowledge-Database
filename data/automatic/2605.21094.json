@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2605.21094",
+  "doi": null,
+  "title": "UOTIP: Unbalanced Optimal Transport Map for Unpaired Inverse Problems",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "a672570fc059b35c13da8a77",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.21094v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.21094v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.21094",
+  "source_sha256": "99f11ef6e88852168fee124f7ca68390cbd7e9b8825a39671f7303a108ac4678",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Unpaired Image Inverse Problems",
+    "research_question": "We investigate unpaired image inverse problems",
+    "motivation": "To solve unpaired image inverse problems",
+    "key_insight": "Unbalanced Optimal Transport Map for Inverse Problems",
+    "contributions": "A novel inverse problem solver based on Unbalanced Optimal Transport",
+    "methodology": "A novel inverse problem solver based on Unbalanced Optimal Transport"
+  }
+}

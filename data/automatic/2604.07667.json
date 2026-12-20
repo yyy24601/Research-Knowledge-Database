@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2604.07667",
+  "doi": null,
+  "title": "From Debate to Decision: Conformal Social Choice for Safe Multi-Agent Deliberation",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "ab08db722e20c3b9613d3b89",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.07667v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.07667v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.07667",
+  "source_sha256": "f663cdcd0c002e296c96db8238f7ee1d3adca1006be9e8f32fa1b510aae431e1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "Conformal Social Choice makes its failures actionable"
+  }
+}

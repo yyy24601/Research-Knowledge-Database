@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2509.08093",
+  "doi": null,
+  "title": "Evolution and compression in LLMs: On the emergence of human-aligned categorization",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "a5739d61c378678080b53597",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2509.08093v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.08093v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.08093",
+  "source_sha256": "bf141f6752330902e455152d0f1e1330992df568843e8ddce6aa5a795aa80565",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We investigate the evolution of pseudo color-naming systems in large language models.",
+    "research_problem": "The existence of human-aligned semantic categories in large language models",
+    "motivation": "to explore the human-aligned semantic categories",
+    "conclusion": "We find that large language models can evolve efficient human-aligned semantic systems via the same fundamental principle that underlies semantic efficiency in humans.",
+    "key_insight": "Large language models (LLMs) are not trained for this objective",
+    "methodology": "Iterated in-context language learning",
+    "key_findings": "Large language models (LLMs) are not trained for this objective"
+  }
+}

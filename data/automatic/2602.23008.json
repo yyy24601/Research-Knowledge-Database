@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2602.23008",
+  "doi": null,
+  "title": "Exploratory Memory-Augmented LLM Agent via Hybrid On- and Off-Policy Optimization",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "a9978aad16df40440b3fc5ee",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.23008v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.23008v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.23008",
+  "source_sha256": "1762518665c6cb010ac22946d9b2fab27e79c34d635c7c28c6a6ace7ca8b22b1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Exploratory Memory-Augmented On- and Off-Policy Optimization",
+    "research_question": "Exploratory Memory-Augmented On- and Off-Policy Optimization",
+    "motivation": "Exploratory Memory-Augmented On- and Off-Policy Optimization",
+    "novelty": "Exploratory Memory-Augmented On- and Off-Policy Optimization",
+    "conclusion": "Exploratory Memory-Augmented On- and Off-Policy Optimization",
+    "research_gap": "Exploratory Memory-Augmented On- and Off-Policy Optimization",
+    "key_insight": "Exploratory Memory-Augmented On- and Off-Policy Optimization",
+    "contributions": "Exploratory Memory-Augmented On- and Off-Policy Optimization",
+    "methodology": "Exploratory Memory-Augmented On- and Off-Policy Optimization",
+    "key_findings": "Exploratory Memory-Augmented On- and Off-Policy Optimization"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.18724",
+  "doi": null,
+  "title": "Task-Aware Exploration via a Predictive Bisimulation Metric",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "a76c88dab765e9ae4b0f42ed",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.18724v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.18724v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.18724",
+  "source_sha256": "e4f52d3e715f7a91125db89ad639d5b73c8e0440838d228874395fc2c7fd2fcc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To bridge the gap between task-relevant representations and exploration",
+    "conclusion": "TEB achieves superior exploration ability and outperforms recent baselines",
+    "key_findings": "TEB achieves superior exploration ability and outperforms recent baselines"
+  }
+}

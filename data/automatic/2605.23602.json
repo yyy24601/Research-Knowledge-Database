@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2605.23602",
+  "doi": null,
+  "title": "GlowGS: Generative Semantic Feature Learning for 3D Gaussian Splatting in Nighttime Glow Scenes",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "a57ec2810ad9dc2f936faeb7",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.23602v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.23602v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.23602",
+  "source_sha256": "905d690381f0a126032214ccfa3c038cd3daee94aad8312abf4389889fac0e0e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel approach to the problem of generating novel 3D views in glow regions.",
+    "research_problem": "The lack of structural features in 3DGS renderings",
+    "research_question": "The lack of structural features in 3DGS",
+    "motivation": "To address the problem of missing structural cues for splatting-based reconstruction.",
+    "novelty": "A novel approach to generating semantically accurate 3D views",
+    "key_insight": "A diffusion model and a Vision Foundation Model",
+    "contributions": "A novel approach to generating semantically accurate 3D views",
+    "methodology": "A diffusion model and a Vision Foundation Model",
+    "key_findings": "A novel approach to generating semantically accurate 3D views"
+  }
+}

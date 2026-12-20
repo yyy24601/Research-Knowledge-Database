@@ -1,0 +1,42 @@
+{
+  "arxiv_id": "2601.07470",
+  "doi": null,
+  "title": "Learning How to Remember: A Meta-Cognitive Management Method for Structured and Transferable Agent Memory",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "domain-generalization",
+    "transfer-learning",
+    "transferability-estimation"
+  ],
+  "paper_id": "a77b0342269370555ac35c03",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.07470v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.07470v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.07470",
+  "source_sha256": "bdbbab9d381dcc73207d42e82bd7193673292cdfbf4c9a50a48bcf932f5e18a7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A meta-cognitive memory abstraction method that decouples task execution from memory management.",
+    "research_problem": "Meta-Cognitive Memory Abstraction method",
+    "research_question": "Meta-Cognitive Memory Abstraction method",
+    "motivation": "A new method for learning memory abstraction",
+    "novelty": "Meta-Cognitive Memory Abstraction method",
+    "conclusion": "Meta-Cognitive Memory Abstraction method",
+    "research_gap": "A meta-cognitive memory absorption method",
+    "key_insight": "Meta-Cognitive Memory Abstraction method",
+    "contributions": "Meta-Cognitive Memory Abstraction method",
+    "methodology": "Meta-Cognitive Memory Abstraction method",
+    "key_findings": "Meta-Cognitive Memory Abstraction method"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2510.00419",
+  "doi": null,
+  "title": "Learning a Zeroth-Order Optimizer for Fine-Tuning LLMs",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "a596107653b7e2994947db01",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2510.00419v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.00419v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.00419",
+  "source_sha256": "8d9f70ee77a095b8948143f23634b3b57469ab42563e51feebafb1be9dd5033a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to scale learning to learn"
+  }
+}

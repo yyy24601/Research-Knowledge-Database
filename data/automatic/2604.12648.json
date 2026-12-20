@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2604.12648",
+  "doi": null,
+  "title": "TimeSAF: Towards LLM-Guided Semantic Asynchronous Fusion for Time Series Forecasting",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "a54f5e17b0edd94114e776cf",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.12648v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.12648v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.12648",
+  "source_sha256": "6643e26874aee8fd19af9c4a3ffd08734d725e70b37a6546aa7c6d523974a812",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "TimeSAF is a new framework based on hierarchical asynchronous fusion.",
+    "motivation": "A new framework based on hierarchical asynchronous fusion"
+  }
+}

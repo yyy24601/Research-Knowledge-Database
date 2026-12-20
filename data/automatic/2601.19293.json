@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2601.19293",
+  "doi": null,
+  "title": "Reinforced Rate Control for Neural Video Compression via Inter-Frame Rate-Distortion Awareness",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "a938ca485daf6cd46870918d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.19293v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.19293v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.19293",
+  "source_sha256": "2a996dd42620f42ebe1cb89c49dd07fae4fc9426f9dd5cd088bbd39baeb45316",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a reinforcement-learning-based rate control framework that combines frame-by-frame sequential decision-making with coding parameters to achieve a single step, independent of group of pictures structure.",
+    "research_problem": "rate control remains a significant challenge due to complex temporal dependencies",
+    "motivation": "A reinforcement-learning-based rate control framework",
+    "novelty": "RL-based rate control framework",
+    "research_gap": "RL-based rate control framework",
+    "key_insight": "Reinforcement-learning (RL)-based rate control framework",
+    "contributions": "A reinforcement-learning-based rate control framework",
+    "methodology": "Reinforcement-learning (RL)-based rate control framework"
+  }
+}

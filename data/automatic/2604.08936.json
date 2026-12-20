@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2604.08936",
+  "doi": null,
+  "title": "M-IDoL: Information Decomposition for Modality-Specific and Diverse Representation Learning in Medical Foundation Model",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing",
+    "representation-learning"
+  ],
+  "paper_id": "a99863868a45c9dda0399d07",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.08936v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.08936v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.08936",
+  "source_sha256": "073a4044e1a2a1caf7c67dcd313506f53ac39e7730143e1a264f29c104deaee3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn universal representations from multimodal medical images"
+  }
+}

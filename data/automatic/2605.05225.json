@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2605.05225",
+  "doi": null,
+  "title": "MACS: Modality-Aware Capacity Scaling for Efficient Multimodal MoE Inference",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "aa8021eaf678988156bf3d46",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.05225v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.05225v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.05225",
+  "source_sha256": "be72642879539f11d438a3ef093115608670e2072ec97769623768fde5d72e64",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "MACS is a training-free inference framework for multimodal inference.",
+    "motivation": "to address two unique challenges",
+    "novelty": "MACS significantly outperforms existing methods on various multimodal benchmarks",
+    "key_findings": "MACS significantly outperforms existing methods on various multimodal benchmarks"
+  }
+}

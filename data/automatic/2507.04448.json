@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2507.04448",
+  "doi": null,
+  "title": "Transfer Learning in Infinite Width Feature Learning Networks",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "aabe02f88d26652858ad26d8",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2507.04448v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.04448v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.04448",
+  "source_sha256": "5ecc67b8a35cba66992b11f8e0401f703c6a5638f9fd68e6201b0cda7ad01c99",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "contributions": "Transfer learning in infinitely wide neural networks"
+  }
+}

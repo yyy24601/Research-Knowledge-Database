@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.14486",
+  "doi": null,
+  "title": "Revisiting the Platonic Representation Hypothesis: An Aristotelian View",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "a5d6490e4d07947eeaeaeaa2",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.14486v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.14486v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.14486",
+  "source_sha256": "1f33a7a60734b6bb63a7d84e0a2ace068fddfff6720707314d60a537dee23094",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose the Aristotelian Representation Hypothesis that representations in neural networks are converging to shared local neighborhood relationships.",
+    "methodology": "A permutation-based null-calibration framework"
+  }
+}

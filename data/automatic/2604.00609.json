@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2604.00609",
+  "doi": null,
+  "title": "TALENT: Target-aware Efficient Tuning for Referring Image Segmentation",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "aa66525d8c63d5352c51ba24",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.00609v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.00609v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.00609",
+  "source_sha256": "913d280884f2eeb723aa1daf4067c3c12b48c3908d0f79a039f9a0400d3fdfea",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "target-aware efficient tuning for PET-based RIS",
+    "research_question": "target-aware efficient tuning for PET-based RIS",
+    "motivation": "target-aware efficient tuning for PET-based RIS",
+    "conclusion": "TALENT outperforms existing methods across various metrics",
+    "research_gap": "target-aware efficient tuning for PET-based RIS",
+    "key_insight": "target-aware efficient tuning for PET-based RIS",
+    "contributions": "Target-aware efficient tuning for PET-based RIS",
+    "methodology": "target-aware efficient tuning for PET-based RIS",
+    "key_findings": "Target-aware Learning Mechanism"
+  }
+}

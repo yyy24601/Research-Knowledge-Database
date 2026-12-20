@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.13685",
+  "doi": null,
+  "title": "AuTAgent: A Reinforcement Learning Framework for Tool-Augmented Audio Reasoning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "a9d0496ef491eec0c50afcb8",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.13685v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.13685v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.13685",
+  "source_sha256": "697c534a93a21c53656e14268964641c3c85114c8d9aa82e83a7d5168aa8894c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "AuTAgent complements the representation bottleneck of large audio language models by providing verifiable acoustic evidence"
+  }
+}

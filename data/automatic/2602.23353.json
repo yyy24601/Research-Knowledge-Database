@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.23353",
+  "doi": null,
+  "title": "SOTAlign: Semi-Supervised Alignment of Unimodal Vision and Language Models via Optimal Transport",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "ab54bd52d3043072dffd8135",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.23353v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.23353v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.23353",
+  "source_sha256": "33e0ac5302b70151b64756a3160c6a5ea76f038fce723578c049fc22e6a4a586",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn robust joint embeddings"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2609.17010",
+  "doi": null,
+  "title": "ThinkFlow: Self-Evolving Probabilistic Latent Memory for Lifelong Conversational Agents",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "a6fa932c8f523e087230384f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2609.17010v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.17010v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.17010",
+  "source_sha256": "22562136dd0d31eb4bc3c0b99659706ea832c529789368105a5ab365a28611b3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Textual memory pipelines suffer from a severe information bottleneck",
+    "motivation": "to improve lifelong conversational agents' cognitive abilities"
+  }
+}

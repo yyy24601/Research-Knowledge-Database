@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2601.08000",
+  "doi": null,
+  "title": "Reasoning over Precedents Alongside Statutes: Case-Augmented Deliberative Alignment for LLM Safety",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "aa6c4c5d7f8b103def175df8",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.08000v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.08000v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.08000",
+  "source_sha256": "15bb915d2f827d6f706af32c09719fcbed9e4174a01e56964cf008037ba24884",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose CADA, a case-augmented deliberative alignment method for large language models utilizing reinforcement learning on self-generated safety reasoning chains.",
+    "research_problem": "Ensuring that Large Language Models adhere to safety principles without refusing benign requests",
+    "research_question": "Identifying explicit codes inconsistently improves harmlessness and systematically degrades helpfulness",
+    "motivation": "To improve safety while maintaining helpfulness",
+    "novelty": "Using case-augmented reasoning instead of code-like safety rules improves harmlessness and degrades helpfulness"
+  }
+}

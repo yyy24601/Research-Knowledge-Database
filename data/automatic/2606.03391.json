@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2606.03391",
+  "doi": null,
+  "title": "When Model Merging Breaks Routing: Training-Free Calibration for MoE",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing",
+    "model-merging"
+  ],
+  "paper_id": "aa34bc152f5d2b40252dcc0d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.03391v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.03391v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.03391",
+  "source_sha256": "6958f84ee25ff5f55b7359efb50a06a7d9555a4df8adc741d3199f6394e2bb7c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to consolidate the capabilities of multiple LLMs without retraining",
+    "novelty": "Hessian-Aware Router Calibration",
+    "conclusion": "Hessian-Aware Router Calibration",
+    "key_insight": "Hessian-Aware Router Calibration",
+    "contributions": "Hessian-Aware Router Calibration",
+    "methodology": "Hessian-Aware Router Calibration"
+  }
+}

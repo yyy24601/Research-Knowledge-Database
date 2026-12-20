@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2503.16251",
+  "doi": null,
+  "title": "RESFL: An Uncertainty-Aware Framework for Responsible Federated Learning by Balancing Privacy, Fairness and Utility",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "a559eda6b7b89688160aa2ff",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2503.16251v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.16251v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.16251",
+  "source_sha256": "6f297cfad1c42317cafc3fd8513f2c9e305ed530c4c77b333f74642d207cb0eb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "RESFL is an integrated framework that jointly improves the privacy-fairness trade-off in FL-based object detection.",
+    "motivation": "to improve object detection"
+  }
+}

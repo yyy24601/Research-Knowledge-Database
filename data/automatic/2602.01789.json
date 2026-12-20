@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.01789",
+  "doi": null,
+  "title": "RFS: Reinforcement Learning with Residual Flow Steering for Dexterous Manipulation",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "ab293afb1119be85071c1e97",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.01789v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.01789v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.01789",
+  "source_sha256": "77836e7fbf4b6fd97f39132ad1ca4613307496e74731a77913bb1592a1a4a4a7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to adapt pretrained policies",
+    "conclusion": "Reducing the global exploration benefits of pretraining",
+    "key_findings": "Reducing the global exploration benefits of pretraining"
+  }
+}

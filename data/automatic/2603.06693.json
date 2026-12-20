@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2603.06693",
+  "doi": null,
+  "title": "Soft Equivariance Regularization for Invariant Self-Supervised Learning",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "a7dbf642bb442ca71a12dee3",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.06693v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.06693v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.06693",
+  "source_sha256": "2f19ab92ca7be81b80c198533867641afb4d83cd0c941ffd556bf7ee0c89e3dd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "Soft Equivariance Regularization (SER) improves ImageNet-1k linear evaluation",
+    "conclusion": "Soft Equivariance Regularization (SER) improves ImageNet-1k linear evaluation",
+    "contributions": "Soft Equivariance Regularization (SER)",
+    "key_findings": "Soft Equivariance Regularization (SER)"
+  }
+}

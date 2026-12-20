@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2605.06238",
+  "doi": null,
+  "title": "Band Together: Untargeted Adversarial Training with Multimodal Coordination against Evasion-based Promotion Attacks",
+  "year": 2026,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "ab209022647f3ad4f10d5252",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.06238v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.06238v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.06238",
+  "source_sha256": "b87383b55362bed20e6fcd29563f0e8c5118534e62c693dd5946e79539184a93",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Untargeted Adversarial Training with Multimodal Coordination",
+    "research_question": "Untargeted Adversarial Training with Multimodal Coordination",
+    "novelty": "Untargeted Adversarial Training with Multimodal Coordination",
+    "conclusion": "Untargeted Adversarial Training with Multimodal Coordination",
+    "research_gap": "evasion-based promotion attacks",
+    "key_insight": "Untargeted Adversarial Training with Multimodal Coordination",
+    "contributions": "Untargeted Adversarial Training with Multimodal Coordination",
+    "key_findings": "Untargeted Adversarial Training with Multimodal Coordination"
+  }
+}

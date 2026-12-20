@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2601.11865",
+  "doi": null,
+  "title": "CTPD: Cross Tokenizer Preference Distillation",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "aa12a6e2cb826ab3a146ff29",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.11865v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.11865v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.11865",
+  "source_sha256": "49ed9e6a544310d70962ef1eceb0a64a575181ab204e03de0095edfbafed8686",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new framework for transferring preference information between teacher and student models.",
+    "research_problem": "Cross-Tokenizer Preference Distillation",
+    "motivation": "to address the incompatibility of tokenization schemes between teacher and student models",
+    "conclusion": "Cross-Tokenizer Preference Distillation",
+    "research_gap": "Incompatibility of tokenization schemes between teacher and student models",
+    "key_insight": "Cross-Tokenizer Preference Distillation",
+    "contributions": "Cross-Tokenizer Preference Distillation",
+    "methodology": "Cross-Tokenizer Preference Distillation",
+    "key_findings": "Cross-Tokenizer Preference Distillation"
+  }
+}

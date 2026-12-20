@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.01179",
+  "doi": null,
+  "title": "Rethinking the Flow-Based Gradual Domain Adaptation: A Semi-Dual Optimal Transport Perspective",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "distribution-alignment",
+    "domain-adaptation"
+  ],
+  "paper_id": "a8759ec6029327eeaa4df42c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.01179v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.01179v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.01179",
+  "source_sha256": "6c7be682603cf308f2adc5f5a1aa6d91cc3c2d2489d2cd3df9e09dc083646fcf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_gap": "A novel GDA training framework",
+    "key_insight": "A novel GDA training framework",
+    "methodology": "A novel GDA training framework"
+  }
+}

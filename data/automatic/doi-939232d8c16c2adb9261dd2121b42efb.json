@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/ijcnn64981.2025.11227370",
+  "title": "A Clustering-based Sample Selection Method for Improving Replay Buffer Quality in Continual Self-Supervised Learning",
+  "year": 2025,
+  "venue": "IJCNN",
+  "ccf": "C",
+  "icore": "B",
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "c4b1f40d81f264a6d159ba6d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://openalex.org/W4416252185",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4416252185",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4416252185",
+  "source_sha256": "cb338f3e942308bf56947ce2437fbbde2ded3b6205ce8d1c222addfaceb4f591",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A clustering-based sample selection method for a replay buffer",
+    "research_question": "A clustering-based sample selection method for a replay buffer",
+    "motivation": "to improve the performance of the continual Self-Supervised Learning",
+    "novelty": "A clustering-based sample selection method for a replay buffer",
+    "conclusion": "A clustering-based sample selection method for a replay buffer",
+    "key_insight": "Clustering-based sample selection method for a replay buffer",
+    "contributions": "Clustering-based sample selection method for a replay buffer",
+    "methodology": "Clustering-based sample selection method for a replay buffer",
+    "key_findings": "A clustering-based sample selection method for a replay buffer"
+  }
+}
