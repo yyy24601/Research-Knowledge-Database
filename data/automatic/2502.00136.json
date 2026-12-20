@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2502.00136",
+  "doi": null,
+  "title": "A Checks-and-Balances Framework for Context-Aware Ethical AI Alignment",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "42efb98dc9bcf76bac0e3fe3",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2502.00136v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.00136v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.00136",
+  "source_sha256": "79c94d54b5c97f88b23822f693d3b973527d6fa7014495f02d6625b7a336097b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A self-supervised learning pipeline that maps emotions to linguistic behaviors.",
+    "research_problem": "Emotions to linguistic behaviors",
+    "research_question": "Emotions to linguistic behaviors",
+    "motivation": "Emotions to shape behaviors",
+    "contributions": "Emotions are regulated to shape behaviors",
+    "key_findings": "A self-supervised learning pipeline that maps emotions to linguistic behaviors"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2411.13730",
+  "doi": null,
+  "title": "Replicable Online Learning",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "3630375a37b8bd483e0b7bd2",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2411.13730v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2411.13730v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2411.13730",
+  "source_sha256": "7fda6bd9a405cfc6e3f5e7d154d7daec65a0b4309b7a0a7d2a6d7bf387ecf631",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an adversarially replicable online learning algorithm for online linear optimization and the experts problem."
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2602.00862",
+  "doi": null,
+  "title": "Towards Multiscale Graph-based Protein Learning with Geometric Secondary Structural Motifs",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "graph-learning",
+    "representation-learning"
+  ],
+  "paper_id": "3b5582c1635517f60b122b36",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2602.00862v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.00862v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.00862",
+  "source_sha256": "664d92034c7bc999d26e9e18d129a5e314e084cde7e11f9338817e8bd620c6b3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a multiscale graph-based learning framework for protein structures.",
+    "research_problem": "A multiscale graph-based learning framework tailored to proteins",
+    "motivation": "A multiscale graph-based learning framework for protein structures",
+    "research_gap": "A hierarchical graph-based learning framework for protein structures",
+    "key_insight": "A multiscale graph-based learning framework tailored to proteins",
+    "contributions": "A multiscale graph-based learning framework tailored to proteins",
+    "methodology": "A hierarchical graph-based learning framework"
+  }
+}

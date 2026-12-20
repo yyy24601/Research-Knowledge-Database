@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2603.18157",
+  "doi": null,
+  "title": "Learning-Augmented Algorithms for $k$-median via Online Learning",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "3d9e0704ccbac006a06630f0",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2603.18157v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.18157v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.18157",
+  "source_sha256": "5c39eb7569a36014ff1d653124c993947cf188f57d132ac29312ff0826b12546",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel model for learning-augmented algorithms inspired by online learning",
+    "research_question": "A novel model for learning-augmented algorithms inspired by online learning",
+    "motivation": "A novel model for learning-augmented algorithms inspired by online learning",
+    "novelty": "A novel model for learning-augmented algorithms inspired by online learning",
+    "research_gap": "A novel model for learning-augmented algorithms inspired by online learning",
+    "key_insight": "A novel model for learning-augmented algorithms inspired by online learning",
+    "contributions": "A novel model for learning-augmented algorithms inspired by online learning",
+    "methodology": "A novel model for learning-augmented algorithms inspired by online learning"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2509.16781",
+  "doi": null,
+  "title": "MoRoVoc: A Large Dataset for Geographical Variation Identification of the Spoken Romanian Language",
+  "year": 2025,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "3901543d7f4b9b4b9683ad71",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2509.16781v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.16781v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.16781",
+  "source_sha256": "4ec60b3ef0b7608df97dabc5af7af32e1518feedb19461ab9b8ca9e67be37acd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A multi-target adversarial training framework for speech models",
+    "research_question": "A multi-target adversarial training framework for speech models",
+    "motivation": "A multi-target adversarial training framework for speech models",
+    "key_insight": "A multi-target adversarial training framework for speech models",
+    "contributions": "A multi-target adversarial training framework for speech models",
+    "methodology": "A multi-target adversarial training framework for speech models",
+    "key_findings": "A multi-target adversarial training framework for speech models"
+  }
+}

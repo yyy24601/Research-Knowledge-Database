@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2501.03074",
+  "doi": null,
+  "title": "AIF-SFDA: Autonomous Information Filter-driven Source-Free Domain Adaptation for Medical Image Segmentation",
+  "year": 2025,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "domain-adaptation",
+    "information-theory"
+  ],
+  "paper_id": "3094bb901c4ed2cced880a93",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2501.03074v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.03074v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.03074",
+  "source_sha256": "187c2d87988746efa1635de5f10d110551fe31ff2bcbb4a2f7ca5cd57cab4e34",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Autonomous Information Filter-driven Source-free Domain Adaptation",
+    "motivation": "to overcome domain shifts",
+    "conclusion": "AIF-SFDA can overcome domain shifts relying solely on target data",
+    "key_insight": "Autonomous Information Filter-driven Source-free Domain Adaptation",
+    "contributions": "Autonomous Information Filter-driven Source-free Domain Adaptation",
+    "methodology": "Autonomous Information Filter-driven Source-free Domain Adaptation",
+    "key_findings": "Autonomous Information Filter-driven Source-free Domain Adaptation"
+  }
+}

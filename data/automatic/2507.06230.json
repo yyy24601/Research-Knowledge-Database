@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2507.06230",
+  "doi": null,
+  "title": "Feed-Forward SceneDINO for Unsupervised Semantic Scene Completion",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "36aec96a2994e86c84d12004",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2507.06230v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.06230v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.06230",
+  "source_sha256": "b95d4cc86d6fc0c00bc8a9d03fa5ba215c909dd2749b95fe8835907046358294",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel method for unsupervised scene understanding.",
+    "motivation": "to infer 3D geometry and semantics of a scene from single images",
+    "conclusion": "SceneDINO reaches state-of-the-art segmentation accuracy",
+    "key_findings": "We demonstrate the domain generalization and multi-view consistency of SceneDINO"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.17497",
+  "doi": null,
+  "title": "Retrospective In-Context Learning for Temporal Credit Assignment with Large Language Models",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "34c917d7f8d4223f3fb44506",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2602.17497v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.17497v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.17497",
+  "source_sha256": "d1c6bf5c2d1e4dfc10f97fb03b2fb4dd0828334ede4bd827b360a2bf8fd6fd3a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a retrospective in-context learning framework for temporal credit assignment.",
+    "motivation": "to learn from self-sampled data and sparse environmental feedback"
+  }
+}

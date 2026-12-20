@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2407.01566",
+  "doi": null,
+  "title": "A Parametric Contextual Online Learning Theory of Brokerage",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "33af0784aa9049ee365dad7a",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2407.01566v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.01566v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.01566",
+  "source_sha256": "3ef438bf31a88783eb660b26fb5f667e7a30e68bdb2359fe7d590c63b14d76ac",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We design algorithms for the online learning problem of brokerage between traders.",
+    "motivation": "to learn a learning problem",
+    "methodology": "A trading problem of brokerage between traders"
+  }
+}

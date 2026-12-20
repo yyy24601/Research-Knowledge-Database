@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2503.05431",
+  "doi": null,
+  "title": "Quantum-PEFT: Ultra parameter-efficient fine-tuning",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "3ccc164149599a49eaba50e7",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.05431v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.05431v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.05431",
+  "source_sha256": "576890e0697b139f8c90a7dd9f5428b7d704547661a18b2453fcd33d444e90cf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Quantum-PEFT leverages quantum computations for parameter-efficient fine-tuning.",
+    "research_problem": "Parameter-Efficient Fine-Tuning",
+    "research_question": "Parameter-Efficient Fine-Tuning",
+    "motivation": "Parameter-Efficient Fine-Tuning"
+  }
+}

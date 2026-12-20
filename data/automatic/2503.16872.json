@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2503.16872",
+  "doi": null,
+  "title": "Lie Detector: Unified Backdoor Detection via Cross-Examination Framework",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "364a23eef80b5c2857c88c91",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.16872v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.16872v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.16872",
+  "source_sha256": "f1adff889b1102bea2be0ba1140672965eb986cd3b653abffa67ee4c8e26a1c1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A unified backdoor detection framework in the semi-honest setting",
+    "motivation": "to improve detection accuracy",
+    "key_insight": "A unified backdoor detection framework in the semi-honest setting",
+    "methodology": "A unified backdoor detection framework in the semi-honest setting"
+  }
+}

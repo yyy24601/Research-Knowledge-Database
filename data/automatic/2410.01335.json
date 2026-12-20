@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2410.01335",
+  "doi": null,
+  "title": "Layer Swapping for Zero-Shot Cross-Lingual Transfer in Large Language Models",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "41cfabdc6ffd92d2b4938bfd",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2410.01335v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.01335v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.01335",
+  "source_sha256": "c5219fc7e365ad45d25ae4d307e90f458d55bcc868614c8d190abc2623537cf4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve the accuracy of large language models"
+  }
+}

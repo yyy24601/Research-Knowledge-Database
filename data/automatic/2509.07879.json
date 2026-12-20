@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2509.07879",
+  "doi": null,
+  "title": "Active Membership Inference Test (aMINT): Enhancing Model Auditability with Multi-Task Learning",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "475b81096b6cb6b64add0b7e",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2509.07879v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.07879v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.07879",
+  "source_sha256": "d7845018d6f00b1ae2b31936df76a8acb5e0167cbf057b2b7b1a2e12a3d57914",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the accuracy of neural networks"
+  }
+}

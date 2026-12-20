@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2510.19487",
+  "doi": null,
+  "title": "Towards Single-Source Domain Generalized Object Detection via Causal Visual Prompts",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "domain-generalization"
+  ],
+  "paper_id": "3c5ad192c1b6c730924646db",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2510.19487v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.19487v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.19487",
+  "source_sha256": "9a14365188bf690e42e9c1af491dd0490a8c67943d4ce97c64bc85a8af332b15",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose the Cauvis (Causal Visual Prompts) method to address the problem of over-reliance on simplistic classification features and over-reliance on essential domain-invariant representations.",
+    "research_problem": "Cauvis (Causal Visual Prompts) method",
+    "research_question": "Cauvis (Causal Visual Prompts) method",
+    "contributions": "Cauvis (Causal Visual Prompts) method"
+  }
+}

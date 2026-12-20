@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2509.19332",
+  "doi": null,
+  "title": "Quantifying Compositionality of Classic and State-of-the-Art Embeddings",
+  "year": 2025,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "39fcc9e06968104eb4143bb5",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2509.19332v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.19332v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.19332",
+  "source_sha256": "19a3392f3074beb2aa3575d7535b1fe37d85e2a192defa25596536846672ff5e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A two-step, generalized evaluation of additive compositionality.",
+    "motivation": "To quantify the additive compositionality"
+  }
+}

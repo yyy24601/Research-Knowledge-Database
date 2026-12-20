@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2504.14025",
+  "doi": null,
+  "title": "Large Language Bayes",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "3f7a36cb7b1d7057aaeaaea7",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2504.14025v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.14025v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.14025",
+  "source_sha256": "e02398a47e5de228db4a4b1ed2e6c7e605457d8b3aacaaf2fc2097bb8b47a729",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A large language model and probabilistic programming language",
+    "research_question": "A challenging inference problem",
+    "motivation": "A large language model and probabilistic programming language",
+    "novelty": "A large language model and probabilistic programming language",
+    "conclusion": "A probabilistic Bayesian model with a large language model and probabilistic programming language",
+    "key_insight": "A large language model and probabilistic programming language",
+    "methodology": "A large language model and probabilistic programming language",
+    "key_findings": "A large language model and probabilistic programming language"
+  }
+}

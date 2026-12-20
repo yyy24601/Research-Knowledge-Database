@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2506.09940",
+  "doi": null,
+  "title": "The Sample Complexity of Online Strategic Decision Making with Information Asymmetry and Knowledge Transportability",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "369ea2ce1e8593f72c00d3df",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2506.09940v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.09940v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.09940",
+  "source_sha256": "d330960531da71f5742bd59462c4e20960cab50279997ab3d6a7688a0d902395",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A sample-efficient algorithm for learning about confounders in reinforcement learning.",
+    "research_question": "A fundamental question in online learning",
+    "motivation": "to explore a fundamental question in online learning",
+    "contributions": "A sample-efficient algorithm",
+    "methodology": "A sample-efficient algorithm"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2510.12007",
+  "doi": null,
+  "title": "Semi-infinite Nonconvex Constrained Min-Max Optimization",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "4872bdd98362f8953632a42d",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2510.12007v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.12007v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.12007",
+  "source_sha256": "5cea9becb605f5ebf74dd37162297a28ec8060aa429c1459ec1627ca94fc2d1a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel inexact dynamic barrier primal-dual algorithm for nonconvex optimization problems with nonconvex infinite constraints.",
+    "motivation": "A novel inexact dynamic barrier primal-dual algorithm",
+    "novelty": "A novel inexact dynamic barrier primal-dual algorithm",
+    "research_gap": "A novel inexact dynamic barrier primal-dual algorithm",
+    "key_insight": "A novel inexact dynamic barrier primal-dual algorithm",
+    "contributions": "A novel inexact dynamic barrier primal-dual algorithm for nonconvex optimization",
+    "methodology": "A novel inexact dynamic barrier primal-dual algorithm"
+  }
+}

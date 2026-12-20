@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2410.03074",
+  "doi": null,
+  "title": "MetaOOD: Automatic Selection of OOD Detection Models",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "31d120c60120f764a34741a3",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2410.03074v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.03074v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.03074",
+  "source_sha256": "1ed96f9504a23c5eb038808d8bffd0104b2e96e061d2acf7f426448aa52545a0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_findings": "MetaOOD significantly outperforms existing methods and only brings marginal time overhead"
+  }
+}

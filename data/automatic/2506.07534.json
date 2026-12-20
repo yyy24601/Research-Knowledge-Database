@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2506.07534",
+  "doi": null,
+  "title": "Flowing Datasets with Wasserstein over Wasserstein Gradient Flows",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "transfer-learning"
+  ],
+  "paper_id": "32180880fd25f05e5eddd9d9",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2506.07534v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.07534v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.07534",
+  "source_sha256": "969cfb7a4f426d52b26b159fe29c83015188b292f011b9282cef0322fa1e6b3d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a gradient flow structure for labeled datasets and propose a gradient flow structure for labeled datasets.",
+    "motivation": "to design gradient flows on probability distributions"
+  }
+}

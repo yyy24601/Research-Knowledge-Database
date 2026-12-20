@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2506.17796",
+  "doi": null,
+  "title": "SING: SDE Inference via Natural Gradients",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "3cb63a5ecfeed855c397f2e4",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2506.17796v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.17796v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.17796",
+  "source_sha256": "93edf220d6344dfdf450978e0bc7b5c0506fd81b8028aa211fe925601f80bb80",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "SDE Inference via Natural Gradients",
+    "key_insight": "SDE Inference via Natural Gradients"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2510.22451",
+  "doi": null,
+  "title": "GraphTOP: Graph Topology-Oriented Prompting for Graph Neural Networks",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "442a948f62beffbb81f0c092",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2510.22451v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.22451v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.22451",
+  "source_sha256": "c3b2cb887af9c4ba1f2857dbc7c224fbadd6b7f7f50d6ed5acce659da398e32f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a graph prompting framework that effectively adapts pre-trained GNNs to downstream tasks.",
+    "motivation": "to adapt pre-trained GNNs to downstream tasks",
+    "novelty": "We propose the first **Graph** **T**opology-**O**riented **P**rompting framework to effectively adapt pre-trained GNN models for downstream tasks.",
+    "conclusion": "We propose the first **Graph** **T**opology-**O**riented **P**rompting framework to effectively adapt pre-trained GNN models for downstream tasks.",
+    "key_findings": "We propose the first **Graph** **T**opology-**O**riented **P**rompting framework to effectively adapt pre-trained GNN models for downstream tasks."
+  }
+}

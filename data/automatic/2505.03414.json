@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2505.03414",
+  "doi": null,
+  "title": "Enhancing Target-unspecific Tasks through a Features Matrix",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "34f9e70a16e3a378eea56222",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2505.03414v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.03414v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.03414",
+  "source_sha256": "344733798fc7f3f1590d8dd2ef5e9257069e830add9d504051a06a41b267cf9b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel features matrix approach to enhance large Vision-Language Models on target-unspecific tasks.",
+    "research_problem": "A novel Features Matrix (FM) approach designed to enhance Vision-Language Models on target-unspecific tasks",
+    "motivation": "to enhance target-unspecific tasks",
+    "conclusion": "We propose a novel Features Matrix (FM) approach designed to enhance large Vision-Language Models on target-unspecific tasks.",
+    "key_insight": "A novel Features Matrix (FM) approach designed to enhance Vision-Language Models on target-unspecific tasks",
+    "methodology": "A novel Features Matrix (FM) approach designed to enhance Vision-Language Models on target-unspecific tasks",
+    "key_findings": "A novel Features Matrix (FM) approach designed to enhance large Vision-Language Models on target-unspecific tasks"
+  }
+}

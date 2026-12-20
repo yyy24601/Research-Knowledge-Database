@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2504.02264",
+  "doi": null,
+  "title": "MMTL-UniAD: A Unified Framework for Multimodal and Multi-Task Learning in Assistive Driving Perception",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning",
+    "transfer-learning"
+  ],
+  "paper_id": "43470fdceceadf62b0f070fc",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2504.02264v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.02264v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.02264",
+  "source_sha256": "192f2432b21a28da224248e94186027b6ae390f921fb792922a436ecca28c56c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "MMTL-UniAD outperforms state-of-the-art methods across all four tasks"
+  }
+}

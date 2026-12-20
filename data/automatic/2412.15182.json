@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2412.15182",
+  "doi": null,
+  "title": "STRAP: Robot Sub-Trajectory Retrieval for Augmented Policy Learning",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "35625b0e9cb53f8c1bdfbf5d",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2412.15182v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2412.15182v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2412.15182",
+  "source_sha256": "e14cc370948780bc1f24d470a0ce728f2ab38eaa318642ae74b5abb7c80d7d15",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a non-parametric approach to learning policies in a robust fashion.",
+    "motivation": "to learn robust control policies"
+  }
+}

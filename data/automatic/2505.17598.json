@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2505.17598",
+  "doi": null,
+  "title": "One Model Transfer to All: On Robust Jailbreak Prompts Generation against LLMs",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "404a1621147e309d8faaacf3",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2505.17598v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.17598v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.17598",
+  "source_sha256": "7f1535e54a5ee03d8b086c0867b413486ec4b5d88ec82c5901365c11c07ab192",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "ArrAttack is a novel attack method that automatically generates robust jailbreak prompts that bypass defense mechanisms.",
+    "motivation": "to develop a novel attack method",
+    "novelty": "ArrAttack significantly outperforms existing attack strategies",
+    "conclusion": "ArrAttack significantly outperforms existing attack strategies",
+    "key_findings": "ArrAttack significantly outperforms existing attack strategies"
+  }
+}

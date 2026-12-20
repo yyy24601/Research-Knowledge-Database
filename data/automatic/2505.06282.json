@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2505.06282",
+  "doi": "10.1145/3726302.3730007",
+  "title": "InfoNCE is a Free Lunch for Semantically guided Graph Contrastive Learning",
+  "year": 2025,
+  "venue": "SIGIR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "3a570a8649a22322be5927e7",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2505.06282v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.06282v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.06282",
+  "source_sha256": "38bb3c83bf1a5a2961bcd1ec19e1dad2d21ae20b72a99e6127bd058e7d95ee6a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve graph pre-training"
+  }
+}

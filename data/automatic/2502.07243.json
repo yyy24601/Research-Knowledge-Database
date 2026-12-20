@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2502.07243",
+  "doi": null,
+  "title": "Vevo: Controllable Zero-Shot Voice Imitation with Self-Supervised Disentanglement",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "4385341c6487d12390558a0e",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2502.07243v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.07243v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.07243",
+  "source_sha256": "5e719cfa27e585f7c357810c954637798e89e13a5c51cbbd749932783c8e998e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To address challenges in achieving controllable generation, especially in zero-shot scenarios."
+  }
+}

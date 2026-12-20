@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2502.08696",
+  "doi": null,
+  "title": "Scalable Discrete Diffusion Samplers: Combinatorial Optimization and Statistical Physics",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "31676d4f6b17dc45cbf1af63",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2502.08696v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.08696v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.08696",
+  "source_sha256": "1e010f625d4acd686b1d42f55450928b1ba8b202110f67e65bfec2514cf56915",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Learning to sample from complex unnormalized distributions over discrete domains",
+    "motivation": "to overcome memory scaling limitations",
+    "key_insight": "We introduce two novel training methods for discrete diffusion samplers",
+    "contributions": "Learning to sample from complex unnormalized distributions over discrete domains",
+    "methodology": "SN-NIS and Neural Markov Chain Monte Carlo"
+  }
+}

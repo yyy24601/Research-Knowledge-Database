@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2506.01728",
+  "doi": null,
+  "title": "Principled Data Augmentation for Learning to Solve Quadratic Programming Problems",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "392085dccb48caaab38af37f",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2506.01728v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.01728v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.01728",
+  "source_sha256": "793cfa94b6fba5fcda54382ce9568c69ec05810749159c3d7c4abee5c778e380",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A principled approach to data augmentation for linear and quadratic optimization.",
+    "research_problem": "Learning-to-optimize methods for linear or quadratic programs",
+    "research_question": "A principled approach to data augmentation tailored for QPs via MPNNs",
+    "motivation": "to improve generalization in supervised scenarios",
+    "novelty": "A principled approach to data augmentation tailored for QPs via MPNNs",
+    "conclusion": "We introduce a principled approach to data augmentation tailored for QPs via MPNNs.",
+    "key_insight": "A principled approach to data augmentation tailored for QPs via MPNNs",
+    "contributions": "A principled approach to data augmentation for linear and quadratic optimization",
+    "methodology": "A principled approach to data augmentation tailored for QPs via MPNNs",
+    "key_findings": "A principled approach to data augmentation tailored for QPs via MPNNs"
+  }
+}

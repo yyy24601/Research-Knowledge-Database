@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2411.06780",
+  "doi": null,
+  "title": "SynCL: A Synergistic Training Strategy with Instance-Aware Contrastive Learning for End-to-End Multi-Camera 3D Tracking",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "44c64eca6deef6cc17678cb2",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2411.06780v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2411.06780v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2411.06780",
+  "source_sha256": "674939adc4c184f2da6beddb730aa9d5fd367733d14fa517e9e09ec43f2da3bb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to co-facilitate multi-task learning for detection and tracking"
+  }
+}

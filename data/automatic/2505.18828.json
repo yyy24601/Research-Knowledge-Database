@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2505.18828",
+  "doi": null,
+  "title": "Improved Regret and Contextual Linear Extension for Pandora's Box and Prophet Inequality",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "39719919538976b4580ac53d",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2505.18828v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.18828v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.18828",
+  "source_sha256": "8b84b5058d08dbd2b72c936dc877e2f3380ad511dd169b033fd301fb3398d6c4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new algorithm that achieves $widetildeO(sqrtnT)$ regret after $T$ rounds, which improves the $widetilde",
+    "research_question": "We propose a new algorithm that achieves $widetildeO(sqrtnT)$ regret after $T$ rounds, which improves the $widetilde",
+    "motivation": "Agarwal et al. [2024]",
+    "novelty": "We propose a new algorithm that achieves $widetildeO(sqrtnT)$ regret after $T$ rounds, which improves the $widetilde",
+    "conclusion": "We propose a new algorithm that achieves $widetildeO(sqrtnT)$ regret after $T$ rounds, which improves the $widetilde",
+    "key_insight": "Agarwal et al. [2024]",
+    "contributions": "A new algorithm that achieves $widetildeO(sqrtnT)$ regret after $T$ rounds",
+    "methodology": "Agarwal et al. [2024]",
+    "key_findings": "We propose a new algorithm that achieves $widetildeO(sqrtnT)$ regret after $T$ rounds, which improves the $widetilde"
+  }
+}

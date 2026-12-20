@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2506.21803",
+  "doi": null,
+  "title": "From Token to Rhythm: A Multi-Scale Approach for ECG-Language Pretraining",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "476402af7bc511ac6881812d",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2506.21803v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.21803v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.21803",
+  "source_sha256": "7cac43195a3581dbc02c188da8544cf640f392627dd27bf9c25210bcb4dabfd7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel multi-scale ECG-language pretraining model that fully leverages hierarchical supervision from ECG-text pairs.",
+    "research_problem": "Multi-scale ECG-Language Pretraining",
+    "motivation": "to overcome the time-consuming and resource-intensive limitations of traditional deep learning approaches for ECG analysis",
+    "novelty": "MELP outperforms existing SSL methods",
+    "conclusion": "We propose a novel multi-scale ECG-language pretraining model that fully leverages hierarchical supervision from ECG-text pairs.",
+    "research_gap": "Multi-scale ECG-Language Pretraining",
+    "contributions": "Multi-scale ECG-Language Pretraining",
+    "key_findings": "MELP outperforms existing SSL methods"
+  }
+}
