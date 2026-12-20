@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2503.15910",
+  "doi": null,
+  "title": "No Thing, Nothing: Highlighting Safety-Critical Classes for Robust LiDAR Semantic Segmentation in Adverse Weather",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "4db324caed1ecb1d12fbaa4f",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.15910v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.15910v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.15910",
+  "source_sha256": "5209f0d0bc70748698ae0a2115e5c3a16474d43484dfcb604a22e285e87bcdc5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new method for detecting \"things\" categories in LiDAR under adverse weather.",
+    "research_problem": "We propose a new method for detecting \"things\" categories in LiDAR under adverse weather.",
+    "research_question": "We propose a new method for detecting \"things\" categories in LiDAR under adverse weather.",
+    "motivation": "To mitigate the corruption of local features",
+    "novelty": "NTN - segmeNt Things for No-accident",
+    "conclusion": "We propose a new method for detecting \"things\" categories in LiDAR under adverse weather.",
+    "research_gap": "We propose a new method for detecting \"things\" categories in LiDAR under adverse weather.",
+    "key_insight": "NTN - segmeNt Things for No-accident",
+    "contributions": "NTN - segmeNt Things for No-accident",
+    "methodology": "NTN - segmeNt Things for No-accident",
+    "key_findings": "We propose a new method for detecting \"things\" categories in LiDAR under adverse weather."
+  }
+}

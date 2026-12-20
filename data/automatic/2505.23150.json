@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2505.23150",
+  "doi": null,
+  "title": "Bigger, Regularized, Categorical: High-Capacity Value Functions are Efficient Multi-Task Learners",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "4ea9e9fe7028e09de15468e2",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2505.23150v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.23150v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.23150",
+  "source_sha256": "25e51de9b6736a83c0a6e151bb7174bb0cb25b6cf12b88dae5107fd24d161043",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a cross-entropy-based approach to multi-task training that addresses the problem of task interference in online RL.",
+    "research_problem": "A method for multi-task training",
+    "motivation": "to improve language modeling and vision",
+    "methodology": "A cross-entropy-based reinforcement learning approach"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2603.08126",
+  "doi": null,
+  "title": "Foley-Flow: Coordinated Video-to-Audio Generation with Masked Audio-Visual Alignment and Dynamic Conditional Flows",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "4bfd2454b1c905484a516732",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2603.08126v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.08126v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.08126",
+  "source_sha256": "c11a3019da481f9b71980ab98ba17c618b5d14bb3fcbf006cd6b4fcbbebbf5ab",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "FoleyFlow: a dynamic conditional flow for audio generation",
+    "motivation": "to generate coordinated audios"
+  }
+}

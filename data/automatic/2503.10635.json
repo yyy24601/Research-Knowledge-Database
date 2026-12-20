@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2503.10635",
+  "doi": null,
+  "title": "A Frustratingly Simple Yet Highly Effective Attack Baseline: Over 90% Success Rate Against the Strong Black-box Models of GPT-4.5/4o/o1",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "4b6040cb1e48ee0cdf5f6ef1",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.10635v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.10635v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.10635",
+  "source_sha256": "6b3e11860ae5127cad525ed0a0cdd16b73fb0994efa4fade3ba8250bdb218174",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve semantic clarity",
+    "contributions": "We propose a novel adversarial approach to improve the transferability of large vision-language models to commercial LVLMs.",
+    "methodology": "A simple yet highly effective baseline: local-aggregated perturbations"
+  }
+}

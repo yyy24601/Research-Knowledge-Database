@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2503.07649",
+  "doi": null,
+  "title": "TS-RAG: Retrieval-Augmented Generation based Time Series Foundation Models are Stronger Zero-Shot Forecaster",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "54170fa73fd3f1ef98c46213",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.07649v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.07649v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.07649",
+  "source_sha256": "924da85871581b8d68b6d5dd5b47ffbbc90778bd785364c82cdda498197997e8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "TS-RAG enhances the generalization and interpretability of Time Series Foundation Models"
+  }
+}

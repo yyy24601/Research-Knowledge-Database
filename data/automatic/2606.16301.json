@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2606.16301",
+  "doi": null,
+  "title": "One-Step Generalization Ratio Guided Optimization for Domain Generalization",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "domain-generalization",
+    "gradient-conflict",
+    "representation-learning"
+  ],
+  "paper_id": "508f9c653baafd26c5248690",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2606.16301v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.16301v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.16301",
+  "source_sha256": "e06fa386cfa1301ef714c490053e2397120afed12f8a77b2456ced8dc7683e59",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "GENIE balances convergence contribution and gradient alignment among parameters, thereby promoting domain-invariant feature learning",
+    "conclusion": "GENIE balances convergence contribution and gradient alignment among parameters, thereby promoting domain-invariant feature learning"
+  }
+}

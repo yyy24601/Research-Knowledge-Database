@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2507.00493",
+  "doi": null,
+  "title": "Visual Anagrams Reveal Hidden Differences in Holistic Shape Processing Across Vision Models",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "4e27ffe9c8dc56f1371106ad",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2507.00493v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.00493v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.00493",
+  "source_sha256": "ca776e7262733dfaff8d248254679745f7da76459bc109a37e7dcc556ddadea8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Shape evaluation as a matter of absolute configural competence",
+    "motivation": "To improve the quality of visual representations",
+    "contributions": "Configural Shape Score (CSS) predicts other shape-dependent evals",
+    "key_findings": "Configural Shape Score predicts other shape-dependent evals"
+  }
+}

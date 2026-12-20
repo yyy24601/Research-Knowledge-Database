@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2406.19905",
+  "doi": null,
+  "title": "Solving Token Gradient Conflict in Mixture-of-Experts for Large Vision-Language Model",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "4bae9f0b1e50e42660f0b89d",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2406.19905v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.19905v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.19905",
+  "source_sha256": "f5b75afaedb9c9c6dd971a9b48f205806ae4bf946a223559ab93d8a541198580",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose to use the token-level gradient analysis to Solve Token Gradient Conflict (STGC) in this paper.",
+    "research_problem": "Solving Token Gradient Conflict",
+    "research_question": "Solving Token Gradient Conflict",
+    "motivation": "to solve the problem of interference between tokens within an expert",
+    "novelty": "Using a sparse model to replace the dense model",
+    "conclusion": "Solving Token Gradient Conflict",
+    "key_insight": "Solving Token Gradient Conflict",
+    "contributions": "Solving Token Gradient Conflict",
+    "methodology": "Solving Token Gradient Conflict",
+    "key_findings": "Solving Token Gradient Conflict"
+  }
+}

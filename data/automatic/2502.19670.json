@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2502.19670",
+  "doi": null,
+  "title": "Training Robust Graph Neural Networks by Modeling Noise Dependencies",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "51e2ee6b179a108d0905fcc5",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2502.19670v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.19670v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.19670",
+  "source_sha256": "54abee2830f84f7e8f03ee053ddafd028c7c168bfd1d7389b1152b79f6e5e1c3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "dependency-aware noise on graphs",
+    "novelty": "DA-GNN consistently outperforms existing baselines across various noise scenarios"
+  }
+}

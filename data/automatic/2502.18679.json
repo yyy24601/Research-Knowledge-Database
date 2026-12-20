@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2502.18679",
+  "doi": null,
+  "title": "Discriminative Finetuning of Generative Large Language Models without Reward Models and Human Preference Data",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "51e1cca1ff8d2d725105ef0d",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2502.18679v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.18679v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.18679",
+  "source_sha256": "1ae7d988e7dba62cc5e963d4ac9f45f7282f94412f171d858cd301f2cb3b8145",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Discriminative Fine-Tuning (DFT) is an improved variant of Supervised fine-tuning."
+  }
+}

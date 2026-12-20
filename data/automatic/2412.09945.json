@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2412.09945",
+  "doi": null,
+  "title": "Going Beyond Feature Similarity: Effective Dataset Distillation based on Class-Aware Conditional Mutual Information",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "5881e53d81d87e9ac18dd735",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2412.09945v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2412.09945v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2412.09945",
+  "source_sha256": "a97546f5d1572431380baa3f417a62471f35e8345395d5c9324a2a8197df5854",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel method by minimizing CMI from the feature space of pre-trained networks, simultaneously.",
+    "research_problem": "A novel method by minimizing CMI from the feature space of pre-trained networks",
+    "research_question": "We propose a novel method by minimizing CMI from the feature space of pre-trained networks, simultaneously.",
+    "novelty": "We propose a novel method by minimizing CMI from the feature space of pre-trained networks, simultaneously.",
+    "conclusion": "We propose a novel method by minimizing CMI from the feature space of pre-trained networks, simultaneously.",
+    "research_gap": "We propose a novel method by minimizing CMI from the feature space of pre-trained networks, simultaneously.",
+    "key_insight": "We propose a novel method by minimizing CMI from the feature space of pre-trained networks, simultaneously.",
+    "contributions": "We propose a novel method by minimizing CMI from the feature space of pre-trained networks, simultaneously",
+    "methodology": "A novel method by minimizing CMI from the feature space of pre-trained networks",
+    "key_findings": "We propose a novel method by minimizing CMI from the feature space of pre-trained networks, simultaneously."
+  }
+}

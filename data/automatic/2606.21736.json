@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2606.21736",
+  "doi": null,
+  "title": "Adversarial Domain Prompt Tuning and Generation for Single Domain Generalization",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "4a6cf166ea9b247308513d29",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2606.21736v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.21736v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.21736",
+  "source_sha256": "fd043d1c56dff90a974446898f3d7ce9a771e57a8a91ed60f598ce969f3128eb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel Progressive Adversarial Prompt Tuning framework for pre-trained diffusion models.",
+    "research_problem": "A novel Progressive Adversarial Prompt Tuning framework for pre-trained diffusion models",
+    "research_question": "A novel Progressive Adversarial Prompt Tuning framework for pre-trained diffusion models",
+    "novelty": "A novel Progressive Adversarial Prompt Tuning framework for pre-trained diffusion models",
+    "conclusion": "We propose a novel Progressive Adversarial Prompt Tuning framework for pre-trained diffusion models.",
+    "contributions": "A novel Progressive Adversarial Prompt Tuning framework for pre-trained diffusion models",
+    "key_findings": "A novel Progressive Adversarial Prompt Tuning framework for pre-trained diffusion models"
+  }
+}

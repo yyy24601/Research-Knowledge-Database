@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2505.17190",
+  "doi": null,
+  "title": "Tropical Attention: Neural Algorithmic Reasoning for Combinatorial Algorithms",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "4e128dd683a68bce56f7dbd3",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2505.17190v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.17190v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.17190",
+  "source_sha256": "6deeb8df1e85900efbe30b399d0aa56176e2ac552ef608ef305dfdf1a1b9248f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a mathematically grounded attention mechanism that enables the emergence of a polyhedral decision structure that is a key component of combinatorial reasoning."
+  }
+}

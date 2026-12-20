@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2502.06593",
+  "doi": null,
+  "title": "SAGI: Semantically Aligned and Uncertainty Guided AI Image Inpainting",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "597454dbee30e8fe69731944",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2502.06593v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.06593v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.06593",
+  "source_sha256": "6117f2e59ad046afc9c6dbf86fd356a3973e864dfddbabc00e9fcf24f1ab2d80",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Semantically Aligned and Uncertainty Guided AI Image Inpainting",
+    "research_question": "Semantically Aligned and Uncertainty Guided AI Image Inpainting",
+    "motivation": "to automate the generative process",
+    "novelty": "Semantically Aligned and Uncertainty Guided AI Image Inpainting",
+    "conclusion": "Semantically Aligned and Uncertainty Guided AI Image Inpainting",
+    "key_insight": "Semantically Aligned and Uncertainty Guided AI Image Inpainting",
+    "contributions": "Semantically Aligned and Uncertainty Guided AI Image Inpainting",
+    "methodology": "Semantically Aligned and Uncertainty Guided AI Image Inpainting",
+    "key_findings": "Semantically Aligned and Uncertainty Guided AI Image Inpainting"
+  }
+}

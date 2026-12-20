@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2510.18052",
+  "doi": null,
+  "title": "Measure-Theoretic Anti-Causal Representation Learning",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "4e3710a701ba4eef42490242",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2510.18052v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.18052v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.18052",
+  "source_sha256": "6be7d495b949cb8b9298915a17ac23fae648455b3d2393901818e4738af218f0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel measure-theoretic framework for anti-causal representation learning.",
+    "research_problem": "Anti-Causal Invariant Abstractions",
+    "research_question": "A novel measure-theoretic framework for anti-causal representation learning",
+    "motivation": "A measure-theoretic framework for anti-causal representation learning",
+    "novelty": "A novel measure-theoretic framework for anti-causal representation learning",
+    "conclusion": "A novel measure-theoretic framework for anti-causal representation learning",
+    "key_insight": "Anti-Causal Invariant Abstractions",
+    "contributions": "Anti-Causal Invariant Abstractions",
+    "methodology": "A novel measure-theoretic framework for anti-causal representation learning"
+  }
+}

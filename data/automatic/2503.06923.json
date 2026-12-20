@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2503.06923",
+  "doi": null,
+  "title": "From Reusing to Forecasting: Accelerating Diffusion Models with TaylorSeers",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "565cddba22859bf71fcd1553",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.06923v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.06923v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.06923",
+  "source_sha256": "1dadb6e1974e5c19e90a9c6fb6811f68d8e059afac51322ffb6cc2cf7be85c35",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The problem of feature caching",
+    "motivation": "to accelerate diffusion models",
+    "research_gap": "features change slowly and continuously across timesteps"
+  }
+}

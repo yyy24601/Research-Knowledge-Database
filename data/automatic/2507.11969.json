@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2507.11969",
+  "doi": null,
+  "title": "GS-Bias: Global-Spatial Bias Learner for Single-Image Test-Time Adaptation of Vision-Language Models",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "5547d718120c95ad3daa4d8f",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2507.11969v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.11969v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.11969",
+  "source_sha256": "6d1b5f05e0ea3e7aeabaea3167adcc5d7cc6451dd02b5cd40c6978f39fed7910",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Global-Spatial Bias Learner",
+    "research_question": "A method for test-time adaptation for Vision-Language Models",
+    "motivation": "to improve test-time adaptation",
+    "novelty": "Global-Spatial Bias Learner",
+    "conclusion": "Global-Spatial Bias Learner",
+    "key_insight": "Global-Spatial Bias Learner",
+    "contributions": "Global-Spatial Bias Learner",
+    "methodology": "Global-Spatial Bias Learner",
+    "key_findings": "Global-Spatial Bias Learner"
+  }
+}

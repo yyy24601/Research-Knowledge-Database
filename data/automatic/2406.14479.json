@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2406.14479",
+  "doi": null,
+  "title": "Tracing Representation Progression: Analyzing and Enhancing Layer-Wise Similarity",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "4faeb82485d8c056f1561548",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2406.14479v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.14479v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.14479",
+  "source_sha256": "66b0a90a438c10e59a14b0fb0c735231d848103ed027e56f3b73ad226779b71b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an aligned training method for deep neural networks to improve the effectiveness of shallow layers by enhancing the similarity between internal representations.",
+    "methodology": "A simple sample-wise cosine similarity metric"
+  }
+}

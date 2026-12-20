@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2511.12760",
+  "doi": null,
+  "title": "Conformal Online Learning of Deep Koopman Linear Embeddings",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "50532c0b471adea173a5822a",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2511.12760v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.12760v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.12760",
+  "source_sha256": "dcd46e70294b97695fd851e5d9e7deeb9b4b9ca89d18ee81672500aac7f03aa9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Conformal Online Learning of Koopman embeddings",
+    "key_insight": "Conformal Online Learning of Koopman embeddings",
+    "contributions": "Conformal Online Learning of Koopman embeddings",
+    "methodology": "Conformal Online Learning of Koopman embeddings",
+    "key_findings": "Conformal Online Learning of Koopman embeddings"
+  }
+}

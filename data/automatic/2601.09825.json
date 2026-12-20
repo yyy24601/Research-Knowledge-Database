@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2601.09825",
+  "doi": null,
+  "title": "Eluder dimension: localise it!",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "4af634022e56f852393e6b23",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2601.09825v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.09825v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.09825",
+  "source_sha256": "bc853cdda234591cf20e11e12079240236ee10b3473079c63e452204963d373c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve on classic results for Bernoulli bandits",
+    "key_insight": "A localisation method for the eluder dimension"
+  }
+}

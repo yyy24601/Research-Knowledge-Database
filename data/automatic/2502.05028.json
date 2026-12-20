@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2502.05028",
+  "doi": null,
+  "title": "Near-Optimal Online Learning for Multi-Agent Submodular Coordination: Tight Approximation and Communication Efficiency",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "4ec539de3c0af8713517ae81",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2502.05028v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.05028v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.05028",
+  "source_sha256": "780118aaeb8cce42ba01ff9d1cc0c749cc01b9cdf40480b52dd4b5bcfc0ccb63",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel projection-free algorithm for coordinating multiple agents to collaboratively maximize submodular functions in unpredictable environments",
+    "novelty": "We propose a novel projection-free algorithm for a continuous optimization problem",
+    "conclusion": "We propose a novel projection-free algorithm for a continuous optimization problem for the optimal optimization of submodular functions.",
+    "research_gap": "A novel projection-free algorithm for a discrete submodular maximization problem",
+    "key_insight": "A novel projection-free algorithm",
+    "contributions": "We propose a novel projection-free algorithm for a continuous optimization of submodular functions in unpredictable environments.",
+    "methodology": "A novel projection-free $textbfMA-OSMA$ algorithm",
+    "key_findings": "We propose a novel projection-free algorithm for a continuous optimization problem"
+  }
+}

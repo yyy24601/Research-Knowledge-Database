@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2507.04194",
+  "doi": null,
+  "title": "Mixed-Sample SGD: an End-to-end Analysis of Supervised Transfer Learning",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "587bffa5d5b595f781bff638",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2507.04194v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.04194v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.04194",
+  "source_sha256": "0ebfa126381a8281e52a3299fdec64930e608d4ac49d878a94d542a7cc8db7f7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A mixed-sample SGD procedure for supervised transfer learning is feasible for general prediction tasks with convex losses.",
+    "research_problem": "A mixed-sample SGD procedure for STL",
+    "research_question": "A mixed-sample SGD procedure for STL",
+    "motivation": "A mixed-sample SGD procedure for STL",
+    "research_gap": "A mixed-sample SGD procedure for STL",
+    "key_insight": "A mixed-sample SGD procedure for STL",
+    "contributions": "A mixed-sample SGD procedure for STL"
+  }
+}

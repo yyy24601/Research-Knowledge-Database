@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2412.13630",
+  "doi": null,
+  "title": "Policy Decorator: Model-Agnostic Online Refinement for Large Policy Model",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "50e860692130d9fe6f4fe04a",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2412.13630v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2412.13630v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2412.13630",
+  "source_sha256": "4cd342884fe2f5ae3899dfeb7078d0f2caa775f97b54a44affeb5a8f13c055f1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Policy Decorator improves offline-trained imitation learning models through online interactions.",
+    "motivation": "to improve offline-trained imitation learning models"
+  }
+}

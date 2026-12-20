@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2506.13234",
+  "doi": null,
+  "title": "The Butterfly Effect: Neural Network Training Trajectories Are Highly Sensitive to Initial Conditions",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging",
+    "representation-similarity"
+  ],
+  "paper_id": "5a67926df17d6377fe852211",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2506.13234v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.13234v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.13234",
+  "source_sha256": "a6127bb216047452c7bb5b277b1a7f1f7afef1f1a34921c30dfd8a5ec160feed",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We show that even extremely small perturbations can cause training trajectories to diverge, a phenomenon that diminishes rapidly over training time.",
+    "motivation": "To understand the dynamics of neural network training"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2406.15877",
+  "doi": null,
+  "title": "BigCodeBench: Benchmarking Code Generation with Diverse Function Calls and Complex Instructions",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "50b2701ed71bc3a234731d4c",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2406.15877v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.15877v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.15877",
+  "source_sha256": "344e670323be742b922a1467538d85b660df5f66772c40c11e89b676202dfcd3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "assessing how well LLMs can solve challenging and practical tasks via programs",
+    "motivation": "to evaluate LLMs' ability to solve challenging and practical tasks",
+    "novelty": "60%, significantly lower than the human performance of 97%",
+    "key_findings": "60%, significantly lower than the human performance of 97%"
+  }
+}

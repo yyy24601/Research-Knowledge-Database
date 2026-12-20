@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2506.06278",
+  "doi": null,
+  "title": "Distillation Robustifies Unlearning",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "590932308d01ea59bfff5dcf",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2506.06278v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.06278v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.06278",
+  "source_sha256": "d1f4743c61e00e6dbfea6a8c7607eb803f09345caa26ce4c8607e0448e60339c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Unlearn-Noise-Distill-on-Outputs",
+    "research_question": "We propose Unlearn-Noise-Distill-on-Outputs (UNDO)",
+    "novelty": "Unlearn-Noise-Distill-on-Outputs",
+    "conclusion": "Unlearn-Noise-Distill-on-Outputs (UNDO)",
+    "key_insight": "Unlearn-Noise-Distill-on-Outputs",
+    "contributions": "Unlearn-Noise-Distill-on-Outputs",
+    "methodology": "Unlearn-Noise-Distill-on-Outputs",
+    "key_findings": "Unlearn-Noise-Distill-on-Outputs (UNDO)"
+  }
+}

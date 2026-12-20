@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2503.04363",
+  "doi": null,
+  "title": "Causally Reliable Concept Bottleneck Models",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "56f26b28dab5b45ec6c74dc8",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.04363v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.04363v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.04363",
+  "source_sha256": "546ba07b7009ca5f397b9075be59a6902ec963f910238ec2d0af47a8864a084f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Causally reliable Concept Bottleneck Models",
+    "research_question": "Causally reliable Concept Bottleneck Models",
+    "motivation": "to overcome the shortcomings of concept-based models",
+    "novelty": "Causally reliable Concept Bottleneck Models",
+    "conclusion": "Causally reliable Concept Bottleneck Models",
+    "research_gap": "Causally reliable Concept Bottleneck Models",
+    "key_insight": "Causally reliable Concept Bottleneck Models",
+    "contributions": "Causally reliable Concept Bottleneck Models",
+    "key_findings": "Causally reliable Concept Bottleneck Models"
+  }
+}

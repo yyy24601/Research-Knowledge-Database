@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2506.23822",
+  "doi": null,
+  "title": "Interpretable Zero-Shot Learning with Locally-Aligned Vision-Language Model",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "4f0e258b250d565c4265b05f",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2506.23822v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.23822v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.23822",
+  "source_sha256": "bffd92d6494d13c9519fea918eb91a70103ec53c96346bf5ce370834460ef2e9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose LaZSL, a locally-aligned vision-language model for interpretable zero-shot learning.",
+    "research_problem": "local visual-semantic alignment via optimal transport",
+    "motivation": "to develop interpretable models",
+    "conclusion": "LaZSL is a locally-aligned vision-language model for interpretable ZSL",
+    "research_gap": "local visual-semantic alignment via optimal transport"
+  }
+}

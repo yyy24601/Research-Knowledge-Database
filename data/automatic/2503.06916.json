@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2503.06916",
+  "doi": null,
+  "title": "You Are Your Own Best Teacher: Achieving Centralized-level Performance in Federated Learning under Heterogeneous and Long-tailed Data",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "5442d55bdb6d1f20b6ad73d6",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.06916v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.06916v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.06916",
+  "source_sha256": "74219b15cbac865f8b45f1eda1a1692603ec204bf68574af11c8a43f8bd83a68",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We propose FedYoYo (You Are Your Own Best Teacher)",
+    "motivation": "to improve representation learning",
+    "conclusion": "We propose FedYoYo (You Are Your Own Best Teacher)",
+    "contributions": "Improves local representation learning, reducing model drift and improving convergence",
+    "key_findings": "We propose FedYoYo (You Are Your Own Best Teacher)"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2405.19440",
+  "doi": null,
+  "title": "MGDA Converges under Generalized Smoothness, Provably",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "gradient-conflict",
+    "multi-task-learning"
+  ],
+  "paper_id": "569db655ee43fed4a7b794bc",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2405.19440v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.19440v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.19440",
+  "source_sha256": "227eb0911815acb80a0d9d646bcf3a6999a824493952e9526197bc7bfa31d4fe",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We revisit and analyze the fundamental multiple gradient descent algorithm and its stochastic version with double sampling for solving generalized $ell$-smooth MOO problems, which approximate the conflict-avoidant direction that maximizes the",
+    "conclusion": "We provide a comprehensive convergence analysis of the fundamental multiple gradient descent algorithm and its stochastic version with double sampling for solving generalized $ell$-smooth MOO problems, which approximate the conflict-avoidant direction",
+    "key_findings": "We propose a generalized class of generalized $ell$-smooth loss functions for multi-objective optimization."
+  }
+}

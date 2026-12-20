@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2505.20074",
+  "doi": null,
+  "title": "An Out-Of-Distribution Membership Inference Attack Approach for Cross-Domain Graph Attacks",
+  "year": 2025,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "4a18cf68e3e916a8d4cf5c87",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2505.20074v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.20074v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.20074",
+  "source_sha256": "69a74855536f961ccb978b2a81b47fdabe518ea2a07c78a5328511c33d96d096",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Graph OOD Membership Inference Attack",
+    "research_question": "A novel Graph OOD Membership Inference Attack",
+    "motivation": "To achieve cross-domain graph attacks",
+    "novelty": "A novel Graph OOD Membership Inference Attack",
+    "research_gap": "A novel Graph OOD Membership Inference Attack",
+    "key_insight": "Graph OOD Membership Inference Attack",
+    "contributions": "A novel Graph OOD Membership Inference Attack",
+    "methodology": "Graph Neural Network-based methods",
+    "key_findings": "A novel Graph OOD Membership Inference Attack"
+  }
+}
