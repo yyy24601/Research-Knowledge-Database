@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2605.15417",
+  "doi": null,
+  "title": "$f$-Trajectory Balance: A Loss Family for Tuning GFlowNets, Generative Models, and LLMs with Off- and On-Policy Data",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "9b7e2d4887c4978a76846f79",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.15417v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.15417v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.15417",
+  "source_sha256": "d5a70d30ca5e364707172e37a471099cf9589b446d378409026d37559bcf6189",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a surrogate loss function for a wide class of generative models that inherits the properties of the corresponding $f$-divergences.",
+    "motivation": "to extend surrogate loss functions to the whole family of $f$-divergences"
+  }
+}

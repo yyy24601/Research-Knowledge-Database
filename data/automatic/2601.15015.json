@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.15015",
+  "doi": null,
+  "title": "Plug-and-Play Benchmarking of Reinforcement Learning Algorithms for Large-Scale Flow Control",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "9a5849c993360d53da198485",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.15015v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.15015v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.15015",
+  "source_sha256": "8df9a98975ad437e46da71b751990cc5a074e3ab260e480dec2df1d1aaf051c2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We introduce FluidGym, the first fully differentiable benchmark suite for reinforcement learning in AFC.",
+    "research_question": "RL in active flow control",
+    "motivation": "to overcome existing limitations"
+  }
+}

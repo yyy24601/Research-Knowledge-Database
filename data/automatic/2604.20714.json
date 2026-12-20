@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2604.20714",
+  "doi": null,
+  "title": "Learning to Evolve: A Self-Improving Framework for Multi-Agent Systems via Textual Parameter Graph Optimization",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "998fdc9aa74ad650513a9324",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.20714v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.20714v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.20714",
+  "source_sha256": "505eef86fbf6127a6e6053236e901e3dd5bc07792702eab33e1a7bb6593fa47a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Textual Parameter Graph Optimization",
+    "research_question": "Textual Parameter Graph Optimization",
+    "motivation": "to improve multi-agent systems",
+    "novelty": "Textual Parameter Graph Optimization",
+    "research_gap": "Textual Parameter Graph Optimization",
+    "key_insight": "Textual Parameter Graph Optimization",
+    "contributions": "Textual Parameter Graph Optimization",
+    "methodology": "Textual Parameter Graph Optimization",
+    "key_findings": "Textual Parameter Graph Optimization"
+  }
+}

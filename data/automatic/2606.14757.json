@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2606.14757",
+  "doi": null,
+  "title": "Spatial Priors via Space Filling Curves for Small and Limited Data Vision Transformers",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "9841c7f08ae0ee2ea853e6d1",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.14757v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.14757v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.14757",
+  "source_sha256": "4da33c2014ea7938d89760706c5bc3fbb260c6d03978adcbba648d3ed33d4ede",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to inject spatial inductive bias into Vision Transformers",
+    "novelty": "VIOLIN consistently improves performance",
+    "research_gap": "lacks explicit spatial inductive biases",
+    "key_findings": "VIOLIN consistently improves performance"
+  }
+}

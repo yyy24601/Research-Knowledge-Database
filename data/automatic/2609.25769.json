@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2609.25769",
+  "doi": null,
+  "title": "Towards Omni-dimensional GUI Agent Navigation with Masked Trajectory Prediction",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "9a566f53c2bbf318d96d153c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2609.25769v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.25769v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.25769",
+  "source_sha256": "d184b111aa2a9ad65dd57391b72bcef369c2bcd01ceb8e4f00f7a2320db856d8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a framework that seamlessly harmonizes divergent GUI navigation tasks.",
+    "motivation": "to overcome inconsistent optimization objectives and profound data heterogeneity"
+  }
+}

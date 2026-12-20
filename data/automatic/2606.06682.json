@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2606.06682",
+  "doi": null,
+  "title": "Spatiotemporal Imputation with Graph-Informed Flow Matching",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "9b1a169f13952228998f3494",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.06682v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.06682v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.06682",
+  "source_sha256": "3c05daafbec6a0c4053dc1155c415a1fbd56f39e24aa33db1342a6293b67997a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "Graph-Informed Flow Matching framework for spatiotemporal imputation",
+    "motivation": "to address the common challenge of missing data",
+    "conclusion": "GiFlow outperforms the state-of-the-art approaches in spatiotemporal imputation",
+    "research_gap": "Graph-Informed Flow Matching framework",
+    "key_findings": "GiFlow outperforms the state-of-the-art approaches in spatiotemporal imputation"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.01476",
+  "doi": null,
+  "title": "Conformal Prediction for Early Stopping in Mixed Integer Optimization",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "98d415f484985f5a89f06357",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.01476v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.01476v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.01476",
+  "source_sha256": "485ef87be9f633cee5dcaa35e0af3bd7288d75639c70f08bd455267d1ca23bda",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn when to terminate solvers early"
+  }
+}

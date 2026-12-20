@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.03507",
+  "doi": null,
+  "title": "FaithRL: Learning to Reason Faithfully through Step-Level Faithfulness Maximization",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "97062c257e72ec9baaea5b5e",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.03507v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.03507v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.03507",
+  "source_sha256": "731224ffd8fe4b72bc96ac4597c4320cd17b39a5bf429ade0c92389826321737",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "FaithRL, a general reinforcement learning framework that directly optimizes reasoning faithfulness.",
+    "conclusion": "FaithRL improves reasoning faithfulness",
+    "key_findings": "FaithRL improves reasoning faithfulness"
+  }
+}

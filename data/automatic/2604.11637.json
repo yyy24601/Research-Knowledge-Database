@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2604.11637",
+  "doi": null,
+  "title": "STS-Mixer: Spatio-Temporal-Spectral Mixer for 4D Point Cloud Video Understanding",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "98f9df924c5962feb66db60d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.11637v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.11637v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.11637",
+  "source_sha256": "a1d390b89da40c4889178f71fa78b099f9be468bd5dc8724d73bd9d5374ecc3a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a unified framework that integrates spatial, temporal, and spectral representations of point cloud videos.",
+    "research_problem": "Spatio-Temporal-Spectral Mixer",
+    "motivation": "to capture rich geometric structures of 4D point cloud videos",
+    "novelty": "Spatio-Temporal-Spectral Mixer",
+    "conclusion": "Spatio-Temporal-Spectral Mixer",
+    "research_gap": "Spatio-Temporal-Spectral Mixer",
+    "key_insight": "Spatio-Temporal-Spectral Mixer",
+    "contributions": "Spatio-Temporal-Spectral Mixer",
+    "methodology": "Spatio-Temporal-Spectral Mixer",
+    "key_findings": "Spatio-Temporal-Spectral Mixer"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2605.25511",
+  "doi": null,
+  "title": "CRPO: Character-centric Group Relative Policy Optimization for Role-aware Reasoning in Role-playing Agents",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "9aeca1dc9ddddcf79d0f46a6",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.25511v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.25511v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.25511",
+  "source_sha256": "a5f31c8f44e907427824f8e72f10b4d8049fe1739ffbf5e578493b7381690c9c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Character-Centric Group Relative Policy Optimization",
+    "research_question": "Character-Centric Group Relative Policy Optimization",
+    "motivation": "Character-Centric Group Relative Policy Optimization",
+    "novelty": "Character-Centric Group Relative Policy Optimization",
+    "conclusion": "Character-Centric Group Relative Policy Optimization",
+    "research_gap": "Character-Centric Group Relative Policy Optimization",
+    "key_insight": "Character-Centric Group Relative Policy Optimization",
+    "contributions": "Character-Centric Group Relative Policy Optimization",
+    "methodology": "Character-Centric Group Relative Policy Optimization",
+    "key_findings": "Character-Centric Group Relative Policy Optimization"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.00647",
+  "doi": null,
+  "title": "CoRe-Fed: Bridging Collaborative and Representation Fairness via Federated Embedding Distillation",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "9935c64948700cf1134d8ec8",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.00647v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.00647v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.00647",
+  "source_sha256": "1c3dbf48c2b65d7752ba7f7cf8fdc649810aef7e7140ad3603fa503517f04e5f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "CoRe-Fed is a unified optimization framework that bridges representation and fairness-aware aggregation.",
+    "motivation": "CoRe-Fed improves both fairness and model performance"
+  }
+}

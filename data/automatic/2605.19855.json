@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.19855",
+  "doi": null,
+  "title": "A Framework for Evaluating Zero-Shot Image Generation in Concept-based Explainability",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "9acdd47da3ec63406b83495f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.19855v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.19855v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.19855",
+  "source_sha256": "8bfd86266a3b7f2f46b46151660063804e48881e37f3e845d1ef04fe9d3eabd4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To explore the use of zero-shot Text-to-Image generative models for concept-based XAI",
+    "novelty": "A novel method for generating synthetic concept images for concept-based XAI",
+    "methodology": "zero-shot Text-to-Image (T2I) generative models"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.25294",
+  "doi": null,
+  "title": "Geometry-Aware Image Flow Matching",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "9891f16891a28b8d4e09c910",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.25294v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.25294v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.25294",
+  "source_sha256": "9c8dd6dbf988a9b37b5381512653e57d1116c6798b78f2439a8784811609bb4a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new geometry-aware modeling approach for natural images.",
+    "research_question": "The geometry of natural images",
+    "methodology": "A geometry-aware modeling method"
+  }
+}
