@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2410.11149",
+  "doi": null,
+  "title": "Free Hunch: Denoiser Covariance Estimation for Diffusion Models Without Extra Costs",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "covariance-estimation"
+  ],
+  "paper_id": "d13901989e3784661fc3192e",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2410.11149v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.11149v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.11149",
+  "source_sha256": "2f60d5853980781f808ff44051ddc111577141a2dc6ccd7c75c3a3ec73d5dda6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Covariance for clean data given a noisy observation",
+    "motivation": "to sidestep the training-free guided generation methods for diffusion models",
+    "contributions": "A new framework that sidesteps the training-free guided generation methods for diffusion models"
+  }
+}

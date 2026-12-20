@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2410.02490",
+  "doi": null,
+  "title": "Stochastic variance-reduced Gaussian variational inference on the Bures-Wasserstein manifold",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "c78065172b4121baa3940ca5",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2410.02490v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.02490v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.02490",
+  "source_sha256": "e7e2ce6c77e7243f93f6daa7669d119da73e916550d0d01b87067bc786522e28",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A novel variance-reduced estimator"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2409.06142",
+  "doi": null,
+  "title": "Variational Search Distributions",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "c7658bbbf3d5dc5b76457d78",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2409.06142v6",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.06142v6",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.06142",
+  "source_sha256": "5094d69627ff20ee2c6e7087c9c61fd6613e5bfd204ab7a6583e076e62096e8f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "VSD can outperform existing baseline methods"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2410.08194",
+  "doi": null,
+  "title": "Features are fate: a theory of transfer learning in high-dimensional regression",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "d172db94cfcd759a567ae39b",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2410.08194v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.08194v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.08194",
+  "source_sha256": "1802fcab7b0d8991e67fd25f9961f1de9363195bf44e957d9c8ed300eee773d0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a theoretical framework for transfer learning that combines the features of the pre-trained model with the features of the target task.",
+    "research_problem": "Transfer learning outperforms training from scratch",
+    "conclusion": "We establish rigorously that transfer learning outperforms training from scratch.",
+    "key_insight": "Transfer learning outperforms training from scratch",
+    "contributions": "Transfer learning outperforms training from scratch"
+  }
+}

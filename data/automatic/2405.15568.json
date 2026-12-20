@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2405.15568",
+  "doi": null,
+  "title": "OMNI-EPIC: Open-endedness via Models of human Notions of Interestingness with Environments Programmed in Code",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "d2f36b6ebd25753ae5cf1e5b",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2405.15568v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.15568v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.15568",
+  "source_sha256": "ce0785297b6eae26a6b99ba99841073b6ac9c47b63e3e0be5102c9a5ae686c84",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "OMNI-EPIC is a novel framework for open-ended and AI-generating algorithms.",
+    "novelty": "OMNI-EPIC can endlessly create learnable and interesting environments",
+    "research_gap": "limiting their ability to create any learning environment",
+    "contributions": "OMNI-EPIC can endlessly create learnable and interesting environments",
+    "key_findings": "OMNI-EPIC can endlessly create learnable and interesting environments"
+  }
+}

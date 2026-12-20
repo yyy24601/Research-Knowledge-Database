@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2502.10235",
+  "doi": null,
+  "title": "AdaPTS: Adapting Univariate Foundation Models to Probabilistic Multivariate Time Series Forecasting",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "c3dc33072ed45fe41c391017",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2502.10235v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.10235v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.10235",
+  "source_sha256": "87f5c723c807e750c0dca01008257c88bbeab8ee0f34e6b3a23154b414ec80f1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for adapting univariate time series foundation models for multivariate tasks.",
+    "motivation": "to improve forecast accuracy and uncertainty quantification"
+  }
+}

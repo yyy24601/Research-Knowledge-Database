@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2410.06672",
+  "doi": null,
+  "title": "Towards Universality: Studying Mechanistic Similarity Across Language Model Architectures",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "cbc6e5a27ea7516a9d093ae4",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2410.06672v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.06672v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.06672",
+  "source_sha256": "063cdd1d8037154f5858f5bebfa16448685bb6dd4c5ea4db89f873e9a5b83e3e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The extent of their mechanistic similarity",
+    "motivation": "to explore the extent of their mechanistic similarity",
+    "conclusion": "We also validate the correlation between feature similarity and Universality"
+  }
+}

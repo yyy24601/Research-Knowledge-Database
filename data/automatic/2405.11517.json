@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2405.11517",
+  "doi": null,
+  "title": "On the Convergence of No-Regret Dynamics in Information Retrieval Games with Proportional Ranking Functions",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "d36d5c80d1a7a93e938d1bd8",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2405.11517v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.11517v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.11517",
+  "source_sha256": "266fd2476c90fdfd4a76620367b17b358a0d83dee91b6af4ed053e462e2d183a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A state-of-the-art no-regret dynamics algorithm",
+    "methodology": "A state-of-the-art no-regret dynamics algorithm"
+  }
+}

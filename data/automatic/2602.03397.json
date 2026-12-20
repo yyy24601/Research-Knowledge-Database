@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2602.03397",
+  "doi": "10.1109/icra55743.2025.11128861",
+  "title": "Enhancing Navigation Efficiency of Quadruped Robots via Leveraging Personal Transportation Platforms",
+  "year": 2025,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "c3de2681665ecb8490dfb37b",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2602.03397v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.03397v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.03397",
+  "source_sha256": "b5fbc6e21b65dbb348924b3cad939f13eded94738ac293c5e070867026a21f1e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Reinforcement Learning-based Active Transporter Riding method for quadruped robots.",
+    "research_problem": "A Reinforcement Learning-based Active Transporter Riding method",
+    "research_question": "A Reinforcement Learning-based Active Transporter Riding method",
+    "motivation": "A Reinforcement Learning-based Active Transporter Riding method",
+    "conclusion": "A Reinforcement Learning-based Active Transporter Riding method",
+    "key_insight": "Reinforcement Learning-based Active Transporter Riding method",
+    "contributions": "Reinforcement Learning-based Active Transporter Riding",
+    "methodology": "Reinforcement Learning-based Active Transporter Riding method",
+    "key_findings": "A Reinforcement Learning-based Active Transporter Riding method"
+  }
+}

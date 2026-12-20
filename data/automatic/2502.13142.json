@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2502.13142",
+  "doi": null,
+  "title": "Pre-training Auto-regressive Robotic Models with 4D Representations",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "c94f8690b7552333e2822966",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2502.13142v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.13142v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.13142",
+  "source_sha256": "907c24d8285d1eb5f3e9cf7925e7d70ced7d30690d2db47f352fbc512b873589",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "ARM4R is an Auto-regressive Robotic Model",
+    "novelty": "ARM4R can transfer efficiently from human video data to robotics",
+    "key_findings": "ARM4R can transfer efficiently from human video data to robotic control"
+  }
+}

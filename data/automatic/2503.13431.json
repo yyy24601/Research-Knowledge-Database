@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2503.13431",
+  "doi": null,
+  "title": "Measuring In-Context Computation Complexity via Hidden State Prediction",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "c4e20d75048de3caeab5c03d",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.13431v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.13431v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.13431",
+  "source_sha256": "ad530695b661311fa033ba51bbba55be81c3b4269a5276d24551e4d74cf298e8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "methodology": "A novel learned predictive prior"
+  }
+}

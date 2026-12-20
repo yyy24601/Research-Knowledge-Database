@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2501.15510",
+  "doi": null,
+  "title": "Universal Image Restoration Pre-training via Degradation Classification",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "c942ddd48f9dc1e6deabff12",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2501.15510v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.15510v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.15510",
+  "source_sha256": "5496c3c82ccc570ed8e4a3e393c803581b80915197cf3e107465f8dbc999c350",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel degradation classification pre-training method for universal image restoration pre-training.",
+    "research_problem": "Degradation Classification Pre-Training",
+    "research_question": "The Degradation Classification Pre-Training (DCPT)",
+    "key_insight": "Degradation Classification Pre-Training",
+    "contributions": "Degradation Classification Pre-Training",
+    "methodology": "Degradation Classification Pre-Training",
+    "key_findings": "A novel degradation classification pre-training method"
+  }
+}

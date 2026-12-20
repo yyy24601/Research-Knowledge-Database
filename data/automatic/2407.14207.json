@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2407.14207",
+  "doi": null,
+  "title": "Longhorn: State Space Models are Amortized Online Learners",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "c5dfd76553c656029d62eafd",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2407.14207v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.14207v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.14207",
+  "source_sha256": "88c89fac5171149c7d581e603ee1b5366142fc0c74eafc37fab06dff73fa5a75",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel deep state-space model architecture, Longhorn, which outperforms state-of-the-art SSMs on standard sequence modeling benchmarks, language modeling, and vision tasks.",
+    "motivation": "A novel deep SSM architecture",
+    "novelty": "Longhorn outperforms state-of-the-art SSMs, including the Mamba model",
+    "contributions": "Longhorn outperforms state-of-the-art SSMs",
+    "key_findings": "Longhorn outperforms state-of-the-art SSMs"
+  }
+}

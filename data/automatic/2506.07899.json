@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2506.07899",
+  "doi": null,
+  "title": "MEMOIR: Lifelong Model Editing with Minimal Overwrite and Informed Retention for LLMs",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "cf5793bfddc295297b73b96e",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2506.07899v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.07899v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.07899",
+  "source_sha256": "4cfc51f14672474747510c2779116a860cdca2d6b0b54d7f0e702c70103673e6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A novel scalable framework that injects knowledge through a residual memory"
+  }
+}

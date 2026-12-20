@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2408.00531",
+  "doi": null,
+  "title": "ReSi: A Comprehensive Benchmark for Representational Similarity Measures",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "d11619b32eb3f747ce91f619",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2408.00531v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.00531v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.00531",
+  "source_sha256": "562b7f6cb854a43e2d755b6cfdcf2efbe2be990dafc6096ca76e067bcad3fbb9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Measuring the similarity of different representations of neural architectures",
+    "research_question": "Measuring the similarity of different representations of neural architectures",
+    "motivation": "To evaluate representational similarity measures based on well-defined groundings of similarity",
+    "novelty": "The ReSi benchmark is a sound platform that can serve as a sound platform for future research.",
+    "conclusion": "The ReSi benchmark is a sound platform that can serve as a sound platform catalyzing future research.",
+    "research_gap": "The ReSi benchmark is a sound platform that can serve as a sound platform catalyzing future research",
+    "key_findings": "The ReSi benchmark is a sound platform that can serve as a sound platform catalyzing future research"
+  }
+}

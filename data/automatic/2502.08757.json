@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2502.08757",
+  "doi": null,
+  "title": "A Low-Complexity Plug-and-Play Deep Learning Model for Massive MIMO Precoding Across Sites",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization",
+    "meta-learning"
+  ],
+  "paper_id": "c5da6433f4199ae916650201",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2502.08757v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.08757v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.08757",
+  "source_sha256": "48abc483e2319c0db80e51ff72bb7b590d922ba2b2f539227c5477f0cfb251dc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel deep learning-based mMIMO precoder",
+    "research_gap": "A novel deep learning-based mMIMO precoder",
+    "key_insight": "A novel deep learning-based mMIMO precoder",
+    "contributions": "A novel deep learning-based mMIMO precoder",
+    "methodology": "A novel deep learning-based mMIMO precoder",
+    "key_findings": "A novel deep learning-based mMIMO precoder"
+  }
+}

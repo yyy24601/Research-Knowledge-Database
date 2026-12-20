@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2507.00846",
+  "doi": null,
+  "title": "BoltzNCE: Learning Likelihoods for Boltzmann Generation with Stochastic Interpolants and Noise Contrastive Estimation",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "c935a280a6382df644c7e1f3",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2507.00846v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.00846v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.00846",
+  "source_sha256": "b42dd3e2300a7db6284d731a4f17e03555d258e3095b8a5c6d7074399e35348d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We train an energy-based model to approximate likelihoods using noise contrastive estimation and score matching.",
+    "motivation": "to overcome the elegance of this approach",
+    "conclusion": "We train an energy-based model to approximate likelihoods using both noise contrastive estimation and score matching",
+    "research_gap": "Efficient sampling from the Boltzmann distribution given its energy function",
+    "key_findings": "We train an energy-based model to approximate likelihoods using both noise contrastive estimation and score matching"
+  }
+}

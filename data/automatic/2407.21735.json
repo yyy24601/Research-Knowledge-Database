@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2407.21735",
+  "doi": null,
+  "title": "EMatch: A Unified Framework for Event-based Optical Flow and Stereo Matching",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "cdeb6429ff87703905827e6b",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2407.21735v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.21735v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.21735",
+  "source_sha256": "ab745f7e630f91832d30eae903e4fb73320fab374c2105f7f5b8af8e4aa4bb96",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a unified dense correspondence matching problem for optical flow estimation and stereo matching.",
+    "motivation": "To improve the performance of optical flow estimation and stereo matching.",
+    "novelty": "We propose a unified dense correspondence matching problem that enables simultaneous optical flow estimation and stereo matching.",
+    "key_findings": "We propose a unified dense correspondence matching problem that can be applied to both optical flow estimation and stereo matching."
+  }
+}

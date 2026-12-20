@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2501.10071",
+  "doi": null,
+  "title": "CLIP-PCQA: Exploring Subjective-Aligned Vision-Language Modeling for Point Cloud Quality Assessment",
+  "year": 2025,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "d1ce524ede164d6914bd85c5",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2501.10071v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.10071v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.10071",
+  "source_sha256": "2fa399596bb20a063f8bc72b9f621e2a5d2ce059feecb33e2c1ccd7222343532",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel language-driven PCQA method named CLIP-PCQA.",
+    "motivation": "to improve the quality of point cloud data",
+    "novelty": "CLIP-PCQA outperforms other State-Of-The-Art (SOTA) approaches",
+    "conclusion": "We propose a novel language-driven PCQA method named CLIP-PCQA.",
+    "key_findings": "CLIP-PCQA outperforms other State-Of-The-Art (SOTA) approaches"
+  }
+}

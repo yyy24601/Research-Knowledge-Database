@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2405.15047",
+  "doi": null,
+  "title": "Credal Wrapper of Model Averaging for Uncertainty Estimation in Classification",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "d39abdfd2d985e78ec14d0a3",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2405.15047v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.15047v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.15047",
+  "source_sha256": "3fdcd31b2e3de2ac1bc233364fed396d7568a9a038edd2fad6904efd7020c141",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A credal set representation of model averaging for Bayesian neural networks and deep ensembles is proposed.",
+    "research_problem": "A credal set representation of model averaging for Bayesian neural networks and deep ensembles",
+    "research_question": "A credal set representation of model averaging for Bayesian neural networks and deep ensembles",
+    "motivation": "A new approach to model averaging for Bayesian neural networks and deep ensembles",
+    "novelty": "A new credal set representation of model averaging for Bayesian neural networks and deep ensembles",
+    "conclusion": "A new credal set representation of model averaging for Bayesian neural networks and deep ensembles",
+    "key_insight": "A new credal set representation of model averaging for Bayesian neural networks and deep ensembles",
+    "contributions": "A new approach to model averaging for Bayesian neural networks and deep ensembles",
+    "key_findings": "A credal set representation of model averaging for Bayesian neural networks and deep ensembles"
+  }
+}

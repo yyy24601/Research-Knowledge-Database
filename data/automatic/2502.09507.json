@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2502.09507",
+  "doi": null,
+  "title": "When and How Does CLIP Enable Domain and Compositional Generalization?",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "c7c79ec6480c865708dd3054",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2502.09507v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.09507v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.09507",
+  "source_sha256": "378e93f6d5a0c7ccee9af6d8686c2459c79ca8353577f5b53255eb64e714c89f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Domain diversity is essential for both domain and compositional generalization",
+    "motivation": "to learn shared representations",
+    "conclusion": "Domain diversity is essential for both domain and compositional generalization",
+    "key_insight": "Domain diversity is essential for both domain and compositional generalization",
+    "contributions": "Domain diversity is essential for both domain and compositional generalization",
+    "methodology": "training CLIP models on systematically constructed training distributions",
+    "key_findings": "Domain diversity is essential for both domain and compositional generalization"
+  }
+}

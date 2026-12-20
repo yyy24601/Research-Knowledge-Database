@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2506.16895",
+  "doi": null,
+  "title": "With Limited Data for Multimodal Alignment, Let the STRUCTURE Guide You",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "c7ef81bcd4cdda765f4c8f7a",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2506.16895v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.16895v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.16895",
+  "source_sha256": "95d8aea0907a8cd4ed873803b7f8ef34c3ac71a11e70e5d529a9d39340b3e9e8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a framework for a limited-sample multimodal learning framework that can be applied to a wide range of domains.",
+    "motivation": "to build multimodal models"
+  }
+}

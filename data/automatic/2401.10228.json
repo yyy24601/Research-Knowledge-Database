@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2401.10228",
+  "doi": null,
+  "title": "RMP-SAM: Towards Real-Time Multi-Purpose Segment Anything",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "c9b0d664e9d65b9509442159",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2401.10228v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.10228v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.10228",
+  "source_sha256": "0fae0af50a4a786d6434f0e35bd6fa5dfd6c9a794b4ca0df9d0683e26f1bcefd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel dynamic convolution-based method for real-time multi-purpose segmentation.",
+    "research_problem": "Real-Time Multi-Purpose SAM",
+    "motivation": "to meet real-time requirements and balance multi-task learning",
+    "conclusion": "We propose a novel dynamic convolution-based method, Real-Time Multi-Purpose SAM",
+    "research_gap": "A novel dynamic convolution-based method, Real-Time Multi-Purpose SAM",
+    "key_insight": "A novel dynamic convolution-based method, Real-Time Multi-Purpose SAM",
+    "contributions": "A novel dynamic convolution-based method",
+    "methodology": "Real-Time Multi-Purpose SAM",
+    "key_findings": "A novel dynamic convolution-based method, Real-Time Multi-Purpose SAM"
+  }
+}

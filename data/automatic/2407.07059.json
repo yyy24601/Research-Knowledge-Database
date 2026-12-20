@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2407.07059",
+  "doi": null,
+  "title": "Differentiable Optimization of Similarity Scores Between Models and Brains",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "c68c3cfbf0cc61ceb40fb20e",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2407.07059v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.07059v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.07059",
+  "source_sha256": "c393aa9ed18672cccdf0f469c198da34e2efe6e0d10b970cd5359396c56851d2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel tool to explore the need for careful interpretation of similarity measures.",
+    "novelty": "We find no consistent threshold for a good similarity score",
+    "key_findings": "We find no consistent threshold for a good similarity score"
+  }
+}

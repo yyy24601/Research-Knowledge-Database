@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2409.09564",
+  "doi": null,
+  "title": "TG-LLaVA: Text Guided LLaVA via Learnable Latent Embeddings",
+  "year": 2025,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "c5752ea04cdea97f304fd4f6",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2409.09564v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.09564v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.09564",
+  "source_sha256": "b4607758d596b4f0ee77e0c1cf43db9e39a3b182943488464bec2da635643def",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve vision-language models"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2503.15842",
+  "doi": null,
+  "title": "FedAWA: Adaptive Optimization of Aggregation Weights in Federated Learning Using Client Vectors",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "federated-learning",
+    "model-merging"
+  ],
+  "paper_id": "c89d2133b7f9aeaf9b23e3af",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.15842v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.15842v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.15842",
+  "source_sha256": "58fd901af1b750cdc3d603f368c5dbdf428d16f909af54f7b36f80de4fb4f75d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We propose Federated learning with Adaptive Weight Aggregation (FedAWA)",
+    "conclusion": "We propose Federated learning with Adaptive Weight Aggregation (FedAWA)",
+    "key_findings": "We propose Federated learning with Adaptive Weight Aggregation (FedAWA)"
+  }
+}

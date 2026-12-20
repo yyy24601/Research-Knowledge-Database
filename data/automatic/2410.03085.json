@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2410.03085",
+  "doi": null,
+  "title": "Optimization Proxies using Limited Labeled Data and Training Time -- A Semi-Supervised Bayesian Neural Network Approach",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "cf7b9729bcae22bbe676b1d7",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2410.03085v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.03085v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.03085",
+  "source_sha256": "6126b61319144fcf4613b81f3cdfd9a0187304e15ecddcd5e80a790f1ee7dfdc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a semi-supervised Bayesian Neural Networks based optimization proxy for constrained optimization problems from energy network operations.",
+    "research_question": "A semi-supervised Bayesian Neural Networks based optimization proxy for constrained optimization problems",
+    "motivation": "A semi-supervised Bayesian Neural Networks based optimization proxy for constrained optimization",
+    "novelty": "A semi-supervised Bayesian Neural Networks based optimization proxy for constrained optimization",
+    "conclusion": "We propose a semi-supervised Bayesian Neural Networks based optimization proxy for constrained optimization problems from energy network operations",
+    "research_gap": "A semi-supervised Bayesian Neural Networks based optimization proxy for constrained optimization",
+    "key_insight": "semi-supervised Bayesian Neural Networks",
+    "contributions": "A semi-supervised Bayesian Neural Networks based optimization proxy for constrained optimization",
+    "methodology": "semi-supervised Bayesian Neural Networks",
+    "key_findings": "A semi-supervised Bayesian Neural Networks based optimization proxy for constrained optimization"
+  }
+}

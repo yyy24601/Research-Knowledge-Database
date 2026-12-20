@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2505.23859",
+  "doi": null,
+  "title": "Towards Minimizing Feature Drift in Model Merging: Layer-wise Task Vector Fusion for Adaptive Knowledge Integration",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "d42e07e6d0aec096c136001e",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2505.23859v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.23859v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.23859",
+  "source_sha256": "ef563224b4a849a574842e27b657170fda22b6cf303883d3b98bd8e1a5ebcc08",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_findings": "We propose Layer-wise Optimal Task Vector Merging (LOT Merging)"
+  }
+}

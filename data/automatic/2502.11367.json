@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2502.11367",
+  "doi": null,
+  "title": "Sparse Autoencoder Features for Classifications and Transferability",
+  "year": 2025,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "c386563b9b6b81263dc2854a",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2502.11367v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.11367v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.11367",
+  "source_sha256": "fcd805cca12e8c6de4d614670bfd5e276a3032a0216b64ee6908c0f6d9585d1c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We analyze Sparse Autoencoders for interpretable feature extraction from Large Language Models in safety-critical classification tasks.",
+    "research_problem": "Sparse Autoencoders for interpretable feature extraction from Large Language Models",
+    "motivation": "to improve safety-critical classification tasks"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2503.18247",
+  "doi": null,
+  "title": "AfroXLMR-Social: Adapting Pre-trained Language Models for African Languages Social Media Text",
+  "year": 2025,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "cf61f7e2ccfa16527fd4dc18",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.18247v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.18247v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.18247",
+  "source_sha256": "2ace11312d646801dab260654410c965c1f624500b6cca2913af64b76807e158",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "domain adaptive pre-training",
+    "research_question": "domain adaptive pre-training",
+    "motivation": "to improve language models",
+    "methodology": "domain adaptive pre-training"
+  }
+}
