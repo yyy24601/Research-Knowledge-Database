@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.14926",
+  "doi": null,
+  "title": "MAC-AMP: A Closed-Loop Multi-Agent Collaboration System for Multi-Objective Antimicrobial Peptide Design",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "gradient-conflict",
+    "reinforcement-learning",
+    "transfer-learning"
+  ],
+  "paper_id": "c47f69e84b622f969e14cc30",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.14926v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.14926v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.14926",
+  "source_sha256": "993dda12198fcc5aa30bce279c5d2136403a9dede53b69904e2d9c9dd8b2e657",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We introduce MAC-AMP, a closed-loop multi-agent collaboration system for multi-objective AMP design.",
+    "motivation": "to address the global health threat of antimicrobial resistance"
+  }
+}

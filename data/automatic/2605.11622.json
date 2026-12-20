@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.11622",
+  "doi": null,
+  "title": "RNA-FM: Flow-Matching Generative Model for Genome-wide RNA-Seq Prediction",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "c2830840aaff69cb3e372a9a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.11622v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.11622v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.11622",
+  "source_sha256": "61cec70a122c28eaf62526790b9074f820fafacbc84a1fd2b7154a2290f57e81",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "RNA-FM provides genome-wide bulk RNA-seq prediction from WSIs"
+  }
+}

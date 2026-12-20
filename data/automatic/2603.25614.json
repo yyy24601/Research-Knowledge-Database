@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.25614",
+  "doi": null,
+  "title": "Social Hippocampus Memory Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "c4d1c809e0116a2ede1f354c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.25614v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.25614v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.25614",
+  "source_sha256": "76f8c4df2d6f915e9ac30596417d5ce30538a35b739cec3817e835b75b7b7edf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve the learning of multiple agents"
+  }
+}

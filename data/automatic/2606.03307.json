@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2606.03307",
+  "doi": "10.1145/3770855.3817750",
+  "title": "Generalizing Graph Foundation Models via Hyperbolic Retrieval-Augmented Generation",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "graph-learning",
+    "representation-learning"
+  ],
+  "paper_id": "c8ed31173746d1847db803a1",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.03307v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.03307v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.03307",
+  "source_sha256": "f3b483e99d74fa22897ba0627bff31b7aacd587a177edf1f4660a2f079eb3f77",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Hyperbolic Retrieval-Augmented Generation framework for Graph Foundation Models",
+    "research_problem": "A framework for robust Graph foundation models",
+    "research_question": "A framework for enhancing the generalization capabilities of graph foundation models",
+    "motivation": "to improve the generalization capabilities of graph foundation models",
+    "novelty": "A Hyperbolic Retrieval-Augmented Generation framework",
+    "conclusion": "We propose a hyperbolic Retrieval-Augmented Generation framework designed to enhance the generalization capabilities of graph foundation models.",
+    "research_gap": "A framework for enhancing the generalization capabilities of graph foundation models",
+    "key_insight": "Hyperbolic Retrieval-Augmented Generation",
+    "contributions": "A framework for robust Graph foundation models",
+    "methodology": "Hyperbolic Retrieval-Augmented Generation",
+    "key_findings": "A hyperbolic knowledge indexing framework for Graph foundation models"
+  }
+}

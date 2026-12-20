@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2606.00510",
+  "doi": null,
+  "title": "Skill or Skip? Learning Selective Skill Invocation in Agentic Tasks via Dual-Granularity Preference Learning",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "c3a179f242a74d7a731aece2",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.00510v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.00510v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.00510",
+  "source_sha256": "8e252566e1a04c3c5feece74310da7e11d464f527d3af91cb8b2ab3e06268cb0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A dual-granularity preference-learning framework for selective skill invocation.",
+    "motivation": "to improve agent skills",
+    "conclusion": "SelSkill improves task success and execution precision by 5.7 and 29.5 points, respectively."
+  }
+}

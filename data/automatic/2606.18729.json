@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2606.18729",
+  "doi": null,
+  "title": "TimeLAVA: Learning-Agnostic Valuation for Time Series Data",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "c435fa14f9d6823016ae1897",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.18729v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.18729v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.18729",
+  "source_sha256": "0cb4bca552fe425378bc29cf7389d7c987b46271f6742aeef512c3e888747d00",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A learning-agnostic framework for time series"
+  }
+}

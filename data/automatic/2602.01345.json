@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2602.01345",
+  "doi": null,
+  "title": "Adaptive Visual Autoregressive Acceleration via Dual-Linkage Entropy Analysis",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "c5cd01d41761384ba7a69ac4",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.01345v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.01345v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.01345",
+  "source_sha256": "413a9981a397ed1739491a6e33d044b8862be0a7b0343756670bc8bb5cc1ac56",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "NOVA is a training-free acceleration framework for VAR models via entropy analysis.",
+    "motivation": "NOVA is a training-free token reduction acceleration framework for Visual AutoRegressive modeling",
+    "conclusion": "NOVA is a training-free token reduction acceleration framework for Visual AutoRegressive modeling",
+    "key_findings": "NOVA is a training-free token reduction acceleration framework for Visual AutoRegressive modeling"
+  }
+}

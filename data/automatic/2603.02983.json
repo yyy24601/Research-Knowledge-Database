@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2603.02983",
+  "doi": null,
+  "title": "Contextualized Privacy Defense for LLM Agents",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "c166e068e87b5aa48d88fd4d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.02983v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.02983v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.02983",
+  "source_sha256": "f058b3f801f740435568deab0be0509e0906b6b0620875a54a4f83b6e707b0dd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Contextualized Defense Instructing (CDI) is a new privacy defense paradigm that proactively shapes actions rather than constraining them.",
+    "motivation": "To improve the privacy defense of LLM agents"
+  }
+}

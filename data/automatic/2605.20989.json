@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2605.20989",
+  "doi": null,
+  "title": "Modeling Temporal scRNA-seq Data with Latent Gaussian Process and Optimal Transport",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "c35c97a665d5b83107393b92",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.20989v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.20989v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.20989",
+  "source_sha256": "b14e3b05f74d82928974ce655e28ed52c233d79ab7b3484283d8f3b4d4f410c3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to model population trends",
+    "contributions": "A generative framework for inferring population trends"
+  }
+}

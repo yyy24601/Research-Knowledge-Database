@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.12221",
+  "doi": null,
+  "title": "Best of Both Worlds: Multimodal Reasoning and Generation via Unified Discrete Flow Matching",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "c6bbc0ab1b534e368222cbd2",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.12221v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.12221v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.12221",
+  "source_sha256": "382e90f3f08276b2acbf981c381c5cc64967e122df460dbc144984021595ae59",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve accuracy and controllability without large-scale retraining"
+  }
+}

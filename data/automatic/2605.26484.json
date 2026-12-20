@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.26484",
+  "doi": null,
+  "title": "Extra-Merge: Tracing the Rank-1 Subspace of Model Merging in Language Model Pre-Training",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "c96bf0ced683ce1ac226b8cc",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.26484v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.26484v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.26484",
+  "source_sha256": "4f9aac196066aaa41d9e4cf9706f55896a1e76119808275801a4a0b9b0e64418",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a training-free strategy that extrapolates along a Rank-1 Subspace to minimize loss without additional gradient updates.",
+    "motivation": "A lightweight paradigm for enhancing Large Language Models",
+    "key_findings": "A novel training-free strategy that extrapolates along a Rank-1 Subspace"
+  }
+}

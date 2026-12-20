@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2601.21306",
+  "doi": null,
+  "title": "The Surprising Difficulty of Search in Model-Based Reinforcement Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "c6ad49c9fc681fef35f03464",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.21306v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.21306v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.21306",
+  "source_sha256": "e672e7cbbbd29cebee6fbee7512853e3ee8d09ccf0559edcb3e03a6a97097ce1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a method for minimizing overestimation bias in model-based reinforcement learning.",
+    "research_problem": "Search in model-based reinforcement learning",
+    "research_question": "Search in model-based reinforcement learning",
+    "motivation": "to improve model-based RL performance",
+    "research_gap": "A study of search in model-based reinforcement learning",
+    "key_insight": "Search in model-based reinforcement learning",
+    "contributions": "Search in model-based reinforcement learning",
+    "methodology": "A minimum over an ensemble of value functions",
+    "key_findings": "Search can harm performance even when the model is highly accurate"
+  }
+}

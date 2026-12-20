@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.16073",
+  "doi": null,
+  "title": "DSFedMed: Dual-Scale Federated Medical Image Segmentation via Mutual Distillation Between Foundation and Lightweight Models",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "c68bc93125590fc0be107580",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.16073v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.16073v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.16073",
+  "source_sha256": "9408b295895fa1728f3670753aeacb68184ebeb9c44fbde92719e26d43d4a8fa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the efficiency and effectiveness of federated foundation models"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2505.17117",
+  "doi": null,
+  "title": "From Tokens to Thoughts: How LLMs and Humans Trade Compression for Meaning",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "c3bdd26c5a4167d8fb98e4d5",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2505.17117v7",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.17117v7",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.17117",
+  "source_sha256": "8ca8c57bc0bbf080f078d61c8c470baf46d652fc51c96ad9dc258ec3fa93e864",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To compare human conceptual structure with embeddings from 40+ LLMs"
+  }
+}

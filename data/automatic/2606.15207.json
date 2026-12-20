@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2606.15207",
+  "doi": null,
+  "title": "Controlled Dynamics Attractor Transformer",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "c78538c719df5e714eba4c5e",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.15207v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.15207v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.15207",
+  "source_sha256": "ff23a2ecc034a6b11d99c25bc3ffcb01f1ee86a60ec58d43ac97582fa620c614",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Controlled Dynamics Attractor Transformer (CDAT) is a novel approach to control inference dynamics in parallel, associative memory.",
+    "research_problem": "Controlled Dynamics Attractor Transformer",
+    "research_question": "Controlled Dynamics Attractor Transformer",
+    "motivation": "Controlled Dynamics Attractor Transformer",
+    "novelty": "Controlled Dynamics Attractor Transformer",
+    "conclusion": "Controlled Dynamics Attractor Transformer (CDAT)",
+    "research_gap": "Controlled Dynamics Attractor Transformer",
+    "key_insight": "Controlled Dynamics Attractor Transformer",
+    "contributions": "Controlled Dynamics Attractor Transformer",
+    "methodology": "Controlled Dynamics Attractor Transformer",
+    "key_findings": "Controlled Dynamics Attractor Transformer"
+  }
+}

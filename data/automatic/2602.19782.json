@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.19782",
+  "doi": null,
+  "title": "Addressing Instrument-Outcome Confounding in Mendelian Randomization through Representation Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "c6041d3e67673e8ae30d19cd",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.19782v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.19782v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.19782",
+  "source_sha256": "2f52e4f4d8261293e084cfe3028648845c0a66f2fa905b659935a27d1877fc83",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address unobserved confounding"
+  }
+}

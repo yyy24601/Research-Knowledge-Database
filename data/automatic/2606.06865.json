@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2606.06865",
+  "doi": null,
+  "title": "Are Large Language Models Suitable for Graph Computation? Progress and Prospects",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "c93f6a5675cae5de6c7b545c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.06865v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.06865v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.06865",
+  "source_sha256": "a11647ea30c52d1b80d12fa2bd149467404e9f5937d82247d84a9f1b47ddb461",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We provide a comprehensive review of large language models for graph computation through a role-based taxonomy.",
+    "research_problem": "A comprehensive review of large language models for graph computation",
+    "motivation": "to bridge the gap between graph computation and graph-language modeling",
+    "novelty": "We identify two major paradigms: i) LLMs as executors; ii) LLMs as planners; and a review of existing models.",
+    "research_gap": "A comprehensive review of large language models for graph computation",
+    "key_insight": "A comprehensive review of large language models for graph computation",
+    "contributions": "A comprehensive review of large language models for graph computation",
+    "methodology": "A comprehensive review of large language models for graph computation",
+    "key_findings": "We identify two major paradigms: i) LLMs as executors; ii) LLMs as planners; and a review of existing methods."
+  }
+}

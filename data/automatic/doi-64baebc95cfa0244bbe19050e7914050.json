@@ -1,0 +1,38 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1117/12.3143919",
+  "title": "Research on multiobjective real-time detection system for special small vehicles",
+  "year": 2026,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "c835818ccec2655cc58043f0",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://doi.org/10.1117/12.3143919",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1117/12.3143919",
+  "source_provider": "crossref",
+  "source_identifier": "10.1117/12.3143919",
+  "source_sha256": "73a51b64daad65ff7b3047d7d226e89030b7b53d260827475b1aa9ecd1407220",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A lightweight detection method based on structured pruning is proposed for the real-time detection of special small vehicles.",
+    "research_problem": "A lightweight detection method based on structured pruning",
+    "research_question": "A lightweight detection method based on structured pruning",
+    "motivation": "to improve the accuracy, speed and model compression requirements",
+    "novelty": "A lightweight detection method based on structured pruning is proposed.",
+    "conclusion": "A lightweight detection method based on structured pruning is proposed.",
+    "research_gap": "A lightweight detection method based on structured pruning is proposed.",
+    "key_insight": "A lightweight detection method based on structured pruning",
+    "contributions": "A lightweight detection method based on structured pruning",
+    "methodology": "A lightweight detection method based on structured pruning"
+  }
+}

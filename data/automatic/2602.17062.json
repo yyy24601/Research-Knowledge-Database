@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2602.17062",
+  "doi": null,
+  "title": "Retaining Suboptimal Actions to Follow Shifting Optima in Multi-Agent Reinforcement Learning",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "c2999a13f8b02cdcb908c4c7",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.17062v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.17062v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.17062",
+  "source_sha256": "f589927c7a8e3555e2137d09d555c9e7ab936e375cc889f3c3c0f1a129870a8b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Successive Sub-value Q-learning (S2Q) is a novel approach to MARL.",
+    "research_problem": "Successive Sub-value Q-learning",
+    "research_question": "Successive Sub-value Q-learning",
+    "motivation": "to improve adaptability and overall performance",
+    "novelty": "Successive Sub-value Q-learning",
+    "conclusion": "Successive Sub-value Q-learning",
+    "key_insight": "Successive Sub-value Q-learning",
+    "contributions": "Successive Sub-value Q-learning",
+    "methodology": "Successive Sub-value Q-learning",
+    "key_findings": "Successive Sub-value Q-learning"
+  }
+}

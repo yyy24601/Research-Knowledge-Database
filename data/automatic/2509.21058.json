@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2509.21058",
+  "doi": null,
+  "title": "SPREAD: Sampling-based Pareto front Refinement via Efficient Adaptive Diffusion",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "c5bfc3ac3e02518fbf39fb99",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2509.21058v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.21058v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.21058",
+  "source_sha256": "ee4d4037f9b08442f810bbaedd579d9b4e05ac54ae7c9a25aeac5313d8012585",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "SPREAD is a generative framework based on Denoising Diffusion Probabilistic Models (DDPMs).",
+    "motivation": "to bridge this gap"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2512.17762",
+  "doi": null,
+  "title": "Can You Hear Me Now? A Benchmark for Long-Range Graph Propagation",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "c65150678ae19e2cdd585971",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2512.17762v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.17762v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.17762",
+  "source_sha256": "fb84301763b021308b3cbe2cf254c89848992279d851638b1f5cc13f1db42db2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "ECHO is a novel benchmark designed to rigorously assess the capabilities of graph neural networks in handling very long-range graph propagation.",
+    "motivation": "to rigorously assess the capabilities of graph neural networks in handling very long-range graph propagation",
+    "conclusion": "ECHO sets a new standard for evaluating long-range information propagation",
+    "contributions": "ECHO sets a new standard for evaluating long-range information propagation",
+    "key_findings": "ECHO sets a new standard for evaluating long-range information propagation"
+  }
+}

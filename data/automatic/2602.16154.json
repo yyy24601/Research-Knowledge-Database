@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2602.16154",
+  "doi": null,
+  "title": "Balancing Faithfulness and Performance in Reasoning via Multi-Listener Soft Execution",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "c7f77e3afec3de8c01f5d136",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.16154v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.16154v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.16154",
+  "source_sha256": "07f50bcd0edcf5723854f159e57dc0def82a1299c235a1f6c8d8fce3dcd10ff7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A multi-party reinforcement learning approach to improve chain-of-thought accuracy and faithfulness.",
+    "research_problem": "A multi-party reinforcement learning approach to improve chain-of-thought reasoning",
+    "research_question": "A multi-party reinforcement learning approach to improve chain-of-thought reasoning",
+    "motivation": "A multi-party reinforcement learning approach to improve chain-of-thought reasoning",
+    "novelty": "A multi-party reinforcement learning approach to improve chain-of-thought reasoning.",
+    "conclusion": "A multi-party reinforcement learning approach to improve chain-of-thought reasoning",
+    "research_gap": "A multi-party reinforcement learning approach to improve chain-of-thought reasoning",
+    "key_insight": "A multi-party reinforcement learning approach to improve chain-of-thought reasoning.",
+    "contributions": "Reasoning Execution by Multiple Listeners",
+    "methodology": "A multi-party reinforcement learning approach",
+    "key_findings": "A multi-party reinforcement learning approach to improve chain-of-thought reasoning"
+  }
+}

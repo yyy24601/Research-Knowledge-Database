@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2604.20135",
+  "doi": null,
+  "title": "AFMRL: Attribute-Enhanced Fine-Grained Multi-Modal Representation Learning in E-commerce",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "representation-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "c2c394fbf85a3884e374ca03",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.20135v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.20135v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.20135",
+  "source_sha256": "2e7ecd943dcf8b23a8e9d2c6058bf38d0e0675d1a35dfa7d3ace340f582a19e9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel generative model for product fine-grained representation learning.",
+    "research_problem": "Attribute-Enhanced Fine-Grained Multi-Modal Representation Learning",
+    "research_question": "A novel approach to fine-grained representation learning",
+    "motivation": "Aim to improve product fine-grained understanding",
+    "novelty": "A novel generative model for product fine-grained representation learning",
+    "conclusion": "A novel generative model for product fine-grained representation learning",
+    "key_insight": "Attribute-Enhanced Fine-Grained Multi-Modal Representation Learning",
+    "contributions": "Attribute-Enhanced Fine-Grained Multi-Modal Representation Learning",
+    "methodology": "A attribute-enriched fine-grained multi-modal representation learning",
+    "key_findings": "A novel generative model for product fine-grained representation learning"
+  }
+}

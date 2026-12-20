@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.28424",
+  "doi": null,
+  "title": "Skill0.5: Joint Skill Internalization and Utilization for Out-of-Distribution Generalization in Agentic Reinforcement Learning",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "c8fe844e90545aae7ce1cb7d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.28424v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.28424v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.28424",
+  "source_sha256": "e0a6621a563c6cdc4549d5dd13718029e9f02722415b6e34277fae86c9fb9633",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_findings": "Skill0.5 outperforms both memory-based and skill-based RL baselines"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.01256",
+  "doi": null,
+  "title": "GIFT: Guided Fine-Tuning and Transfer for Enhancing Instruction-Tuned Language Models",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "c6e71317a30c3afed0f8c752",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.01256v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.01256v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.01256",
+  "source_sha256": "94a6f83d6ebed83d240dd0e21333a95953dda825a23671fae957a2bd94d53b47",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "GIFT is a framework for integrating guidance from the instruction model into task adaptation."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.14615",
+  "doi": null,
+  "title": "SearchGym: Bootstrapping Real-World Search Agents via Cost-Effective and High-Fidelity Environment Simulation",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "c4ce959f24e7e1063ee18a63",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.14615v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.14615v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.14615",
+  "source_sha256": "dffaee951ea7ae71307855681f9b26d1fc6a429f2cc694265108da6689c1fceb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to develop robust search agents"
+  }
+}

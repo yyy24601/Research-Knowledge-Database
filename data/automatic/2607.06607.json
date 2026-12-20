@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2607.06607",
+  "doi": null,
+  "title": "NEST: Tackling Dataset-Level Distribution Shifts via Regime-Oriented Mixture-of-Experts",
+  "year": 2026,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "c59b7d93af7a84bc30d46efb",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2607.06607v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.06607v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.06607",
+  "source_sha256": "d91949d4f6f9139d0c16364d1afe4b95b9db4ac67234a456ee8e1a803ef17a5d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "NEST is a specialized framework designed to model and recompose complex multivariate time-series.",
+    "motivation": "to model and recompose complex systems",
+    "conclusion": "NEST consistently achieves state-of-the-art performance"
+  }
+}

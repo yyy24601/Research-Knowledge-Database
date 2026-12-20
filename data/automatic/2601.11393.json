@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2601.11393",
+  "doi": null,
+  "title": "Heterogeneous Uncertainty-Guided Composed Image Retrieval with Fine-Grained Probabilistic Learning",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "c189f9596057dd580edfad23",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.11393v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.11393v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.11393",
+  "source_sha256": "e1e3c5bb1771fb1199e96b0f1b4fd81595a72ec0910f199e072ec19c73e03d9b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Heterogeneous Uncertainty-Guided paradigm for composed image retrieval",
+    "research_problem": "A Heterogeneous Uncertainty-Guided paradigm for Composed Image Retrieval",
+    "research_question": "A Heterogeneous Uncertainty-Guided paradigm",
+    "motivation": "A probabilistic learning framework for combining a reference image with modification text",
+    "novelty": "A Heterogeneous Uncertainty-Guided paradigm for Image Retrieval",
+    "conclusion": "A Heterogeneous Uncertainty-Guided paradigm for composed image retrieval",
+    "research_gap": "A Heterogeneous Uncertainty-Guided paradigm for Image Retrieval",
+    "methodology": "A Heterogeneous Uncertainty-Guided paradigm",
+    "key_findings": "A Heterogeneous Uncertainty-Guided paradigm for Image Retrieval"
+  }
+}

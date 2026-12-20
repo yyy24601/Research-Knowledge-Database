@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2602.12727",
+  "doi": null,
+  "title": "Training Dense Retrievers with Multiple Positive Passages",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "c42dd95b2ed2e3722dfc5d46",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.12727v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.12727v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.12727",
+  "source_sha256": "d60bc9deb4a694e05570371c1036745ccc4c694b9f5ad9ad4e736398595be342",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a systematic study of multi-positive optimization objectives for retrieval training.",
+    "research_problem": "A systematic study of multi-positive optimization objectives for retrieval training",
+    "research_question": "We propose a systematic study of multi-positive optimization objectives for retrieval training.",
+    "motivation": "A systematic study of multi-positive optimization objectives for retrieval training",
+    "novelty": "We propose a systematic study of multi-positive optimization objectives for retrieval training.",
+    "conclusion": "We propose a systematic study of multi-positive optimization objectives for retrieval training.",
+    "research_gap": "A systematic study of multi-positive optimization objectives for retrieval training",
+    "key_insight": "A systematic study of multi-positive optimization objectives for retrieval training",
+    "contributions": "A systematic study of multi-positive optimization objectives for retrieval training",
+    "methodology": "A systematic study of multi-positive optimization objectives for retrieval training",
+    "key_findings": "We propose a systematic study of multi-positive optimization objectives for retrieval training."
+  }
+}

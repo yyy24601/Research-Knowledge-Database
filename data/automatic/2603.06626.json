@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2603.06626",
+  "doi": null,
+  "title": "Grouter: Decoupling Routing from Representation for Accelerated MoE Training",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "c585f4f5203b222b6d5db1fa",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.06626v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.06626v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.06626",
+  "source_sha256": "66f615e2adb8d31ee54ed4622238c3453ec626689fdaa07b9abd2fb9fc567d47",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Grouter is a preemptive routing method that significantly accelerates model convergence and training throughput.",
+    "motivation": "scalable Mixture-of-Experts training",
+    "novelty": "Grouter significantly accelerates both the speed and quality of model convergence",
+    "conclusion": "Grouter accelerates both the speed and quality of model convergence",
+    "key_findings": "Grouter accelerates model convergence and training throughput"
+  }
+}

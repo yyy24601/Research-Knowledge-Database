@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2601.18734",
+  "doi": null,
+  "title": "Self-Distilled Reasoner: On-Policy Self-Distillation for Large Language Models",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "model-compression",
+    "reinforcement-learning"
+  ],
+  "paper_id": "c30d0b070f364d13947acc20",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.18734v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.18734v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.18734",
+  "source_sha256": "479259f5da05e3972161c034772337a2b17113514c4b131348520decb524086c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "On-Policy Self-Distillation",
+    "research_question": "On-Policy Self-Distillation",
+    "motivation": "to improve large language model reasoning",
+    "novelty": "On-Policy Self-Distillation",
+    "conclusion": "On-Policy Self-Distillation",
+    "key_insight": "On-Policy Self-Distillation",
+    "methodology": "On-Policy Self-Distillation",
+    "key_findings": "On-Policy Self-Distillation"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2603.20293",
+  "doi": null,
+  "title": "LLM-Enhanced Energy Contrastive Learning for Out-of-Distribution Detection in Text-Attributed Graphs",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "c5912164f9730296508630db",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.20293v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.20293v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.20293",
+  "source_sha256": "26f733d9e9ddcf325d100db23a61061ad0fd120f3c9d2e3dd715a67cb4b08b92",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel approach to node-level OOD detection in text-attributed graphs, which integrates large language models and energy-based contrastive learning.",
+    "research_problem": "A novel approach to node-level OOD detection in text-attributed graphs",
+    "motivation": "A novel approach to node-level OOD detection in text-attributed graphs",
+    "research_gap": "A novel approach to node-level OOD detection in text-attributed graphs"
+  }
+}

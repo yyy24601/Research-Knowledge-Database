@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.20209",
+  "doi": null,
+  "title": "Spark: Strategic Policy-Aware Exploration via Dynamic Branching for Long-Horizon Agentic Learning",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "c79368b5313fbb8b0ab24de8",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.20209v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.20209v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.20209",
+  "source_sha256": "16b55a2d7e3319ce588c675e643a7b404cda7109b14c1de990a47a385663e533",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to train agents for long-horizon tasks"
+  }
+}
