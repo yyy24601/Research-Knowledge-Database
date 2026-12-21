@@ -14983,7 +14983,7 @@ Distinct cards: 15033; focus-topic candidates: 10572; intersection candidates: 6
 | A comparative study of vision foundation models for few-shot classification in benthic imagery | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://doi.org/10.3389/fmars.2026.1925773) |
 | Embracing Change: Continual Learning in Deep Neural Networks | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://openalex.org/W3097816393) |
 | Federated continual learning based on prototype learning | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://openalex.org/W4401775618) |
-| Bi-Objective Continual Learning: Learning 'New' While Consolidating 'Known' | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://www.semanticscholar.org/paper/83498965ed5e1b042678950086d14298719ca095) |
+| Bi-Objective Continual Learning: Learning ‘New’ While Consolidating ‘Known’ | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://doi.org/10.1609/aaai.v34i04.6060) |
 | Internet of emotional people: Towards continual affective computing cross cultures via audiovisual signals | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://www.semanticscholar.org/paper/b9aeb72415c9a0a89a6b0e109845813ac54fd5bf) |
 | Residual Adapters for Targeted Updates in RNN-Transducer Based Speech Recognition System | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://www.semanticscholar.org/paper/f81a4792c07205abdc632d0147c14a2d60b9cd7e) |
 | How do I manage catastrophic failure of liquid nitrogen storage for human cells, tissues, and cellular and tissue‐based products? | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://doi.org/10.1111/trf.70273) |
