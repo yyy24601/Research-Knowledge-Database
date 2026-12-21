@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2604.14796",
+  "doi": null,
+  "title": "PUFFIN: Protein Unit Discovery with Functional Supervision",
+  "year": 2026,
+  "venue": "Bioinformatics",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "af5add5f820e7286d984065d",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2604.14796v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.14796v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.14796",
+  "source_sha256": "1abf1904820951ff83cbe70466a82ba83dc6386a6d5e7e8fca1c7e1dba3499ce",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to understand structure-function relationships"
+  }
+}

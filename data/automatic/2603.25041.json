@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2603.25041",
+  "doi": null,
+  "title": "AdaLTM: Adaptive Layer-wise Task Vector Merging for Categorical Speech Emotion Recognition with ASR Knowledge Integration",
+  "year": 2026,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "model-merging",
+    "multi-task-learning"
+  ],
+  "paper_id": "99eb5cd9490c309547d38f05",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2603.25041v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.25041v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.25041",
+  "source_sha256": "a40f405cc82a0a8b7e4ce0eac514b8245855eaf07d3dfa3dadcfc3cb011cfe42",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an Adaptive Layer-wise Task Vector Merging framework based on WavLM-Large.",
+    "research_problem": "A framework for Adaptive Layer-wise Task Vector Merging",
+    "research_question": "A framework for Adaptive Layer-wise Task Vector Merging",
+    "motivation": "ASR and SER are integrated into a single model",
+    "novelty": "A framework based on WavLM-Large",
+    "conclusion": "We propose an Adaptive Layer-wise Task Vector Merging framework based on WavLM-Large.",
+    "research_gap": "A framework based on WavLM-Large",
+    "key_insight": "Adaptive Layer-wise Task Vector Merging",
+    "contributions": "A framework for Adaptive Layer-wise Task Vector Merging",
+    "key_findings": "We propose an Adaptive Layer-wise Task Vector Merging framework based on WavLM-Large."
+  }
+}

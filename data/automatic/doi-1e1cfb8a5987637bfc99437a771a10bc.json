@@ -1,0 +1,29 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1145/3809499",
+  "title": "Fault-Tolerant Design and Multi-Objective Model Checking for Real-Time Deep Reinforcement Learning Systems",
+  "year": 2026,
+  "venue": "ACM Transactions on Software Engineering and Methodology",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "a19f02df40b61f5742ebdf17",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://doi.org/10.1145/3809499",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1145/3809499",
+  "source_provider": "crossref",
+  "source_identifier": "10.1145/3809499",
+  "source_sha256": "a917d8dbccce871618ad011a253a8862f342fab5d233d2c96451795f90299023",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address the need for formal methods to rigorously analyse and optimise real-time switching mechanisms"
+  }
+}

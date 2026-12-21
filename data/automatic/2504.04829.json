@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2504.04829",
+  "doi": null,
+  "title": "Attentional Graph Meta-Learning for Indoor Localization Using Extremely Sparse Fingerprints",
+  "year": 2026,
+  "venue": "IEEE Transactions on Mobile Computing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "b775429f0a5da29bcf375425",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2504.04829v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.04829v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.04829",
+  "source_sha256": "e36d179bd3506b270fb77e228236b7cb8b1565a6b1f2b87a61d0ffa748e5ecc3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A systematic integration of an Attentional Graph Neural Network (AGNN) model and a meta-learning framework",
+    "research_question": "A systematic integration of an Attentional Graph Neural Network (AGNN) model and a meta-learning framework",
+    "motivation": "A systematic integration of an Attentional Graph Neural Network model and a meta-learning framework",
+    "research_gap": "A systematic integration of an Attentional Graph Neural Network (AGNN) model and a meta-learning framework",
+    "key_insight": "A systematic integration of an Attentional Graph Neural Network (AGNN) model and a meta-learning framework",
+    "contributions": "A systematic integration of an Attentional Graph Neural Network model and a meta-learning framework",
+    "methodology": "A systematic integration of an Attentional Graph Neural Network (AGNN) model and a meta-learning framework",
+    "key_findings": "A systematic integration of an Attentional Graph Neural Network model and a meta-learning framework"
+  }
+}

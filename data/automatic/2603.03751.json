@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2603.03751",
+  "doi": null,
+  "title": "Interaction-Aware Whole-Body Control for Compliant Object Transport",
+  "year": 2026,
+  "venue": "IROS",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "abce55544bee3cfba0c70606",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2603.03751v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.03751v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.03751",
+  "source_sha256": "8a9fb75632ca71a5a01ea2a597505f6e2c480b21af7fd5150358a1f3bd786dab",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A bio-inspired, interaction-oriented whole-body control that functions as an artificial cerebellum.",
+    "research_problem": "Bio-inspired, interaction-oriented whole-body control",
+    "research_question": "A bio-inspired, interaction-oriented whole-body control",
+    "motivation": "A bio-inspired, interaction-oriented whole-body control",
+    "novelty": "A bio-inspired, interaction-oriented whole-body control that functions as an artificial cerebellum",
+    "conclusion": "A bio-inspired, interaction-oriented whole-body control that functions as an artificial cerebellum",
+    "key_insight": "A bio-inspired, interaction-oriented whole-body control",
+    "contributions": "Bio-inspired, interaction-oriented whole-body control",
+    "methodology": "A bio-inspired, interaction-oriented whole-body control",
+    "key_findings": "A bio-inspired, interaction-oriented whole-body control"
+  }
+}

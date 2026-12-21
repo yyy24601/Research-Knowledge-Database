@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2610.05264",
+  "doi": "10.21437/interspeech.2026-1766",
+  "title": "Task-Aware Joint Pruning and Distillation for Efficient Audio Deepfake Detection",
+  "year": 2026,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "model-compression",
+    "self-supervised-learning"
+  ],
+  "paper_id": "bb7956cb84f4bf69f639d916",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2610.05264v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.05264v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.05264",
+  "source_sha256": "98491d5752f57983fc9d3d6248252de3deb8b0d86e12fe130bb7c0e414dac6f9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Task-Aware Joint Pruning and Distillation Framework for Deepfake Detection",
+    "research_problem": "Task-Aware Joint Pruning and Distillation",
+    "research_question": "A Task-Aware Joint Pruning and Distillation framework",
+    "motivation": "To improve the performance of deepfake detection",
+    "research_gap": "A Task-Aware Joint Pruning and Distillation framework",
+    "key_insight": "Task-Aware Joint Pruning and Distillation",
+    "contributions": "A Task-Aware Joint Pruning and Distillation Framework",
+    "methodology": "Task-Aware Joint Pruning and Distillation",
+    "key_findings": "A Task-Aware Joint Pruning and Distillation Framework"
+  }
+}

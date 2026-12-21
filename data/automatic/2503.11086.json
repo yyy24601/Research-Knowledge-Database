@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2503.11086",
+  "doi": "10.1109/tkde.2026.3759816",
+  "title": "A Survey of Cross-domain Graph Learning: Progress and Future Directions",
+  "year": 2026,
+  "venue": "IEEE Transactions on Knowledge and Data Engineering",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "transfer-learning"
+  ],
+  "paper_id": "abac3ba7c07597e313a3725e",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2503.11086v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.11086v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.11086",
+  "source_sha256": "74827377c1c94bb490a646cc4f463563ae06c4973d11da56eaa83175909bb829",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Cross-domain graph learning is a novel approach to learning transferable graph knowledge from source domains and generalizing it to different target domains.",
+    "research_problem": "Cross-domain graph learning",
+    "research_question": "Cross-domain graph learning",
+    "motivation": "to provide a unified conceptual framework for cross-domain graph learning",
+    "conclusion": "We identify open questions and promising directions for future CDGL research.",
+    "key_insight": "Cross-domain graph learning",
+    "contributions": "Cross-domain graph learning",
+    "methodology": "Cross-domain graph learning"
+  }
+}

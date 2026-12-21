@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2604.26465",
+  "doi": null,
+  "title": "Diffusion Reconstruction towards Generalizable Audio Deepfake Detection",
+  "year": 2026,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "a57abf3a2b4c13887b248c98",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2604.26465v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.26465v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.26465",
+  "source_sha256": "207c02505537fedde15f7555957c2239b14f859ef98d56e031dd3660f098b265",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework centered on hard sample classification.",
+    "motivation": "Achieving robust generalization against unseen attacks",
+    "key_insight": "A framework centered on hard sample classification",
+    "contributions": "A framework centered on hard sample classification",
+    "methodology": "A framework centered on hard sample classification"
+  }
+}

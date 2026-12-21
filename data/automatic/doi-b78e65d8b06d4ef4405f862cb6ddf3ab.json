@@ -1,0 +1,29 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1145/3875012",
+  "title": "StackRanker: Leveraging LoRA-Tuned Embeddings, Contextual Features, and Generative AI for Stack Overflow Question Difficulty Estimation",
+  "year": 2026,
+  "venue": "ACM Transactions on Software Engineering and Methodology",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "98029fceb4f76d0bc98072bd",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://doi.org/10.1145/3875012",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1145/3875012",
+  "source_provider": "crossref",
+  "source_identifier": "10.1145/3875012",
+  "source_sha256": "37984a9956627adc112a61ad7a9cd65973248ba66e158ca2fbcafd8556b79e28",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A generative LLM framework for generating difficulty-level tags on Stack Overflow pages."
+  }
+}

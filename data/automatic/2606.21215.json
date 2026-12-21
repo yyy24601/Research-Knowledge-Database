@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2606.21215",
+  "doi": null,
+  "title": "Speaker Identity in Non-Verbal Vocalizations: Conditional Distillation and Mixture of Experts Approach",
+  "year": 2026,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "bd08fbdec5bb4eccd2b5d102",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2606.21215v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.21215v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.21215",
+  "source_sha256": "2b3b0e05103bb916c6a3bcb66ee2b1e7a7ec3b9354a9ac627d28cdb508001beb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve speech-to-speech accuracy",
+    "contributions": "A framework for speech-NVV verification"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1145/3807456",
+  "title": "Towards Improved DNN-Based Android Malware Detection via Uncertainty Estimation",
+  "year": 2026,
+  "venue": "ACM Transactions on Software Engineering and Methodology",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "b31b27987bed97dbc04c36d9",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://doi.org/10.1145/3807456",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1145/3807456",
+  "source_provider": "crossref",
+  "source_identifier": "10.1145/3807456",
+  "source_sha256": "7b0f4f6f4a66e7b0c02a84876c35271acd6ec946f8c99b48570037d2f018a19f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel prediction uncertainty model for malware detection and leverage it to improve Android malware detection techniques.",
+    "motivation": "to improve malware detection techniques",
+    "research_gap": "Aiming to improve the accuracy of DNN models in malware detection",
+    "contributions": "Improves the accuracy of DNN models for Android malware detection"
+  }
+}

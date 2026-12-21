@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2609.08026",
+  "doi": null,
+  "title": "Geometry-Informed Distributed Acoustic Scene Understanding",
+  "year": 2026,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "9e2cd1c917e8a8204457f958",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2609.08026v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.08026v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.08026",
+  "source_sha256": "dce4355c3c225453ad8d7fa4fd663f45e43b1ab2a7d3f579c849bf9f5e6c8e32",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A geometry-informed distributed acoustic scene understanding framework.",
+    "research_problem": "A geometry-informed distributed acoustic scene understanding framework",
+    "research_question": "A geometry-informed distributed acoustic scene understanding framework",
+    "motivation": "A geometry-informed distributed acoustic scene understanding framework",
+    "novelty": "A geometry-informed distributed acoustic scene understanding framework",
+    "conclusion": "A geometry-informed distributed acoustic scene understanding framework",
+    "research_gap": "A geometry-informed distributed acoustic scene understanding framework",
+    "key_insight": "A geometry-informed distributed acoustic scene understanding framework",
+    "contributions": "A geometry-informed distributed acoustic scene understanding framework",
+    "methodology": "A geometry-informed distributed acoustic scene understanding framework",
+    "key_findings": "A geometry-informed distributed acoustic scene understanding framework"
+  }
+}

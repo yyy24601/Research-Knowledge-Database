@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2609.28645",
+  "doi": "10.5244/c.40.148",
+  "title": "PePESeg3D: Perception Prior Enhances Multi-Scale Segmentation for 3D Gaussian Splatting",
+  "year": 2026,
+  "venue": "BMVC",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "9bfffeb3050019fc5d77d485",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2609.28645v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.28645v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.28645",
+  "source_sha256": "94d272ea1190aa68f1effe05bca18aecb5d168f2445b766d52e3e110a92dc56c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve 3D Gaussian Splatting"
+  }
+}

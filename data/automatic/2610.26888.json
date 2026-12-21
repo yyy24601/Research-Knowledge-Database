@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2610.26888",
+  "doi": "10.21437/interspeech.2026-322",
+  "title": "Mixture of Phonetic Experts Based Low-Rank Adaptation of Conformer Models for Accented English Speech Recognition",
+  "year": 2026,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "99b797878a3570b7664e92e8",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2610.26888v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.26888v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.26888",
+  "source_sha256": "fec179da7427a4dc604d8de29bf54e9dc65281414baba04037550014fd40655e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A parameter-efficient adaptation framework for accented English speech recognition",
+    "motivation": "A parameter-efficient adaptation framework for accented English speech recognition",
+    "novelty": "A parameter-efficient adaptation framework for accented English speech recognition",
+    "key_insight": "Mixture of Phonetic Experts based Low-Rank Adaptation",
+    "contributions": "Mixture of Phonetic Experts based Low-Rank Adaptation",
+    "methodology": "Mixture of Phonetic Experts based Low-Rank Adaptation",
+    "key_findings": "A parameter-efficient adaptation framework for accented English speech recognition"
+  }
+}

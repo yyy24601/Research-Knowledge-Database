@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2604.06487",
+  "doi": "10.21437/interspeech.2026-3383",
+  "title": "Closing the Speech-Text Gap with Limited Audio for Effective Domain Adaptation in LLM-Based ASR",
+  "year": 2026,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "95b0446a453d412a652e37f7",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2604.06487v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.06487v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.06487",
+  "source_sha256": "17320dff92dbd986e70dffc8a5dffcac3fda00e2bd7f45d1c0881253362d1542",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We investigate whether small amounts of speech can mitigate a modality gap in end-to-end automatic speech recognition systems.",
+    "research_problem": "Aim to improve ASR performance by combining speech and text-only data.",
+    "research_question": "We investigate whether small amounts of speech can mitigate this mismatch",
+    "motivation": "Aim to improve ASR performance",
+    "novelty": "Aim to improve performance in ASR with text-only data.",
+    "conclusion": "We investigate whether small amounts of speech can mitigate this mismatch.",
+    "research_gap": "Aim to improve ASR performance by combining speech and text-only data.",
+    "key_insight": "Aim to improve ASR performance by combining speech and text-only data.",
+    "contributions": "Small amounts of speech provide a strong modality-alignment signal",
+    "methodology": "ASR with text-only data",
+    "key_findings": "Small amounts of speech can mitigate a modality gap"
+  }
+}

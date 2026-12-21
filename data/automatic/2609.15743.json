@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2609.15743",
+  "doi": null,
+  "title": "Merging the Knowledge of LLMs for Automatic Speech Recognition",
+  "year": 2026,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "domain-adaptation",
+    "model-merging"
+  ],
+  "paper_id": "a968a0c3d784e687ee3241c5",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2609.15743v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.15743v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.15743",
+  "source_sha256": "f56fb9791bcc0c6156b8b1958eaa20ba852a75fc22800b8e38095d4a4e857422",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "We propose incorporating external language models via model merging",
+    "research_question": "We propose incorporating external language models via model merging",
+    "motivation": "To improve automatic speech recognition",
+    "conclusion": "We propose incorporating external language models via model merging.",
+    "key_insight": "We propose incorporating external language models via model merging.",
+    "contributions": "We propose incorporating external language models via model merging",
+    "key_findings": "We propose incorporating external language models via model merging."
+  }
+}

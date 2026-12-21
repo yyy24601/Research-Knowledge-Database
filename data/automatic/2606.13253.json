@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2606.13253",
+  "doi": null,
+  "title": "Towards Personalized Federated Learning for Dysarthric Speech Recognition",
+  "year": 2026,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "a8fd73e385b60b9f862605d6",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2606.13253v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.13253v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.13253",
+  "source_sha256": "ec4a94f01beb1986d08ce46e921bf9b64c1ec0b29ddb27ee5094c690ce24753e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new aggregation strategy for dysarthric speech recognition is proposed.",
+    "research_problem": "Aiming to personalize dysarthric speech",
+    "motivation": "Aim to personalize speech",
+    "novelty": "Parameter-based averaging strategy and the embedding-based averaging strategy",
+    "conclusion": "Aiming to personalize dysarthric speech",
+    "research_gap": "Aiming to personalize dysarthric speech",
+    "key_insight": "Parameter-based averaging strategy",
+    "contributions": "Aiming to personalize speech",
+    "methodology": "Parameter-based averaging strategy",
+    "key_findings": "Averaging strategies for dysarthric speech"
+  }
+}

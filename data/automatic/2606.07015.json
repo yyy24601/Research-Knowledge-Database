@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2606.07015",
+  "doi": null,
+  "title": "Towards Unified Song Generation and Singing Voice Conversion with Accompaniment Co-Generation",
+  "year": 2026,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "b1fc4936c59d6a328133c9e8",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2606.07015v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.07015v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.07015",
+  "source_sha256": "46fc7dc0de66cc6025a090a56464665e1ed14e34f4b85c7409f88d20dfd8e409",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "UniSinger is a framework for unified speaker cloning of song generation and singing voice conversion.",
+    "motivation": "to bridge the gap between speaker cloning and singing voice conversion",
+    "research_gap": "Zero-shot speaker cloning"
+  }
+}

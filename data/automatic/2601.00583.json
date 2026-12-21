@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2601.00583",
+  "doi": "10.1109/tmc.2026.3725213",
+  "title": "HFedMoE: Resource-aware Heterogeneous Federated Learning with Mixture-of-Experts",
+  "year": 2026,
+  "venue": "IEEE Transactions on Mobile Computing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "expert-routing",
+    "federated-learning",
+    "information-theory"
+  ],
+  "paper_id": "9ef65307ee80d675d755f5f3",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2601.00583v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.00583v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.00583",
+  "source_sha256": "138e0287c650d2871168c237d32ee543968bd9df31d5b269ada96709da07115c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "HFedMoE is a heterogeneous Mixture-of-Experts-based FL fine-tuning framework that optimizes the training accuracy and convergence speed of large language models."
+  }
+}

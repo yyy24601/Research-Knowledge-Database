@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2608.24372",
+  "doi": null,
+  "title": "Bridging Adversarial and Collaborative Learning for AI-Generated Image Quality Assessment",
+  "year": 2026,
+  "venue": "IEEE Transactions on Image Processing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "a7f136ca3e4ccd6b790a6e2d",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2608.24372v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.24372v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.24372",
+  "source_sha256": "3b8403eaffe4d3cbe4c790f2ba1fb1d262119246faf78ae71c9d1a1394d6f058",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel interaction-aware learning framework for AI-generated image quality assessment",
+    "research_problem": "AI-generated image quality assessment",
+    "research_question": "interdependent and cooperative interactions during human rating",
+    "motivation": "to model perception-alignment relations",
+    "novelty": "A more faithful approximation of human judgment",
+    "contributions": "Interaction-aware learning framework",
+    "key_findings": "Interdependent and cooperative interactions during human rating"
+  }
+}

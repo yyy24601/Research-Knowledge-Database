@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2603.29268",
+  "doi": "10.1109/tcad.2026.3718807",
+  "title": "From Physics to Surrogate Intelligence: A Unified Electro-Thermo-Optimization Framework for TSV Networks",
+  "year": 2026,
+  "venue": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "a95aa5e40cf299c0b979151a",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2603.29268v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.29268v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.29268",
+  "source_sha256": "9ca8ac96fe01ff042463b52ea0a2baccfb1ffaa490a04ad4a85e7d0b7fa5f559",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A scalable electro--thermal modeling and optimization framework",
+    "research_question": "A scalable electro--thermal modeling and optimization framework",
+    "motivation": "A scalable electro--thermal modeling and optimization framework",
+    "conclusion": "A scalable electro--thermal modeling and optimization framework",
+    "research_gap": "A scalable electro--thermal modeling and optimization framework",
+    "key_insight": "A scalable electro--thermal modeling and optimization framework",
+    "contributions": "A scalable electro--thermal modeling and optimization framework",
+    "methodology": "A scalable electro--thermal modeling and optimization framework",
+    "key_findings": "A scalable electro--thermal modeling and optimization framework"
+  }
+}

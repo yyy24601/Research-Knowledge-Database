@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2603.21235",
+  "doi": "10.1109/tpami.2026.3733393",
+  "title": "Domain Elastic Transform: Bayesian Function Registration for High-Dimensional Scientific Data",
+  "year": 2026,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "b2be2880765fd77a1c781613",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2603.21235v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.21235v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.21235",
+  "source_sha256": "2b77c2200c88229c398c8a2a7b1995eed3eac28312c84b6fb527c20eec4cf35f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Domain Elastic Transform (DET) is a grid-free probabilistic framework that jointly aligns geometry and function.",
+    "motivation": "Grid-free function registration",
+    "research_gap": "Grid-free function registration"
+  }
+}

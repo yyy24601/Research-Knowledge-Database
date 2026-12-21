@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2601.02759",
+  "doi": "10.1109/tpami.2026.3722524",
+  "title": "Toward Zero-Shot Point Cloud Registration Across Diverse Scales, Scenes, and Sensor Setups",
+  "year": 2026,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "aea6cd1ae3ef29f76818ac2d",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2601.02759v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.02759v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.02759",
+  "source_sha256": "09ff67ee6e257c633a07969a2da153c49dda272d3670455107785605559ac9df",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to achieve zero-shot generalization",
+    "novelty": "BUFFER-X achieves zero-shot generalization",
+    "conclusion": "BUFFER-X achieves zero-shot generalization",
+    "key_findings": "BUFFER-X achieves zero-shot generalization"
+  }
+}

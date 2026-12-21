@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2608.29099",
+  "doi": null,
+  "title": "Temperature-Adaptive Transformed Teacher Matching",
+  "year": 2026,
+  "venue": "BMVC",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "a1a00af3b55bdf869fd4d3f0",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2608.29099v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.29099v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.29099",
+  "source_sha256": "8cc967c5352ace27f18acfcee5b18fd41bbb6449b71fe00d65dbd0ae1224d7f2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve TTM and WTTM"
+  }
+}

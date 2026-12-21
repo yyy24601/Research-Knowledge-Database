@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2606.27717",
+  "doi": null,
+  "title": "Do Speech Emphasis Models Generalize across Languages and Emotions?",
+  "year": 2026,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "9a0e1418ea4c45b21c4edab2",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2606.27717v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.27717v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.27717",
+  "source_sha256": "2b36ba7fbafcd54b46ec41183793c93067264aa2e02896910f6631cbaf34326b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Multilingual Multi-Emotion Emphasis",
+    "motivation": "to improve emphasis detection",
+    "novelty": "Multilingual Multi-Emotion Emphasis",
+    "key_insight": "Multilingual Multi-Emotion Emphasis",
+    "contributions": "Multilingual Multi-Emotion Emphasis",
+    "methodology": "Multilingual Multi-Emotion Emphasis",
+    "key_findings": "Multilingual Multi-Emotion Emphasis improves robustness"
+  }
+}

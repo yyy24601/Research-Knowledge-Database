@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2601.15094",
+  "doi": null,
+  "title": "Parameter-Efficient Multi-Task Fine-Tuning in Code-Related Tasks",
+  "year": 2026,
+  "venue": "ACM Transactions on Software Engineering and Methodology",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "parameter-efficient-adaptation",
+    "transfer-learning"
+  ],
+  "paper_id": "92a271451dbc6d33646b461e",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2601.15094v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.15094v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.15094",
+  "source_sha256": "6e3d8d8e83eab310fdda767515d95b9a35b052427029a9393fa6130537f91a7f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Multi-task QLoRA fine-tuning",
+    "research_question": "Multi-task QLoRA fine-tuning",
+    "motivation": "Multi-task QLoRA fine-tuning",
+    "key_insight": "Multi-task QLoRA fine-tuning",
+    "contributions": "Multi-task QLoRA fine-tuning",
+    "key_findings": "Multi-task QLoRA fine-tuning effectively leverages transfer learning"
+  }
+}

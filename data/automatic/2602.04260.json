@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2602.04260",
+  "doi": "10.1109/tpami.2026.3660754",
+  "title": "Decoupled Hierarchical Distillation for Multimodal Emotion Recognition",
+  "year": 2026,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "distribution-alignment",
+    "model-compression"
+  ],
+  "paper_id": "97ce43024c90a3d8f971019b",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2602.04260v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.04260v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.04260",
+  "source_sha256": "14d9106b39aea32ff57f87b910d2723be37888ab0946d9cb7c886f20cb3439b2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel framework for decoupling modalities into modality-irrelevant and modality-exclusive components using a self-regression mechanism.",
+    "research_problem": "Decoupled Hierarchical Multimodal Distillation",
+    "research_question": "Decoupled Hierarchical Multimodal Distillation",
+    "motivation": "A novel framework for multimodal emotion recognition",
+    "novelty": "Decoupled Hierarchical Multimodal Distillation",
+    "conclusion": "We propose a novel framework, Decoupled Hierarchical Multimodal Distillation (DHMD).",
+    "research_gap": "A novel framework, Decoupled Hierarchical Multimodal Distillation",
+    "key_insight": "Decoupled Hierarchical Multimodal Distillation",
+    "contributions": "Decoupled Hierarchical Multimodal Distillation",
+    "methodology": "Decoupled Hierarchical Multimodal Distillation",
+    "key_findings": "Decoupled Hierarchical Multimodal Distillation"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2608.08804",
+  "doi": null,
+  "title": "ML-Based Hierarchical Prediction for Practical Energy Scheduling in Dynamic NTN-WPT Systems",
+  "year": 2026,
+  "venue": "IEEE Journal on Selected Areas in Communications",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "b276954c2e74d3bdf3b5f723",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2608.08804v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.08804v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.08804",
+  "source_sha256": "4c5d5c6849df3fd57a79fe9d9121e5bfd94d713a6e230d8f5d3f472538d15885",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel energy-scheduling approach for wireless power transfer from satellites to terrestrial mobile users.",
+    "motivation": "A promising approach for next-generation wireless networks",
+    "conclusion": "A novel energy-scheduling approach for wireless power transfer",
+    "research_gap": "A novel energy-scheduling approach for wireless power transfer",
+    "contributions": "A novel energy-scheduling approach for wireless power transfer",
+    "methodology": "A multi-objective reinforcement learning model",
+    "key_findings": "A novel energy-scheduling approach for wireless power transfer"
+  }
+}

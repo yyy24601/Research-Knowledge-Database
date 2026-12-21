@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2611.05384",
+  "doi": null,
+  "title": "Human-like cross-language generalisation in deep neural speaker embeddings and its acoustic foundations",
+  "year": 2026,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "a87f822e88b92fa8389c229d",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2611.05384v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.05384v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.05384",
+  "source_sha256": "57db9b01a375cbde5abe40ead49c654f4cdb28f04f1aa176094aee006939c054",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A cross-language generalisation of deep neural speaker embeddings.",
+    "research_problem": "A study of cross-language generalisation of deep neural speaker embeddings",
+    "motivation": "A generalisation of speaker embeddings across languages",
+    "novelty": "A generalisation that broadly parallels human behaviour",
+    "conclusion": "A generalisation of speech in Cantonese and English",
+    "key_insight": "A study of cross-language generalisation of deep neural speaker embeddings",
+    "key_findings": "A generalisation that broadly parallels human behaviour"
+  }
+}
