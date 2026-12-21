@@ -2,7 +2,7 @@
 
 Machine candidates are not reviewed. Missing fields are unknown.
 
-Distinct cards: 14591; focus-topic candidates: 10556; intersection candidates: 632; minimum screening fields: 1646.
+Distinct cards: 14592; focus-topic candidates: 10557; intersection candidates: 632; minimum screening fields: 1646.
 
 [Detailed progress and field coverage](data/progress.json)
 
@@ -14452,6 +14452,7 @@ Distinct cards: 14591; focus-topic candidates: 10556; intersection candidates: 6
 | Quantum-Driven Phenotypic Plasticity Via QM/MM Simulations of Proton Tunneling and Tautomeric Genomic Shifts for Caste Differentiation, Defense, and Response to Catastrophic Environmental Shifts in Apis Mellifera vs. Apis Cerana | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://doi.org/10.21203/rs.3.rs-10937955/v1) |
 | Unsupervised Lifelong Learning with Curricula | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://www.semanticscholar.org/paper/c4e60448cca0439090620c3ab264578914abde29) |
 | Adaptive Federated Continual Learning for Heterogeneous Edge Environments: A Data-Free Distillation Approach | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://openalex.org/W4408325634) |
+| SEAL++: Addressing Catastrophic Forgetting, Scalability, and Accessibility in Self-Adapting Language Models | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://www.semanticscholar.org/paper/b12b90bfc161290b3b9dc52350662fdc35015747) |
 | The Evolution of Deep Learning in EEG-Based BCIs (From CNNs to Transformers): Systematic Review | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://doi.org/10.61710/n3qvb250) |
 | Catastrophic cost exposure for oral anticancer therapy under marketplace HDHPs. | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://doi.org/10.1200/op.2026.22.10_suppl.8) |
 | Fully Few-shot Class-incremental Audio Classification Using Expandable Dual-embedding Extractor | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://openalex.org/W4402111586) |

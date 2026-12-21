@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/itc-egypt70422.2026.11765366",
+  "title": "SEAL++: Addressing Catastrophic Forgetting, Scalability, and Accessibility in Self-Adapting Language Models",
+  "year": 2026,
+  "venue": "International Telecommunications Conference (ITC-Egypt)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "fcd9991f312bc662f538e9de",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://www.semanticscholar.org/paper/b12b90bfc161290b3b9dc52350662fdc35015747",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/b12b90bfc161290b3b9dc52350662fdc35015747",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "b12b90bfc161290b3b9dc52350662fdc35015747",
+  "source_sha256": "5c2fe998d59bfa597d7a685d403a2a932ea203c66f6d76d3066c0a5ff83478dd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Full SEAL++ is a stable extension to the LoRA-adaptation framework.",
+    "research_problem": "Self-Adapting Language Models",
+    "motivation": "A stable extension to LoRA adaptation",
+    "key_findings": "Full SEAL++ increases final trajectory score from 0.0630 to 0.0760, reduces average forgetting from 0.0267 to 0.0127, and increases final held-out performance from 0.0459 to 0.0691."
+  }
+}
