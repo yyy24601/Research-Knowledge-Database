@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2609.29092",
+  "doi": null,
+  "title": "DAWN: Noise-Robust Quadruped Parkour via Depth-Denoising World Models",
+  "year": 2026,
+  "venue": "IROS",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "0036d9c468e3a96ce2a3a8ec",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2609.29092v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.29092v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.29092",
+  "source_sha256": "ce93efb40e639593520b0a9b1d299599cebd17c8c695962e5fc36fa183488474",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Denoising and Alignment in World Models for Noise-Robustness",
+    "research_problem": "Denoising and Alignment in World Models for Noise-Robustness",
+    "research_question": "Denoising and Alignment in World models for Noise-robustness",
+    "novelty": "Denoising and Alignment in World Models for Noise-Robustness",
+    "conclusion": "Denoising and Alignment in World Models for Noise-Robustness",
+    "research_gap": "Denoising and Alignment in World models for Noise-robustness",
+    "methodology": "Denoising and Alignment in World models for Noise-robustness",
+    "key_findings": "Denoising and Contrastive Learning for Noise-Robustness"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "1906.00097",
+  "doi": null,
+  "title": "Modular Universal Reparameterization: Deep Multi-task Learning Across Diverse Domains",
+  "year": 2019,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "28b2386af5bb814dcf074e6c",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1906.00097v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1906.00097v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1906.00097",
+  "source_sha256": "663141b5b94337dd544c31fe6b5297dc6058814b87d8de6180109b686ebfe461",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A deep multi-task learning approach to learning across diverse domains and architectures.",
+    "research_problem": "A key ingredient for general problem solving in the future",
+    "motivation": "to explore the potential of deep learning to solve problems",
+    "novelty": "A novel method for deep multi-task learning",
+    "conclusion": "A key ingredient for general problem solving in the future",
+    "key_insight": "A key ingredient for general problem solving in the future",
+    "contributions": "A key ingredient for general problem solving",
+    "key_findings": "A key ingredient for general problem solving in the future"
+  }
+}

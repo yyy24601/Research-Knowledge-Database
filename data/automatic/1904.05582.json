@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "1904.05582",
+  "doi": null,
+  "title": "Recurrent Space-time Graph Neural Networks",
+  "year": 2019,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "e11df57ee378f37a9b325114",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1904.05582v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1904.05582v4",
+  "source_provider": "arxiv",
+  "source_identifier": "1904.05582",
+  "source_sha256": "7d7b94fdedf9753be8560244e846888985e4dbe6966a301f9f6a27ff120d5b91",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a neural graph model for spatial and time-based learning of human-object interactions.",
+    "research_problem": "A neural graph model for learning in the space-time domain",
+    "motivation": "A general model for learning in the space-time domain",
+    "novelty": "A neural graph model for recognizing spatio-temporal visual data",
+    "research_gap": "A neural graph model for spatial and time-based learning",
+    "key_insight": "A neural graph model",
+    "contributions": "A neural graph model for spatial and time-based learning",
+    "methodology": "A neural graph model",
+    "key_findings": "A neural graph model for learning spatial and time-related interactions"
+  }
+}

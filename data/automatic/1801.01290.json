@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1801.01290",
+  "doi": null,
+  "title": "Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor",
+  "year": 2018,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "42b73af08923a2965eecb161",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1801.01290v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1801.01290v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1801.01290",
+  "source_sha256": "6ab237a32abae3cd7543dcb4cf87dbc5e87b8df510a6b3f7e83669fb7a347702",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A model-free deep reinforcement learning algorithm"
+  }
+}

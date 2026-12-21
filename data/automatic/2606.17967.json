@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2606.17967",
+  "doi": "10.21437/interspeech.2026-2542",
+  "title": "Learning task-specific subspaces via interventional post-training of speech foundation models",
+  "year": 2026,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "05e5cde5e362c929c20f8ded",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2606.17967v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.17967v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.17967",
+  "source_sha256": "55196b11bd1472b7c8dc2d78919fe2acd104535c71232ed457cd99351abc41bc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A post-training refinement approach using interventional contrastive learning",
+    "research_question": "A post-training refinement approach using interventional contrastive learning",
+    "motivation": "A post-training refinement approach",
+    "novelty": "A post-training refinement approach using interventional contrastive learning",
+    "conclusion": "We propose a post-training refinement approach using interventional contrastive learning",
+    "research_gap": "A post-training refinement approach using interventional contrastive learning",
+    "key_insight": "A post-training refinement approach using interventional contrastive learning",
+    "contributions": "A post-training refinement approach using interventional contrastive learning",
+    "key_findings": "A post-training refinement approach using interventional contrastive learning"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "1608.04493",
+  "doi": null,
+  "title": "Dynamic Network Surgery for Efficient DNNs",
+  "year": 2016,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "d56888263accf74ce13d6b2f",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1608.04493v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1608.04493v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1608.04493",
+  "source_sha256": "72d0006b7a34546e81dd4614a3b1e72e1225160281bada38b5a7a4adeff5718c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel network compression method called dynamic network surgery",
+    "research_question": "A novel network compression method called dynamic network surgery",
+    "motivation": "to improve machine intelligence",
+    "research_gap": "A novel network compression method called dynamic network surgery",
+    "contributions": "a novel network compression method"
+  }
+}

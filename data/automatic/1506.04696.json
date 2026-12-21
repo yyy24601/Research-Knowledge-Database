@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "1506.04696",
+  "doi": null,
+  "title": "A Complete Recipe for Stochastic Gradient MCMC",
+  "year": 2015,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "f17127937cc7c3d3da47dce9",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1506.04696v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1506.04696v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1506.04696",
+  "source_sha256": "ef449914f973db17a8df2826cdf9fcb4d0f6bfec0e385624801fb8c5dd6b135a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A general recipe for constructing Markov chain Monte Carlo samplers",
+    "motivation": "to provide a general recipe for constructing Markov chain Monte Carlo samplers",
+    "key_insight": "A general recipe for constructing Markov chain Monte Carlo samplers",
+    "methodology": "A general recipe for constructing Markov chain Monte Carlo samplers"
+  }
+}

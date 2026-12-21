@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "1603.00748",
+  "doi": null,
+  "title": "Continuous Deep Q-Learning with Model-based Acceleration",
+  "year": 2016,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "259334f98ffb2b0ab72862ec",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1603.00748v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1603.00748v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1603.00748",
+  "source_sha256": "3675993e8d9138e98eeee354993e19ef7f3deeaa260da9bac2bb3116f8648cb9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "We propose two complementary techniques for improving the efficiency of model-free reinforcement learning for continuous control tasks.",
+    "research_question": "We propose two complementary techniques for improving the efficiency of model-free reinforcement learning for continuous control tasks.",
+    "motivation": "to improve the efficiency of model-free reinforcement learning",
+    "novelty": "We propose two complementary techniques for improving the efficiency of model-free reinforcement learning for continuous control tasks.",
+    "conclusion": "We propose two complementary techniques for improving the efficiency of model-free reinforcement learning for continuous control tasks.",
+    "research_gap": "We propose two complementary techniques for improving the efficiency of model-free reinforcement learning for continuous control tasks.",
+    "key_insight": "We propose two complementary techniques for improving the efficiency of model-free reinforcement learning for continuous control tasks.",
+    "contributions": "We propose two complementary techniques for improving the efficiency of model-free reinforcement learning for continuous control tasks.",
+    "methodology": "We propose two complementary techniques for improving the efficiency of model-free reinforcement learning for continuous control tasks.",
+    "key_findings": "We propose two complementary techniques for improving the efficiency of model-free reinforcement learning for continuous control tasks."
+  }
+}

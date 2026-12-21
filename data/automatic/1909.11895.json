@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "1909.11895",
+  "doi": null,
+  "title": "Joint-task Self-supervised Learning for Temporal Correspondence",
+  "year": 2019,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "e74da1a2fd14f41f9692dddf",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1909.11895v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1909.11895v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1909.11895",
+  "source_sha256": "11c29a705ac39cfd86a8a02f85e7335bd06d6f24f1a3533135ca163adc3e6593",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A self-supervised method for learning reliable dense correspondence from videos.",
+    "research_problem": "A self-supervised method for learning reliable dense correspondence from videos",
+    "research_question": "A self-supervised method for learning reliable dense correspondence from videos",
+    "motivation": "A self-supervised method for learning reliable dense correspondence from videos",
+    "novelty": "A self-supervised method for learning reliable dense correspondence from videos",
+    "conclusion": "A self-supervised method for learning reliable dense correspondence from videos",
+    "key_insight": "A self-supervised method for learning reliable dense correspondence from videos",
+    "contributions": "A self-supervised method for learning reliable dense correspondence from videos",
+    "methodology": "A self-supervised method for learning reliable dense correspondence from videos",
+    "key_findings": "A self-supervised method for learning reliable dense correspondence from videos"
+  }
+}

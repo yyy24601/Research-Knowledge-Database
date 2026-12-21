@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "1903.11780",
+  "doi": null,
+  "title": "Wasserstein Dependency Measure for Representation Learning",
+  "year": 2019,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "d68ce7348704b4ef128a83f0",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1903.11780v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1903.11780v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1903.11780",
+  "source_sha256": "05f1b3897e08ce9bc0966814b15ba93c389f23d38bb3504062a7d815dbec314c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a Wasserstein dependency measure that learns more complete representations on a number of tasks.",
+    "research_problem": "Mutual information maximization fails to learn complete representations"
+  }
+}

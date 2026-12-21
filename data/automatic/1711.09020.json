@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "1711.09020",
+  "doi": null,
+  "title": "StarGAN: Unified Generative Adversarial Networks for Multi-Domain Image-to-Image Translation",
+  "year": 2018,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "149021df175fb25cc5d7266f",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1711.09020v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1711.09020v3",
+  "source_provider": "arxiv",
+  "source_identifier": "1711.09020",
+  "source_sha256": "59cb5eedf21a5bcef66b9642ea5d9f93b36f6d3bd28f0f7ab6ee201b6f5ee248",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel and scalable approach to image-to-image translation for multiple domains using only a single model.",
+    "motivation": "to address this limitation"
+  }
+}

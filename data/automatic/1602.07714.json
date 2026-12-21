@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "1602.07714",
+  "doi": null,
+  "title": "Learning values across many orders of magnitude",
+  "year": 2016,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "d6e2593542570a65ff00e07e",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1602.07714v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1602.07714v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1602.07714",
+  "source_sha256": "2c0b06d3efd85a232b99a78435f43c9547231f0c37b2b7cd16bd9522ea045938",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "adaptive normalization of target functions",
+    "research_question": "We propose to adaptively normalize the targets used in learning"
+  }
+}

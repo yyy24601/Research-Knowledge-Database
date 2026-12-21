@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "1808.07962",
+  "doi": null,
+  "title": "Learning Human-Object Interactions by Graph Parsing Neural Networks",
+  "year": 2018,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "1bf70db10b8ca7d0e023b7eb",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1808.07962v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1808.07962v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1808.07962",
+  "source_sha256": "d3c56bbb7654620f4b98dd4a29685d336f495a7d333e324231f6ea08b2caa178",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Detecting and recognizing human-object interactions in images and videos",
+    "research_question": "Detecting and recognizing human-object interactions in images and videos",
+    "motivation": "to detect and recognize human-object interactions",
+    "key_insight": "Graph Parsing Neural Network",
+    "contributions": "Graph Parsing Neural Network",
+    "methodology": "Graph Parsing Neural Network"
+  }
+}

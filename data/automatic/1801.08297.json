@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1801.08297",
+  "doi": null,
+  "title": "NDDR-CNN: Layerwise Feature Fusing in Multi-Task CNNs by Neural Discriminative Dimensionality Reduction",
+  "year": 2019,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "d3854f93880f9c99cf813907",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1801.08297v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1801.08297v4",
+  "source_provider": "arxiv",
+  "source_identifier": "1801.08297",
+  "source_sha256": "3727ed6027dfc37463863acf6464ffe0555c47f56ce6f0a8a8d8dfd6680b9ac3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel Convolutional Neural Network structure for general-purpose multi-task learning",
+    "key_insight": "A novel Convolutional Neural Network structure for general-purpose multi-task learning",
+    "contributions": "A novel Convolutional Neural Network structure for general-purpose multi-task learning"
+  }
+}

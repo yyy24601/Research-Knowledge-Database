@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "1707.06642",
+  "doi": null,
+  "title": "The iNaturalist Species Classification and Detection Dataset",
+  "year": 2018,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "metric-learning"
+  ],
+  "paper_id": "33014a4391a02a44d4c69718",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1707.06642v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1707.06642v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1707.06642",
+  "source_sha256": "d541d54a9ef145b3219270b96f9090943952e9fe9f97f8a33b1e1d8e54cf0b32",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "iNaturalist species classification and detection dataset",
+    "research_question": "iNaturalist species classification and detection dataset",
+    "motivation": "To encourage further progress in challenging real world conditions",
+    "research_gap": "iNaturalist species classification and detection dataset",
+    "key_insight": "iNaturalist species classification and detection dataset",
+    "contributions": "iNaturalist species classification and detection dataset",
+    "methodology": "state-of-the-art computer vision classification and detection models",
+    "key_findings": "The iNaturalist species classification and detection dataset is a large class imbalance"
+  }
+}

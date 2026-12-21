@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "1901.07973",
+  "doi": null,
+  "title": "DeepFashion2: A Versatile Benchmark for Detection, Pose Estimation, Segmentation and Re-Identification of Clothing Images",
+  "year": 2019,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "metric-learning"
+  ],
+  "paper_id": "ed9fa895421a33c177e0eac2",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1901.07973v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1901.07973v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1901.07973",
+  "source_sha256": "1818bfdbaab746f86f8b3b34650785c49d70253f8f826ccde1a5180ba2566f07",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "DeepFashion2 to improve fashion images",
+    "research_gap": "no per-pixel masks"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "1605.05273",
+  "doi": null,
+  "title": "Learning Convolutional Neural Networks for Graphs",
+  "year": 2016,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "2248bd11eadc525736a29804",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1605.05273v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1605.05273v4",
+  "source_provider": "arxiv",
+  "source_identifier": "1605.05273",
+  "source_sha256": "3f852a136599f90ab0e15f42138be069183c5a05d65cc4471d83f711875cad17",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A framework for learning convolutional neural networks for arbitrary graphs",
+    "motivation": "A framework for learning convolutional neural networks for arbitrary graphs",
+    "key_insight": "A framework for learning convolutional neural networks for arbitrary graphs",
+    "contributions": "Learning from graph data",
+    "methodology": "A framework for learning convolutional neural networks for arbitrary graphs"
+  }
+}

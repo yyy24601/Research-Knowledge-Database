@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2007.12163",
+  "doi": null,
+  "title": "Smooth-AP: Smoothing the Path Towards Large-Scale Image Retrieval",
+  "year": 2020,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "metric-learning"
+  ],
+  "paper_id": "ffbd158886dc56a2c217719d",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2007.12163v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2007.12163v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2007.12163",
+  "source_sha256": "703bcb31fdd289f556229f84202880326fe792e5f05c9da34792f90765cf77dc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a plug-and-play objective function that optimises a ranking-based metric of AP.",
+    "motivation": "to optimise a ranking-based metric"
+  }
+}

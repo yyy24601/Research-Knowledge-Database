@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "1507.08750",
+  "doi": null,
+  "title": "Action-Conditional Video Prediction using Deep Networks in Atari Games",
+  "year": 2015,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "b5ff98c10cfbf7459c2b1893",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1507.08750v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1507.08750v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1507.08750",
+  "source_sha256": "bc3d3288c4ca5fd536583568e4115b0396174257d5c55f3c9aca1d1dc1156d22",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose and evaluate two deep neural network architectures based on convolutional neural networks and recurrent neural networks for spatio-temporal prediction problems.",
+    "motivation": "Motivated by vision-based reinforcement learning (RL) problems",
+    "key_findings": "Atari games from the recent benchmark Aracade Learning Environment (ALE)"
+  }
+}

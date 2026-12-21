@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1905.10261",
+  "doi": null,
+  "title": "Approximation Ratios of Graph Neural Networks for Combinatorial Problems",
+  "year": 2019,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "13d43f3d4b75df82d1120d62",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1905.10261v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1905.10261v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1905.10261",
+  "source_sha256": "c80ffd73809a50e6b31248a37c870f2d2922129098e5fdf676e2ca27c22f15ef",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We study how powerful graph neural networks can be for learning approximation algorithms for combinatorial problems.",
+    "motivation": "to learn approximation algorithms for combinatorial problems",
+    "methodology": "A new class of graph neural networks"
+  }
+}

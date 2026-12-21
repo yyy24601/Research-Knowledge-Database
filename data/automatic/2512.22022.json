@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2512.22022",
+  "doi": null,
+  "title": "Meta-Learning-Based Handover Management in NextG O-RAN",
+  "year": 2026,
+  "venue": "IEEE Journal on Selected Areas in Communications",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "0a8b54623b1fdb4c1bdc58ff",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2512.22022v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.22022v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.22022",
+  "source_sha256": "697ba37332f9a19d050a3b358990b41609fa6567e545f6bc7a49de15d48c8039",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a framework that jointly optimizes THOs and CHOs within the O-RAN architecture.",
+    "motivation": "to improve user throughput and reduce THO and CHO switching costs"
+  }
+}

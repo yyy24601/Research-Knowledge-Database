@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1906.12340",
+  "doi": null,
+  "title": "Using Self-Supervised Learning Can Improve Model Robustness and Uncertainty",
+  "year": 2019,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "1e5b0f2b8eea7087ff466e02",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1906.12340v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1906.12340v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1906.12340",
+  "source_sha256": "469710c9220aa80c79452ba22b95364499431aaa562615d85eff96f70bded2fc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Self-supervision improves robustness and uncertainty estimation.",
+    "motivation": "to improve robustness and uncertainty estimation",
+    "contributions": "Self-supervision can benefit robustness"
+  }
+}

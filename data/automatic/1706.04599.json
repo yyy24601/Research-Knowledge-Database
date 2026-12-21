@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1706.04599",
+  "doi": null,
+  "title": "On Calibration of Modern Neural Networks",
+  "year": 2017,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "f6e2da975bd8c53f2091c042",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1706.04599v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1706.04599v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1706.04599",
+  "source_sha256": "b08b4bf65b7c8b652b0ab0710ec381bc1e22fdb839e7b39437c82ba6585a0be5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We investigate the calibration of neural networks using temperature scaling.",
+    "novelty": "Depth, width, weight decay, and Batch Normalization",
+    "methodology": "Post-processing calibration methods"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1145/3872885",
+  "title": "AutoCode: Automatically Generated Collaborative Discrete Codes for Enhanced CTR Prediction",
+  "year": 2026,
+  "venue": "ACM Transactions on Information Systems",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "019931793d2d4c833229be80",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://doi.org/10.1145/3872885",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1145/3872885",
+  "source_provider": "crossref",
+  "source_identifier": "10.1145/3872885",
+  "source_sha256": "2d290012329bba2fab9e292c2e1f66a2011b01650d017d8bdc9e8caeb655d144",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the quality of the underlying feature representations"
+  }
+}

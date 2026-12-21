@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2611.15160",
+  "doi": null,
+  "title": "Measuring, Revealing and Mitigating Harmful Content Propagation in Recommender Systems",
+  "year": 2027,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "cd1dadac9dce8ec529a15d13",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2611.15160v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.15160v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.15160",
+  "source_sha256": "7f1da9d55d0e2ad60a40a20082dcd3c23063e642f90b07677fa55c91124c874c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "harmful content in recommender systems",
+    "research_question": "harmful content in recommender systems",
+    "motivation": "to investigate harmful content in recommender systems",
+    "conclusion": "Mitigating harmful content in recommender systems"
+  }
+}

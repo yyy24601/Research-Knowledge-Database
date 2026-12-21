@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "1608.03665",
+  "doi": null,
+  "title": "Learning Structured Sparsity in Deep Neural Networks",
+  "year": 2016,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "e0fe2625da0c0eac1b383940",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1608.03665v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1608.03665v4",
+  "source_provider": "arxiv",
+  "source_identifier": "1608.03665",
+  "source_sha256": "ddec080315a95f09ebd5dd336c822bd5e6aa92091961137a4345ce5e85dc658b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Structured sparsity learning (SSL) can improve classification accuracy and reduce the error by around 1%.",
+    "novelty": "Structured sparsity learning improves classification accuracy",
+    "conclusion": "Structured sparsity learning reduces the error by around 1%",
+    "key_findings": "Structured sparsity learning reduces the error by around 1%"
+  }
+}

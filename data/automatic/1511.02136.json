@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1511.02136",
+  "doi": null,
+  "title": "Diffusion-Convolutional Neural Networks",
+  "year": 2016,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "ae3a977ff2b09c26489ee526",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1511.02136v6",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1511.02136v6",
+  "source_provider": "arxiv",
+  "source_identifier": "1511.02136",
+  "source_sha256": "263043fd0f9537791f670a8cab71ce00224611e26ec6e890a4234e4154a2eae8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "methodology": "diffusion-convolutional neural networks"
+  }
+}

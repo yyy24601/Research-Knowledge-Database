@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1906.02717",
+  "doi": null,
+  "title": "Adaptive Gradient-Based Meta-Learning Methods",
+  "year": 2019,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "f4fa1ec7e3cd698b43e18ad3",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1906.02717v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1906.02717v3",
+  "source_provider": "arxiv",
+  "source_identifier": "1906.02717",
+  "source_sha256": "def1d205c888a1c7f84a6394f2b70b5e22561893a37302975e94eaaf6db6a920",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A theoretical framework for designing and understanding practical meta-learning methods",
+    "motivation": "to improve meta-learning algorithms",
+    "novelty": "A theoretical framework for designing and understanding practical meta-learning methods"
+  }
+}

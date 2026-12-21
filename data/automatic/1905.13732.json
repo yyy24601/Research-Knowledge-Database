@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "1905.13732",
+  "doi": null,
+  "title": "End to end learning and optimization on graphs",
+  "year": 2019,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "e22f0e439dbfd6b201d34f3b",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1905.13732v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1905.13732v3",
+  "source_provider": "arxiv",
+  "source_identifier": "1905.13732",
+  "source_sha256": "695dbf275f8ab419a01b6504dd4f264eb0e4a0404eb05e7f26df7052b1541bde",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A differentiable proxy for common graph optimization problems",
+    "novelty": "A differentiable proxy for common graph optimization problems",
+    "key_insight": "A differentiable proxy for common graph optimization problems",
+    "contributions": "A differentiable proxy for common graph optimization problems",
+    "key_findings": "A differentiable proxy for common graph optimization problems"
+  }
+}
