@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2006.11468",
+  "doi": null,
+  "title": "Beyond Homophily in Graph Neural Networks: Current Limitations and Effective Designs",
+  "year": 2020,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "21f3a857500a6bed796f1f4d",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2006.11468v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2006.11468v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2006.11468",
+  "source_sha256": "bfd7bde9c826e5069e2b56955a870db957c3305651eb620b7e52bcb0dd502d04",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "We identify key designs that boost learning from the graph structure under heterophily.",
+    "conclusion": "We identify key designs that boost learning from the graph structure under heterophily.",
+    "research_gap": "We identify key designs that boost learning from the graph structure under heterophily.",
+    "key_insight": "We identify key designs that boost learning from the graph structure under heterophily.",
+    "contributions": "We identify key designs that boost learning from the graph structure under heterophily",
+    "methodology": "We combine them into a graph neural network, H2GCN",
+    "key_findings": "We identify key designs that boost learning from the graph structure under heterophily"
+  }
+}

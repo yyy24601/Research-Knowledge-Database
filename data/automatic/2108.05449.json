@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2108.05449",
+  "doi": null,
+  "title": "Learning Bias-Invariant Representation by Cross-Sample Mutual Information Minimization",
+  "year": 2021,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "e4203aa3339c0492139deaad",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2108.05449v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2108.05449v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2108.05449",
+  "source_sha256": "f09aaf2e32e0907190f5fd8b4fc015710fb3b62c62728a65db9949b97298895e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a cross-sample adversarial debiasing method for deep learning that removes the bias information misused by the target task.",
+    "research_problem": "A method to remove bias information misused by the target task",
+    "research_question": "A cross-sample adversarial debiasing method",
+    "motivation": "to improve the performance of deep learning algorithms",
+    "novelty": "A cross-sample adversarial debiasing method",
+    "key_insight": "Cross-sample adversarial debiasing",
+    "contributions": "A cross-sample adversarial debiasing method",
+    "methodology": "cross-sample adversarial debiasing"
+  }
+}

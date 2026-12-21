@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2102.04223",
+  "doi": null,
+  "title": "Multi-level Distance Regularization for Deep Metric Learning",
+  "year": 2021,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "metric-learning"
+  ],
+  "paper_id": "effec6e7ec0ad79c9ca7971a",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2102.04223v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2102.04223v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2102.04223",
+  "source_sha256": "b41e4b2e1e9034e7be80b4532e78cb2496db56b958110d2758f01097ab3ad22c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Multi-level Distance Regularization",
+    "motivation": "A novel distance-based regularization method for deep metric learning",
+    "key_insight": "Multi-level Distance Regularization",
+    "contributions": "Multi-level Distance Regularization",
+    "methodology": "Multi-level Distance Regularization"
+  }
+}

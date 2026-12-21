@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2007.07236",
+  "doi": null,
+  "title": "Multitask Learning Strengthens Adversarial Robustness",
+  "year": 2020,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "5822f4715cb8f406e31acfa6",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2007.07236v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2007.07236v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2007.07236",
+  "source_sha256": "f1c62e53692a37455f45d634241e69f1ef9f53488da2e929e4f94032fb9731db",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A vulnerability to adversarial attacks",
+    "research_question": "The adversarial robustness of a model to adversarial attacks",
+    "motivation": "to provide empirical evidence",
+    "novelty": "The adversarial robustness of deep networks is correlated with the number of tasks that it is trained on.",
+    "conclusion": "The adversarial robustness of deep networks is correlated with the number of tasks that it is trained on.",
+    "key_insight": "A neural network is vulnerable to adversarial attacks",
+    "methodology": "A theoretical and empirical analysis"
+  }
+}

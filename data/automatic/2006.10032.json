@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2006.10032",
+  "doi": null,
+  "title": "Self-training Avoids Using Spurious Features Under Domain Shift",
+  "year": 2020,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "21817c4b167ee373ed068384",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2006.10032v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2006.10032v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2006.10032",
+  "source_sha256": "4314b3721fe521c855764b925de961f6f73f240dd214753f5470767551ee8da3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to reduce biases in classifiers",
+    "key_insight": "Conditional entropy minimization and pseudo-labeling",
+    "methodology": "Conditional entropy minimization and pseudo-labeling"
+  }
+}

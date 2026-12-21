@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1905.07553",
+  "doi": null,
+  "title": "Which Tasks Should Be Learned Together in Multi-task Learning?",
+  "year": 2020,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "386f4facc0977db292372a83",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1905.07553v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1905.07553v4",
+  "source_provider": "arxiv",
+  "source_identifier": "1905.07553",
+  "source_sha256": "f7a7420248cc1569e06e741a529f6965c687fb2adccc89fd05c3abe27e862eda",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "task cooperation and competition",
+    "motivation": "to solve multiple tasks simultaneously",
+    "contributions": "A framework for assigning tasks to a few neural networks"
+  }
+}

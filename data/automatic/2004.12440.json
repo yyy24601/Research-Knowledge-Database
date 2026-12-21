@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2004.12440",
+  "doi": null,
+  "title": "Single-/Multi-Source Cross-Lingual NER via Teacher-Student Learning on Unlabeled Data in Target Language",
+  "year": 2020,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "23cc735c5337c76f4bfd3b7d",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2004.12440v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2004.12440v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2004.12440",
+  "source_sha256": "3b14d49bd140531c1e22d4d6d98682568d73dd196ab2d0aaaade6dcbf42e890f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A teacher-student learning method for cross-lingual NER",
+    "motivation": "to improve named entity recognition",
+    "novelty": "A teacher-student learning method for cross-lingual NER",
+    "conclusion": "We propose a teacher-student learning method to address such limitations.",
+    "research_gap": "A teacher-student learning method for cross-lingual NER",
+    "key_insight": "A teacher-student learning method for cross-lingual NER",
+    "contributions": "A teacher-student learning method for cross-lingual NER",
+    "methodology": "A teacher-student learning method"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2102.11005",
+  "doi": null,
+  "title": "LogME: Practical Assessment of Pre-trained Models for Transfer Learning",
+  "year": 2021,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "transfer-learning",
+    "transferability-estimation"
+  ],
+  "paper_id": "ec23fe047d44a7ed6690b879",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2102.11005v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2102.11005v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2102.11005",
+  "source_sha256": "101910f291df6197786579539111b17b7eb83ef521364fb1843940cd8e9d7e4d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a practical method for assessing pre-trained models for transfer learning.",
+    "research_problem": "task adaptive pre-trained model selection",
+    "research_question": "task adaptive pre-trained model selection",
+    "motivation": "to evaluate pre-trained models for task adaptive pre-trained model selection",
+    "novelty": "Compared with brute-force fine-tuning, LogME brings at most $3000times$ speedup in wall-clock time and requires only $1%$ memory footprint",
+    "research_gap": "a practical method for assessing pre-trained models for transfer learning",
+    "key_insight": "Logarithm of Maximum Evidence",
+    "contributions": "Logarithm of Maximum Evidence",
+    "methodology": "Logarithm of Maximum Evidence",
+    "key_findings": "Logarithm of Maximum Evidence"
+  }
+}

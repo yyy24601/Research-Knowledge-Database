@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2007.14513",
+  "doi": null,
+  "title": "Group Knowledge Transfer: Federated Learning of Large CNNs at the Edge",
+  "year": 2020,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "47c705a1be699d0820c0b79c",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2007.14513v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2007.14513v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2007.14513",
+  "source_sha256": "4d40883f2f4f193fe2b4de9619f662809be8b4b220b43c7b218e75d325238dbb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve model accuracy",
+    "novelty": "FedGKT can obtain comparable or even slightly higher accuracy than FedAvg",
+    "conclusion": "FedGKT makes edge training affordable",
+    "contributions": "FedGKT makes edge training affordable",
+    "key_findings": "FedGKT can obtain comparable or even slightly higher accuracy than FedAvg"
+  }
+}

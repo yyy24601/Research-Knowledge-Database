@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1909.11740",
+  "doi": null,
+  "title": "UNITER: UNiversal Image-TExt Representation Learning",
+  "year": 2020,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "representation-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "2c229b688e6e36f3a7518d07",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1909.11740v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1909.11740v3",
+  "source_provider": "arxiv",
+  "source_identifier": "1909.11740",
+  "source_sha256": "9c9f8bd51b0055dec4b1c6dba7b6eef86e01c34e195a41e145e571f876e1bbdf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "UNITER is a novel image-text representation that can power downstream V+L tasks with joint multimodal embeddings."
+  }
+}

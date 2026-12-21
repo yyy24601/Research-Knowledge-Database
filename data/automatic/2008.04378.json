@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2008.04378",
+  "doi": null,
+  "title": "Unsupervised Deep Metric Learning with Transformed Attention Consistency and Contrastive Clustering Loss",
+  "year": 2020,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "metric-learning"
+  ],
+  "paper_id": "498199379667d1640abfc06a",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2008.04378v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2008.04378v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2008.04378",
+  "source_sha256": "35171a05a99d616456b1be2bcf8fc4339a2f4dd6a5a019f333a17b68941f8b10",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "methodology": "A Siamese deep neural network"
+  }
+}

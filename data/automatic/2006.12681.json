@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2006.12681",
+  "doi": null,
+  "title": "ContraGAN: Contrastive Learning for Conditional Image Generation",
+  "year": 2020,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "18953fad2a9c5564468e1d81",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2006.12681v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2006.12681v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2006.12681",
+  "source_sha256": "06d3e017d2b0f8fd686d670e63c4fa5055376f569beae8a51172f229d65c132c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve conditional image generation"
+  }
+}

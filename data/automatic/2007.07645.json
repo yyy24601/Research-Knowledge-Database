@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2007.07645",
+  "doi": null,
+  "title": "Learning to Learn with Variational Information Bottleneck for Domain Generalization",
+  "year": 2020,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "1c1969828a1a7964ed278155",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2007.07645v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2007.07645v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2007.07645",
+  "source_sha256": "a04a063b152a835117a09d26e24868fbc87d9b4d42cdd6281d650f215b258f4b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We introduce a probabilistic meta-learning model for domain generalization, which learns domain-invariant representations.",
+    "motivation": "A probabilistic meta-learning model for domain generalization",
+    "research_gap": "A probabilistic meta-learning model for domain generalization",
+    "key_insight": "A probabilistic meta-learning model for domain generalization"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2007.12749",
+  "doi": null,
+  "title": "Hard negative examples are hard, but useful",
+  "year": 2020,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "metric-learning"
+  ],
+  "paper_id": "4302fd2bf5f81961ea58ef44",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2007.12749v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2007.12749v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2007.12749",
+  "source_sha256": "b65638e371e40f8aefcae20e4bb9985d64cafeb80602c8853c5b5a540ea65af1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a simple fix to the loss function and show that it is feasible to optimize with hard negative examples.",
+    "methodology": "A simple fix to the loss function"
+  }
+}

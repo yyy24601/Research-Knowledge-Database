@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2009.02439",
+  "doi": null,
+  "title": "Optimizing Mode Connectivity via Neuron Alignment",
+  "year": 2020,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "3633de23a1f342ed4df91689",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2009.02439v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2009.02439v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2009.02439",
+  "source_sha256": "573f998008374a477c1ac4facb24118104542fa27534f020148090b815b3e05d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_findings": "Locally optimal permutations of networks are associated with optimal loss surfaces."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2004.06165",
+  "doi": null,
+  "title": "Oscar: Object-Semantics Aligned Pre-training for Vision-Language Tasks",
+  "year": 2020,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "representation-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "244efa2366756e34306ea8af",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2004.06165v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2004.06165v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2004.06165",
+  "source_sha256": "cbf17a065e3edb1ea3ab1320e459c385c2c23e73469bd4f66b589b99fc3f930e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A new learning method"
+  }
+}

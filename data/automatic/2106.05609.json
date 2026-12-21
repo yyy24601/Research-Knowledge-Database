@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2106.05609",
+  "doi": null,
+  "title": "GNNAutoScale: Scalable and Expressive Graph Neural Networks via Historical Embeddings",
+  "year": 2021,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "f5939a9a4313e32ad928bde6",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2106.05609v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2106.05609v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2106.05609",
+  "source_sha256": "f5a8edf723a5bb06fd9322cc02d38b213631d07d9306ff54b46e86546a16e0fb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to maintain the expressive power of the original GNN"
+  }
+}

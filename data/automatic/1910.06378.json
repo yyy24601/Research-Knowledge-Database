@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "1910.06378",
+  "doi": null,
+  "title": "SCAFFOLD: Stochastic Controlled Averaging for Federated Learning",
+  "year": 2020,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "1d6e60f36b0b1d7fadd4f47d",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1910.06378v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1910.06378v4",
+  "source_provider": "arxiv",
+  "source_identifier": "1910.06378",
+  "source_sha256": "8992a2cfac7c627a19ae3fe0239c3234ebd93f5a545d33e5ebd4a9e06e7fc7ea",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new algorithm (SCAFFOLD) which uses control variates to correct for the client-drift in its local updates.",
+    "motivation": "to improve the performance of federated learning"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2006.08950",
+  "doi": null,
+  "title": "Federated Accelerated Stochastic Gradient Descent",
+  "year": 2020,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "0a439c58a6095ecccaad9c20",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2006.08950v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2006.08950v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2006.08950",
+  "source_sha256": "0eb86d3915f091ba5591a15caa6b148d91ec5bd1a152a1b91e42efc7d3500bf8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a principled acceleration of Federated Averaging for distributed optimization.",
+    "conclusion": "We propose Federated Accelerated Stochastic Gradient Descent (FedAc) for distributed optimization."
+  }
+}

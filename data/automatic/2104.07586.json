@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2104.07586",
+  "doi": null,
+  "title": "See through Gradients: Image Batch Recovery via GradInversion",
+  "year": 2021,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "ff22e75a6cd8fa906685a323",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2104.07586v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2104.07586v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2104.07586",
+  "source_sha256": "8ee4160f7076f2184d86ef9abe1e53233de7e392bf11c13078c5b7291f4d7f0f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "We propose a gradient estimation algorithm for deep networks and propose a group consistency regularization framework."
+  }
+}

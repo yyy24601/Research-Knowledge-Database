@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2007.13916",
+  "doi": null,
+  "title": "Demystifying Contrastive Self-Supervised Learning: Invariances, Augmentations and Dataset Biases",
+  "year": 2020,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "26f44cdeff74cbf6fd1d040b",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2007.13916v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2007.13916v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2007.13916",
+  "source_sha256": "4d9734247c94c7f9eba9db42441cd0e4b19dfc3dcd8021f95369289ab9f1e5a1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We demonstrate that self-supervised representation learning approaches can learn occlusion-invariant representations, but fail to capture viewpoint and category instance invariance. We propose an approach to leverage unstructured videos to learn representations",
+    "research_problem": "We first present quantitative experiments to demystify these gains in performance",
+    "research_question": "We first present quantitative experiments to demystify these gains in performance",
+    "motivation": "to demonstrate the effectiveness of self-supervised representation learning",
+    "contributions": "We demonstrate that self-supervised representation learning approaches can learn occlusion-invariant representations"
+  }
+}

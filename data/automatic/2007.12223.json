@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2007.12223",
+  "doi": null,
+  "title": "The Lottery Ticket Hypothesis for Pre-trained BERT Networks",
+  "year": 2020,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "2c233fe69a780347b71478a8",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2007.12223v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2007.12223v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2007.12223",
+  "source_sha256": "5ca55e47af6b6f91866fac8a0fe5eecf9b320ed1b07ea6e3fa408af0c00fb94e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We find matching subnetworks at 40% to 90% sparsity at initialization.",
+    "research_problem": "We find matching subnetworks at 40% to 90% sparsity at (pre-trained) initialization",
+    "research_question": "We find matching subnetworks at 40% to 90% sparsity at (pre-trained) initialization",
+    "motivation": "to test the lottery ticket hypothesis",
+    "novelty": "40% to 90% sparsity",
+    "conclusion": "We find matching subnetworks at 40% to 90% sparsity at (pre-trained) initialization.",
+    "research_gap": "40% to 90% sparsity",
+    "contributions": "We find matching subnetworks at 40% to 90% sparsity at (pre-trained) initialization",
+    "key_findings": "We find matching subnetworks at 40% to 90% sparsity"
+  }
+}

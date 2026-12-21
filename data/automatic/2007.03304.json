@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2007.03304",
+  "doi": null,
+  "title": "Learning to Generate Novel Domains for Domain Generalization",
+  "year": 2020,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "5345c97c90a800a05c3f4c5a",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2007.03304v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2007.03304v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2007.03304",
+  "source_sha256": "6f545470a2bad42a8d016df8ce442551ea9e5669311b302807f1e98af95652ff",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We train a data generator to synthesize pseudo-novel domains to augment the available source domains.",
+    "research_question": "A main challenge for domain generalization",
+    "motivation": "A data generator to augment the available training domains",
+    "key_insight": "A data generator to synthesize data from pseudo-novel domains",
+    "contributions": "A data generator to augment the available training domains"
+  }
+}

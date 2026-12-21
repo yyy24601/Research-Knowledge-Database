@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2103.00697",
+  "doi": null,
+  "title": "Heterogeneity for the Win: One-Shot Federated Clustering",
+  "year": 2021,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "e9a0bcbff8b957281bae5fec",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2103.00697v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2103.00697v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2103.00697",
+  "source_sha256": "6ae47cb75f2cc49c18eee94cea3eb4d7ac936305e56e212c4a5ca18cef6c6b89",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to explore the unique challenges -- and opportunities -- of unsupervised federated learning",
+    "key_insight": "A one-shot federated clustering scheme",
+    "methodology": "A one-shot federated clustering scheme"
+  }
+}
