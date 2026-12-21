@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2507.18025",
+  "doi": null,
+  "title": "A Novel Coded Computing Approach for Distributed Multi-Task Learning",
+  "year": 2026,
+  "venue": "IEEE Transactions on Information Theory",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "101e2d0f62bc53318a3e6b32",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2507.18025v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.18025v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.18025",
+  "source_sha256": "0856ae3d282c785fbc2ff007564ee1d69cac756994eb31a26118f30d97ac1cf0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a coded DTML scheme that can greatly reduce the communication overhead of the DTML with heterogeneous data placement.",
+    "research_problem": "A novel coded DTML scheme that can greatly reduce the communication overhead of the DTML with heterogeneous data placement",
+    "research_question": "We propose a coded DTML scheme that can greatly reduce the communication overhead of the DTML with heterogeneous data placement",
+    "motivation": "To improve model generalization performance",
+    "novelty": "A novel coded DTML scheme that can greatly reduce the communication overhead under mild conditions.",
+    "conclusion": "We propose a coded DTML scheme that can greatly reduce the communication overhead of the DTML with heterogeneous data placement.",
+    "research_gap": "A novel coded DTML scheme that can greatly reduce the communication overhead of the DTML with heterogeneous data placement",
+    "key_insight": "A coded DTML scheme that can greatly reduce the communication overhead of the DTML with heterogeneous data placement",
+    "contributions": "A novel coded DTML scheme that can greatly reduce the communication overhead",
+    "methodology": "A coded DTML scheme that can greatly reduce the communication overhead of the DTML with heterogeneous data placement",
+    "key_findings": "We propose a coded DTML scheme that can greatly reduce the communication overhead of the DTML with heterogeneous data placement challenges in various distributed applications."
+  }
+}

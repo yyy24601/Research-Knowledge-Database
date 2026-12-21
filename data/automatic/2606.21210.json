@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2606.21210",
+  "doi": "10.21437/interspeech.2026-3500",
+  "title": "Impact Analysis of Speech Representation Learning Models for Acoustic Side-Channel Attack",
+  "year": 2026,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "2a0eaa88b57988fe38a9e9a7",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2606.21210v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.21210v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.21210",
+  "source_sha256": "ca8d57c2d89b58ae899f8a243533e09a041b71d94fd09a0e007946d42bf96112",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new state-of-the-art on KEYAC, a dataset designed to analyze representation generalization for acoustic side-channel attacks on keyboards.",
+    "conclusion": "We propose a new state-of-the-art on KEYAC",
+    "key_findings": "We use Kolmogorov-Arnold Networks (KAN) for fine-tuning"
+  }
+}

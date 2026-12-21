@@ -1,0 +1,36 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1145/3861340",
+  "title": "DeGCN: Accelerating Inference for Deep Graph Convolutional Networks by Exploiting Feature Similarity",
+  "year": 2026,
+  "venue": "ACM Transactions on Architecture and Code Optimization",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "representation-learning",
+    "representation-similarity"
+  ],
+  "paper_id": "3089efdf33605ed1e791b45c",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://doi.org/10.1145/3861340",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1145/3861340",
+  "source_provider": "crossref",
+  "source_identifier": "10.1145/3861340",
+  "source_sha256": "3271e0b2c5314d5a0841056c5ab8b6403099001680b91d996a611515beaf58c5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A redundancy aware inference algorithm for deep graph convolutional networks.",
+    "research_problem": "A redundancy aware inference algorithm for Deep Graph Convolutional Networks",
+    "research_question": "A redundancy aware inference algorithm DGCN for Deep Graph Convolutional Networks",
+    "motivation": "Redundancy aware inference algorithm",
+    "conclusion": "DGCN is a redundancy aware inference algorithm for Deep Graph Convolutional Networks",
+    "research_gap": "Redundancy aware inference algorithm DGCN for DeepGCNs",
+    "contributions": "Redundancy aware inference algorithm DGCN"
+  }
+}

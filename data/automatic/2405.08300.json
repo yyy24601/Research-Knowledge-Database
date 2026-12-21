@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2405.08300",
+  "doi": null,
+  "title": "Vector-Symbolic Architecture for Event-Based Optical Flow",
+  "year": 2026,
+  "venue": "International Journal of Computer Vision",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "26cf6498e8dac1bd0662e123",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2405.08300v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.08300v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.08300",
+  "source_sha256": "24b6613dd202ef4b27de791bc2ff5206185ca89bbb929c9639d846c1040c9113",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel feature matching framework for event-based optical flow",
+    "research_question": "A novel feature matching framework for event-based optical flow",
+    "motivation": "A novel feature matching framework for event-based optical flow",
+    "novelty": "A novel feature matching framework for event-based optical flow",
+    "key_insight": "A novel feature matching framework for event-based optical flow",
+    "contributions": "A novel feature matching framework for event-based optical flow",
+    "methodology": "A novel feature matching framework for event-based optical flow",
+    "key_findings": "A novel feature matching framework for event-based optical flow"
+  }
+}

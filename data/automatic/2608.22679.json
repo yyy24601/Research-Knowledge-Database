@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2608.22679",
+  "doi": null,
+  "title": "Contextrast++: Robust Multi-Scale Contextual Contrastive Learning for Semantic Segmentation",
+  "year": 2026,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "2113701854e98ca295770289",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2608.22679v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.22679v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.22679",
+  "source_sha256": "839096dd6453f60d13c6b58bf037dd2cd48ed5a8cdc84a672beb97c1f218dce8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve multi-scale feature integration and mitigate class imbalance issues.",
+    "contributions": "Contextrast++ improves semantic segmentation performance"
+  }
+}

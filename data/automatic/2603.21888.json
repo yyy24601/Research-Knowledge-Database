@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2603.21888",
+  "doi": null,
+  "title": "Adaptive Federated Fine-Tuning of Self-Supervised Speech Representations",
+  "year": 2026,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "federated-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "2a0cd4f28c16b754e2f06fb2",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2603.21888v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.21888v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.21888",
+  "source_sha256": "cb5b95f72c1f14e84879133aed68800325e16ae561212bb6588e2c4b8be28d73",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an adaptive federated fine-tuning framework with early exits.",
+    "research_problem": "adaptive federated fine-tuning framework with early exits",
+    "research_question": "We propose an adaptive federated fine-tuning framework with early exits",
+    "research_gap": "A federated fine-tuning framework with early exits",
+    "key_insight": "adaptive federated fine-tuning framework with early exits",
+    "contributions": "adaptive federated fine-tuning framework with early exits",
+    "methodology": "adaptive federated fine-tuning framework with early exits",
+    "key_findings": "We propose an adaptive federated fine-tuning framework with early exits"
+  }
+}

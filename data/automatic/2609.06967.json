@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2609.06967",
+  "doi": null,
+  "title": "Re-calibrated Contrastive Loss for Transformation-Aware Prompt Conditioning in Vision-Language Models",
+  "year": 2026,
+  "venue": "BMVC",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "267c2caa3955eceb086b966b",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2609.06967v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.06967v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.06967",
+  "source_sha256": "9613c1ef8e4c78e72b0dba3cb03c8b4eda9b163f4c00292585f0fe27609c7f0c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We address the problem of re-calibrated contrastive loss by re-aware prompt conditioning and a re-calibrated contrastive loss.",
+    "motivation": "To improve transfer learning for vision-language models without compromising their generalization performance",
+    "methodology": "Transformation-aware prompt conditioning and a re-calibrated contrastive loss"
+  }
+}

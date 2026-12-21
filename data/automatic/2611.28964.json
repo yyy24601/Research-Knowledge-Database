@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2611.28964",
+  "doi": null,
+  "title": "PruneNAS: Constraint Aware Neural Architecture Search based Pruning",
+  "year": 2026,
+  "venue": "BMVC",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "2d0def32ac45145e8a45c00a",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2611.28964v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.28964v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.28964",
+  "source_sha256": "29193e692221601ea7a04ab7d891ea75b88599b7c7d0c7a8d6d3e4ecc0e86f53",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to bridge structured pruning and NAS"
+  }
+}

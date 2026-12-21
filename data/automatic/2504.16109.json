@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2504.16109",
+  "doi": null,
+  "title": "Representation Learning for Tabular Data: A Comprehensive Survey",
+  "year": 2026,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "1479fb0b0d56c28f5ec4a63c",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2504.16109v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.16109v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.16109",
+  "source_sha256": "dbf4f2610771d68a359e26e32e2c5eab2a3e0df31cac1c7c6ca9f5a8f294dad8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to introduce the field of tabular representation learning"
+  }
+}

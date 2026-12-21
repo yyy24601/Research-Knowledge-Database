@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2607.24224",
+  "doi": null,
+  "title": "MATS: A novel multi-modality multi-task learning framework for 3D perception in autonomous driving",
+  "year": 2026,
+  "venue": "IEEE Transactions on Multimedia",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "expert-routing",
+    "multi-task-learning"
+  ],
+  "paper_id": "0e38b5417b816b74151eae4f",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2607.24224v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.24224v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.24224",
+  "source_sha256": "0e4c8785a3c7820482be0d56a639b18a3bfbab542aaf22969c85e1ce9cc60c5b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve perception performance"
+  }
+}

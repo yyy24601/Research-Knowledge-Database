@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1145/3833419",
+  "title": "Exploiting Low-Level Sparsity for Efficient Large Language Model Inference on GPU with SpInfer",
+  "year": 2026,
+  "venue": "ACM Transactions on Computer Systems",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "0cda7a2558ef9248d4192d56",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://doi.org/10.1145/3833419",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1145/3833419",
+  "source_provider": "crossref",
+  "source_identifier": "10.1145/3833419",
+  "source_sha256": "f9b6892cabea09ef1a293c09dc985cebc82d52dee7eefe38493df96c4f2cfcac",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "SpInfer is a high-performance framework for sparsified LLM inference on GPUs.",
+    "novelty": "SpInfer is a high-performance framework for sparsified LLM inference on GPUs.",
+    "conclusion": "SpInfer is a high-performance framework for sparsified LLM inference on GPUs.",
+    "key_findings": "SpInfer is a high-performance framework for sparsified LLM inference on GPUs"
+  }
+}

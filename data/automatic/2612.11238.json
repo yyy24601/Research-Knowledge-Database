@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2612.11238",
+  "doi": "10.5244/c.40.25",
+  "title": "SignFML: Gloss-Free Sign Language Production via Multi-Scale Latent Flow Matching",
+  "year": 2026,
+  "venue": "BMVC",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "1cf7e27137174ec0ef5ab8a3",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2612.11238v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.11238v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.11238",
+  "source_sha256": "450d7f12827c208628396628a2ecc94f0a61c40c13d3c028e213b44ada0c70fb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "SignFML is highly competitive",
+    "key_findings": "SignFML achieves highly competitive performance among gloss-conditioned methods"
+  }
+}

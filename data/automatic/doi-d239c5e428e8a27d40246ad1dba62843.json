@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1145/3862593",
+  "title": "Maestro: Learning-Based Reuse of Activated Experts to Mitigate Long-Tail Latency under Heavy MoE Workloads in Cloud",
+  "year": 2026,
+  "venue": "ACM Transactions on Architecture and Code Optimization",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "expert-routing",
+    "reinforcement-learning"
+  ],
+  "paper_id": "28a483762422fb2d15be7704",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://doi.org/10.1145/3862593",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1145/3862593",
+  "source_provider": "crossref",
+  "source_identifier": "10.1145/3862593",
+  "source_sha256": "ce376f724b3e1ecd7b8919575ed9fa5b46d0fd602a620c636e2b769e02d67ded",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Maestro is a learning-based framework for activated-expert reuse in cloud-native Mixture-of-Experts inference."
+  }
+}

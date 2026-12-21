@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.10040",
+  "doi": "10.1109/tmm.2026.3746713",
+  "title": "Only Train Once: Uncertainty-Aware One-Class Learning for Face Authenticity Detection",
+  "year": 2026,
+  "venue": "IEEE Transactions on Multimedia",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "0f5e55f5e73b60b341aa15ee",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2605.10040v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.10040v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.10040",
+  "source_sha256": "ca1d49be4cf7aa91d62e466c1c4b60d656423126b35d333218f708ded7c9e8cf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "FADNet is a novel face forgery detection framework that combines Evidential Deep Learning and pseudo-forgery image generators to achieve a single, single-class classification task.",
+    "motivation": "to improve face forgery detection",
+    "conclusion": "FADNet significantly outperforms existing state-of-the-art (SOTA) methods"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2607.14725",
+  "doi": null,
+  "title": "BridgeFlow: Fast and Robust SE(2)-Equivariant Motion Planning with Flow Matching",
+  "year": 2026,
+  "venue": "IROS",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "16685be947c0cd99892fc5c8",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2607.14725v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.14725v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.14725",
+  "source_sha256": "f79decf278095e58336cf9a3347885d3795e82e729fae860aae9e5971e6a1424",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "BridgeFlow is a fast and strictly SE(2)-equivariant generative motion planning framework.",
+    "motivation": "equivariance to rigid body transformations"
+  }
+}

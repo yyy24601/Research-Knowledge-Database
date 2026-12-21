@@ -1,0 +1,39 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1145/3806390",
+  "title": "A Comprehensive Evaluation of Parameter-Efficient Fine-Tuning on Code Smell Detection",
+  "year": 2026,
+  "venue": "ACM Transactions on Software Engineering and Methodology",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "0b33420a742e0a00d09c1df2",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://doi.org/10.1145/3806390",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1145/3806390",
+  "source_provider": "crossref",
+  "source_identifier": "10.1145/3806390",
+  "source_sha256": "b07923eddf7b485f2d8087deae50222874217323ebfd67d2841526a85e18d0d9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "PEFT-tuned Large Language Models for code smell detection.",
+    "research_problem": "Large Language Models for code smell detection",
+    "research_question": "PEFT methods for code smell detection",
+    "motivation": "PEFT methods for code smell detection",
+    "novelty": "PEFT methods outperform full fine-tuning performance while significantly reducing peak GPU memory usage",
+    "conclusion": "Parameter-Efficient Fine-Tuning methods outperform full fine-tuning performance",
+    "research_gap": "Benchmarking of Large Language Models for Code Smell Detection",
+    "key_insight": "Parameter-Efficient Fine-Tuning",
+    "contributions": "PEFT methods for code smell detection",
+    "methodology": "PEFT methods for code smell detection",
+    "key_findings": "PEFT methods for code smell detection"
+  }
+}

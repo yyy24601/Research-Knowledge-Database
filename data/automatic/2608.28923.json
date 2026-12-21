@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2608.28923",
+  "doi": null,
+  "title": "ActiveAugment: Online Active Learning for Augmentation Selection in Deep Learning",
+  "year": 2026,
+  "venue": "BMVC",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "domain-adaptation",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "2b60230d90cd571e6ee90660",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2608.28923v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.28923v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.28923",
+  "source_sha256": "da3e50006a95f34ae68eb7cc5a139d15bab58e7ad1e9e17684cc16390a61251f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "ActiveAugment is a unified framework for deep learning that treats augmentation selection as an online active learning problem.",
+    "novelty": "ActiveAugment outperforms AutoAugment, RandAugment, and TrivialAugment",
+    "conclusion": "ActiveAugment outperforms AutoAugment, RandAugment, and TrivialAugment",
+    "contributions": "ActiveAugment outperforms AutoAugment, RandAugment, and TrivialAugment",
+    "key_findings": "ActiveAugment outperforms AutoAugment, RandAugment, and TrivialAugment"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2604.25421",
+  "doi": null,
+  "title": "FED-FSTQ: Fisher-Guided Token Quantization for Communication-Efficient Federated Fine-Tuning of LLMs on Edge Devices",
+  "year": 2026,
+  "venue": "IEEE Transactions on Mobile Computing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "2562b89024de45a76836e322",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2604.25421v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.25421v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.25421",
+  "source_sha256": "139ac2fc8cb926764cbaebb9440f3c41ec33514e4213aca5dcc639990fc3d8c0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A communication-efficient federated LLM fine-tuning method"
+  }
+}

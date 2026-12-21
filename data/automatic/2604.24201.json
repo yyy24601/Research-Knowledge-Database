@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2604.24201",
+  "doi": null,
+  "title": "CMGL: Confidence-guided Multi-omics Graph Learning for Cancer Subtype Classification",
+  "year": 2026,
+  "venue": "Bioinformatics",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "29dfc175e145b5226b218780",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2604.24201v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.24201v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.24201",
+  "source_sha256": "92e6cb370a9ace50d9f42bcef3542a1d7767f827670e6f8ab1687b69bd1c5912",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "CMGL is a robust multi-omics graph classification method that improves the classification accuracy of multi-omics data.",
+    "conclusion": "CMGL provides a distinct reliability estimate before fusion and performs classification on an independently specified consistency graph.",
+    "key_findings": "CMGL consistently improves over the strongest baseline"
+  }
+}

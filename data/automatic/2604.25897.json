@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2604.25897",
+  "doi": null,
+  "title": "Variational Neural Belief Parameterizations for Robust Dexterous Grasping under Multimodal Uncertainty",
+  "year": 2026,
+  "venue": "IROS",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "1ed2c17a21f895236af58f1e",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2604.25897v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.25897v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.25897",
+  "source_sha256": "51e458f64b8b708fb0f5553a0927956df7a264f1dfc8cb1b5c214d62a367feea",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a variational neural belief for grasp acquisition under uncertainty and exogenous force perturbations.",
+    "research_problem": "variational neural belief improves grasp success under contact-parameter uncertainty and exogenous force perturbations",
+    "research_question": "We propose variational neural belief for grasp acquisition under contact-parameter uncertainty and exogenous force perturbations",
+    "motivation": "to improve grasp execution",
+    "conclusion": "We propose variational neural belief for grasp acquisition under contact-parameter uncertainty and exogenous force perturbations.",
+    "contributions": "Variational neural belief improves grasp success under contact-parameter uncertainty and exogenous force perturbations",
+    "key_findings": "Variational neural belief improves grasp success under contact-parameter uncertainty and exogenous force perturbations"
+  }
+}

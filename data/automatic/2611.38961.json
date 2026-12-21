@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2611.38961",
+  "doi": "10.21437/interspeech.2026-1524",
+  "title": "A Dynamic Knowledge Distillation Framework for Mitigating Spatial Ambiguity in Lightweight Dual-Channel Speech Enhancement",
+  "year": 2026,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "2fbbee50c8e182f918a2ee02",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2611.38961v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.38961v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.38961",
+  "source_sha256": "a917ead55a13d5051febfd56907de65fc64c03d78120abc794cf162e8ad3133c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A dynamic Spatial-aware Knowledge Distillation framework that enhances spatial discrimination",
+    "research_problem": "Dynamic Spatial-aware Knowledge Distillation",
+    "motivation": "A dynamic arbitration mechanism",
+    "novelty": "Dynamic Spatial-aware Knowledge Distillation",
+    "conclusion": "Dynamic Spatial-aware Knowledge Distillation (D-SKD) improves spatial discrimination",
+    "key_insight": "Dynamic Spatial-aware Knowledge Distillation",
+    "contributions": "Dynamic Spatial-aware Knowledge Distillation",
+    "methodology": "Dynamic Spatial-aware Knowledge Distillation",
+    "key_findings": "Dynamic Spatial-aware Knowledge Distillation"
+  }
+}

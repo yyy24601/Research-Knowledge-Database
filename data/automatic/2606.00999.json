@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2606.00999",
+  "doi": null,
+  "title": "SWARD: Stochastic Window-Attention-Based Relational Distillation for Cross-Architectural Semantic Segmentation",
+  "year": 2026,
+  "venue": "BMVC",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "12a6d53c7d037d5d7d2e42ae",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2606.00999v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.00999v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.00999",
+  "source_sha256": "90d5471c4d8dd7a8e1478d6cfbca38e092567682e1d5263d6d08602346c1a44d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "SWARD is a knowledge distillation framework that addresses the representational gap in knowledge representations.",
+    "conclusion": "SWARD achieves state-of-the-art performance"
+  }
+}

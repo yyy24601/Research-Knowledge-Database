@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2611.24466",
+  "doi": null,
+  "title": "Cooperative UAV and Ground Station for Robust MEC of Dynamic Aquatic IoT: A Generative AI-Enhanced Approach",
+  "year": 2026,
+  "venue": "IEEE Transactions on Mobile Computing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "reinforcement-learning",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "273e4f392a484ed3bb7da833",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2611.24466v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.24466v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.24466",
+  "source_sha256": "97947d0552b27e32294d02232283d05146cea33fb28abf25eb27be5c56772392",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a cooperative UAV and ground station based robust multi-access edge computing framework to assist AIoTs in completing computational tasks.",
+    "research_problem": "A cooperative UAV and ground station based robust multi-access edge computing framework to assist AIoTs in completing computational tasks",
+    "motivation": "to address the challenges of task uncertainties, AIoT trajectory uncertainties, heterogeneities, and limited computational resources",
+    "contributions": "A cooperative UAV and ground station based robust multi-access edge computing framework to assist AIoTs in completing computational tasks",
+    "methodology": "A cooperative UAV and ground station based robust multi-access edge computing framework"
+  }
+}

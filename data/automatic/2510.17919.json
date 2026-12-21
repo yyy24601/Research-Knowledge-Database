@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2510.17919",
+  "doi": null,
+  "title": "ParaVul: A Parallel Large Language Model and Retrieval-Augmented Framework for Smart Contract Vulnerability Detection",
+  "year": 2026,
+  "venue": "IEEE Transactions on Information Forensics and Security",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "2077994aa4afc723d7d5d8b2",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2510.17919v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.17919v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.17919",
+  "source_sha256": "5e4a3c26a70c7880c238bf6dd267dda51cd0190a45af2648d7328cedf952725c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "contributions": "ParaVul improves the reliability and accuracy of smart contract vulnerability detection"
+  }
+}

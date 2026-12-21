@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2603.15988",
+  "doi": null,
+  "title": "Something from Nothing: Data Augmentation for Robust Severity Level Estimation of Dysarthric Speech",
+  "year": 2026,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "19ac79e1eecf45a2d88be5d4",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2603.15988v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.15988v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.15988",
+  "source_sha256": "a6eb1c8f888bdd749555ff0d51b873d15d57beccce1ba80c8ca1b7d0f11f9048",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Dysarthric speech quality assessment",
+    "motivation": "A three-stage framework for dysarthric speech quality assessment"
+  }
+}

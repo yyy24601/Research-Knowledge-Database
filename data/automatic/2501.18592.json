@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2501.18592",
+  "doi": null,
+  "title": "Advances in Multimodal Adaptation and Generalization: From Traditional Approaches to Foundation Models",
+  "year": 2026,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "domain-generalization"
+  ],
+  "paper_id": "2b9e44123d34b6a144e424ef",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2501.18592v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.18592v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.18592",
+  "source_sha256": "fb4ce15dbeefd85029584c45856969e18ed77de622b95b15bd80ba41302a0a32",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive review of recent advances from traditional approaches to foundation models.",
+    "research_problem": "Multimodal domain adaptation and generalization",
+    "research_question": "Adaptation of multimodal foundation models",
+    "motivation": "to provide a comprehensive review of recent advances from traditional approaches to foundation models",
+    "novelty": "Multimodal domain adaptation and generalization",
+    "key_insight": "Multimodal domain adaptation and generalization",
+    "methodology": "Multimodal domain adaptation and generalization",
+    "key_findings": "A comprehensive review of recent advances from traditional approaches to foundation models",
+    "future_work": "Adaptation of multimodal foundation models"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2609.08958",
+  "doi": null,
+  "title": "Model Predictive Control of Tensegrity Robots via Contact-Aware Graph Neural Dynamics Model",
+  "year": 2026,
+  "venue": "IROS",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "1606ef1394a9ab2b30500001",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2609.08958v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.08958v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.08958",
+  "source_sha256": "07e89ac19bb796dfd178a9aa6a8ea81891dc550725de25e6b2c8ac78f20e5610",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A hybrid MPPI controller for a three-bar tensegrity robot",
+    "novelty": "A hybrid MPPI controller for a three-bar tensegrity robot",
+    "conclusion": "A hybrid MPPI controller for a three-bar tensegrity robot",
+    "research_gap": "A hybrid MPPI controller for a three-bar tensegrity robot",
+    "contributions": "A hybrid MPPI controller for a three-bar tensegrity robot",
+    "methodology": "A hybrid MPPI controller",
+    "key_findings": "A hybrid MPPI controller for a three-bar tensegrity robot"
+  }
+}

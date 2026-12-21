@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2603.16914",
+  "doi": null,
+  "title": "Quantizer-Aware Hierarchical Neural Codec Modeling for Speech Deepfake Detection",
+  "year": 2026,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "141db0957fa7c1d1859f4f61",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2603.16914v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.16914v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.16914",
+  "source_sha256": "28597f6d21d61ddd0505b2bcf90eac8a9c4c234e6a3fc1bfc33ec35540857f1c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A hierarchy-aware representation learning framework",
+    "motivation": "A hierarchy-aware representation learning framework",
+    "methodology": "A hierarchy-aware representation learning framework"
+  }
+}

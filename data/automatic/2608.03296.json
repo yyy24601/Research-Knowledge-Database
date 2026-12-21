@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2608.03296",
+  "doi": null,
+  "title": "PLS-Calib: A Partial Least Squares Framework for Event Camera and Odometry Calibration under Ground Motion Constraints",
+  "year": 2026,
+  "venue": "IROS",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "1392702905409fe6240996b7",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2608.03296v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.03296v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.03296",
+  "source_sha256": "a512531c8149cd25ccfd6945b178cd3500a21dec0e362299f8afd33cd59c1826",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel rotation calibration framework based on partial least squares regression",
+    "research_gap": "Accurate extrinsic rotation calibration between sensors"
+  }
+}

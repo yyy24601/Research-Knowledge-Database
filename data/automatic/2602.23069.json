@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2602.23069",
+  "doi": null,
+  "title": "Align then Adapt: Rethinking Parameter-Efficient Transfer Learning in 4D Perception",
+  "year": 2026,
+  "venue": "IEEE Transactions on Multimedia",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "distribution-alignment",
+    "transfer-learning"
+  ],
+  "paper_id": "0fca6bfda97f160e273a5cb6",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2602.23069v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.23069v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.23069",
+  "source_sha256": "c42f490d1d078dba74620c10194b149cfebb27e825da7e475f34c3939cd7ab4a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel \"Align then Adapt\" paradigm that decomposes parameter-efficient transfer learning into two sequential stages",
+    "motivation": "to overcome the scalability of self-supervised 4D models",
+    "novelty": "A novel \"Align then Adapt\" paradigm that decomposes parameter-efficient transfer learning into two sequential stages",
+    "contributions": "A novel \"Align then Adapt\" paradigm that decomposes parameter-efficient transfer learning into two sequential stages",
+    "methodology": "A novel \"Align then Adapt\" (PointATA) paradigm"
+  }
+}

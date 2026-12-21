@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.04748",
+  "doi": null,
+  "title": "SeekRBP: Leveraging Sequence-Structure Integration with Reinforcement Learning for Receptor-Binding Protein Identification",
+  "year": 2026,
+  "venue": "Bioinformatics",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "0c302953e8c965ae28cadde5",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2603.04748v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.04748v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.04748",
+  "source_sha256": "f1774eef12d8cfb5938eeb32bf8f2c4ec9fc1f9249bd829b83c1a7b2d7faa46b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve host prediction"
+  }
+}

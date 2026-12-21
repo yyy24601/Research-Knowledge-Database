@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2603.03953",
+  "doi": null,
+  "title": "RVN-Bench: A Benchmark for Reactive Visual Navigation",
+  "year": 2026,
+  "venue": "IROS",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "0e908ff068d627a511e62277",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2603.03953v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.03953v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.03953",
+  "source_sha256": "869627e4633d82d6e6407a52522dceac46c9a8b0c49aa3154bc5c60bbc7286ce",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A collision-aware, interactive, and standardized visual navigation benchmark for indoor mobile robots.",
+    "research_problem": "Reactive Visual Navigation Benchmark",
+    "research_question": "The reactive visual navigation benchmark",
+    "motivation": "To address this limitation",
+    "key_insight": "Reactive Visual Navigation Benchmark",
+    "contributions": "Reactive Visual Navigation Benchmark",
+    "methodology": "Reactive Visual Navigation Benchmark"
+  }
+}

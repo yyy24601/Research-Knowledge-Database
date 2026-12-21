@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2601.03499",
+  "doi": "10.1007/s11432-025-5025-1",
+  "title": "GeoDiff-SAR: A Geometric Prior Guided Diffusion Model for SAR Image Generation",
+  "year": 2026,
+  "venue": "Science China Information Sciences",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "15773aad5cf2afc62c86559b",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2601.03499v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.03499v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.03499",
+  "source_sha256": "53eeeca660c4d81be7254cc690fa9a2477f5b2d9bf6193abef4383513fbd11e8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A lightweight geometry-aware prior for SAR generation is a key tool for achieving controllable SAR generation.",
+    "research_problem": "Controllable generation under sparse observation angles",
+    "research_question": "A lightweight geometry-aware prior",
+    "motivation": "to synthesize the views missing from sparse-angle training data",
+    "novelty": "A lightweight 3D geometric prior improves viewpoint adherence for controllableSAR generation",
+    "conclusion": "A lightweight geometric prior improves viewpoint adherence for controllableSAR generation",
+    "key_findings": "A lightweight geometric prior improves viewpoint adherence for controllableSAR generation"
+  }
+}
