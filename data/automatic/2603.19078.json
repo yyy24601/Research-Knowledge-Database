@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2603.19078",
+  "doi": null,
+  "title": "Articulated-Body Dynamics Network: Dynamics-Grounded Prior for Robot Learning",
+  "year": 2026,
+  "venue": "IROS",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "cbf8aa2486edfc6d9ba442ba",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2603.19078v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.19078v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.19078",
+  "source_sha256": "56844dff47e023a6566c3143b066ca8513729f41703a478e12a8aec5f95fd581",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Articulated-Body Dynamics Network",
+    "key_insight": "Articulated-Body Dynamics Network",
+    "contributions": "Articulated-Body Dynamics Network"
+  }
+}

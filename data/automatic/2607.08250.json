@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2607.08250",
+  "doi": null,
+  "title": "On the Design of Mixture-of-Experts for Dynamic Gaussian Splatting",
+  "year": 2026,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "bddd8b198448a8416b238821",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2607.08250v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.08250v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.08250",
+  "source_sha256": "d380f329fef7f977ab4bcf8364f6d03a2e695bb023f8172e0b0e18501e6579ea",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Multi-deformation modeling for dynamic 3D Gaussian representations",
+    "motivation": "to clarify integration constraints",
+    "methodology": "Mixture of Deformation Experts"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.23956",
+  "doi": null,
+  "title": "SynMVCrowd: A Large Synthetic Benchmark for Multi-view Crowd Counting and Localization",
+  "year": 2026,
+  "venue": "International Journal of Computer Vision",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "bf15a1d65b0e4a4ff620128a",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2603.23956v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.23956v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.23956",
+  "source_sha256": "beb29132a3279f5e86990bf0b5895b9e4000d70a531f55956b111d302b9f1acf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the evaluation and comparison of multi-view crowd counting and localization tasks"
+  }
+}

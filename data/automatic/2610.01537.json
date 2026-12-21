@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2610.01537",
+  "doi": null,
+  "title": "FedFit: Federated Fine-Tuning of LLMs via Vector-Bank Parameterization and Quantization",
+  "year": 2026,
+  "venue": "IEEE Journal on Selected Areas in Communications",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "federated-learning",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "c18fa58af92dbe4f9b63c558",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2610.01537v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.01537v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.01537",
+  "source_sha256": "8b25c9ec2a1f3f86944ef7ddefd3b3c51694d6fcbba252a8f2a7aa18d27fef2f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To tackle a fundamental \"aggregation dilemma\" between the accurate Sum-of-Products and the communication-efficient Product-of-Sums implementations"
+  }
+}

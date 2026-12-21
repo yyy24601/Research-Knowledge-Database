@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2603.05354",
+  "doi": null,
+  "title": "Exploring the potential and limitations of Model Merging for Multi-Domain Adaptation in ASR",
+  "year": 2026,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "domain-adaptation",
+    "model-merging"
+  ],
+  "paper_id": "cb45ecf7ce8807c38f7deeb6",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2603.05354v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.05354v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.05354",
+  "source_sha256": "21c1cf6c052718330d3a356344522dcdbf88b562c60bd0634ff399ed5c471840",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Model merging for multi-domain ASR",
+    "motivation": "A scalable alternative to multi-task training",
+    "methodology": "A new merging algorithm based on TSV-M"
+  }
+}

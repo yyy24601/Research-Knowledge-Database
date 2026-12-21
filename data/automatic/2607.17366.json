@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2607.17366",
+  "doi": null,
+  "title": "EII-SCL: Harnessing Emotional Inertia for Multimodal Emotion Recognition in Conversation",
+  "year": 2026,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "c5195b4523785f3468954427",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2607.17366v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.17366v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.17366",
+  "source_sha256": "4b125926dfc82c8be1921beb88430f782ccafe3dc8929456d794205bf2efbfec",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Emotional Inertia-Informed Supervised Contrastive Learning module (EII-SCL) is a novel approach to multimodal emotion recognition in conversation.",
+    "research_problem": "Emotional Inertia-Informed Supervised Contrastive Learning",
+    "research_question": "Emotional Inertia-Informed Supervised Contrastive Learning module",
+    "motivation": "Emotional inertia-informed supervised contrastive learning",
+    "conclusion": "Emotional Inertia-Informed Supervised Contrastive Learning module",
+    "key_insight": "Emotional Inertia-Informed Supervised Contrastive Learning module",
+    "contributions": "Emotional Inertia-Informed Supervised Contrastive Learning",
+    "methodology": "Emotional Inertia-Informed Supervised Contrastive Learning module",
+    "key_findings": "Emotional Inertia-Informed Supervised Contrastive Learning module"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1145/3856985",
+  "title": "Distilling Transitional Patterns to Multimodal Large Language Models for Session-based Recommendation",
+  "year": 2026,
+  "venue": "ACM Transactions on Information Systems",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "bd18706a675a900341f3a68c",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://doi.org/10.1145/3856985",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1145/3856985",
+  "source_provider": "crossref",
+  "source_identifier": "10.1145/3856985",
+  "source_sha256": "b7f711db8cbe70166de8aeca7191b95eed9b70edaa0278e74d0ae189077a7e31",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A multimodal multimodal Large Language Model-enhanced framework TPAD is proposed to enhance multimodal multimodal recommendation.",
+    "motivation": "to enhance downstream MSBR",
+    "key_findings": "A multimodal LLM-enhanced framework TPAD"
+  }
+}

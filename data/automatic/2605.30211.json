@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2605.30211",
+  "doi": null,
+  "title": "Cycle Consistency in Video Object-Centric Learning",
+  "year": 2026,
+  "venue": "BMVC",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "cd23cb38000370d2e6787e32",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2605.30211v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.30211v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.30211",
+  "source_sha256": "4a44633982a4bb1fc9c4c8e2c9309293e9b4697046b097bcf559c067499e9454",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to overcome the problem of explicit cycle consistency",
+    "novelty": "ICC avoids feature collapse",
+    "conclusion": "ICC avoids feature collapse and outperforms ECC baselines",
+    "key_findings": "ICC avoids feature collapse and outperforms ECC baselines"
+  }
+}

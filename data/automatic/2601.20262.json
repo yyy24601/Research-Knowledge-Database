@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2601.20262",
+  "doi": null,
+  "title": "Shallow-π: Knowledge Distillation for Flow-based VLAs",
+  "year": 2026,
+  "venue": "IROS",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "c2320d1e4bd9c0c7ed76ab69",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2601.20262v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.20262v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.20262",
+  "source_sha256": "45d795c496573c3576db35bf908a4df0b24d234e4f40cda3614eac584e81e8e9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to accelerate vision-language-action model inference",
+    "research_gap": "systematic transformer layer reduction"
+  }
+}

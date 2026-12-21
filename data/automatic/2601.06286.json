@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.06286",
+  "doi": null,
+  "title": "Walk the PLANC: Physics-Guided RL for Agile Humanoid Locomotion on Constrained Footholds",
+  "year": 2026,
+  "venue": "IROS",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "bddf02bf0c5dc166bb009f47",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2601.06286v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.06286v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.06286",
+  "source_sha256": "cb40b8ddd20ebefc7216e6e8ccbf30731bf64a5bf50f31e9507b642eaf3fa969",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "methodology": "A reduced-order stepping planner"
+  }
+}

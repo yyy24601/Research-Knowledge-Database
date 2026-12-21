@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2606.29897",
+  "doi": null,
+  "title": "Child-Centric Voice Anonymization in Single and Multi-Speaker Speech via Domain-Adapted SSL Models",
+  "year": 2026,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "self-supervised-learning"
+  ],
+  "paper_id": "cbb3c3fb02471196452a2579",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2606.29897v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.29897v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.29897",
+  "source_sha256": "62370c4dbe3b8d8fda412f18d90008885615779fd297f169de511f7ec64c54e2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A child-centric anonymization pipeline is adapted to the child speech domain.",
+    "research_problem": "A child-centric anonymization pipeline for speech anonymization",
+    "research_question": "A child-centric anonymization pipeline",
+    "motivation": "A child-centric anonymization system",
+    "novelty": "A child-centric anonymization pipeline adapted to the child speech domain.",
+    "conclusion": "A child-centric anonymization pipeline is adapted to the child speech domain.",
+    "research_gap": "A child-centric anonymization pipeline",
+    "key_insight": "A child-centric anonymization pipeline adapted to the child speech domain.",
+    "contributions": "A child-centric anonymization pipeline",
+    "methodology": "A child-centric anonymization pipeline",
+    "key_findings": "A child-centric anonymization pipeline adapts to the child speech domain"
+  }
+}

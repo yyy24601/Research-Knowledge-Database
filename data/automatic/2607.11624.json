@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2607.11624",
+  "doi": null,
+  "title": "SKooP: Symmetric Koopman Predictions for Faster and More Generalizable Legged Robot Locomotion with Reinforcement Learning",
+  "year": 2026,
+  "venue": "IROS",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "c02f563383136ccdb4449f57",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2607.11624v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.11624v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.11624",
+  "source_sha256": "1ca351b52120f383690f5104c444392a0be2910238e1394a8d65aa01c6a27f3c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "SKooP (Symmetric Koopman Predictions) is a novel approach to improve policy learning in robotics."
+  }
+}

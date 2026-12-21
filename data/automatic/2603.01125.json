@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2603.01125",
+  "doi": null,
+  "title": "Predictive Reasoning with Augmented Anomaly Contrastive Learning for Compositional Visual Relations",
+  "year": 2026,
+  "venue": "IEEE Transactions on Multimedia",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "bee1b842a4fd0e8574df51d4",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2603.01125v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.01125v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.01125",
+  "source_sha256": "d30c4e5de1ca4ad6b19e55c18dc4e9a342984f6f43959e4ad2feff6e6285bcce",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Predictive Reasoning with Augmented Anomaly Contrastive Learning",
+    "research_question": "Predictive Reasoning with Augmented Anomaly Contrastive Learning",
+    "motivation": "To address the challenge of modelling abundant compositional rules",
+    "novelty": "Predictive Reasoning with Augmented Anomaly Contrastive Learning significantly outperforms state-of-the-art reasoning models",
+    "key_insight": "Predictive Reasoning with Augmented Anomaly Contrastive Learning",
+    "contributions": "Predictive Reasoning with Augmented Anomaly Contrastive Learning",
+    "methodology": "Predictive Reasoning with Augmented Anomaly Contrastive Learning",
+    "key_findings": "Predictive Reasoning with Augmented Anomaly Contrastive Learning significantly outperforms state-of-the-art reasoning models"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2603.21100",
+  "doi": null,
+  "title": "Learning Progressive Adaptation for Multi-Modal Tracking",
+  "year": 2026,
+  "venue": "IEEE Transactions on Multimedia",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "c1fd22dbbee37a1e9aa88eb3",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2603.21100v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.21100v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.21100",
+  "source_sha256": "935dda2ebc19a057f931186f7f52db0ab86e53647640a4fb9093784473e65253",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a progressive adaptive approach for multi-modal tracking.",
+    "research_problem": "Progressive Adaptation for Multi-Modal Tracking",
+    "research_question": "We propose to perform Progressive Adaptation for Multi-Modal Tracking (PATrack)",
+    "motivation": "to address the limitations of paired multi-modal data",
+    "novelty": "Modality-dependent, modality-entangled, and task-level adapters",
+    "conclusion": "We propose to perform Progressive Adaptation for Multi-Modal Tracking (PATrack)",
+    "research_gap": "Modality-dependent, modality-entangled, and task-level adapters",
+    "key_insight": "Progressive Adaptation for Multi-Modal Tracking",
+    "contributions": "Progressive Adaptation for Multi-Modal Tracking",
+    "key_findings": "We propose to perform Progressive Adaptation for Multi-Modal Tracking (PATrack)"
+  }
+}

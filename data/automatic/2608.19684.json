@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2608.19684",
+  "doi": null,
+  "title": "Learning Hierarchical Skill Policies with Offline Quality-Diversity Reinforcement Learning",
+  "year": 2026,
+  "venue": "IROS",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "bd213797b0fbda522df57ccc",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2608.19684v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.19684v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.19684",
+  "source_sha256": "9190930d524285ad9e03eb63d291adca7ddcab32b3f325583546f8e6bf9aba84",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "QDOS is a unified pipeline for robust offline-to-online learning",
+    "conclusion": "We introduce QDOS (Quality-Diversity Offline Skill Learning)"
+  }
+}

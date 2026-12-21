@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2603.00719",
+  "doi": null,
+  "title": "Keyframe-Guided Structured Rewards for Reinforcement Learning in Long-Horizon Laboratory Robotics",
+  "year": 2026,
+  "venue": "IROS",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "d2c45cbf3267180ca710e366",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2603.00719v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.00719v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.00719",
+  "source_sha256": "c1dbb0e0bb5fbcdc4683f5d2b88d17d1dc87fe6b5e0fce7de51bf1d24cc4a947",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Keyframe-Guided Reward Generation Framework for Long-Hand Precision Robot Automation",
+    "research_problem": "Keyframe-Guided Reward Generation Framework",
+    "research_question": "Keyframe-Guided Reward Generation Framework",
+    "motivation": "to overcome exploration bottlenecks and provide a scalable solution for high-precision robotic laboratory automation",
+    "novelty": "Keyframe-Guided Reward Generation Framework",
+    "research_gap": "Keyframe-Guided Reward Generation Framework",
+    "key_insight": "Keyframe-Guided Reward Generation Framework",
+    "contributions": "Keyframe-Guided Reward Generation Framework",
+    "methodology": "Keyframe-Guided Reward Generation Framework",
+    "key_findings": "A Keyframe-Guided Reward Generation Framework"
+  }
+}

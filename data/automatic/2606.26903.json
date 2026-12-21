@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2606.26903",
+  "doi": null,
+  "title": "DNSMOS-C: Improving End-to-end Speech Quality Models via Contrastive Learning",
+  "year": 2026,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "cb021b49b89b2fbe887350a4",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2606.26903v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.26903v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.26903",
+  "source_sha256": "e666adb680dc8b15b6f569ae01089e65b65f4685957d2038b7cc6c40ba81b5dc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A compact end-to-end speech quality assessment model",
+    "contributions": "A compact end-to-end speech quality assessment model"
+  }
+}

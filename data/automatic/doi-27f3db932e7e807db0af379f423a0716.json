@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.3390/ai7120541",
+  "title": "Learning to Double and Split in Blackjack: A Comparison of Six Reinforcement Learning Algorithms",
+  "year": 2026,
+  "venue": "AI",
+  "ccf": "A",
+  "icore": "Australasian B",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "be3fdebb257294dc60d2e4f2",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://doi.org/10.3390/ai7120541",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.3390/ai7120541",
+  "source_provider": "crossref",
+  "source_identifier": "10.3390/ai7120541",
+  "source_sha256": "9ab38675f508d2eb56c665704f3e6380287b2cdf2df045ce71d3a443320442f6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Achieved a better baseline for learning blackjack",
+    "conclusion": "We found that deep Q-network agents doubled 88,693 times during primary training.",
+    "contributions": "Achieving a higher initial wagers per dealt round than basic strategy",
+    "key_findings": "Achieving a higher initial wagers per dealt round than for the learner"
+  }
+}

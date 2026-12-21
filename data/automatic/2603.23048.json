@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.23048",
+  "doi": null,
+  "title": "MSR-HuBERT: Self-supervised Pre-training for Adaptation to Multiple Sampling Rates",
+  "year": 2026,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "c1bf81b4c1f1104d134b1c43",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2603.23048v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.23048v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.23048",
+  "source_sha256": "32d868af6a01ef2d537cd63f7c0996d2bf352bb485f59403fa9cde39768c88b9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "MSRHuBERT outperforms HuBERT on speech recognition and full-band speech reconstruction"
+  }
+}
