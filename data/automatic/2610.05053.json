@@ -1,16 +1,18 @@
 {
   "arxiv_id": "2610.05053",
-  "doi": null,
+  "doi": "10.24963/ijcai.2026/181",
   "title": "CoDG-Net: Structure-Guided Style Diffusion and Collaborative Learning to Mitigate Catastrophic Forgetting in Medical Image Domain Generalization",
   "year": 2026,
   "venue": "IJCAI",
   "ccf": "B",
   "icore": "A*",
   "topics": [
-    "CLRD"
+    "CLRD",
+    "RRL",
+    "domain-generalization"
   ],
-  "paper_id": "6429edeb79698b558fdd2a31",
-  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "paper_id": "d225a965a958bee44506c25e",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
   "source_url": "https://arxiv.org/abs/2610.05053v1",
   "locator": "Abstract",
   "scope": "abstract",
