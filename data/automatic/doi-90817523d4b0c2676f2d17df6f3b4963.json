@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1609/aaai.v39i23.34616",
+  "title": "Adaptive Prompting for Continual Relation Extraction: A Within-Task Variance Perspective",
+  "year": 2025,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "ed1ca09e1ccc7bb50514614c",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://doi.org/10.1609/aaai.v39i23.34616",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1609/aaai.v39i23.34616",
+  "source_provider": "crossref",
+  "source_identifier": "10.1609/aaai.v39i23.34616",
+  "source_sha256": "27b0a531742c7a5633665f429d0bba4ebabbd7918d769675148cbd0703e15ae5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel prompt-based method for continuous relation extraction.",
+    "motivation": "to address catastrophic forgetting in Continual Relation Extraction",
+    "contributions": "A novel prompt-based method for continual relation extraction"
+  }
+}

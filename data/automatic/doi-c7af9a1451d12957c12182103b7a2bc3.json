@@ -14,25 +14,25 @@
     "few-shot-learning"
   ],
   "paper_id": "a834a76f7b5cf16c39d5e052",
-  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
-  "source_url": "https://openalex.org/W4385823439",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://www.semanticscholar.org/paper/15f681e41ec1ea6857b678f875dbcbf2b5a37698",
   "locator": "Abstract",
   "scope": "abstract",
-  "source_version": "https://openalex.org/W4385823439",
-  "source_provider": "openalex",
-  "source_identifier": "https://openalex.org/W4385823439",
-  "source_sha256": "57c159ac3c9852716cb6623639f941514550d28edc3bb4b364c957b47168a7d6",
+  "source_version": "https://www.semanticscholar.org/paper/15f681e41ec1ea6857b678f875dbcbf2b5a37698",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "15f681e41ec1ea6857b678f875dbcbf2b5a37698",
+  "source_sha256": "df4b48e8c345c475fdc8f2eaf0e9f52152f9dd15f9ce8bc1a0679143c7a6a780",
   "extractor": "google/flan-t5-base",
   "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
   "status": "machine_candidate_unreviewed",
   "claim_type": "candidate_author_reported",
   "fields": {
-    "research_problem": "few-shot class-incremental audio classification",
-    "research_question": "A method for few-shot class-incremental audio classification",
-    "motivation": "to improve the accuracy and performance of existing audio classification methods",
-    "novelty": "Few-shot class-incremental audio classification",
-    "key_insight": "A method for few-shot class-incremental audio classification",
-    "contributions": "Few-shot class-incremental audio classification",
-    "methodology": "few-shot class-incremental audio classification"
+    "research_problem": "fewshot class-incremental audio classification",
+    "research_question": "A method for fewshot class-incremental audio classification",
+    "motivation": "to improve the existing audio classification methods",
+    "novelty": "Fewshot class-incremental audio classification",
+    "key_insight": "A method for fewshot class-incremental audio classification",
+    "contributions": "A method for fewshot class-incremental audio classification",
+    "methodology": "A fewshot class-incremental audio classification"
   }
 }

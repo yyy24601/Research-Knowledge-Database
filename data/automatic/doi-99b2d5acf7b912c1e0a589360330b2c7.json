@@ -1,0 +1,40 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/cvpr52734.2025.02389",
+  "title": "Attraction Diminishing and Distributing for Few-Shot Class-Incremental Learning",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "e6faf4972e38b7a34b958c4f",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://www.semanticscholar.org/paper/d90dfbd1daca00db6474329b288cd2d39aa7d075",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/d90dfbd1daca00db6474329b288cd2d39aa7d075",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "d90dfbd1daca00db6474329b288cd2d39aa7d075",
+  "source_sha256": "5f8b797f5300566927207ba14c1134bfb768fd8d4873d8b0909e37309acf3d0f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel Attraction Diminishing and Distributing method from the essential perspectives of distance metric and feature space to mitigate the negative effects of hubness in Few-Shot Class-Incremental Learning.",
+    "research_problem": "Hubness in Few-Shot Class-Incremental Learning",
+    "research_question": "A novel Attraction Diminishing and Distributing method",
+    "motivation": "To mitigate the negative effects of hubness in Few-Shot Class-Incremental Learning",
+    "novelty": "A novel Attraction Diminishing and Distributing method",
+    "conclusion": "We propose a novel Attraction Diminishing and Distributing method from the essential perspectives of distance metric and feature space.",
+    "key_insight": "A novel Attraction Diminishing and Distributing method",
+    "contributions": "A novel Attraction Diminishing and Distributing method",
+    "methodology": "A novel Attraction Diminishing and Distributing method"
+  }
+}
