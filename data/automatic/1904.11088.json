@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "1904.11088",
+  "doi": null,
+  "title": "D-VAE: A Variational Autoencoder for Directed Acyclic Graphs",
+  "year": 2019,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "8abeb4f112b6f121670e2147",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1904.11088v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1904.11088v4",
+  "source_provider": "arxiv",
+  "source_identifier": "1904.11088",
+  "source_sha256": "d7c182fe47c85a640e808007801ee18b6301f07bdb2db3b4c506d397ae017735",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel DAG variational autoencoder (D-VAE) for asynchronous message passing schemes.",
+    "research_problem": "We propose a novel DAG variational autoencoder (D-VAE)",
+    "motivation": "A novel DAG variational autoencoder",
+    "novelty": "We propose a novel DAG variational autoencoder (D-VAE)",
+    "conclusion": "We propose a novel DAG variational autoencoder (D-VAE)",
+    "research_gap": "We propose a novel DAG variational autoencoder (D-VAE)",
+    "key_insight": "A novel DAG variational autoencoder",
+    "contributions": "We propose a novel DAG variational autoencoder (D-VAE)",
+    "methodology": "A novel DAG variational autoencoder",
+    "key_findings": "We propose a novel DAG variational autoencoder (D-VAE)"
+  }
+}

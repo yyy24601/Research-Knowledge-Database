@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1906.08226",
+  "doi": null,
+  "title": "Unsupervised State Representation Learning in Atari",
+  "year": 2019,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "64b213cbda272bb45994d861",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1906.08226v6",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1906.08226v6",
+  "source_provider": "arxiv",
+  "source_identifier": "1906.08226",
+  "source_sha256": "ac68fb79c5888f2e67369d3f1fe6960bfeb94a28862def7da2c2559f4ee9eb4d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to evaluate representation learning models"
+  }
+}

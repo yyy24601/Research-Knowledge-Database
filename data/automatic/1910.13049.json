@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "1910.13049",
+  "doi": null,
+  "title": "Category Anchor-Guided Unsupervised Domain Adaptation for Semantic Segmentation",
+  "year": 2019,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "cc0fecd830f8b86ebf9cb960",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1910.13049v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1910.13049v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1910.13049",
+  "source_sha256": "cf4f5e0d4b2e1b7c0bbb637041f278ad71126fd7ce0d69f255ce259722c1e043",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a category anchor-guided UDA model for semantic segmentation, which explicitly enforces category-agnostic feature alignment to learn shared discriminative features and classifiers simultaneously.",
+    "research_problem": "category-agnostic feature alignment",
+    "research_question": "category-agnostic feature alignment",
+    "research_gap": "category-agnostic feature alignment",
+    "key_insight": "category-agnostic feature alignment",
+    "contributions": "A novel category anchor-guided UDA model for semantic segmentation",
+    "methodology": "category-agnostic feature alignment"
+  }
+}

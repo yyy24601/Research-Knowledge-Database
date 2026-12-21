@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1905.00067",
+  "doi": null,
+  "title": "MixHop: Higher-Order Graph Convolutional Architectures via Sparsified Neighborhood Mixing",
+  "year": 2019,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "94b9d2189a95552b2123d63c",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1905.00067v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1905.00067v3",
+  "source_provider": "arxiv",
+  "source_identifier": "1905.00067",
+  "source_sha256": "6c3cc401c83699063e6c50c637d263ceb776d9a90762d1e9f96c2005edd25095",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new model for semi-supervised learning with Graph Neural Networks that can learn a general class of neighborhood mixing relationships.",
+    "motivation": "to address this weakness",
+    "conclusion": "MixHop can learn a general class of neighborhood mixing relationships"
+  }
+}

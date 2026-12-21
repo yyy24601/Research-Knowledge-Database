@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1905.11946",
+  "doi": null,
+  "title": "EfficientNet: Rethinking Model Scaling for Convolutional Neural Networks",
+  "year": 2019,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "a92daee3f892f5cfbb3fb3d2",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1905.11946v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1905.11946v5",
+  "source_provider": "arxiv",
+  "source_identifier": "1905.11946",
+  "source_sha256": "253539c9e3c39f9a39d29ec9604b392c2975fd45f0cffa55ee7813526420a16c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to scale up ConvNets"
+  }
+}
