@@ -39720,8 +39720,8 @@
     "state": "source_temporarily_unavailable"
   },
   "doi:10.1007/s12559-024-10314-z": {
-    "time": 1797821257.7947345,
-    "retry_at": 1797823057.794735,
+    "time": 1797823772.8194726,
+    "retry_at": 1797825572.8194728,
     "state": "source_temporarily_unavailable"
   },
   "2405.12130": {
@@ -49425,8 +49425,8 @@
     "quality_retries": 0
   },
   "doi:10.1007/s12652-023-04561-5": {
-    "time": 1797821257.7947102,
-    "retry_at": 1797823057.7947109,
+    "time": 1797823772.819465,
+    "retry_at": 1797825572.8194652,
     "state": "source_temporarily_unavailable"
   },
   "doi:10.1016/j.tins.2022.06.002": {
@@ -56220,8 +56220,8 @@
     "quality_retries": 0
   },
   "doi:10.1007/s12559-016-9389-5": {
-    "time": 1797821571.3557105,
-    "retry_at": 1797823371.3557107,
+    "time": 1797823772.8194687,
+    "retry_at": 1797825572.8194687,
     "state": "source_temporarily_unavailable"
   },
   "2612.28482": {
@@ -56495,8 +56495,8 @@
     "quality_retries": 0
   },
   "doi:10.1007/978-3-642-14932-0_24": {
-    "time": 1797821571.3557131,
-    "retry_at": 1797823371.3557131,
+    "time": 1797823772.8194706,
+    "retry_at": 1797825572.8194706,
     "state": "source_temporarily_unavailable"
   },
   "doi:10.1109/annes.1993.323080": {
@@ -69000,8 +69000,8 @@
     "state": "source_temporarily_unavailable"
   },
   "doi:10.1007/978-3-030-30484-3_56": {
-    "time": 1797821571.355716,
-    "retry_at": 1797823371.355716,
+    "time": 1797823772.8194792,
+    "retry_at": 1797825572.8194795,
     "state": "source_temporarily_unavailable"
   },
   "doi:10.25377/sussex.35157115": {
@@ -78463,5 +78463,80 @@
     "time": 1797822361.5544827,
     "state": "candidate_saved",
     "quality_retries": 0
+  },
+  "2007.12163": {
+    "time": 1797823772.819458,
+    "retry_at": 1797825572.8194582,
+    "state": "source_temporarily_unavailable"
+  },
+  "1910.05653": {
+    "time": 1797823772.819461,
+    "retry_at": 1797825572.8194613,
+    "state": "source_temporarily_unavailable"
+  },
+  "1906.00097": {
+    "time": 1797823772.8194633,
+    "retry_at": 1797825572.8194633,
+    "state": "source_temporarily_unavailable"
+  },
+  "1902.07153": {
+    "time": 1797823772.819467,
+    "retry_at": 1797825572.819467,
+    "state": "source_temporarily_unavailable"
+  },
+  "1905.10261": {
+    "time": 1797823772.8194675,
+    "retry_at": 1797825572.8194678,
+    "state": "source_temporarily_unavailable"
+  },
+  "1906.00910": {
+    "time": 1797823772.8194714,
+    "retry_at": 1797825572.8194714,
+    "state": "source_temporarily_unavailable"
+  },
+  "1811.04551": {
+    "time": 1797823772.8194737,
+    "retry_at": 1797825572.819474,
+    "state": "source_temporarily_unavailable"
+  },
+  "1906.12340": {
+    "time": 1797823772.8194747,
+    "retry_at": 1797825572.8194747,
+    "state": "source_temporarily_unavailable"
+  },
+  "1902.02671": {
+    "time": 1797823772.8194752,
+    "retry_at": 1797825572.8194752,
+    "state": "source_temporarily_unavailable"
+  },
+  "1905.05178": {
+    "time": 1797823772.8194776,
+    "retry_at": 1797825572.8194776,
+    "state": "source_temporarily_unavailable"
+  },
+  "2007.07695": {
+    "time": 1797823772.8194802,
+    "retry_at": 1797825572.8194802,
+    "state": "source_temporarily_unavailable"
+  },
+  "1902.00146": {
+    "time": 1797823772.8194807,
+    "retry_at": 1797825572.8194807,
+    "state": "source_temporarily_unavailable"
+  },
+  "2007.05084": {
+    "time": 1797823772.8194816,
+    "retry_at": 1797825572.8194818,
+    "state": "source_temporarily_unavailable"
+  },
+  "1903.03894": {
+    "time": 1797823772.819482,
+    "retry_at": 1797825572.819482,
+    "state": "source_temporarily_unavailable"
+  },
+  "1901.08933": {
+    "time": 1797823772.8194826,
+    "retry_at": 1797825572.8194826,
+    "state": "source_temporarily_unavailable"
   }
 }
