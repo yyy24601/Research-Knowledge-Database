@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/icme.2019.00009",
+  "title": "An End-to-End Architecture for Class-Incremental Object Detection with Knowledge Distillation",
+  "year": 2019,
+  "venue": "IEEE International Conference on Multimedia and Expo (ICME)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "regularization"
+  ],
+  "paper_id": "aa837515016279aa538bfff4",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://www.semanticscholar.org/paper/91f30eddc11b399fbdf03c98ac98d939f4d4145d",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/91f30eddc11b399fbdf03c98ac98d939f4d4145d",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "91f30eddc11b399fbdf03c98ac98d939f4d4145d",
+  "source_sha256": "01cb58c6ccce29303f95db01cf31c01416504d32647226dbfefea05b46aef887",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A class-incremental class-incremental object detection model.",
+    "research_problem": "Class-Incremental Faster R-CNN",
+    "motivation": "to learn an end-to-end class-incremental object detection model",
+    "key_insight": "Class-Incremental Faster R-CNN"
+  }
+}

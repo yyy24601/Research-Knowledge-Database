@@ -1,0 +1,29 @@
+{
+  "arxiv_id": null,
+  "doi": "10.20473/jaki.v14i2.2026.211-223",
+  "title": "CATASTROPHIC COSTS OF MDR-TB FOR URBAN PEOPLE IN INDONESIA: EXPENDITURE APPROACH",
+  "year": 2026,
+  "venue": "Jurnal Administrasi Kesehatan Indonesia",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "db89b67cc133b8c507e924fe",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://doi.org/10.20473/jaki.v14i2.2026.211-223",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.20473/jaki.v14i2.2026.211-223",
+  "source_provider": "crossref",
+  "source_identifier": "10.20473/jaki.v14i2.2026.211-223",
+  "source_sha256": "3cff07d964619cb248ffda85cfee56b330331a8eebe91815e2c19e1379e0b239",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A study of the economic impact of multi-drug resistant tuberculosis in Indonesia.",
+    "key_findings": "The economic burden of MDR-TB is a catastrophic failure"
+  }
+}

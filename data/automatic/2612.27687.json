@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2612.27687",
+  "doi": null,
+  "title": "What Adapter Reuse Buys: Early Gains and the Cost of Source Selection",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "ddf988cad2dabb548ea0e7b5",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2612.27687v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.27687v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.27687",
+  "source_sha256": "f1bbd650134a76912a95a8bb337105e7e47890be137b073f3f4703fb4ca32e2a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We study the decision to train a new adapter from the identity initialization or from a copy of a previously trained adapter.",
+    "motivation": "to optimize the acquisition of a new adapter",
+    "novelty": "The value of paying to select a particular source remains unestablished.",
+    "conclusion": "The value of paying to select a particular source remains unestablished.",
+    "key_insight": "Identify the optimal choice for OFT",
+    "contributions": "Reuse of a new adapter",
+    "key_findings": "The value of paying to select a particular source remains unestablished."
+  }
+}

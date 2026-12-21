@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.61467/2007.1558.2027.v18i2.1665",
+  "title": "Imbalance-Aware Fine-Tuning versus LLM Prompting for Racial Hoax Detection in Code-Mixed Hindi-English Social Media",
+  "year": 2026,
+  "venue": "International Journal of Combinatorial Optimization Problems and Informatics",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "6c424347a11d7ea6f211e735",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://doi.org/10.61467/2007.1558.2027.v18i2.1665",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.61467/2007.1558.2027.v18i2.1665",
+  "source_provider": "crossref",
+  "source_identifier": "10.61467/2007.1558.2027.v18i2.1665",
+  "source_sha256": "3d6c517185de907d90ab9a5b5eebcea2e9668310709e3381d49fb7fec52d78ee",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A supervised training method for detecting racial hoaxes using Hing-RoBERTa",
+    "motivation": "Achieve racial hoaxe detection using Hing-RoBERTa",
+    "conclusion": "Ajusted to a sensible level of class disequilibrium in LLM prompts for the detection of racial hoaxes in social networks with a lingüstica hindi-",
+    "key_insight": "A supervised training method for racial hoaxe detection using Hing-RoBERTa"
+  }
+}

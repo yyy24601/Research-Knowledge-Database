@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2612.28849",
+  "doi": null,
+  "title": "Decoupled in Time, Aligned in Space: Geometric Alignment for Temporally Heterogeneous Federated Continual Learning",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "continual-learning",
+    "federated-learning"
+  ],
+  "paper_id": "f7c8bc9d0e70f908f9fd699f",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2612.28849v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.28849v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.28849",
+  "source_sha256": "802d7693403799e4a74cac4560d87c97d235fdb6728f9032c850d8677b12c7b1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose TARDIS (Temporal-Anchored Representation Alignment for Drift-Inhibiting Stabilization) for continuous-learning."
+  }
+}

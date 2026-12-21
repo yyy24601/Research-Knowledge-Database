@@ -1,0 +1,39 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1093/heapol/czag137",
+  "title": "Household catastrophic health expenditure associated with HIV and Hypertension: a cross-sectional survey of patients attending public and private not-for-profit clinics in two districts in Uganda",
+  "year": 2026,
+  "venue": "Health Policy and Planning",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "survey"
+  ],
+  "paper_id": "c4e65b516861ed21a4d9159a",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://doi.org/10.1093/heapol/czag137",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1093/heapol/czag137",
+  "source_provider": "crossref",
+  "source_identifier": "10.1093/heapol/czag137",
+  "source_sha256": "b003cd24321b37b9f179372b0b53ab25081ead319d21f80d03d8edf1389b5445",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A cross-sectional survey of Ugandan HIV and hypertension patients.",
+    "research_problem": "A cross-sectional survey of Ugandan HIV and hypertension patients.",
+    "research_question": "A cross-sectional survey of Ugandan HIV/HIV patients.",
+    "motivation": "To assess household catastrophic health expenditure and factors associated with financial hardship in Uganda.",
+    "novelty": "A cross-sectional survey of Ugandan HIV and hypertension patients.",
+    "conclusion": "Household financial hardship is common among HIV and hypertension patients living in Uganda.",
+    "research_gap": "Achieving household catastrophic health expenditure",
+    "key_insight": "A cross-sectional survey of Ugandan HIV and hypertension patients.",
+    "contributions": "A cross-sectional survey of Ugandan HIV and hypertension patients.",
+    "methodology": "A cross-sectional survey of Ugandan HIV/HIV patients.",
+    "key_findings": "Household financial hardship is common among HIV and hypertension patients living in Uganda."
+  }
+}

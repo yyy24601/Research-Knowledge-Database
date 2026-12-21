@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2612.29888",
+  "doi": null,
+  "title": "Clustering based Pseudo Labeling Strategy for Class Incremental Unsupervised Domain Adaptation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "class-incremental-learning",
+    "continual-learning",
+    "domain-adaptation",
+    "transfer-learning"
+  ],
+  "paper_id": "2e6c81b938ae422eaa618493",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2612.29888v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.29888v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.29888",
+  "source_sha256": "b634d470ae5fc125a3ffdf71c75dc8c6c10591cae0a33acceb321892eace71cc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Class-Incremental Unsupervised Domain Adaptation",
+    "motivation": "to improve training accuracy",
+    "key_insight": "Clustering-based pseudo-labeling",
+    "methodology": "clustering-based pseudo-labeling"
+  }
+}
