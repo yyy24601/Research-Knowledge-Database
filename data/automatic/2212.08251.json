@@ -1,7 +1,7 @@
 {
   "arxiv_id": "2212.08251",
   "doi": null,
-  "title": "Task-Adaptive Saliency Guidance for Exemplar-Free Class Incremental Learning",
+  "title": "Task-Adaptive Saliency Guidance for Exemplar-free Class Incremental Learning",
   "year": 2024,
   "venue": "CVPR",
   "ccf": "A",
@@ -14,19 +14,20 @@
     "replay"
   ],
   "paper_id": "24d5e05fbee0a76b9f0e962d",
-  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
-  "source_url": "https://www.semanticscholar.org/paper/a184202d6e89a77576c5c7f28f08a8e94609ed67",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2212.08251v2",
   "locator": "Abstract",
   "scope": "abstract",
-  "source_version": "https://www.semanticscholar.org/paper/a184202d6e89a77576c5c7f28f08a8e94609ed67",
-  "source_provider": "semantic_scholar",
-  "source_identifier": "a184202d6e89a77576c5c7f28f08a8e94609ed67",
-  "source_sha256": "1796f9349a79b10830fea3822c377ac74b51a56424f0c8d5c8fde13be3f34e90",
+  "source_version": "https://arxiv.org/abs/2212.08251v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2212.08251",
+  "source_sha256": "9b166b8965b0ee8d438b561ad9d891a77910d835bf960c17adc9ea9b977c347f",
   "extractor": "google/flan-t5-base",
   "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
   "status": "machine_candidate_unreviewed",
   "claim_type": "candidate_author_reported",
   "fields": {
-    "motivation": "to improve task-adaptive saliency"
+    "motivation": "to mitigate the negative effects of saliency drift between different tasks",
+    "contributions": "Task-Adaptive Saliency Supervision"
   }
 }

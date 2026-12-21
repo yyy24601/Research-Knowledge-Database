@@ -1,17 +1,17 @@
 {
   "arxiv_id": "2011.00890",
-  "doi": null,
+  "doi": "10.18653/v1/2020.coling-main.416",
   "title": "Emergent Communication Pretraining for Few-Shot Machine Translation",
   "year": 2020,
-  "venue": "arXiv",
+  "venue": "Proceedings of the 28th International Conference on Computational Linguistics",
   "ccf": null,
   "icore": null,
   "topics": [
     "CLRD",
     "few-shot-learning"
   ],
-  "paper_id": "fd9c21d9ed0dfd28b9bec440",
-  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "paper_id": "4028c04c8ca56f723891bdb9",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
   "source_url": "https://arxiv.org/abs/2011.00890v1",
   "locator": "Abstract",
   "scope": "abstract",
