@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2506.19358",
+  "doi": "10.1109/tmc.2025.3625051",
+  "title": "From High-SNR Radar Signal to ECG: A Transfer Learning Model with Cardio-Focusing Algorithm for Scenarios with Limited Data",
+  "year": 2026,
+  "venue": "IEEE Transactions on Mobile Computing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "d724fd7592834f394bdf1c03",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2506.19358v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.19358v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.19358",
+  "source_sha256": "e91f1f68eeb88f42d1d0f7f15b2af69d74e224b290c226e14a4baa2a805080ee",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "cardio-focusing and -tracking",
+    "motivation": "to provide a reliable and efficient ECG recovery",
+    "key_insight": "cardio-focusing and -tracking",
+    "contributions": "A cardio-focusing and -tracking algorithm to precisely track the cardiac location",
+    "methodology": "cardio-focusing and -tracking",
+    "key_findings": "The proposed CFT can dynamically identify the cardiac location"
+  }
+}

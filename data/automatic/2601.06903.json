@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2601.06903",
+  "doi": null,
+  "title": "Divergence-Based Adaptive Aggregation for Byzantine Robust Federated Learning",
+  "year": 2026,
+  "venue": "IEEE Transactions on Information Forensics and Security",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "d986bbc86275d708b7659132",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2601.06903v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.06903v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.06903",
+  "source_sha256": "11b3439e2c91f0cd5cba8557c1fcb84ce1cacd7787dfca80ab1efa431129bd74",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new framework for federated learning to mitigate client drifts and resist attacks.",
+    "research_problem": "DiveRgence-based Adaptive aGgregation and Byzantine-Resilient DRAG",
+    "research_question": "DRAG and BR-DRAG",
+    "motivation": "To improve model training and convergence",
+    "key_insight": "DiveRgence-based Adaptive aGgregation and Byzantine-Resilient DRAG",
+    "methodology": "DiveRgence-based Adaptive aGgregation",
+    "key_findings": "A new framework for federated learning"
+  }
+}

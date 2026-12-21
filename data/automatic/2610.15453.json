@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2610.15453",
+  "doi": null,
+  "title": "BridgeCodec: Mamba Enhanced Neural Audio Codec with Schrödinger Bridge at Low Bitrate",
+  "year": 2026,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "d8395dbbb0ff728d77fea8ee",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2610.15453v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.15453v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.15453",
+  "source_sha256": "d48b4c3f08f03c103effec579d558ee35a3a66add9484788af817110ce44e3de",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "BridgeCodec is a versatile framework that decouples encoder-decoder pairs by translating latent representations between mismatched, frozen endpoints.",
+    "motivation": "To solve the problem of interoperability",
+    "novelty": "BridgeCodec achieves superior wideband reconstruction and high perceptual quality",
+    "conclusion": "BridgeCodec achieves superior wideband reconstruction and high perceptual quality",
+    "key_findings": "BridgeCodec achieves superior wideband reconstruction and high perceptual quality"
+  }
+}
