@@ -1,6 +1,6 @@
 {
   "arxiv_id": "2001.01829",
-  "doi": null,
+  "doi": "10.1109/icmla.2019.00094",
   "title": "Frosting Weights for Better Continual Training",
   "year": 2019,
   "venue": "ICML",
@@ -9,8 +9,8 @@
   "topics": [
     "CLRD"
   ],
-  "paper_id": "4fb1ea6686fc38f5a291f2b2",
-  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "paper_id": "7ee962893d77e33cd4ecbd2a",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
   "source_url": "https://arxiv.org/abs/2001.01829v1",
   "locator": "Abstract",
   "scope": "abstract",
