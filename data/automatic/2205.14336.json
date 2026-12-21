@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2205.14336",
+  "doi": null,
+  "title": "Gating Dropout: Communication-efficient Regularization for Sparsely Activated Transformers",
+  "year": 2022,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "7d8f401afe357e55ef1c173f",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2205.14336v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2205.14336v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2205.14336",
+  "source_sha256": "3ca7feb9734b5ce72f8e59259490736db5563cda560ec9229ef7e35b7ccacd75",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a method for minimizing cross-machine communication cost by introducing a gating network and regularization effect.",
+    "motivation": "To improve the training of Mixture of Experts model"
+  }
+}

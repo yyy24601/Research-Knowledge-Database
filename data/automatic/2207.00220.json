@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2207.00220",
+  "doi": null,
+  "title": "Pile of Law: Learning Responsible Data Filtering from the Law and a 256GB Open-Source Legal Dataset",
+  "year": 2022,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "6684064a6a55984b4948362e",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2207.00220v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2207.00220v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2207.00220",
+  "source_sha256": "d96baaa1c61fd1eca3e37aa1c143b63abb52868b47f695b8aeed6329b72dbf56",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Filtering grounded in law",
+    "motivation": "to improve access to justice",
+    "key_insight": "Filtering grounded in law",
+    "contributions": "We offer an approach to filtering grounded in law",
+    "key_findings": "We offer an approach to filtering grounded in law"
+  }
+}

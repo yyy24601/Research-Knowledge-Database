@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2211.14058",
+  "doi": null,
+  "title": "Cross-Domain Ensemble Distillation for Domain Generalization",
+  "year": 2022,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "domain-generalization"
+  ],
+  "paper_id": "5439347899cf570fe68fe7dd",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2211.14058v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2211.14058v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2211.14058",
+  "source_sha256": "eb58ecf2223c8ed093eaf5b7b49cbb21057b8cb654de9a4ca8691c1bdf19d2f6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A method for domain generalization",
+    "novelty": "A simple yet effective method for domain generalization",
+    "contributions": "A method for domain generalization",
+    "methodology": "A simple yet effective method for domain generalization"
+  }
+}

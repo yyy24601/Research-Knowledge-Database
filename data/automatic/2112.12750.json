@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2112.12750",
+  "doi": null,
+  "title": "SLIP: Self-supervision meets Language-Image Pre-training",
+  "year": 2022,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "6a2a311109f0127f7d8ddf28",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2112.12750v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2112.12750v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2112.12750",
+  "source_sha256": "a9a8a62a84beaef57b743f2ea0135ff071ad1509480d7b207f63f7e69728cab8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "SLIP improves linear accuracy by a large margin",
+    "contributions": "SLIP improves accuracy by a large margin",
+    "key_findings": "SLIP improves accuracy by a large margin"
+  }
+}

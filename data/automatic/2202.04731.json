@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2202.04731",
+  "doi": null,
+  "title": "Graph Neural Network for Cell Tracking in Microscopy Videos",
+  "year": 2022,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "metric-learning"
+  ],
+  "paper_id": "6a33b63fd9a807c6fb48dc7f",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2202.04731v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2202.04731v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2202.04731",
+  "source_sha256": "8f50621ae2b2f105e465dc2554f98e63a8be61b56e2c5339f088d182d6893d20",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel graph neural network approach for cell tracking in high-throughput microscopy videos",
+    "motivation": "to improve the quality of microscopy video",
+    "contributions": "A novel graph neural network approach for cell tracking in high-throughput microscopy videos"
+  }
+}

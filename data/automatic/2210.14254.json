@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2210.14254",
+  "doi": null,
+  "title": "Leveraging Open Data and Task Augmentation to Automated Behavioral Coding of Psychotherapy Conversations in Low-Resource Scenarios",
+  "year": 2022,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "92398558a0612b5ec6f0e772",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2210.14254v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2210.14254v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2210.14254",
+  "source_sha256": "6bf05dfc0e59b5a89dc6828f443be6a8fcdd1abecf70cc2daae23ba7ee36b293",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a meta-learning framework for the task of coding a conversational language model.",
+    "research_problem": "A conversation-based conversation-based model training via meta-learning",
+    "research_question": "A conversation-based conversation-based model training via meta-learning",
+    "motivation": "to improve the quality of a session",
+    "novelty": "A meta-learning framework for low-resource behavioral coding",
+    "research_gap": "A meta-learning framework for low-resource behavioral coding",
+    "key_insight": "A meta-learning framework for a low-resource behavioral coding task",
+    "contributions": "A meta-learning framework for a low-resource behavioral coding task",
+    "key_findings": "A meta-learning framework for a low-resource behavioral coding task"
+  }
+}

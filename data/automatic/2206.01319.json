@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2206.01319",
+  "doi": null,
+  "title": "Learning Unbiased Transferability for Domain Adaptation by Uncertainty Modeling",
+  "year": 2022,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "8f1cc3eb022a267276a78f22",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2206.01319v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2206.01319v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2206.01319",
+  "source_sha256": "12abc8bdd95edfb371bb0d825a55340b801dca2722d4870aaed0d873f85e8bb3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a non-intrusive Unbiased Transferability Estimation Plug-in (UTEP) to optimize unbiased transferability learning in domain adaptation.",
+    "research_problem": "We propose a non-intrusive Unbiased Transferability Estimation Plug-in (UTEP) to optimize unbiased transferability learning in domain adaptation",
+    "motivation": "To solve the transferability estimation problem in domain adaptation",
+    "novelty": "We propose a non-intrusive Unbiased Transferability Estimation Plug-in (UTEP) to optimize unbiased transferability learning in domain adaptation.",
+    "conclusion": "We propose a non-intrusive Unbiased Transferability Estimation Plug-in (UTEP) to optimize unbiased transferability learning in domain adaptation.",
+    "key_insight": "Unbiased Transferability Estimation Plug-in",
+    "contributions": "We propose a non-intrusive Unbiased Transferability Estimation Plug-in (UTEP) to optimize unbiased transferability learning in domain adaptation",
+    "methodology": "A non-intrusive Unbiased Transferability Estimation Plug-in (UTEP)",
+    "key_findings": "We propose a non-intrusive Unbiased Transferability Estimation Plug-in (UTEP) to optimize unbiased transferability learning in domain adaptation."
+  }
+}

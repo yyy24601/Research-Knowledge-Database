@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2205.14324",
+  "doi": null,
+  "title": "Differentially Private Covariance Revisited",
+  "year": 2022,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "covariance-estimation"
+  ],
+  "paper_id": "43c055760b3a4dbb4d75113f",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2205.14324v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2205.14324v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2205.14324",
+  "source_sha256": "5b904a55684a099dc4a79eba2f04f4899ca322ddabb5c02e303d77c8f553d804",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Covariance estimation under concentrated differential privacy",
+    "motivation": "to improve the standard Gaussian mechanism",
+    "novelty": "A tail-sensitive bound",
+    "key_insight": "A new algorithm for covariance estimation under concentrated differential privacy",
+    "contributions": "A new algorithm for covariance estimation under concentrated differential privacy",
+    "methodology": "A new algorithm for covariance estimation under concentrated differential privacy",
+    "key_findings": "A tail-sensitive bound"
+  }
+}

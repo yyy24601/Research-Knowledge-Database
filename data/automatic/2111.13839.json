@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2111.13839",
+  "doi": null,
+  "title": "Towards Principled Disentanglement for Domain Generalization",
+  "year": 2022,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "68c617b25237fe18995d3a95",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2111.13839v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2111.13839v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2111.13839",
+  "source_sha256": "bf6ea5b7c5b886ca4a5a313a20413e756a3f6cd0da2edb7f949517316d7380db",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Disentanglement-constrained Domain Generalization",
+    "research_question": "Disentanglement-constrained Domain Generalization",
+    "novelty": "Disentanglement-constrained Domain Generalization",
+    "research_gap": "Disentanglement-constrained Domain Generalization",
+    "key_insight": "Disentanglement-constrained Domain Generalization",
+    "contributions": "Disentanglement-constrained Domain Generalization",
+    "methodology": "Disentanglement-constrained Domain Generalization",
+    "key_findings": "Disentanglement-constrained Domain Generalization"
+  }
+}

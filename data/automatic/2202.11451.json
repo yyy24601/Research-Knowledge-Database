@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2202.11451",
+  "doi": null,
+  "title": "Zero-shot Cross-lingual Transfer of Prompt-based Tuning with a Unified Multilingual Prompt",
+  "year": 2022,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "57b3e71518548f464d5bd2e6",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2202.11451v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2202.11451v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2202.11451",
+  "source_sha256": "56c7e71945c15faf4fd307e8451ed82b2fb58a7c7f4466c8d2f5f37ef05ba4cc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To alleviate the effort of designing different prompts for multiple languages"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2206.03726",
+  "doi": null,
+  "title": "Hub-Pathway: Transfer Learning from A Hub of Pre-trained Models",
+  "year": 2022,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "9a22fcda83eb3b900fad2bb9",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2206.03726v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2206.03726v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2206.03726",
+  "source_sha256": "2c607c7eccb3a9950fea672447ddbf07def277b98f49e2f410ffff693a70e923",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Hub-Pathway framework to enable knowledge transfer from a model hub"
+  }
+}

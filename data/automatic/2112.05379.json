@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2112.05379",
+  "doi": null,
+  "title": "Cross-Modal Transferable Adversarial Attacks from Images to Videos",
+  "year": 2022,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "5c1457371996faae96de89bb",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2112.05379v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2112.05379v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2112.05379",
+  "source_sha256": "80a255bf1c068315cf834abc7b702577241ae31c00e209c9682ceb8f0230ba61",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A simple yet effective cross-modal attack method, Image To Video (I2V) is proposed.",
+    "research_problem": "The transferability of adversarial perturbation across different modalities",
+    "research_question": "The transferability of adversarial perturbation across different modalities",
+    "motivation": "to attack black-box video models",
+    "novelty": "The cross-modal transferability of adversarial perturbation",
+    "conclusion": "We propose a simple yet effective cross-modal attack method, named Image To Video (I2V) attack.",
+    "contributions": "The transferability of adversarial perturbation across different modalities",
+    "methodology": "Image To Video (I2V) attack",
+    "key_findings": "A simple yet effective cross-modal attack method"
+  }
+}

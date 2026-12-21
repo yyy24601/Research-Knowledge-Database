@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2201.05596",
+  "doi": null,
+  "title": "DeepSpeed-MoE: Advancing Mixture-of-Experts Inference and Training to Power Next-Generation AI Scale",
+  "year": 2022,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "a4eec90e7dd42421ee22875a",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2201.05596v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2201.05596v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2201.05596",
+  "source_sha256": "22c047544bdc1af58e3cf0baa557e45387df82f71ffd23c82496b4d9cd234610",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "How to provide fast MoE model inference",
+    "novelty": "4.5x faster and 9x cheaper inference"
+  }
+}

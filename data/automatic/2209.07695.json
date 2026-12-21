@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2209.07695",
+  "doi": null,
+  "title": "Deliberated Domain Bridging for Domain Adaptive Semantic Segmentation",
+  "year": 2022,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "67830a27a2997214c5524868",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2209.07695v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2209.07695v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2209.07695",
+  "source_sha256": "64735bd26cfd50e5496632b396b116af2f09bdea15fb0cf28205a81a24fac3c8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A data mixing method for domain adaptive semantic segmentation",
+    "research_problem": "domain adaptive semantic segmentation",
+    "research_question": "A domain bridging framework for domain adaptive semantic segmentation",
+    "motivation": "to bridge domain gaps",
+    "novelty": "A DDB with strong adaptation power",
+    "conclusion": "We propose a domain bridging framework for domain adaptive semantic segmentation",
+    "key_insight": "A deliberated domain bridging (DDB) for domain adaptive semantic segmentation",
+    "contributions": "A generative domain bridging framework for domain adaptive semantic segmentation",
+    "key_findings": "We propose a domain bridging framework for domain adaptive semantic segmentation"
+  }
+}

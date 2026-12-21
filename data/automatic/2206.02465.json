@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2206.02465",
+  "doi": null,
+  "title": "Virtual Homogeneity Learning: Defending against Data Heterogeneity in Federated Learning",
+  "year": 2022,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "5e3993646e8eb072dfc302d8",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2206.02465v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2206.02465v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2206.02465",
+  "source_sha256": "e8e6415afd3b55b2e6f5a2dfaa9c7a0f457b828c2d04a78cf7727ac3f24cecce",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new approach to federated learning by using a virtual homogeneous dataset.",
+    "motivation": "to \"rectify\" the data heterogeneity",
+    "key_findings": "VHL endows FL with drastically improved convergence speed and generalization performance"
+  }
+}

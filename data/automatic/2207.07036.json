@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2207.07036",
+  "doi": null,
+  "title": "u-HuBERT: Unified Mixed-Modal Speech Pretraining And Zero-Shot Transfer to Unlabeled Modality",
+  "year": 2022,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "755686558a3dc1cb60268dc7",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2207.07036v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2207.07036v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2207.07036",
+  "source_sha256": "7a92e7d75a12ac648a89923c7580e5a29c696aed2a250f129b82cc5d5f4c08c7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve speech recognition"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2204.01678",
+  "doi": null,
+  "title": "MultiMAE: Multi-modal Multi-task Masked Autoencoders",
+  "year": 2022,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "54dbad4ef3edf1d6bf226e90",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2204.01678v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2204.01678v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2204.01678",
+  "source_sha256": "f51136eaa4bc73cafa60fa78cda54362c7895af30540d2dfbc1db78b8c8f6a68",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Multi-modal Multi-task Masked Autoencoders",
+    "motivation": "to improve transfer results",
+    "key_insight": "Multi-modal Multi-task Masked Autoencoders",
+    "contributions": "Multi-modal Multi-task Masked Autoencoders",
+    "methodology": "Multi-modal Multi-task Masked Autoencoders"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2202.00580",
+  "doi": null,
+  "title": "Fishing for User Data in Large-Batch Federated Learning via Gradient Magnification",
+  "year": 2022,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "69ed5cb10c9d470ac57f2156",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2202.00580v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2202.00580v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2202.00580",
+  "source_sha256": "3a2b877e293f16b0e93802070e0b1b256733598e34e7c9a83bb75e14aa40681a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel model-agnostic attack that dramatically elevates existing attacks to operate on batch sizes of arbitrarily large size, and without architectural modifications.",
+    "motivation": "to expose privacy vulnerabilities in FL pipeline",
+    "methodology": "A model-agnostic strategy"
+  }
+}

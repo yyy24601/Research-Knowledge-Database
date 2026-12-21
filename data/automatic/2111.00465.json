@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2111.00465",
+  "doi": null,
+  "title": "DAdaQuant: Doubly-adaptive quantization for communication-efficient Federated Learning",
+  "year": 2022,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "891aa17e6166d160a1875be4",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2111.00465v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2111.00465v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2111.00465",
+  "source_sha256": "82b7a0074e80d7510cdc59acd541c0c61aa0efb6adb5055c4f98b7d776dcfde0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a dynamic adaptation of the quantization level to improve the compression of federated learning.",
+    "motivation": "to improve model quality"
+  }
+}

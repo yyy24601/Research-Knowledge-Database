@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2208.02801",
+  "doi": null,
+  "title": "Transformers as Meta-Learners for Implicit Neural Representations",
+  "year": 2022,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "97a95a34c1218fbb29258fe8",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2208.02801v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2208.02801v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2208.02801",
+  "source_sha256": "22cdf0b4968e23835125dc6478961d449952a60ab8df2da9ea4941f9f21dcb4a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Motivated by a generalized formulation of gradient-based meta-learning",
+    "key_insight": "A formulation that uses Transformers as hypernetworks for INRs"
+  }
+}

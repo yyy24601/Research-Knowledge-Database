@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2206.11417",
+  "doi": null,
+  "title": "Self-Supervised Learning of Brain Dynamics from Broad Neuroimaging Data",
+  "year": 2022,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "7127f99059b0f74dcc40313c",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2206.11417v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2206.11417v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2206.11417",
+  "source_sha256": "c7e20a2e601ccf18c08443d9c449fcd918f36f59e876c0dae62493ef91f53138",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to leverage the success of these techniques for mental state decoding",
+    "contributions": "Learning from neuroimaging data"
+  }
+}

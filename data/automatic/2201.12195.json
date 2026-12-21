@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2201.12195",
+  "doi": null,
+  "title": "Measure Estimation in the Barycentric Coding Model",
+  "year": 2022,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "covariance-estimation"
+  ],
+  "paper_id": "808b0d3a04c0081d32e873ae",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2201.12195v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2201.12195v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2201.12195",
+  "source_sha256": "8d1f9ce9c2c0abe6cdcacde0547d797f5e2f20e520c09dc9cbec86d77f7f23d1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new method for measure estimation under the barycentric coding model (BCM) and propose a new algorithm for solving for the coordinates in the BCM.",
+    "research_problem": "Measure estimation under the barycentric coding model",
+    "research_question": "Measure estimation under the barycentric coding model",
+    "motivation": "A mathematical framework for measure estimation",
+    "novelty": "A new geometrical, statistical, and computational insight for measure estimation under the barycentric coding model",
+    "key_insight": "A new geometrical, statistical, and computational insight for measure estimation under the barycentric coding model",
+    "contributions": "Measure estimation under the barycentric coding model",
+    "methodology": "A method for measure estimation under the barycentric coding model"
+  }
+}

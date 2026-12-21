@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2112.04482",
+  "doi": null,
+  "title": "FLAVA: A Foundational Language And Vision Alignment Model",
+  "year": 2022,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "3b71280e8c9912baeaa2c1d2",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2112.04482v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2112.04482v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2112.04482",
+  "source_sha256": "a0e6b77fa910e206835baa25a267f2534e0327aa630241700efcd6a1fde27d8f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "FLAVA is a universal vision and language model that targets all modalities at once.",
+    "conclusion": "FLAVA is a universal vision and language model",
+    "key_findings": "FLAVA is a universal model that targets all modalities at once"
+  }
+}

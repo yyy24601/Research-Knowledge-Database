@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2108.09875",
+  "doi": null,
+  "title": "Anarchic Federated Learning",
+  "year": 2022,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "8df1e5d8497260023c727ca5",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2108.09875v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2108.09875v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2108.09875",
+  "source_sha256": "9858c4fb465e7dd3afdd8edf276de4bcca5304d0e50f331493846224b429cc92",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose two Anarchic Federated Learning algorithms with two-sided learning rates for cross-device and cross-silo settings.",
+    "research_problem": "A new federated learning paradigm called \"Anarchic Federated Learning\"",
+    "motivation": "A new paradigm for federated learning",
+    "novelty": "AFA-CD and AFA-CS",
+    "research_gap": "AFA-CD and AFA-CS",
+    "key_insight": "AFA-CD and AFA-CS",
+    "contributions": "A novel convergent learning algorithm",
+    "methodology": "AFA-CD and AFA-CS"
+  }
+}

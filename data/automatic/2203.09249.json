@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2203.09249",
+  "doi": null,
+  "title": "Fine-tuning Global Model via Data-Free Knowledge Distillation for Non-IID Federated Learning",
+  "year": 2022,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "7b1d3b1b1922f3b26a5ed7f7",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2203.09249v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2203.09249v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2203.09249",
+  "source_sha256": "64a6b0793e65616299bc92dc9e5732f144acf6e6c6690babe33b178940894b75",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the performance of Federated Learning"
+  }
+}

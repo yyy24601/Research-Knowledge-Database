@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2203.14936",
+  "doi": null,
+  "title": "FedVLN: Privacy-preserving Federated Vision-and-Language Navigation",
+  "year": 2022,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "7d17d8dc2f1a2b7128e4f8a0",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2203.14936v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2203.14936v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2203.14936",
+  "source_sha256": "d489f2d7b15710336de450b59f05a43b1e6f7c718e12c90216181453b6a88109",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel federated vision-and-language navigation framework to protect data privacy during both training and pre-exploration.",
+    "research_question": "We propose a novel federated vision-and-language navigation framework to protect data privacy during both training and pre-exploration.",
+    "motivation": "To protect data privacy",
+    "novelty": "We propose a novel federated vision-and-language navigation framework to protect data privacy during both training and pre-exploration.",
+    "conclusion": "We propose a novel federated vision-and-language navigation framework to protect data privacy during both training and pre-exploration.",
+    "key_insight": "federated vision-and-language navigation",
+    "contributions": "We propose a novel federated vision-and-language navigation framework to protect data privacy during both training and pre-exploration.",
+    "methodology": "federated vision-and-language navigation",
+    "key_findings": "We propose a novel federated vision-and-language navigation framework to protect data privacy during both training and pre-exploration."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2205.09739",
+  "doi": null,
+  "title": "Diverse Weight Averaging for Out-of-Distribution Generalization",
+  "year": 2022,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "domain-generalization",
+    "model-merging"
+  ],
+  "paper_id": "55c0fc533ff92198c29448a7",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2205.09739v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2205.09739v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2205.09739",
+  "source_sha256": "b112102ab08f54eac47a48f14fb44fec922559067aebbc3d8167c42b4179954c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to increase the functional diversity across averaged models"
+  }
+}

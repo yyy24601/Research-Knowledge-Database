@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2110.03681",
+  "doi": null,
+  "title": "Neural Tangent Kernel Empowered Federated Learning",
+  "year": 2022,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "74357324c231fbbf63e4b443",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2110.03681v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2110.03681v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2110.03681",
+  "source_sha256": "05db3175a81c019f67612e07d64b9489aa5454130404d0a6e658223c8ba2e430",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A novel privacy-preserving paradigm",
+    "conclusion": "We propose a novel FL paradigm empowered by the NTK framework.",
+    "research_gap": "A novel federated learning paradigm empowered by the neural tangent kernel framework",
+    "key_insight": "A novel Federated Learning paradigm empowered by the NTK framework",
+    "contributions": "A novel federated learning paradigm",
+    "methodology": "A novel federated learning paradigm empowered by the NTK framework",
+    "key_findings": "Improved communication efficiency and enhanced privacy"
+  }
+}

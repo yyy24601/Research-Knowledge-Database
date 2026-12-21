@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2009.00647",
+  "doi": null,
+  "title": "Lifelong Graph Learning",
+  "year": 2022,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "8e63f07171e9ab0e166b1650",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2009.00647v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2009.00647v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2009.00647",
+  "source_sha256": "aac470ecdcd03e96e70149e3988d976b97b1634527ddc6a84dbac4e0dff51e60",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Bridge graph learning and lifelong learning",
+    "motivation": "to bridge graph learning and lifelong learning",
+    "key_findings": "We prove the efficiency and effectiveness of feature graph networks by continuously learning a sequence of classical graph datasets."
+  }
+}

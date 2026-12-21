@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2204.02548",
+  "doi": null,
+  "title": "Style-Hallucinated Dual Consistency Learning for Domain Generalized Semantic Segmentation",
+  "year": 2022,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "8e2ef78f896c4ed1cc507e8b",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2204.02548v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2204.02548v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2204.02548",
+  "source_sha256": "e78d99e96d8023bd061f9e409000aff52ffa42a5e7b0453203a94cecd2f81bff",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "We propose the Style-HAllucinated Dual consistEncy learning framework to handle domain shift",
+    "research_question": "We propose the Style-HAllucinated Dual consistEncy learning framework to handle domain shift",
+    "motivation": "We propose the Style-HAllucinated Dual consistEncy learning framework to handle domain shift",
+    "novelty": "We propose the Style-HAllucinated Dual consistEncy learning framework to handle domain shift",
+    "conclusion": "We propose the Style-HAllucinated Dual consistEncy learning framework to handle domain shift",
+    "research_gap": "We propose the Style-HAllucinated Dual consistEncy learning framework to handle domain shift",
+    "key_insight": "We propose the Style-HAllucinated Dual consistEncy learning framework to handle domain shift",
+    "contributions": "We propose the Style-HAllucinated Dual consistEncy learning framework to handle domain shift",
+    "methodology": "We propose the Style-HAllucinated Dual consistEncy learning framework to handle domain shift",
+    "key_findings": "We propose the Style-HAllucinated Dual consistEncy learning framework to handle domain shift"
+  }
+}

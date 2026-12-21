@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2210.09338",
+  "doi": null,
+  "title": "Deep Bidirectional Language-Knowledge Graph Pretraining",
+  "year": 2022,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "659a28109a3327150f485209",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2210.09338v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2210.09338v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2210.09338",
+  "source_sha256": "f9d7adae6cbdf78f4cccdb139f45e3c28e82da9c3ed8c2379e33d35b40cfacc7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose DRAGON (Deep Bidirectional Language-Knowledge Graph Pretraining) to pretrain a deep joint language-knowledge foundation model from text and KG at scale."
+  }
+}

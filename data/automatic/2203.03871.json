@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2203.03871",
+  "doi": null,
+  "title": "Discriminability-Transferability Trade-Off: An Information-Theoretic Perspective",
+  "year": 2022,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "a56c70513cebdab9865b5c7c",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2203.03871v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2203.03871v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2203.03871",
+  "source_sha256": "1d01c80b51b83c98a04e9cb5192776c4a95ccacbc332cdcd53e11cb548a9f2b9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A temporal analysis of deep representations in supervised learning.",
+    "research_problem": "Discriminability and transferability properties of deep representations",
+    "research_question": "The incompatibility between discriminability and transferability",
+    "novelty": "The transferability property is attributed to the over-compression of input information.",
+    "conclusion": "The transferability property is attributed to the over-compression of input information.",
+    "contributions": "The transferability property in the conventional supervised learning setting",
+    "key_findings": "The transferability property is attributed to the over-compression of input information"
+  }
+}

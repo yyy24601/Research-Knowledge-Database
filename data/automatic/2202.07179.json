@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2202.07179",
+  "doi": null,
+  "title": "G-Mixup: Graph Data Augmentation for Graph Classification",
+  "year": 2022,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "6d7f99d387b31860343d674d",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2202.07179v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2202.07179v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2202.07179",
+  "source_sha256": "c57561678ea974929019f728174e6f1606bf8efcecf4ed28c7bc37bfb650cf27",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Mixup for graph data",
+    "motivation": "to augment graph data",
+    "key_insight": "Mixup for graph data",
+    "contributions": "Improves the generalization and robustness of GNNs"
+  }
+}

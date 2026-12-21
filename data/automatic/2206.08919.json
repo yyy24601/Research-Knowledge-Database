@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2206.08919",
+  "doi": null,
+  "title": "VLMixer: Unpaired Vision-Language Pre-training via Cross-Modal CutMix",
+  "year": 2022,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "64518e0d54d09348dd66eb3d",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2206.08919v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2206.08919v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2206.08919",
+  "source_sha256": "594e3713ede5d2d6634f65d04a30505ffeeb8423c5dec72479e109b6f170957a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A data augmentation method for implicit cross-modal alignment learning in unpaired vision-language pre-training.",
+    "research_problem": "A data augmentation method for implicit cross-modal alignment learning in unpaired vision-language pre-training",
+    "research_question": "A data augmentation method for implicit cross-modal alignment learning in unpaired vision-language pre-training",
+    "motivation": "A data augmentation method for implicit cross-modal alignment learning in unpaired vision-language pre-training",
+    "novelty": "A data augmentation method for implicit cross-modal alignment learning in unpaired vision-language pre-training",
+    "conclusion": "A data augmentation method for implicit cross-modal alignment learning in unpaired vision-language pre-training",
+    "research_gap": "A data augmentation method for implicit cross-modal alignment learning in unpaired vision-language pre-training",
+    "key_insight": "A data augmentation method for implicit cross-modal alignment learning in unpaired vision-language pre-training",
+    "contributions": "A data augmentation method for implicit cross-modal alignment learning in unpaired vision-language pre-training",
+    "key_findings": "A data augmentation method for implicit cross-modal alignment learning in unpaired vision-language pre-training"
+  }
+}

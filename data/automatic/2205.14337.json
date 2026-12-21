@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2205.14337",
+  "doi": null,
+  "title": "List-Decodable Sparse Mean Estimation",
+  "year": 2022,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "covariance-estimation"
+  ],
+  "paper_id": "4e55de42827032e8ce9ea591",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2205.14337v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2205.14337v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2205.14337",
+  "source_sha256": "5430c241bba94d68652b46a8ff1d0e04a1799c264647d43cc8fa52ac7d3e3420",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a polynomial-time algorithm that enjoys sample complexity $Obig(mathrmpoly(k, log d)big)$, i.e",
+    "research_question": "We aim to estimate the mean of $D$",
+    "motivation": "A polynomial-time algorithm that enjoys sample complexity $Obig(mathrmpoly(k, log d)big)$",
+    "novelty": "We propose a polynomial-time algorithm that enjoys sample complexity $Obig(mathrmpoly(k, log d)big)$, i.e",
+    "conclusion": "We propose a polynomial-time algorithm that enjoys sample complexity $Obig(mathrmpoly(k, log d)big)$",
+    "contributions": "first polynomial-time algorithm that enjoys sample complexity $Obig(mathrmpoly(k, log d)big)$",
+    "key_findings": "We propose a polynomial-time algorithm that enjoys sample complexity $Obig(mathrmpoly(k, log d)big)$"
+  }
+}

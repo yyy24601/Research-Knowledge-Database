@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2211.12752",
+  "doi": null,
+  "title": "Agent-Specific Deontic Modality Detection in Legal Language",
+  "year": 2022,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "82fa9c2b6bdea797aa42e16d",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2211.12752v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2211.12752v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2211.12752",
+  "source_sha256": "e2d3a355e5538858f31ed18029ae13426e2bcd87882bb703bfaf271231ab9916",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_findings": "LEXDEMOD can detect red flags with high recall"
+  }
+}

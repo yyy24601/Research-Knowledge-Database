@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2104.01546",
+  "doi": null,
+  "title": "Graph Sampling Based Deep Metric Learning for Generalizable Person Re-Identification",
+  "year": 2022,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "metric-learning"
+  ],
+  "paper_id": "3ceb563c0baff3c7f9224da0",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2104.01546v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2104.01546v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2104.01546",
+  "source_sha256": "4a56ed2f443da24865dff243e47180b397705a465be492b6287e27870728b712",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a graph sampling method for large-scale deep metric learning.",
+    "research_problem": "The efficiency of learning deep matchers on large-scale data",
+    "research_question": "The efficiency of learning deep matchers on large-scale data",
+    "motivation": "to improve the generalization of person re-identification",
+    "novelty": "efficiency of learning deep matchers on large-scale data",
+    "research_gap": "efficiency of learning deep matchers on large-scale data",
+    "contributions": "efficiency of learning deep matchers on large-scale data",
+    "key_findings": "efficiency of learning deep matchers on large-scale data"
+  }
+}

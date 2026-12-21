@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2110.05323",
+  "doi": null,
+  "title": "ProgFed: Effective, Communication, and Computation Efficient Federated Learning by Progressive Training",
+  "year": 2022,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "6cc217afb7a82ade9db7ea40",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2110.05323v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2110.05323v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2110.05323",
+  "source_sha256": "b8698536f87684c98da5342c1594af82f6e473ad2ae43be1b8b90ee329419817",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "ProgFed is the first progressive training framework for efficient and effective federated learning.",
+    "motivation": "to reduce computational and two-way communication costs",
+    "research_gap": "Condensing the models or messages into compact formats"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2102.13268",
+  "doi": null,
+  "title": "DRIBO: Robust Deep Reinforcement Learning via Multi-View Information Bottleneck",
+  "year": 2022,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "48f4a99ea08e89dab7fda04a",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2102.13268v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2102.13268v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2102.13268",
+  "source_sha256": "bc37f7bb96d6f4afdf9e1618dfbad532aaa4f384f86a1bfadf7e3007b5e5fbc3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to train high-performance policies that are robust to visual distractions"
+  }
+}

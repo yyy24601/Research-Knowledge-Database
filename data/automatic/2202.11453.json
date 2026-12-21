@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2202.11453",
+  "doi": null,
+  "title": "Bitwidth Heterogeneous Federated Learning with Progressive Weight Dequantization",
+  "year": 2022,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "60db09655c407b857bcb9b50",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2202.11453v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2202.11453v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2202.11453",
+  "source_sha256": "9aaa35249702902083654b64c789fcc6cde179272b13fa5e20c8194f5ec89f29",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Bitwidth Heterogeneous Federated Learning",
+    "motivation": "to tackle the problem of aggregation of model parameters with different bitwidths"
+  }
+}

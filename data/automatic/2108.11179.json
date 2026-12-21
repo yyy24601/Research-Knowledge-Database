@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2108.11179",
+  "doi": null,
+  "title": "Recall@k Surrogate Loss with Large Batches and Similarity Mixup",
+  "year": 2022,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "metric-learning"
+  ],
+  "paper_id": "44a2a3cd5ef774ef4ae2e31a",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2108.11179v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2108.11179v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2108.11179",
+  "source_sha256": "6b70fbe87aa475f6a389194454ce023cebd4f0433832260de6c029ccdf30a415",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new loss function, batch size, and a new regularization approach are proposed for deep metric learning.",
+    "research_problem": "A differentiable surrogate loss for the recall",
+    "research_question": "A differentiable surrogate loss for the recall",
+    "novelty": "A differentiable surrogate loss for the recall",
+    "conclusion": "A differentiable surrogate loss for the recall",
+    "key_insight": "A differentiable surrogate loss for the recall",
+    "contributions": "A differentiable surrogate loss for the recall",
+    "methodology": "A differentiable surrogate loss for the recall",
+    "key_findings": "A differentiable surrogate loss for the recall"
+  }
+}

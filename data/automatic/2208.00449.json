@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2208.00449",
+  "doi": null,
+  "title": "SdAE: Self-distillated Masked Autoencoder",
+  "year": 2022,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "9e4a8a36fcb87e4e37388614",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2208.00449v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2208.00449v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2208.00449",
+  "source_sha256": "7ad5c0cd571321fc78bc2d1a30f58693b76f372e206a063a8bf02c1c5a6706c0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a self-distillated masked AutoEncoder network, namely SdAE.",
+    "research_problem": "Self-distillated masked AutoEncoder network",
+    "research_question": "We propose a simple Self-distillated masked AutoEncoder network, namely SdAE.",
+    "motivation": "to improve the performance of generative-based self-supervised learning",
+    "novelty": "We propose a simple Self-distillated masked AutoEncoder network, namely SdAE.",
+    "conclusion": "We propose a simple Self-distillated masked AutoEncoder network, namely SdAE.",
+    "research_gap": "We propose a simple Self-distillated masked AutoEncoder network, namely SdAE.",
+    "key_insight": "Self-distillated masked AutoEncoder network",
+    "contributions": "We propose a simple Self-distillated masked AutoEncoder network, namely SdAE",
+    "methodology": "Self-distillated masked AutoEncoder network",
+    "key_findings": "We propose a simple Self-distillated masked AutoEncoder network, namely SdAE."
+  }
+}

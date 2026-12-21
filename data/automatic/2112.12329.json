@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2112.12329",
+  "doi": null,
+  "title": "MVDG: A Unified Multi-view Framework for Domain Generalization",
+  "year": 2022,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "643b04819af26776a7053405",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2112.12329v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2112.12329v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2112.12329",
+  "source_sha256": "d2e412188f07b34c986caf088a4e4b40f9032992f7a5243b021385a830e9b9bf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to reduce overfitting in both the training and test stage",
+    "methodology": "A novel multi-view regularized meta-learning algorithm"
+  }
+}

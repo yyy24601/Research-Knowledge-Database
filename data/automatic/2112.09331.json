@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2112.09331",
+  "doi": null,
+  "title": "Contrastive Vision-Language Pre-training with Limited Resources",
+  "year": 2022,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "a6f305f40a1174b4ddfbee38",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2112.09331v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2112.09331v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2112.09331",
+  "source_sha256": "38411686550154b065ddb6b4237b2098c63caedc10a5f24a3777220ef15d8788",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "dual-encoder multi-modal representation alignment with limited resources",
+    "key_insight": "Dual-encoder multi-modal representation alignment",
+    "methodology": "stack of novel methods"
+  }
+}
