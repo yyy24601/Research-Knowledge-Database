@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2206.08829",
+  "doi": null,
+  "title": "FedNew: A Communication-Efficient and Privacy-Preserving Newton-Type Method for Federated Learning",
+  "year": 2022,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "ee53517b12ecb4a4f8a9e7cf",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2206.08829v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2206.08829v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2206.08829",
+  "source_sha256": "f804f0cdc4d2925b3699ab110740b6d158baf210fb7ad38cfce8fa3527537cde",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel framework for federated learning that hides the gradient information and improves communication efficiency.",
+    "research_question": "A novel framework called FedNew",
+    "motivation": "A novel framework for federated learning",
+    "contributions": "A novel framework called FedNew",
+    "key_findings": "A novel framework called FedNew"
+  }
+}

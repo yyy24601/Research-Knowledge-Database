@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2106.04815",
+  "doi": null,
+  "title": "ChaCha for Online AutoML",
+  "year": 2021,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "09a5b2e487207f87f9271f53",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2106.04815v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2106.04815v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2106.04815",
+  "source_sha256": "d632615d28617c2080b2d77fd3c9fe2dc745397a9b8dc43b2a482bb2e5f30250",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "ChaCha provides good performance across a wide array of datasets",
+    "conclusion": "ChaCha provides good performance across a wide array of datasets",
+    "contributions": "ChaCha provides good performance across a wide array of datasets",
+    "key_findings": "ChaCha provides good performance across a wide array of datasets"
+  }
+}

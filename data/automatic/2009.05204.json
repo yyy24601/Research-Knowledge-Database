@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2009.05204",
+  "doi": null,
+  "title": "Transfer Learning of Graph Neural Networks with Ego-graph Information Maximization",
+  "year": 2021,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "1811c9648ecef9b323a561ef",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2009.05204v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2009.05204v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2009.05204",
+  "source_sha256": "52c43bc939b56725fe58c184083739b1a1665e0c28b8ac8724436112b4b569a8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Transfer learning of GNNs",
+    "motivation": "to achieve this goal",
+    "methodology": "We conduct controlled synthetic experiments to directly justify our theoretical conclusions.",
+    "key_findings": "We conduct controlled synthetic experiments to directly justify our theoretical conclusions"
+  }
+}

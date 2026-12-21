@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2106.04426",
+  "doi": null,
+  "title": "Hash Layers For Large Sparse Models",
+  "year": 2021,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "000faadebf154fd4654da677",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2106.04426v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2106.04426v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2106.04426",
+  "source_sha256": "e568451ed8b55c0cdf1e6d9361766c03ca98adbca1c86d40e3f47923b9a9e1d9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a sparse layer-based training method for large transformer models."
+  }
+}

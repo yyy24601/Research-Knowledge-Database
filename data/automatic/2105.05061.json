@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2105.05061",
+  "doi": null,
+  "title": "Semi-Supervised Metric Learning: A Deep Resurrection",
+  "year": 2021,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "metric-learning"
+  ],
+  "paper_id": "04b37c391a7af0eebec387dd",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2105.05061v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2105.05061v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2105.05061",
+  "source_sha256": "815cd1fbb0a47dd87a4b8c202b97fb5dc02b4ef06a0dd7bd218831a2c0ec2208",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a stochastic graph-based approach to deep metric learning.",
+    "research_problem": "A problem of Semi-Supervised DML",
+    "motivation": "to learn a metric",
+    "novelty": "A stochastic graph-based approach to metric learning",
+    "research_gap": "A new approach to deep metric learning",
+    "key_insight": "A stochastic, graph-based approach to deep learning",
+    "contributions": "A better performance by avoiding a model collapse",
+    "methodology": "A stochastic, graph-based approach"
+  }
+}

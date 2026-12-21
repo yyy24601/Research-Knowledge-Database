@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2108.11353",
+  "doi": null,
+  "title": "Multi-Task Self-Training for Learning General Representations",
+  "year": 2021,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "17b6241380e46282ece5dec7",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2108.11353v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2108.11353v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2108.11353",
+  "source_sha256": "83a1da17de5a40170c825d0aa01ad2805ead39fafa6c247e917c38d2c53000c4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose multi-task self-training (MuST) to train a single general student model.",
+    "research_problem": "Multi-task self-training",
+    "motivation": "to train a single general model that works well for many tasks",
+    "key_insight": "Multi-task self-training",
+    "contributions": "Multi-task self-training",
+    "methodology": "Multi-task self-training",
+    "key_findings": "We show that multi-task self-training can improve upon already strong checkpoints trained with billions of examples"
+  }
+}

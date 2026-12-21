@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2112.10684",
+  "doi": null,
+  "title": "Efficient Large Scale Language Modeling with Mixtures of Experts",
+  "year": 2022,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "eb0a5aa67c62c819f748146d",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2112.10684v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2112.10684v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2112.10684",
+  "source_sha256": "76f7589735edb54428c5d3686964ae8ab3b3d930a31723b3d69bcc7317de491e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A detailed empirical study of how autoregressive mixture of experts layers scale in comparison with dense models.",
+    "motivation": "to provide empirical evidence for the effectiveness of mixture of experts layers",
+    "conclusion": "We find MoEs to be substantially more compute efficient",
+    "key_insight": "Mixture of Experts layers",
+    "methodology": "Mixture of Experts layers"
+  }
+}

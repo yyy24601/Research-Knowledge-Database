@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2102.09544",
+  "doi": null,
+  "title": "Combinatorial optimization and reasoning with graph neural networks",
+  "year": 2021,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "055ccafc180879628329dd2c",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2102.09544v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2102.09544v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2102.09544",
+  "source_sha256": "50d0bba866b46e2d1d62e6d3d6b63c5b31df2879c238817c0ca1d24b47c9a115",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A conceptual review of recent advances in combinatorial optimization.",
+    "motivation": "to provide a conceptual review of recent key advances in combinatorial optimization",
+    "contributions": "A conceptual review of recent key advances in combinatorial optimization"
+  }
+}

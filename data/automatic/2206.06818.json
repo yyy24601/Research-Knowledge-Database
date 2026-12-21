@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2206.06818",
+  "doi": null,
+  "title": "Disentangled Federated Learning for Tackling Attributes Skew via Invariant Aggregation and Diversity Transferring",
+  "year": 2022,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "fb5266396806f67d46e36864",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2206.06818v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2206.06818v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2206.06818",
+  "source_sha256": "99e5c53c44a2a9b93a8be3e61e041fbdb93e5eb9d192015a86fc52949b0378f0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to solve the problem of attributes skew"
+  }
+}

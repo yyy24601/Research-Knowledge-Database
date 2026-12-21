@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2204.12399",
+  "doi": null,
+  "title": "Streaming Algorithms for High-Dimensional Robust Statistics",
+  "year": 2022,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "covariance-estimation"
+  ],
+  "paper_id": "fda206f6e19080fa2861133e",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2204.12399v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2204.12399v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2204.12399",
+  "source_sha256": "8df4ec1760b886b2b31dbabab525eced4f22b4dedd3f90ed3338b5f395792f21",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We study high-dimensional robust statistics tasks in the streaming model"
+  }
+}

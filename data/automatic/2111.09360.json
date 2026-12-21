@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2111.09360",
+  "doi": null,
+  "title": "Personalized Federated Learning through Local Memorization",
+  "year": 2022,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "f443ef360d022d9669fb6ac5",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2111.09360v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2111.09360v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2111.09360",
+  "source_sha256": "6c137a7a1b64ccebd030e3eeaa1fe624810c6bc18ad12caf09b6d0330243d42e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a personalized federated learning method based on local memorization.",
+    "research_question": "We propose a personalized federated learning method based on local memorization",
+    "motivation": "to personalize federated learning",
+    "novelty": "We propose a personalized federated learning method based on local memorization.",
+    "conclusion": "We propose a personalized federated learning mechanism based on local memorization.",
+    "key_findings": "We propose a personalized federated learning mechanism based on local memorization."
+  }
+}
