@@ -3,14 +3,14 @@
   "doi": "10.1007/978-3-030-01225-0_5",
   "title": "Piggyback: Adapting a Single Network to Multiple Tasks by Learning to Mask Weights",
   "year": 2018,
-  "venue": "ECCV",
-  "ccf": "B",
-  "icore": "A*",
+  "venue": "Lecture Notes in Computer Science",
+  "ccf": null,
+  "icore": null,
   "topics": [
     "CLRD"
   ],
   "paper_id": "3d81d58d8c67e1e89b730ca3",
-  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
   "source_url": "https://arxiv.org/abs/1801.06519v2",
   "locator": "Abstract",
   "scope": "abstract",

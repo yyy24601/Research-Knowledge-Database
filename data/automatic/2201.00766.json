@@ -2,7 +2,7 @@
   "arxiv_id": "2201.00766",
   "doi": "10.1109/tpami.2022.3206549",
   "title": "Class-Incremental Continual Learning into the eXtended DER-verse",
-  "year": 2022,
+  "year": 2023,
   "venue": "TPAMI",
   "ccf": "A",
   "icore": null,
@@ -13,7 +13,7 @@
     "continual-learning"
   ],
   "paper_id": "638a69f3edd43f1cc06aa270",
-  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
   "source_url": "https://arxiv.org/abs/2201.00766v2",
   "locator": "Abstract",
   "scope": "abstract",
