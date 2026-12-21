@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2604.16976",
+  "doi": "10.1109/tvcg.2026.3685664",
+  "title": "UGD: An Unsupervised Geometric Distance for Evaluating Real-world Noisy Point Cloud Denoising",
+  "year": 2026,
+  "venue": "IEEE Transactions on Visualization and Computer Graphics",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "4931161af3433610fb99be76",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2604.16976v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.16976v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.16976",
+  "source_sha256": "9a80876a1d9ec57e92712ec1f8b545d58f9b5219e1a913cfb666dba302fc22a0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A simple yet effective unsupervised geometric distance for real-world noisy point cloud denoising",
+    "research_question": "We propose a simple yet effective unsupervised geometric distance for real-world noisy point cloud denoising",
+    "motivation": "To provide a simple yet effective unsupervised geometric distance for point cloud denoising",
+    "research_gap": "We propose a simple yet effective unsupervised geometric distance for real-world noisy point cloud denoising",
+    "key_insight": "A simple yet effective unsupervised geometric distance for real-world noisy point cloud denoising",
+    "contributions": "Unsupervised geometric distance for real-world point cloud denoising",
+    "methodology": "A simple yet effective unsupervised geometric distance for real-world noisy point cloud denoising",
+    "key_findings": "We propose a simple yet effective unsupervised geometric distance for real-world noisy point cloud denoising"
+  }
+}

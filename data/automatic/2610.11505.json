@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2610.11505",
+  "doi": null,
+  "title": "DAMP: Humanoid Locomotion via Denoised Belief Learning and Adversarial Motion Priors",
+  "year": 2026,
+  "venue": "IROS",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "3d6ffd07297b6bae6dfde3de",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2610.11505v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.11505v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.11505",
+  "source_sha256": "3592595d433ccf7e33c996d56a71ea822db9c363c29f932477a2c4853caf8c91",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to achieve robust and naturalistic humanoid locomotion"
+  }
+}

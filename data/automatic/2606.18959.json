@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2606.18959",
+  "doi": null,
+  "title": "TactSpace: Learning a Physics-enriched Shared Latent Space for Tactile Sim-to-Real Transfer",
+  "year": 2026,
+  "venue": "IROS",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "3be0bd028acec74609051b4f",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2606.18959v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.18959v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.18959",
+  "source_sha256": "40fed2dd416164bc7a9e43e334400a95063a4e770bf016fd57dc764e3a8f7393",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_insight": "Multi-modal representation learning framework",
+    "contributions": "Multi-modal representation learning",
+    "methodology": "Multi-modal representation learning framework"
+  }
+}

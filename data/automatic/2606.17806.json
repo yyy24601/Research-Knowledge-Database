@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2606.17806",
+  "doi": null,
+  "title": "PhASE-Flow: Phonetic-Conditioned Acoustic Flow Matching in SSL Representation Domain for Speech Enhancement",
+  "year": 2026,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "3efab4ef53f3360ecacf25da",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2606.17806v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.17806v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.17806",
+  "source_sha256": "1ca5a3750c96feb4245b66e1af4538e4e466ee22eb16d557754162591ac8e2b1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "PhASE-Flow is a FM-based SE framework that operates entirely in the SSL space.",
+    "motivation": "to fully exploit the structural richness of SSL representations"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.09717",
+  "doi": null,
+  "title": "From Lightweight CNNs to SpikeNets: Benchmarking Accuracy-Energy Tradeoffs with Pruned Spiking SqueezeNet",
+  "year": 2026,
+  "venue": "WACV",
+  "ccf": null,
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "47a6bfa281b36d4b31b1cf1f",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2602.09717v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.09717v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.09717",
+  "source_sha256": "0c1458f5e4c3c11f99838f488460aa4238c898cd4051fe4ade87275f56c37a27",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve energy efficiency and computational complexity of lightweight CNNs."
+  }
+}

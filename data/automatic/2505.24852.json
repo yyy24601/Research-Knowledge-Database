@@ -13,19 +13,19 @@
     "few-shot-learning"
   ],
   "paper_id": "30f742cf6e1c035f8990deb3",
-  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
-  "source_url": "https://openalex.org/W4416843440",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2505.24852v3",
   "locator": "Abstract",
   "scope": "abstract",
-  "source_version": "https://openalex.org/W4416843440",
-  "source_provider": "openalex",
-  "source_identifier": "https://openalex.org/W4416843440",
-  "source_sha256": "1eb123684c2b344160986c4f1ce28742b3567bd2ceb49a70e1d6fd100cd1bbc9",
+  "source_version": "https://arxiv.org/abs/2505.24852v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.24852",
+  "source_sha256": "900e32974c72723bbcd7b9473638b2182fbcf1940963eab79e21b66062b0a4fc",
   "extractor": "google/flan-t5-base",
   "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
   "status": "machine_candidate_unreviewed",
   "claim_type": "candidate_author_reported",
   "fields": {
-    "abstract_summary": "Chameleon is a unified learning and inference architecture that supports few-shot learning and continual learning on sequential data and inference on 16-kHz raw audio."
+    "research_question": "achieving scalable, low-power end-to-end on-chip learning"
   }
 }

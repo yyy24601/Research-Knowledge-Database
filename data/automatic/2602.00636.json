@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.00636",
+  "doi": "10.1109/tpami.2026.3669907",
+  "title": "On the Equilibrium between Feasible Zone and Uncertain Model in Safe Exploration",
+  "year": 2026,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "33b4fee5134827433d6cf7d2",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2602.00636v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.00636v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.00636",
+  "source_sha256": "2eec5c36e1d7d937f8aeca69cb913e6f5308bef2444460343db1530b808bb6fd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To find the optimal zone",
+    "key_findings": "The optimal zone is the least uncertain model."
+  }
+}

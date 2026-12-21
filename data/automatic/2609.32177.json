@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2609.32177",
+  "doi": null,
+  "title": "Federated 3D Gaussian Splatting for Large-Scale Scene Reconstruction at Wireless Edge",
+  "year": 2026,
+  "venue": "IEEE Journal on Selected Areas in Communications",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "3972c7a012b0421cd03f9fcd",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2609.32177v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.32177v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.32177",
+  "source_sha256": "b89b8d1107394127ae729b6f547dd33d616d7a7574cbc085f33a8d5a0f0709bf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel resource-efficient federated learning framework for efficient training of 3D-GS models of large scenes under severe resource constraints.",
+    "motivation": "to improve the quality and training efficiency of 3D-GS models",
+    "novelty": "A resource-efficient federated learning framework for efficient training 3D-GS models of large scenes under severe resource constraints",
+    "research_gap": "A resource-efficient federated learning framework for efficient training 3D-GS models of large scenes under severe resource constraints",
+    "key_insight": "federated learning framework for efficient training 3D-GS models of large scenes",
+    "contributions": "A resource-efficient federated learning framework for efficient training 3D-GS models of large scenes",
+    "key_findings": "A novel resource-efficient federated learning framework for efficient training 3D-GS models of large scenes under severe resource constraints"
+  }
+}

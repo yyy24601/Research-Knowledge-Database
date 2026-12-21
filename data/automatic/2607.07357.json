@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2607.07357",
+  "doi": null,
+  "title": "HumAIN: Human-Aware Implicit Social Robot Navigation",
+  "year": 2026,
+  "venue": "IROS",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment",
+    "model-compression"
+  ],
+  "paper_id": "4173bdf24f8839dfc1136051",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2607.07357v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.07357v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.07357",
+  "source_sha256": "629fd109df487c548fadd6ae746d101c154f753a38333ffda255405638223160",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel framework for integrating implicit social cues into the planning loop.",
+    "research_problem": "Human-Aware Implicit Social Robot Navigation",
+    "research_question": "Human-Aware Implicit Social Robot Navigation",
+    "motivation": "to improve trajectory prediction metrics",
+    "conclusion": "We present Human-Aware Implicit Social Robot Navigation (HUMAIN)",
+    "key_insight": "Human-Aware Implicit Social Robot Navigation",
+    "contributions": "Human-Aware Implicit Social Robot Navigation",
+    "methodology": "A transformer-based teacher model"
+  }
+}

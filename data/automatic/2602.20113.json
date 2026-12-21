@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.20113",
+  "doi": null,
+  "title": "StyleStream: Real-Time Zero-Shot Voice Style Conversion",
+  "year": 2026,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "4768fd679eed60d5e310daae",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2602.20113v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.20113v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.20113",
+  "source_sha256": "e75d5977af10538403da5602adb01a0df66aea1f735eab0c91001d4013cd0e7a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The central challenge is the disentanglement of linguistic content from style",
+    "motivation": "to achieve state-of-the-art performance",
+    "methodology": "streamable zero-shot voice style conversion system"
+  }
+}

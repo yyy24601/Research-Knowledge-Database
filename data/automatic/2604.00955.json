@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2604.00955",
+  "doi": null,
+  "title": "Enhancing Gradient Inversion Attacks in Federated Learning via Hierarchical Feature Optimization",
+  "year": 2026,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "4c411c62e71e2d326521d2e8",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2604.00955v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.00955v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.00955",
+  "source_sha256": "b339693bd28d8586f940b193566cfaea25db89ce5557380165599f37dff16158",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel gradient inversion over generative adversarial networks (GANs) to overcome the privacy leakage problem.",
+    "research_question": "We propose a novel gradient inversion over textbfGradient textbfInversion over textbfFeature textbfD",
+    "motivation": "to improve the performance of generative adversarial networks",
+    "novelty": "We propose a novel gradient inversion over generative adversarial networks (GANs) to overcome the limitations of the GAN model.",
+    "conclusion": "We propose a novel gradient inversion over generative adversarial networks (GANs) to overcome the privacy leakage challenge.",
+    "research_gap": "We propose a novel gradient inversion over generative adversarial networks (GANs) to overcome the limitations of GANs and FL tasks.",
+    "key_insight": "textbfGradient textbfInversion over textbfFeature textbfDomains (GIFD)",
+    "contributions": "We propose a novel gradient inversion over generative adversarial networks",
+    "methodology": "textbfGradient textbfInversion over textbfFeature textbfDomains (GIFD)",
+    "key_findings": "We propose a novel gradient inversion over generative adversarial networks (GANs) to overcome the privacy leakage problem"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2608.29819",
+  "doi": null,
+  "title": "PhasorNet: Learning Structure from Frequency for Real-Time Stereo Matching",
+  "year": 2026,
+  "venue": "BMVC",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "39a3e5c2beb946df8970ff91",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2608.29819v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.29819v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.29819",
+  "source_sha256": "fac91160478609f483330a020cb1795e2fd22a3f82ce8f507db9340a815af2be",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve geometric discrimination"
+  }
+}

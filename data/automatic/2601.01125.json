@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2601.01125",
+  "doi": null,
+  "title": "Performance and Security Aware Distributed Service Placement in Fog Computing",
+  "year": 2026,
+  "venue": "IEEE Transactions on Services Computing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "gradient-conflict",
+    "reinforcement-learning"
+  ],
+  "paper_id": "430ea2f14bb9ec80002e435c",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2601.01125v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.01125v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.01125",
+  "source_sha256": "4c8e2a7759fb3e4df1fcda0917f50ee1711d8112faa1e5a4d28179a7a5760c23",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "contributions": "Security and Performance-Aware Distributed Deep Reinforcement Learning",
+    "key_findings": "A security-compliant solution for Fog computing"
+  }
+}

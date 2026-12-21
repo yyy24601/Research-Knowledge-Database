@@ -12,14 +12,14 @@
     "prototype-learning"
   ],
   "paper_id": "58006dfc7d19642324ecb821",
-  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
-  "source_url": "https://openalex.org/W7171808292",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2607.26607v2",
   "locator": "Abstract",
   "scope": "abstract",
-  "source_version": "https://openalex.org/W7171808292",
-  "source_provider": "openalex",
-  "source_identifier": "https://openalex.org/W7171808292",
-  "source_sha256": "6dad48a56b17ab544c41e226c22ddf62cb46324a61135000d076dd455f4d7f84",
+  "source_version": "https://arxiv.org/abs/2607.26607v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.26607",
+  "source_sha256": "b1e7df410d6532191d69037c1fae335b4bcbe2661fd6d885c74407bacb9f9dbc",
   "extractor": "google/flan-t5-base",
   "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
   "status": "machine_candidate_unreviewed",
@@ -27,8 +27,11 @@
   "fields": {
     "abstract_summary": "A two-phase transductive method for few-shot open-set audio classification.",
     "research_problem": "Few-shot Open-set audio classification",
-    "motivation": "to improve prototype estimation",
+    "research_question": "A two-phase transductive method operating over a frozen audio encoder",
+    "motivation": "A two-phase transductive method operating over a frozen audio encoder",
     "key_insight": "A two-phase transductive method operating over a frozen audio encoder",
-    "contributions": "A two-phase transductive method operating over a frozen audio encoder"
+    "contributions": "A two-phase transductive method for few-shot open-set audio classification",
+    "methodology": "A two-phase transductive method operating over a frozen audio encoder",
+    "key_findings": "A two-phase transductive method operating over a frozen audio encoder"
   }
 }

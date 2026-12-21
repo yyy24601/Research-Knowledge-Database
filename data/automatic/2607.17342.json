@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2607.17342",
+  "doi": "10.1109/tmm.2026.3660144",
+  "title": "STAR: Skeletal Token Alignment and Rearrangement for Interaction Recognition",
+  "year": 2026,
+  "venue": "IEEE Transactions on Multimedia",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "48b6a26dbfa9048fc534e37d",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2607.17342v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.17342v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.17342",
+  "source_sha256": "7a7f54334cf1fd9c67e5699811abaf32d235836c63978bb92948e8a6518804eb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "skeletal token alignment and rearrangement",
+    "research_question": "skeletal token alignment and rearrangement",
+    "motivation": "skeletal token alignment and rearrangement",
+    "novelty": "skeleton encoder that captures fine-grained interdependencies using Entity Rearrangement and Interactive Spatiotemporal Tokens (ISTs)",
+    "conclusion": "skeletal token alignment and rearrangement",
+    "key_insight": "skeletal token alignment and rearrangement",
+    "contributions": "skeletal token alignment and rearrangement",
+    "methodology": "skeletal token alignment and rearrangement",
+    "key_findings": "skeletal token alignment and rearrangement"
+  }
+}

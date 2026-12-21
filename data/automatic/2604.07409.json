@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2604.07409",
+  "doi": null,
+  "title": "GAN-based Domain Adaptation for Image-aware Layout Generation in Advertising Poster Design",
+  "year": 2026,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "3c955aa191431b3c07f8381c",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2604.07409v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.07409v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.07409",
+  "source_sha256": "cfb8b8022b235d71b6053a68554e3c178c3aaf07bdafb55a55a5748dfe4cc434",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To bridge the domain gap between inpainted posters and clean images."
+  }
+}

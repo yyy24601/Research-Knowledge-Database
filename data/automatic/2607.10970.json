@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2607.10970",
+  "doi": null,
+  "title": "Enhanced Byzantine-Robust Federated Learning Via Truncated-Quadratic Loss for Heterogeneous Data",
+  "year": 2026,
+  "venue": "IEEE Transactions on Mobile Computing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "3c10d0f3a056829d79029d54",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2607.10970v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.10970v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.10970",
+  "source_sha256": "9cee6108b5f866a6bc48ac5af49cdba4006b06c67539fd751fb9148cd559538e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "methodology": "centered clipping and Huber aggregators"
+  }
+}

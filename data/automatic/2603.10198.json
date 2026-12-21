@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2603.10198",
+  "doi": null,
+  "title": "Octopus-inspired Distributed Control for Soft Robotic Arms: A Graph Neural Network-Based Attention Policy with Environmental Interaction",
+  "year": 2026,
+  "venue": "IROS",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "4402767ee3348b7b9bc59d43",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2603.10198v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.10198v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.10198",
+  "source_sha256": "fb87db5502c413357de252e4c1a96808cea7a34a85b6807bd290507a0852d852",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A distributed control architecture for soft robotic arms",
+    "novelty": "SoftGM achieves comparable performance under non-ideal simulated conditions",
+    "contributions": "SoftGM improves the resilience of a Cosserat-rod simulator",
+    "key_findings": "SoftGM achieves comparable performance under non-ideal simulated conditions"
+  }
+}

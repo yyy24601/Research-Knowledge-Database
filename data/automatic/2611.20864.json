@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2611.20864",
+  "doi": null,
+  "title": "LiDSeg: Linear DehazeFormer Guidance for Efficient Semantic Segmentation in Adverse Weather Conditions",
+  "year": 2026,
+  "venue": "BMVC",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "3ddafc8bfef753435d21c7c8",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2611.20864v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.20864v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.20864",
+  "source_sha256": "5e73cb4f22ee7748c2704cde7cdfbbe904b2cd13aeb3f825c56e0ad8b281611b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Safety-critical autonomous systems",
+    "novelty": "LiDSeg improves segmentation under adverse weather",
+    "conclusion": "LiDSeg improves segmentation under adverse weather",
+    "contributions": "LiDSeg improves segmentation under adverse weather",
+    "key_findings": "LiDSeg improves weather-robust segmentation"
+  }
+}

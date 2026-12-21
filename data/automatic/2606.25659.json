@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2606.25659",
+  "doi": null,
+  "title": "Learning to Adapt: Reptile-D-Learning for Robust and Efficient Control Under Parametric Uncertainty",
+  "year": 2026,
+  "venue": "IROS",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "4099ee6e19ae6319b29a76ab",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2606.25659v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.25659v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.25659",
+  "source_sha256": "c6e182f0aa59a0ccbc81afb3e11da5311c596cf270132cdf4fda5bae912aca49",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A framework for learning Lyapunov control"
+  }
+}

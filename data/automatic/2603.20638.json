@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2603.20638",
+  "doi": null,
+  "title": "OmniCodec: Low Frame Rate Universal Audio Codec with Semantic-Acoustic Disentanglement",
+  "year": 2026,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "4a5f9435720f3ef2956ae590",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2603.20638v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.20638v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.20638",
+  "source_sha256": "7d863d3b5554ce9223077502894641343371c5c1ba83ea46277a8498ca9afdbe",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "OmniCodec is a universal neural audio codec tailored for low frame rate.",
+    "motivation": "to improve codebook utilization and reconstruction",
+    "novelty": "OmniCodec achieves outstanding performance at the same bitrate",
+    "key_findings": "OmniCodec achieves outstanding performance at the same bitrate"
+  }
+}

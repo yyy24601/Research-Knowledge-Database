@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2601.07882",
+  "doi": null,
+  "title": "Tackling Heterogeneity in Quantum Federated Learning: An Integrated Sporadic-Personalized Approach",
+  "year": 2026,
+  "venue": "IEEE Transactions on Computers",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "326146e809e0b1df0e15edf8",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2601.07882v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.07882v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.07882",
+  "source_sha256": "e5d9b3e5deb25938cb1d9a9ccbb685bdd8b0f8e7ef530bcae86a6995a69e0a88",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Quantum federated learning (QFL)",
+    "motivation": "to address inherent heterogeneity in quantum noise"
+  }
+}

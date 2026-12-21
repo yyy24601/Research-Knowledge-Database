@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1145/3797269",
+  "title": "JIT-MTL: Just-in-Time Defect Localization and Prediction with Multi-Task Learning",
+  "year": 2026,
+  "venue": "ACM Transactions on Software Engineering and Methodology",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "426b77c694c1d0a98ec96e98",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://doi.org/10.1145/3797269",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1145/3797269",
+  "source_provider": "crossref",
+  "source_identifier": "10.1145/3797269",
+  "source_sha256": "01806aa1031614fc16c56e99435e501ebc9042c72643dea9c367572a83a3c35c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "Identify which specific lines of a commit are defective",
+    "motivation": "To fix software defects as soon as possible"
+  }
+}
