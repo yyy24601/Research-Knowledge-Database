@@ -2,7 +2,7 @@
 
 Machine candidates are not reviewed. Missing fields are unknown.
 
-Distinct cards: 14861; focus-topic candidates: 10563; intersection candidates: 633; minimum screening fields: 1646.
+Distinct cards: 14862; focus-topic candidates: 10564; intersection candidates: 633; minimum screening fields: 1646.
 
 [Detailed progress and field coverage](data/progress.json)
 
@@ -14735,6 +14735,7 @@ Distinct cards: 14861; focus-topic candidates: 10563; intersection candidates: 6
 | Few-Shot Class-Incremental Audio Classification With Adaptive Mitigation of Forgetting and Overfitting | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://openalex.org/W4394564382) |
 | A Federated Continual Learning Framework for Sustainable Network Anomaly Detection in O-RAN | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://www.semanticscholar.org/paper/f3d2cfde8df81ba765ca547df2ea602c800ec002) |
 | Masked Image Modeling Advanced Spatial Prototype Contrastive Learning For Limited-Source Domain Adaptation | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://openalex.org/W7252406562) |
+| Adaptive Progressive Continual Learning | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://www.semanticscholar.org/paper/32a925267447e93a03c48cb78f86359e453a3bf4) |
 | A continual learning diagnostic framework for prostate cancer based on joint modeling of MRI and clinical information | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://openalex.org/W7252423879) |
 | Attraction Diminishing and Distributing for Few-Shot Class-Incremental Learning | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://www.semanticscholar.org/paper/d90dfbd1daca00db6474329b288cd2d39aa7d075) |
 | Geospatial investigation of natural disaster through climatic parameters over the higher Himalayan region: a case study for Dharali Uttarkashi catastrophic event (2025) | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://doi.org/10.3389/fclim.2026.1872705) |

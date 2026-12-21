@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tpami.2021.3095064",
+  "title": "Adaptive Progressive Continual Learning",
+  "year": 2022,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "3d4610114455f39913d80df3",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://www.semanticscholar.org/paper/32a925267447e93a03c48cb78f86359e453a3bf4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/32a925267447e93a03c48cb78f86359e453a3bf4",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "32a925267447e93a03c48cb78f86359e453a3bf4",
+  "source_sha256": "b89c123596ed1153b0f7d1bdf888eb3700aafab01d8b205a4d12478e55d0106c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new adaptive progressive network framework to solve the catastrophic forgetting problem.",
+    "research_problem": "A new adaptive progressive network framework",
+    "motivation": "to overcome the notorious issue: the catastrophic forgetting",
+    "key_insight": "A new adaptive progressive network framework",
+    "contributions": "A new adaptive progressive network framework"
+  }
+}
