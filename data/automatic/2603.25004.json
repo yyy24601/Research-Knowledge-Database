@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2603.25004",
+  "doi": null,
+  "title": "Interpretable Zero-shot Referring Expression Comprehension with Query-driven Scene Graphs",
+  "year": 2026,
+  "venue": "IEEE Transactions on Multimedia",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "5c851b08c08064d8202881a9",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2603.25004v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.25004v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.25004",
+  "source_sha256": "be7bdba6fe1f4ae48f6c45929c28a65c47b6667ff728466a9115d4996c432221",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Zero-shot referring expression comprehension",
+    "novelty": "SGREC achieves top-1 accuracy on most zero-shot REC benchmarks",
+    "conclusion": "SGREC achieves top-1 accuracy on most zero-shot REC benchmarks",
+    "key_findings": "SGREC achieves top-1 accuracy on most zero-shot REC benchmarks"
+  }
+}

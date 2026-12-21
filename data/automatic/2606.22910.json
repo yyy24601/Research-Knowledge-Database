@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2606.22910",
+  "doi": null,
+  "title": "Cross-lingual Retrieval-Augmented Classification for Dysarthria Severity Assessment",
+  "year": 2026,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "50b78e80d2ff6696b0d3e427",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2606.22910v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.22910v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.22910",
+  "source_sha256": "d2d58aeb0d669e02b33dcf90e6e9004fd304ab24a2b3aa0fdb9fd77124f573f7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Cross-lingual Retrieval-Augmented Classification (CRAC)",
+    "research_question": "A novel approach to automatic dysarthria severity assessment",
+    "motivation": "A novel approach to dysarthria severity assessment",
+    "novelty": "A novel cross-lingual classifier for automatic dysarthria severity assessment",
+    "key_insight": "Cross-lingual Retrieval-Augmented Classification",
+    "contributions": "Cross-lingual Retrieval-Augmented Classification",
+    "methodology": "Cross-lingual Retrieval-Augmented Classification",
+    "key_findings": "A novel cross-lingual classifier for automatic dysarthria severity assessment"
+  }
+}

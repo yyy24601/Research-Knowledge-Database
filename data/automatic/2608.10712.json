@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2608.10712",
+  "doi": null,
+  "title": "Compact Feed-Forward 3D Gaussians via Saliency-Guided Primitive Merging",
+  "year": 2026,
+  "venue": "BMVC",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "5698a51a06a7d3a7a0e5acf1",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2608.10712v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.10712v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.10712",
+  "source_sha256": "22e52ed4a0b3e0f900d1234ec9c399160b5099a557e24122dcd613d2ae5dd18b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_insight": "Structure-aware merging pipeline",
+    "contributions": "Structure-aware merging pipeline",
+    "methodology": "Structure-aware merging pipeline"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2608.24626",
+  "doi": null,
+  "title": "Towards Reliable AI-Based Histological Staining: A Systematic Study of Scaling and Uncertainty in Unpaired Generative Models",
+  "year": 2026,
+  "venue": "BMVC",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "6087f6d68524aee604062476",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2608.24626v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.24626v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.24626",
+  "source_sha256": "a33cea4c32a7f7b9cbe3989fd409b98c8829d1b51794289c3755d2474dcfa698",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Unsupervised image-to-image architectures",
+    "research_question": "A new open resource for this translation task",
+    "motivation": "to translate histological estimates of collagen content into a predictive model of liver fibrosis",
+    "conclusion": "A systematic comparison of epistemic uncertainty across unsupervised stain-to-stain architectures",
+    "key_insight": "GAN-based and diffusion-based",
+    "contributions": "A systematic comparison of epistemic uncertainty across unsupervised stain-to-stain architectures",
+    "methodology": "GAN-based and diffusion-based",
+    "key_findings": "A systematic comparison of epistemic uncertainty across unsupervised stain-to-stain architectures"
+  }
+}

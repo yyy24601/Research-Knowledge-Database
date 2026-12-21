@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2603.08199",
+  "doi": null,
+  "title": "Fusion-Poly: A Polyhedral Framework Based on Spatial-Temporal Fusion for 3D Multi-Object Tracking",
+  "year": 2026,
+  "venue": "IROS",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "58e75de4eb3145a9c5a5d908",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2603.08199v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.08199v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.08199",
+  "source_sha256": "a3364f440d21bc09eef88585017cd4657dfcf14ad4ac1bfa10bcbb7b60d7a5c3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A spatial-temporal fusion framework for 3D MOT",
+    "motivation": "to improve trajectory consistency and tracking reliability",
+    "novelty": "Fusion-Poly achieves 76.5% AMOTA",
+    "conclusion": "Fusion-Poly achieves 76.5% AMOTA",
+    "key_findings": "Fusion-Poly achieves 76.5% AMOTA"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.15579",
+  "doi": null,
+  "title": "TVRN: Invertible Neural Networks for Compression-Aware Temporal Video Rescaling",
+  "year": 2026,
+  "venue": "IEEE Transactions on Image Processing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "51fd590225b2b4796c889669",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2605.15579v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.15579v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.15579",
+  "source_sha256": "0254e7df1683e5258b9fd5ad376a1821ccc4c3110615a9270db7a4f7ffbbc09f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve compression quality under industrial video compression settings"
+  }
+}

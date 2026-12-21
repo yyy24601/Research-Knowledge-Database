@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2610.37309",
+  "doi": "10.1109/tip.2026.3726353",
+  "title": "MvT: Event-based Multi-view Projection for Multiple Object Tracking",
+  "year": 2026,
+  "venue": "IEEE Transactions on Image Processing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "55f538f7e5c9a3bc4f6c2117",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2610.37309v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.37309v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.37309",
+  "source_sha256": "57766eacb7b9c08e08a26e64bf5b442987583f4c30b6d85d0ba118ba890b60e0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Multiple Object Tracking (MOT)",
+    "motivation": "to solve tracking ambiguities in a single view",
+    "conclusion": "Multi-view Tracking (MvT) is a multi-view pipeline, Multi-view Tracking (MvT)",
+    "research_gap": "asynchronous event output often requires specialized methods",
+    "key_findings": "Multi-view Tracking (MvT)"
+  }
+}

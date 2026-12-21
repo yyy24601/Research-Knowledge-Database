@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2605.25916",
+  "doi": null,
+  "title": "Joint Optimization of Training and Inference in Federated Edge Learning via Constrained Multi-Objective Deep Reinforcement Learning",
+  "year": 2026,
+  "venue": "IEEE Transactions on Mobile Computing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "gradient-conflict",
+    "online-learning"
+  ],
+  "paper_id": "519d9c2a40459c4799bd0741",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2605.25916v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.25916v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.25916",
+  "source_sha256": "b6f6c58f0f9f70fc7941b1f02148c6d1441a3845dd6142a6ae7d0b0ab386d1d1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a multi-objective Markov decision process for federated training and inference on resource-constrained edge devices.",
+    "research_problem": "A multi-objective optimization framework for federated training and inference on resource-constrained edge devices.",
+    "motivation": "A multi-objective optimization framework for federated training and inference on resource-constrained edge devices.",
+    "conclusion": "We propose a multi-objective Markov decision process to optimize federated training and inference on resource-constrained edge devices.",
+    "research_gap": "A multi-objective optimization framework for federated training and inference on resource-constrained edge devices.",
+    "key_insight": "A multi-objective optimization framework for federated training and inference on resource-constrained edge devices.",
+    "contributions": "A multi-objective optimization framework for federated training and inference on resource-constrained edge devices",
+    "methodology": "A multi-objective Markov decision process",
+    "key_findings": "We propose a multi-objective Markov decision process for federated training and inference on resource-constrained edge devices."
+  }
+}

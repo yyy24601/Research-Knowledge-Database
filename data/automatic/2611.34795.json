@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2611.34795",
+  "doi": null,
+  "title": "CIRKDV2: Cross-Image Relational Knowledge Distillation with Contextual Modeling for Efficient Semantic Segmentation",
+  "year": 2026,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "50d280640b4708c4b59aa851",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2611.34795v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.34795v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.34795",
+  "source_sha256": "c8d8a253a36d1663c20246e90b95f69be7213c4944c95ce42c877393166e1e48",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new knowledge distillation method for semantic segmentation.",
+    "research_problem": "Cross-Image Relational KD V2",
+    "research_question": "A new knowledge distillation method for semantic segmentation",
+    "motivation": "to improve knowledge distillation",
+    "novelty": "Cross-Image Relational KD V2",
+    "conclusion": "Cross-Image Relational KD V2",
+    "research_gap": "Cross-Image Relational KD V2",
+    "key_insight": "Cross-Image Relational KD V2",
+    "contributions": "Cross-Image Relational KD V2",
+    "methodology": "Cross-Image Relational KD V2",
+    "key_findings": "Cross-Image Relational KD V2"
+  }
+}

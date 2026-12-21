@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2601.13133",
+  "doi": null,
+  "title": "CLIP-Guided Adaptable Self-Supervised Learning for Human-Centric Visual Tasks",
+  "year": 2026,
+  "venue": "IEEE Transactions on Multimedia",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "expert-routing",
+    "representation-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "548a6f6382f9ddafa8a4abd3",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2601.13133v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.13133v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.13133",
+  "source_sha256": "f513a396c9254b8c3fb4fe22692c0783cbe97e567649ff129efda8d4bfa16d71",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "CLASP is a novel framework for unsupervised pre-training in human-centric visual tasks.",
+    "motivation": "to advance the field of human-centric visual analysis",
+    "novelty": "CLASP consistently outperforms existing unsupervised pre-training methods",
+    "conclusion": "CLASP consistently outperforms existing unsupervised pre-training methods",
+    "key_findings": "CLASP consistently outperforms existing unsupervised pre-training methods"
+  }
+}

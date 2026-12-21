@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2509.22393",
+  "doi": null,
+  "title": "Text Adversarial Attacks with Dynamic Outputs",
+  "year": 2026,
+  "venue": "IEEE Transactions on Information Forensics and Security",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "611865cf384483f65b88b2ea",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2509.22393v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.22393v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.22393",
+  "source_sha256": "cc8b11b80285657d3370c492adaffda59a435d704f8bb453bb3dc13e280cee5c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel attack strategy for static output scenarios, which deviate most from the model's coarse-grained labels.",
+    "research_problem": "Textual Dynamic Outputs Attack",
+    "motivation": "To improve attack effectiveness",
+    "conclusion": "We extend the TDOA framework to generative settings",
+    "key_insight": "Textual Dynamic Outputs Attack",
+    "contributions": "Textual Dynamic Outputs Attack",
+    "methodology": "Textual Dynamic Outputs Attack"
+  }
+}

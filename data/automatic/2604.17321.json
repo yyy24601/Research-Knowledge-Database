@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2604.17321",
+  "doi": null,
+  "title": "R-FLoRA: Residual-Statistic-Gated Low-Rank Adaptation for Single-Image Face Morphing Attack Detection",
+  "year": 2026,
+  "venue": "IEEE Transactions on Information Forensics and Security",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "5bc2492f15928e6fa1493b70",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2604.17321v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.17321v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.17321",
+  "source_sha256": "ca5e8a11e803e6622c3151f066161035e563c2566a6d5142a298ebaed38a403b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A new Single-Image Face Morphing Attack Detection framework",
+    "research_question": "A new Single-Image Face Morphing Attack Detection framework",
+    "motivation": "A new Single-Image Face Morphing Attack Detection framework",
+    "research_gap": "A new Single-Image Face Morphing Attack Detection framework",
+    "key_insight": "A new Single-Image Face Morphing Attack Detection framework",
+    "contributions": "A new Single-Image Face Morphing Attack Detection framework",
+    "methodology": "A new Single-Image Face Morphing Attack Detection framework",
+    "key_findings": "A new Single-Image Face Morphing Attack Detection framework"
+  }
+}

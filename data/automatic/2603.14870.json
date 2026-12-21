@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.14870",
+  "doi": "10.1093/bioinformatics/btag076",
+  "title": "IgPose: A Generative Data-Augmented Pipeline for Robust Immunoglobulin-Antigen Binding Prediction",
+  "year": 2026,
+  "venue": "Bioinformatics",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "4f5c8907b5185d2ffbcffc21",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2603.14870v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.14870v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.14870",
+  "source_sha256": "1621036966ec48668969daa01be02eb04697e00aeb21372a2ddd3d008d887da1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to provide accurate pose discrimination and ranking"
+  }
+}

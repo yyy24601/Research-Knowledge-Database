@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2512.19983",
+  "doi": null,
+  "title": "IGDMRec: Behavior Conditioned Item Graph Diffusion for Multimodal Recommendation",
+  "year": 2026,
+  "venue": "IEEE Transactions on Multimedia",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "631d1564a79867e339cfd1b4",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2512.19983v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.19983v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.19983",
+  "source_sha256": "c1db4328b5714806b719ec5c8224ed2f7a24ca19fc234f572d2765f9ad2fa658",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Item Graph Diffusion for Multimodal Recommendation",
+    "research_question": "Item Graph Diffusion for Multimodal Recommendation",
+    "conclusion": "We propose Item Graph Diffusion for Multimodal Recommendation (IGDMRec)",
+    "key_insight": "Item Graph Diffusion for Multimodal Recommendation",
+    "contributions": "Item Graph Diffusion for Multimodal Recommendation",
+    "methodology": "Item Graph Diffusion for Multimodal Recommendation",
+    "key_findings": "We propose Item Graph Diffusion for Multimodal Recommendation (IGDMRec)"
+  }
+}

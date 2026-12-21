@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.12051",
+  "doi": null,
+  "title": "A Unified Masked Jigsaw Puzzle Framework for Vision and Language Models",
+  "year": 2026,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "58a8aedf769de8f809962267",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2601.12051v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.12051v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.12051",
+  "source_sha256": "38106ec4782086f806b61fa6e364f0e4b03509ab004ff2c82f55916e4249390d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Masked Jigsaw Puzzle (MJP) is a framework for federated learning in Transformer."
+  }
+}

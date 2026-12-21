@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.08958",
+  "doi": null,
+  "title": "Formation-Aware Adaptive Conformalized Perception for Safe Leader-Follower Multi-Robot Systems",
+  "year": 2026,
+  "venue": "IROS",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "523e166b15d494272ff9bd92",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2603.08958v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.08958v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.08958",
+  "source_sha256": "c10f954f4f71091a5f5bbfe7f0c82435b39b5bda80e273ca45e28376cc09f99f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To enforce visibility while maintaining feasibility and tracking performance"
+  }
+}

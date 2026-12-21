@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2608.24374",
+  "doi": "10.21437/interspeech.2026-1110",
+  "title": "CoSTALA: Compositional Spatio-Temporal Audio-Language Alignment via Multi-Grain Hierarchical Contrastive Learning",
+  "year": 2026,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "60a5d8bfac64101c31b90a71",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2608.24374v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.24374v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.24374",
+  "source_sha256": "57660d6fdfa1ec24e35f6cfab88a0690f9a068e6fcf917bf720f0ee47b7631b4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "CoSTALA is a novel training paradigm for spatial audio understanding.",
+    "motivation": "To overcome existing limitations",
+    "conclusion": "CoSTALA significantly establishes a powerful new framework for spatio-temporal audio understanding"
+  }
+}

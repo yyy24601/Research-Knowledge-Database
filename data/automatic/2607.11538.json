@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2607.11538",
+  "doi": null,
+  "title": "Evidence Subspace Projection: Measuring How Much Evidence Explains Deepfake Detection in Self-Supervised Speech Models",
+  "year": 2026,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "5d7bb0d0db34ee4473f28b99",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2607.11538v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.11538v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.11538",
+  "source_sha256": "eab22449de5ecb86ae4f9dfd66aa9c888c0155a42fda73ef028481ac13058530",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To address this gap"
+  }
+}

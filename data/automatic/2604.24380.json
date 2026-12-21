@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2604.24380",
+  "doi": null,
+  "title": "Structural Pruning of Large Vision Language Models: A Comprehensive Study on Pruning Dynamics, Recovery, and Data Efficiency",
+  "year": 2026,
+  "venue": "International Journal of Computer Vision",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "5ca8cd1ac146526d296fabac",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2604.24380v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.24380v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.24380",
+  "source_sha256": "31c35f453d11c8c6c591d5137f7b328b0f2899c6072aa51a11744f446d874370",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to compress existing large vision language models without extensive computational resources or sufficient data",
+    "novelty": "The technique of pruning existing large vision language models is a complementary route to parameter reduction.",
+    "research_gap": "supervised finetuning and hidden-state distillation",
+    "methodology": "layerwise and widthwise pruning"
+  }
+}

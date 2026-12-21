@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2610.36337",
+  "doi": null,
+  "title": "CRLoMTL: Conflict-Resolution through Low-rank matrices for Multi-Task Learning",
+  "year": 2026,
+  "venue": "BMVC",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "multi-task-learning",
+    "transfer-learning"
+  ],
+  "paper_id": "59a27d829ec00e7c4f3e1d7c",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2610.36337v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.36337v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.36337",
+  "source_sha256": "8549e499edb3074dad32e830f1b81a2707647fffeea12e08e80522b32df5ee21",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Conflict-Resolution through Low-Rank Matrices for Multi-Task Learning",
+    "contributions": "Conflict-Resolution through Low-Rank Matrices for Multi-Task Learning"
+  }
+}

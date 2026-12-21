@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2611.02685",
+  "doi": null,
+  "title": "Geometry-Constrained Dynamic Hypergraph Convolutional Network with Contrastive Score Refinement for Skeleton-Based Action Recognition",
+  "year": 2026,
+  "venue": "BMVC",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "4ce768394a326ed6ae06ec55",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2611.02685v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.02685v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.02685",
+  "source_sha256": "e7d911c90b8bac69db60c1bf909100d0ca987ce3cac022921a40e0427a049dc6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve skeleton-based action recognition",
+    "conclusion": "DyGCN achieves state-of-the-art performance on widely used benchmarks",
+    "key_findings": "DyGCN achieves state-of-the-art performance on widely used benchmarks"
+  }
+}

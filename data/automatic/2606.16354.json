@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2606.16354",
+  "doi": null,
+  "title": "GraphBEV++: Multi-Modal Feature Alignment for Autonomous Driving",
+  "year": 2026,
+  "venue": "International Journal of Computer Vision",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "4fd0b690b52798fa781d64c0",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2606.16354v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.16354v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.16354",
+  "source_sha256": "44bc55d81c1537cb90a2009899b0df4d8974559b235a6eb14886574e714d47c7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A robust multi-modal fusion framework",
+    "novelty": "GraphBEV++ effectively alleviates misalignment issues in end-to-end autonomous driving",
+    "conclusion": "GraphBEV++ effectively alleviates misalignment issues in end-to-end autonomous driving",
+    "contributions": "GraphBEV++ effectively alleviates misalignment issues in autonomous driving",
+    "key_findings": "GraphBEV++ effectively alleviates misalignment issues in end-to-end autonomous driving"
+  }
+}

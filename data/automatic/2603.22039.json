@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2603.22039",
+  "doi": null,
+  "title": "RAFL: Generalizable Sim-to-Real of Soft Robots with Residual Acceleration Field Learning",
+  "year": 2026,
+  "venue": "IROS",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "5da74809427b99da959cec8e",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2603.22039v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.22039v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.22039",
+  "source_sha256": "a5e975502f0034a57238e1fbcc2d2848ac4821abc67640ebcafc4e3180e4440b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A transferable element-level corrective dynamics field for a differentiable simulator.",
+    "research_problem": "A transferable element-level corrective dynamics field",
+    "research_question": "A transferable element-level corrective dynamics field",
+    "motivation": "A transferable, element-level corrective dynamics field",
+    "novelty": "A transferable element-level corrective dynamics field",
+    "research_gap": "A transferable element-level corrective dynamics field",
+    "key_insight": "A transferable element-level corrective dynamics field",
+    "contributions": "Recurrent acceleration field learning",
+    "methodology": "A transferable element-level corrective dynamics field",
+    "key_findings": "A transferable element-level corrective dynamics field"
+  }
+}

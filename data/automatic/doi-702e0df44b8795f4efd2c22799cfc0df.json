@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1145/3872431",
+  "title": "Target-Aware Data Augmentation (TADA) for Cross-Project Defect Prediction",
+  "year": 2026,
+  "venue": "ACM Transactions on Software Engineering and Methodology",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "54e3a2feb5be6a697635a70b",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://doi.org/10.1145/3872431",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1145/3872431",
+  "source_provider": "crossref",
+  "source_identifier": "10.1145/3872431",
+  "source_sha256": "5a7c56ce02d0a2096316c8fe20e740a9f457bdea78067747db957f2e20b26d97",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "TargetAware Data Augmentation (TADA) is a modelagnostic framework that optimizes class balance and distribution alignment.",
+    "motivation": "TargetAware Data Augmentation (TADA) is a modelagnostic framework jointly optimizing class balance and distribution alignment.",
+    "novelty": "TargetAware Data Augmentation (TADA) provides a scalable, robust, interpretable augmentation paradigm for practical CrossProject Defect Prediction.",
+    "conclusion": "TargetAware Data Augmentation (TADA) is a modelagnostic framework jointly optimizing class balance and distribution alignment.",
+    "key_findings": "TargetAware Data Augmentation (TADA)"
+  }
+}

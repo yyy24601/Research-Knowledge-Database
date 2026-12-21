@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.18585",
+  "doi": null,
+  "title": "GimmBO: Interactive Generative Image Model Merging via Bayesian Optimization",
+  "year": 2026,
+  "venue": "ACM Transactions on Graphics",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "58a1f1bf5826f42cb5430836",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2601.18585v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.18585v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.18585",
+  "source_sha256": "627c794ee8ddfd59bc116e66e136aaa5db7006eb905374cfbb3e13b1045083e4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to explore adapter merging for image generation",
+    "research_gap": "Scaling poorly and making weight selection difficult",
+    "key_findings": "Improves sampling efficiency and convergence in high-dimensional spaces"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2606.21100",
+  "doi": null,
+  "title": "Factor-Aware Mixture-of-Experts with Pretrained Encoder for Combinatorial Generalization",
+  "year": 2026,
+  "venue": "IROS",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "4fa8907155df53bbd63a98c5",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2606.21100v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.21100v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.21100",
+  "source_sha256": "8f800b6d70d451f0c8ee35f9cc1b607780d702bdac5b43b264a95efe29317210",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "FAME outperforms diffusion policy baselines by 34%",
+    "conclusion": "FAME achieves a 35% improvement in generalization under real-world variations",
+    "key_findings": "FAME outperforms diffusion policy baselines by 34%"
+  }
+}

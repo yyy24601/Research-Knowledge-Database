@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.09556",
+  "doi": "10.21437/interspeech.2026-759",
+  "title": "ALARM: Audio-Language Alignment for Reasoning Models",
+  "year": 2026,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "59441dfcaf996642970a02cb",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2603.09556v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.09556v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.09556",
+  "source_sha256": "6bf503b0dccc399e625071fb0fd9e49e598f175af61ac2677d86b34379dec87a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "ALMs with audio-understanding"
+  }
+}

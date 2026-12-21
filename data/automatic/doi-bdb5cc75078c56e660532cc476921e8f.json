@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.3390/ai7120533",
+  "title": "Neural Decoding of Imagined Speech from Scalp EEG: A Review of Deep Learning Architectures, Datasets, and Open Challenges",
+  "year": 2026,
+  "venue": "AI",
+  "ccf": "A",
+  "icore": "Australasian B",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "5faa1557f54b9ad94a701dd3",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://doi.org/10.3390/ai7120533",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.3390/ai7120533",
+  "source_provider": "crossref",
+  "source_identifier": "10.3390/ai7120533",
+  "source_sha256": "ec1f2aeda94939f545510232dbaa5216d730370d67be3c06db49c1b72be86344",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A narrative review of neural architectures and evaluation practice in electroencephalography.",
+    "research_problem": "Neural decoding of imagined speech from brain activity",
+    "research_question": "A structured narrative review of neural architectures and evaluation practice",
+    "motivation": "A structured narrative review of neural architectures and evaluation practice.",
+    "novelty": "A structured narrative review of neural architectures and evaluation practice.",
+    "conclusion": "A structured narrative review of neural architectures and evaluation practice.",
+    "key_insight": "Neural decoding of imagined speech from brain activity",
+    "contributions": "A structured narrative review of neural architectures and evaluation practice",
+    "methodology": "A structured narrative review of neural architectures and evaluation practice."
+  }
+}

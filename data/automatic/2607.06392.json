@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2607.06392",
+  "doi": null,
+  "title": "InsideSSL: Understanding Self-Supervised Speech Representations using a Model-Centric Perspective",
+  "year": 2026,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "564d58f32064333648398b4d",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2607.06392v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.06392v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.06392",
+  "source_sha256": "6c29fb716a96826c7d3d2f530795215175e9e38da705b48718e0cb106c8ea33a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A model-centric framework for self-supervised learning",
+    "motivation": "To address the internal layer-wise dynamics of self-supervised learning models",
+    "novelty": "A model-centric framework for self-supervised learning",
+    "conclusion": "We propose a two-part model-centric framework called InsideSSL",
+    "key_findings": "A model-centric framework for self-supervised learning"
+  }
+}
