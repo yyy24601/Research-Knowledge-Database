@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2010.04647",
+  "doi": null,
+  "title": "Learning Invariant Representations and Risks for Semi-supervised Domain Adaptation",
+  "year": 2021,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "c123e04c009794140d0e7c76",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2010.04647v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2010.04647v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2010.04647",
+  "source_sha256": "4036be8c3094130c8f841faa0628d19b95fcb52ac4b3c52da133b09fad40043a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a finite sample bound for both classification and regression tasks under semi-supervised domain adaptation.",
+    "motivation": "to achieve target generalization"
+  }
+}

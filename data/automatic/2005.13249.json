@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2005.13249",
+  "doi": null,
+  "title": "CLOCS: Contrastive Learning of Cardiac Signals Across Space, Time, and Patients",
+  "year": 2021,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "a64e3895999ac1e1deaf3fb2",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2005.13249v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2005.13249v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2005.13249",
+  "source_sha256": "b9b85ec7e3907524a673aaa7c5f2d38598181856307dd82dde19e951d9725760",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the quality of healthcare"
+  }
+}

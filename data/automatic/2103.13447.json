@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2103.13447",
+  "doi": null,
+  "title": "DRANet: Disentangling Representation and Adaptation Networks for Unsupervised Cross-Domain Adaptation",
+  "year": 2021,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "a230894078afbad8b5fa1cc0",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2103.13447v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2103.13447v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2103.13447",
+  "source_sha256": "5552bc51bb9152973f29872dfe354c68ea53862ffb21cdc93b0bcb0d91ed5898",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "DRANet preserves the distinctiveness of each domain's characteristics"
+  }
+}

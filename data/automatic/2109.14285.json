@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2109.14285",
+  "doi": null,
+  "title": "Be Confident! Towards Trustworthy Graph Neural Networks via Confidence Calibration",
+  "year": 2021,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "aa840619293bf670b09668ce",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2109.14285v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2109.14285v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2109.14285",
+  "source_sha256": "07cd35c76e382fa8be0de1356695a8b812a08126487c07409555304d7f0e4925",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a topology-aware post-hoc calibration function for graph neural networks to learn the calibration function."
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2103.13575",
+  "doi": null,
+  "title": "MetaAlign: Coordinating Domain Alignment and Classification for Unsupervised Domain Adaptation",
+  "year": 2021,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "b1280ecaa191ececb24ca79d",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2103.13575v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2103.13575v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2103.13575",
+  "source_sha256": "b2f4e2dc5c4d879bbe415df34bfa2ac4668bb7d9a19c789f4762bf77257bbf5f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to alleviate the effect of domain shift",
+    "conclusion": "MetaAlign helps achieve the state-of-the-art performance"
+  }
+}

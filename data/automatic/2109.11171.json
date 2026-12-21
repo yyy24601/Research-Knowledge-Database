@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2109.11171",
+  "doi": null,
+  "title": "Zero-Shot Information Extraction as a Unified Text-to-Triple Translation",
+  "year": 2021,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "e3e4a7cbfacfeda8d0083001",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2109.11171v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2109.11171v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2109.11171",
+  "source_sha256": "36938c35d1c455e866a9d6824b389af169df96baee580aa1c863cd6edca9de8e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We study the zero-shot transfer of this framework to downstream tasks.",
+    "motivation": "To improve the accuracy of information extraction tasks",
+    "novelty": "We study the zero-shot transfer of our framework to downstream tasks.",
+    "conclusion": "We study the zero-shot transfer of our framework to downstream tasks.",
+    "contributions": "Zero-shot translation of information extraction tasks",
+    "methodology": "A text-to-triple translation framework",
+    "key_findings": "We study the zero-shot transfer of our framework to downstream tasks."
+  }
+}

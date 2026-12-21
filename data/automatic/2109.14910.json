@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2109.14910",
+  "doi": null,
+  "title": "CrossCLR: Cross-modal Contrastive Learning For Multi-modal Video Representations",
+  "year": 2021,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "a317645bd63bdb3234af5b69",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2109.14910v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2109.14910v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2109.14910",
+  "source_sha256": "908a169da029d2e2c385457200376af578946a12b65e224c949290ab169e94e5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "CrossCLR is a novel method for learning cross-modal embeddings for video and text.",
+    "motivation": "to learn better cross-modal embeddings",
+    "conclusion": "CrossCLR improves the quality of the learned embeddings"
+  }
+}

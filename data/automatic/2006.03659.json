@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2006.03659",
+  "doi": null,
+  "title": "DeCLUTR: Deep Contrastive Learning for Unsupervised Textual Representations",
+  "year": 2021,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "metric-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "d9724607dca9c2e8918a9f15",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2006.03659v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2006.03659v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2006.03659",
+  "source_sha256": "8220fc4061e429494ba8a50d0bfa390b6abe96249b8c10d6c9a2e627ef4c0dea",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "DeCLUTR: Deep Contrastive Learning for Unsupervised Textual Representations",
+    "research_question": "We present DeCLUTR: Deep Contrastive Learning for Unsupervised Textual Representations.",
+    "novelty": "We propose DeCLUTR: Deep Contrastive Learning for Unsupervised Textual Representations.",
+    "conclusion": "We present DeCLUTR: Deep Contrastive Learning for Unsupervised Textual Representations.",
+    "key_insight": "We propose DeCLUTR: Deep Contrastive Learning for Unsupervised Textual Representations.",
+    "contributions": "DeCLUTR: Deep Contrastive Learning for Unsupervised Textual Representations",
+    "methodology": "DeCLUTR: Deep Contrastive Learning for Unsupervised Textual Representations"
+  }
+}

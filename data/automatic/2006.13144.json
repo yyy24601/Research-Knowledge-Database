@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2006.13144",
+  "doi": null,
+  "title": "Calibrated Adversarial Refinement for Stochastic Semantic Segmentation",
+  "year": 2021,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "a65c7e186528680806a27824",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2006.13144v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2006.13144v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2006.13144",
+  "source_sha256": "38ba33f824bfdb3ba210c088c31260e8a2697b24ee1eda9631c99384cef26a69",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel two-stage, cascaded approach for calibrated adversarial refinement",
+    "research_question": "A novel two-stage, cascaded approach for calibrated adversarial refinement",
+    "motivation": "to learn a calibrated predictive distribution over semantic maps",
+    "novelty": "A novel two-stage, cascaded approach for calibrated adversarial refinement",
+    "research_gap": "A novel two-stage, cascaded approach for calibrated adversarial refinement",
+    "key_insight": "A novel two-stage, cascaded approach for calibrated adversarial refinement",
+    "contributions": "A novel two-stage, cascaded approach for calibrated adversarial refinement",
+    "key_findings": "A novel two-stage, cascaded approach for calibrated adversarial refinement"
+  }
+}

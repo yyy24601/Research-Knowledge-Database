@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2104.13874",
+  "doi": null,
+  "title": "Exploring Relational Context for Multi-Task Dense Prediction",
+  "year": 2021,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "b0d850a8c38cf3c299f67c91",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2104.13874v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2104.13874v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2104.13874",
+  "source_sha256": "c6c6ea2d9beaecbc2fb4e9eba8c54bf22056ec8b7866f9953af58c2535930365",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an adaptive task-relational context module that can be used as a drop-in refinement module for any multi-task architecture.",
+    "research_problem": "A multi-task environment for dense prediction tasks",
+    "motivation": "Aim to improve model performance on a single downstream task",
+    "novelty": "A new multi-task context-relational context module",
+    "research_gap": "A neural architecture search module for multi-task refinement",
+    "key_insight": "Adaptive Task-Relational Context",
+    "contributions": "Adaptive Task-Relational Context",
+    "methodology": "Adaptive Task-Relational Context (ATRC) module"
+  }
+}

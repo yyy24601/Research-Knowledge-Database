@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2110.04514",
+  "doi": null,
+  "title": "Towards Open-World Feature Extrapolation: An Inductive Graph Learning Approach",
+  "year": 2021,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "ab76f4c3d7a358742ad3d34a",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2110.04514v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2110.04514v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2110.04514",
+  "source_sha256": "6b98f5d87a7ffcfabf811c23b1aa671c11599df1d8247a866d898fa4d5f05d14",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new learning paradigm with graph representation and learning to address the open-world feature extrapolation problem.",
+    "research_problem": "A new learning paradigm with graph representation and learning",
+    "motivation": "A new learning paradigm with graph representation and learning",
+    "novelty": "We propose a new learning paradigm with graph representation and learning.",
+    "conclusion": "We propose a new learning paradigm with graph representation and learning.",
+    "key_insight": "A new learning paradigm with graph representation and learning",
+    "contributions": "We propose a new learning paradigm with graph representation and learning",
+    "methodology": "A new learning paradigm with graph representation and learning",
+    "key_findings": "We propose a new learning paradigm with graph representation and learning"
+  }
+}

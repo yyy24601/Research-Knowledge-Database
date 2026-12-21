@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2108.08770",
+  "doi": null,
+  "title": "Learning-to-learn non-convex piecewise-Lipschitz functions",
+  "year": 2021,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "dad9eef948abc413ee7edeca",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2108.08770v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2108.08770v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2108.08770",
+  "source_sha256": "462bf6a2d996357489b5bf23f64d424a892c25342f80faf08f50f7d368668ea9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "A meta-learning procedure that learns both the initialization and step-size of the algorithm from multiple online learning tasks."
+  }
+}

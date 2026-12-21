@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2103.04705",
+  "doi": null,
+  "title": "Semi-supervised Domain Adaptation based on Dual-level Domain Mixing for Semantic Segmentation",
+  "year": 2021,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "cd331bd1364834fa87974770",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2103.04705v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2103.04705v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2103.04705",
+  "source_sha256": "cc4f0ab0d7d4fa5a9c6d36cb4c73e7eaba46ce2e66cd5e8f88c402cdf3aa87f5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel framework based on dual-level domain mixing is proposed to address the task of semi-supervised domain adaptation.",
+    "research_problem": "A novel framework based on dual-level domain mixing",
+    "research_question": "A novel framework based on dual-level domain mixing",
+    "motivation": "to address the task of semi-supervised domain adaptation",
+    "novelty": "A novel framework based on dual-level domain mixing is proposed.",
+    "conclusion": "A novel framework based on dual-level domain mixing is proposed.",
+    "research_gap": "A novel framework based on dual-level domain mixing is proposed.",
+    "key_insight": "Dual-level domain mixing",
+    "contributions": "A novel framework based on dual-level domain mixing",
+    "methodology": "A novel framework based on dual-level domain mixing",
+    "key_findings": "A novel framework based on dual-level domain mixing is proposed"
+  }
+}
