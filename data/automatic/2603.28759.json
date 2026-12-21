@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.28759",
+  "doi": null,
+  "title": "FlowIt: Global Matching via Hierarchical Transformers and Optimal Transport for Optical Flow",
+  "year": 2026,
+  "venue": "BMVC",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "89ac861aec20fc3ad5bfb555",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2603.28759v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.28759v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.28759",
+  "source_sha256": "3edaad33b614b1993fbe4ae219fbc72b6a901b70cd9b840d42b844a317f7b98f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "FlowIt combines global matching with confidence and occlusion-guided refinement"
+  }
+}

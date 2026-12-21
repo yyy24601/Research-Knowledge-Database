@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2606.29450",
+  "doi": null,
+  "title": "VeRe-Flow: Guiding Flow Matching toward Clean Speech via Velocity Contrastive Regularization and Representation Alignment for Noise-Robust Bandwidth Expansion",
+  "year": 2026,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "7a8850a7b08771b940acaf1d",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2606.29450v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.29450v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.29450",
+  "source_sha256": "fd0bbb924bcc9620d376d3f4a4cd09407cddfd9ca696cc7b79daa7779ef25905",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A clean-guided flow matching framework",
+    "research_question": "A clean-guided flow matching framework",
+    "motivation": "To improve speech generation"
+  }
+}

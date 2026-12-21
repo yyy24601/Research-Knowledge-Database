@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2609.00981",
+  "doi": null,
+  "title": "Prior-Guided Implicit Neural Representations for Single-Subject Diffusion MRI Super-Resolution",
+  "year": 2026,
+  "venue": "BMVC",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "75c1c5fce436a017d35eaba2",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2609.00981v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.00981v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.00981",
+  "source_sha256": "edb7aa24fd44a1069af6e2d0369c531ab7a2e07a0e807cb627465f786daf83ef",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve image quality"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.04859",
+  "doi": null,
+  "title": "Osmosis Distillation: Model Hijacking with the Fewest Samples",
+  "year": 2026,
+  "venue": "IEEE Transactions on Dependable and Secure Computing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "8943477d284fd31355b0f9c7",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2603.04859v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.04859v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.04859",
+  "source_sha256": "564690b41f9e144017c764b850b3fe5dca33b528057b96f87998aa44cb9a5723",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To reveal a non-negligible security threat"
+  }
+}

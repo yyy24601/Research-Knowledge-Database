@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1145/3780095",
+  "title": "Multi-Agent AI Framework for Threat Mitigation and Resilience in Machine Learning Systems",
+  "year": 2026,
+  "venue": "ACM Transactions on Software Engineering and Methodology",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "71685f8a77a6572c108b44db",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://doi.org/10.1145/3780095",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1145/3780095",
+  "source_provider": "crossref",
+  "source_identifier": "10.1145/3780095",
+  "source_sha256": "b87d9cc04b84b78f2cf54a7289d4c0cf7b04ab9fe262b158fd097e0aa943436b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A multi-agent reasoning system with enhanced RAG analyzes 93 distinct threats from over 300 scientific articles using evidence-grounded reasoning.",
+    "motivation": "to characterize modern ML security risks",
+    "novelty": "ML-specific threat modeling",
+    "research_gap": "ML-specific threat modeling",
+    "key_insight": "ML-aware security mechanisms",
+    "methodology": "A multi-agent reasoning system with enhanced RAG",
+    "key_findings": "ML-specific threat modeling"
+  }
+}

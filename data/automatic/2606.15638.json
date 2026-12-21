@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2606.15638",
+  "doi": "10.21437/interspeech.2026-1522",
+  "title": "MambAdapter: Lightweight Mamba-Based Adapters for Parameter-Efficient Transfer Learning in Speech and Audio",
+  "year": 2026,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "transfer-learning"
+  ],
+  "paper_id": "73508ecd01fa412e9957a379",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2606.15638v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.15638v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.15638",
+  "source_sha256": "92b77ec35e0260da605ce3d664b87f2b3d20facdb27e8947d38ba320f81fc6b3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Parameter-efficient transfer learning"
+  }
+}

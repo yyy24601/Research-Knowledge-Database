@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2611.07718",
+  "doi": null,
+  "title": "Multimodal Information Interactions Bottleneck for Multimodal Self-Supervised Learning",
+  "year": 2026,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "information-theory",
+    "self-supervised-learning"
+  ],
+  "paper_id": "6f42dac2f570a63a2bdbad63",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2611.07718v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.07718v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.07718",
+  "source_sha256": "dec5ba78ac597561d63cb2aa9634a205ac7c12129f59ee7d28447fb2c2e21cdc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Multimodal Self-supervised Learning",
+    "research_question": "We propose the Multimodal Information Interactions Bottleneck (MIIB)",
+    "motivation": "to improve multimodal self-supervised learning",
+    "novelty": "MIIB effectively captures complex cross-modal interactions while suppressing superfluous information",
+    "conclusion": "We propose the Multimodal Information Interactions Bottleneck (MIIB)",
+    "key_insight": "Multimodal Information Interactions Bottleneck",
+    "contributions": "Multimodal Information Interactions Bottleneck",
+    "key_findings": "MIIB effectively captures complex cross-modal interactions while suppressing superfluous information"
+  }
+}

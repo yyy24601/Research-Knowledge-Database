@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2608.17865",
+  "doi": null,
+  "title": "ESR-HGNN: Eliminating Semantic Redundancy for Efficient Mini-batch HGNN Inference",
+  "year": 2026,
+  "venue": "IEEE Transactions on Parallel and Distributed Systems",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "8458bc7dfba75187a98af426",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2608.17865v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.17865v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.17865",
+  "source_sha256": "58a8d13f22f628e1bae37320aeb01d24abfbf200ce1c759eb518765b69be405b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "metapath-based mini-batch sampling",
+    "motivation": "A redundancy-aware HGNN sampling paradigm",
+    "methodology": "metapath-based mini-batch sampling"
+  }
+}

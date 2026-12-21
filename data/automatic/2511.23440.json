@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2511.23440",
+  "doi": "10.1145/3860053",
+  "title": "Accelerated Execution of Bayesian Neural Networks using a Single Probabilistic Forward Pass and Code Generation",
+  "year": 2026,
+  "venue": "ACM Transactions on Architecture and Code Optimization",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "7a777fe43343e0ab2d486749",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2511.23440v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.23440v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.23440",
+  "source_sha256": "abd34289ce07c517f9c4cf74f08c1d21d65088e76b4497be9cec4826a970219d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Bayesian neural network with a Probabilistic Forward Pass for Detection of Out-of-domain Data",
+    "motivation": "A pipeline for training, compiling, optimizing, and deploying Probabilistic Forward Pass-based Bayesian neural networks on embedded ARM CPUs",
+    "novelty": "A novel Bayesian neural network with a Gaussian-propagating operator",
+    "methodology": "A pipeline for training, compiling, optimizing, and deploying Probabilistic Forward Pass-based Bayesian neural networks on embedded ARM CPUs",
+    "key_findings": "A pipeline for training, compiling, optimizing, and deploying Probabilistic Forward Pass-based Bayesian neural networks on embedded ARM CPUs"
+  }
+}

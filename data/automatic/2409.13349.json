@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2409.13349",
+  "doi": null,
+  "title": "ID-Guard: A Universal Framework for Combating Facial Manipulation via Breaking Identification",
+  "year": 2026,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "multi-task-learning",
+    "transferability-estimation"
+  ],
+  "paper_id": "8dd0d4e2d3e4c7606ffbe06f",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2409.13349v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.13349v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.13349",
+  "source_sha256": "b3b89acf83435a2ba6082d30b71d73940a4c0b57afddfb7815ca3c0d378d2263",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To prevent facial manipulation",
+    "conclusion": "We propose a universal framework for combating facial manipulation",
+    "research_gap": "Identifiable features in manipulated faces"
+  }
+}

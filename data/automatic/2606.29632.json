@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2606.29632",
+  "doi": null,
+  "title": "VIB-AVSR: Variational Information Bottleneck for Noise-Robust LLM-Based Audio-Visual Speech Recognition",
+  "year": 2026,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "82c284da0d2719b81b07661b",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2606.29632v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.29632v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.29632",
+  "source_sha256": "a6534f760a8bc5e6ee0eaeb00a95833d12d05354b8e2ef98987b92426766de50",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_findings": "VIB-AVSR reduces degradation under noisy conditions"
+  }
+}

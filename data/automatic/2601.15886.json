@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.15886",
+  "doi": null,
+  "title": "PhageMind: Generalized Strain-level Phage Host Range Prediction via Meta-learning",
+  "year": 2026,
+  "venue": "Bioinformatics",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "7a3d8047af40d1bbe7440ae3",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2601.15886v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.15886v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.15886",
+  "source_sha256": "52610300bf7a12f870c8483c0ccf8cf34c703391f099fbf75d9f46eed5dfc213",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "PhageMind is a learning framework that enables efficient transfer of knowledge across bacterial genera.",
+    "novelty": "PhageMind achieves high prediction accuracy and shows strong adaptability to new genera",
+    "conclusion": "PhageMind is a learning framework designed to address the challenge of accurately determining phage-host range across diverse bacterial genera."
+  }
+}

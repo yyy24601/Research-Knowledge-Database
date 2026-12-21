@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2607.19033",
+  "doi": null,
+  "title": "Content is What Remains: Invariant Speech Tokenization from Parallel Utterances",
+  "year": 2026,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "832c4ca517402fc66556625a",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2607.19033v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.19033v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.19033",
+  "source_sha256": "80bb22e05aa4a5c0fd26245f6a2bb16d41fc1f61e3adb1f803315dc980dad232",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "PINT (Parallel INvariant Tokenization) reduces conditional entropy by reducing speech tokens.",
+    "motivation": "PINT (Parallel INvariant Tokenization)",
+    "novelty": "PINT (Parallel INvariant Tokenization)",
+    "conclusion": "PINT (Parallel INvariant Tokenization) reduces conditional entropy",
+    "key_findings": "PINT reduces conditional entropy"
+  }
+}

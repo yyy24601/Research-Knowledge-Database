@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2607.16090",
+  "doi": null,
+  "title": "DADiff: Diffusion-Driven Cross-Domain Policy Adaptation for Reinforcement Learning",
+  "year": 2026,
+  "venue": "IROS",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "domain-generalization"
+  ],
+  "paper_id": "75ed438f6b18d4351bd32956",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2607.16090v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.16090v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.16090",
+  "source_sha256": "008f50e9c01269c513de49bded455700496788640c50704898ea6f482d1c4e80",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a diffusion-based framework for dynamic adaptation of policies across domains.",
+    "research_question": "The dynamics mismatch between the source and target domains",
+    "motivation": "to address the dynamics mismatch",
+    "conclusion": "We provide superior performance compared to existing approaches, effectively addressing the dynamics mismatch."
+  }
+}

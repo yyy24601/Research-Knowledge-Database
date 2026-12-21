@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2606.23052",
+  "doi": null,
+  "title": "CAAD: Contrastive Audio-Aware Distillation for Efficient Speech Language Models",
+  "year": 2026,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "8f8c289e8636ec415a699b99",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2606.23052v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.23052v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.23052",
+  "source_sha256": "3d788afa32471ba8e1b9be441f40506fe12060cd0ee636287f519cb9a66ae58f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Contrastive Audio-Aware Distillation",
+    "research_question": "Contrastive Audio-Aware Distillation",
+    "motivation": "Contrastive Audio-Aware Distillation",
+    "novelty": "Contrastive Audio-Aware Distillation",
+    "conclusion": "Contrastive Audio-Aware Distillation",
+    "research_gap": "Contrastive Audio-Aware Distillation",
+    "key_insight": "Contrastive Audio-Aware Distillation",
+    "contributions": "Contrastive Audio-Aware Distillation",
+    "methodology": "Contrastive Audio-Aware Distillation",
+    "key_findings": "Contrastive Audio-Aware Distillation"
+  }
+}

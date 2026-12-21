@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.12685",
+  "doi": "10.1109/tkde.2026.3681811",
+  "title": "A Unified Perspective for Learning Graph Representations Across Multi-Level Abstractions",
+  "year": 2026,
+  "venue": "IEEE Transactions on Knowledge and Data Engineering",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "7e02f95746beb8ad6d61ea49",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2605.12685v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.12685v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.12685",
+  "source_sha256": "7219a685278f7ae94e8f3f001f9e6311cf348687bae1eb295b62241de9c1433f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to overcome the limitations of multi-task graph contrastive learning"
+  }
+}

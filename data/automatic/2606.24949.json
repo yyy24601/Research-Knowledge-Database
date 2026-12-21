@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2606.24949",
+  "doi": null,
+  "title": "What Does a Pathological Speech Assessment Model Know about Acoustic Features? A Case Study on Oral and Oropharyngeal Cancer Patients",
+  "year": 2026,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "6cb07580bbd87f00506c326b",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2606.24949v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.24949v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.24949",
+  "source_sha256": "7538c3830bdeede2fa027fd78fafe181bd14d3404e809a2d2dc0ee82b245499f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A canonical correlation analysis of a speech intelligibility assessment model for oral and oropharyngeal cancer patients.",
+    "novelty": "Acoustic information is encoded across model layers",
+    "conclusion": "Acoustic information is encoded across model layers",
+    "key_insight": "Acoustic information is encoded across model layers",
+    "contributions": "Interpretability of a Wav2Vec 2.0-based speech intelligibility assessment model for oral and oropharyngeal cancer patients",
+    "methodology": "A Wav2Vec 2.0-based speech intelligibility assessment model",
+    "key_findings": "Acoustic information is encoded across model layers"
+  }
+}

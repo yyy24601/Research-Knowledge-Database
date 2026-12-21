@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2607.25870",
+  "doi": null,
+  "title": "VAD to the Bone: Ultra-Tiny Speech Activity Detection for Edge Deployment",
+  "year": 2026,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "7f6d3fbc9b3deef4c07c78e0",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2607.25870v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.25870v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.25870",
+  "source_sha256": "a559fef256d9f9298cdcbd3a5e8a1a8330135054a966a001896a792fbce030f6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A state of the art for causal, deployment-ready VAD"
+  }
+}

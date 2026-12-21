@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2607.07579",
+  "doi": null,
+  "title": "Text-Independent Speaker Verification Using Discrete Audio Tokens",
+  "year": 2026,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "87892c3bbc8a23ba96be3314",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2607.07579v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.07579v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.07579",
+  "source_sha256": "9d86b65889165aea9b6dce7a991b21da511b7d74b158f4f7fe8c5a5ab0ce3715",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a Cross-Feature Knowledge Distillation framework for neural audio codecs to improve automatic speaker verification.",
+    "research_problem": "ASV performance of codec-based systems",
+    "motivation": "A new framework for automatic speaker verification",
+    "novelty": "A Cross-Feature Knowledge Distillation framework",
+    "conclusion": "We propose a Cross-Feature Knowledge Distillation framework for automatic speaker verification.",
+    "research_gap": "A Cross-Feature Knowledge Distillation framework",
+    "key_insight": "Cross-Feature Knowledge Distillation",
+    "contributions": "Cross-Feature Knowledge Distillation",
+    "methodology": "A Cross-Feature Knowledge Distillation framework"
+  }
+}

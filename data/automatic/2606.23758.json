@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2606.23758",
+  "doi": null,
+  "title": "Exploring Dualistic Meta-Learning to Enhance Domain Generalization in Open Set Scenarios",
+  "year": 2026,
+  "venue": "IEEE Transactions on Knowledge and Data Engineering",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-generalization",
+    "meta-learning"
+  ],
+  "paper_id": "874d71cf0bcb44528b500bfd",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2606.23758v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.23758v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.23758",
+  "source_sha256": "a3cb8aea9e92cdde568d78daf491b4a95712cc61e172e920d05e69c69fb091a4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel meta-learning stategy with joint DomaIn-Class matching (MEDIC)",
+    "research_problem": "A novel meta-learning stategy",
+    "research_question": "A novel meta-learning stategy",
+    "motivation": "to improve domain generalization",
+    "conclusion": "A novel meta-learning stategy",
+    "contributions": "A novel meta-learning stategy",
+    "methodology": "MEta-learning with joint DomaIn-Class matching"
+  }
+}

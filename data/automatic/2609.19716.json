@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2609.19716",
+  "doi": "10.1109/tpami.2026.3729984",
+  "title": "GAPrompt++: Multi-Granular Geometry-Aware Point Cloud Prompt for 3D Vision Model",
+  "year": 2026,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "865951e7b896743020739bc5",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2609.19716v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.19716v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.19716",
+  "source_sha256": "781c64b45e882850d74fe42dd9788a53193e7f55ef12888d4e46a0fb8a298930",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve 3D task adaptation"
+  }
+}

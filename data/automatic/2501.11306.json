@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2501.11306",
+  "doi": "10.1109/tkde.2025.3633492",
+  "title": "Collaborative Imputation of Urban Time Series through Cross-city Meta-learning",
+  "year": 2026,
+  "venue": "IEEE Transactions on Knowledge and Data Engineering",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "7cb29953c1c5a003b5266255",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2501.11306v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.11306v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.11306",
+  "source_sha256": "c120fe6137004980ecdfaa5bdc9d11d94419cb766d4b4c832ff1e844542eb5b1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "a novel collaborative imputation paradigm leveraging meta-learned implicit neural representations",
+    "motivation": "to improve knowledge sharing and collaboration across cities",
+    "key_insight": "meta-learned implicit neural representations",
+    "contributions": "The effectiveness of collaborative imputation in resource-constrained settings",
+    "methodology": "meta-learned implicit neural representations"
+  }
+}

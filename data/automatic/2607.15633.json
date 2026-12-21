@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2607.15633",
+  "doi": null,
+  "title": "Scalable Open-Source Visuotactile Sensor for 6-Axis Contact Wrench Estimation in Tensegrity Robots",
+  "year": 2026,
+  "venue": "IROS",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "7a68b870a403bd4a0687ceb3",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2607.15633v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.15633v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.15633",
+  "source_sha256": "48bf262c088764f35da00ad931e021fa725f45a45472fbc14927f13e6657cceb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Visuotactile sensing system for tensegrity robots",
+    "research_question": "The sensor's ability to reliably identify ground contacts",
+    "motivation": "to improve the practicality of tactile feedback for tensegrity robots",
+    "novelty": "The sensor's ability to reliably identify ground contacts",
+    "conclusion": "The sensor's ability to reliably identify ground contacts",
+    "key_insight": "Visuotactile sensing system for tensegrity robots",
+    "contributions": "Visuotactile sensing system for tensegrity robots",
+    "methodology": "A scalable, open-source visuotactile sensing system for tensegrity robots"
+  }
+}

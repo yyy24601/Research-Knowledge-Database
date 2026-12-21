@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.10717",
+  "doi": "10.1109/tpami.2026.3692903",
+  "title": "Heteroscedastic Diffusion for Multi-Agent Trajectory Modeling",
+  "year": 2026,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "7ffb4b12bc13a30928ec1dc7",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2605.10717v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.10717v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.10717",
+  "source_sha256": "5395a8772e003352a2b0e4c4d674e3469165b50eee657e7cafd69a9c2df2c699",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve prediction accuracy"
+  }
+}

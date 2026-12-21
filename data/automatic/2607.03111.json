@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2607.03111",
+  "doi": "10.1109/tmc.2026.3742778",
+  "title": "Edge-Assisted Multimodal UAV Localization with Resource-Efficient Compression and Robust Fusion",
+  "year": 2026,
+  "venue": "IEEE Transactions on Mobile Computing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "8768e566b3382f853999a92d",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2607.03111v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.03111v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.03111",
+  "source_sha256": "2524c7aa65c730308468ada8bd1eb4d17210d27f0fa92a68b625b0aa74da9f42",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A multimodal UAV localization framework utilizing camera, LiDAR and radar sensing modalities.",
+    "research_problem": "A multimodal UAV localization framework",
+    "research_question": "A multimodal UAV localization framework",
+    "motivation": "to provide a robust localization scheme for unmanned aerial vehicles",
+    "novelty": "A multimodal UAV localization framework",
+    "conclusion": "A multimodal UAV localization framework",
+    "research_gap": "A multimodal UAV localization framework",
+    "key_insight": "A multimodal UAV localization framework",
+    "contributions": "A robust localization framework for unmanned aerial vehicles",
+    "methodology": "A multimodal UAV localization framework",
+    "key_findings": "A robust UAV localization framework"
+  }
+}

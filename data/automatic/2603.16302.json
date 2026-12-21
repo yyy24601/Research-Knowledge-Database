@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2603.16302",
+  "doi": null,
+  "title": "Micro-AU CLIP: Fine-Grained Contrastive Learning from Local Independence to Global Dependency for Micro-Expression Action Unit Detection",
+  "year": 2026,
+  "venue": "IEEE Transactions on Multimedia",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "6b4723b3ad0d4ea4a9ae8afd",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2603.16302v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.16302v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.16302",
+  "source_sha256": "5559f714ccddf14b9b04585d3f99908decafa6d0ecd1da44299df2236501f138",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel micro-AU detection framework, micro-AU CLIP, is proposed to fully learn micro-expression action units.",
+    "research_problem": "Micro-expression action units",
+    "research_question": "The effectiveness of the independence-to-dependency pattern",
+    "motivation": "to learn fine-grained micro-expression action units",
+    "novelty": "The micro-AU CLIP framework is a novel approach to learning micro-expression action units.",
+    "conclusion": "The micro-AU CLIP framework is a novel approach to micro-expression recognition.",
+    "key_findings": "The micro-AU CLIP approach is a novel approach to micro-expression recognition"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2606.23901",
+  "doi": null,
+  "title": "Topological Online Learning for Displacement-based Formation Control",
+  "year": 2026,
+  "venue": "IROS",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "923d1fc6691193aa85421ddd",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2606.23901v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.23901v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.23901",
+  "source_sha256": "c10ced6d9109fa20d6ccc33507db40b55ef34e02b7c584d58909f6618313fb9b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A real-time edge-level adaptation framework for robust formation control.",
+    "research_question": "The problem of robust formation control",
+    "motivation": "A real-time edge-level adaptation framework",
+    "novelty": "A real-time edge-level adaptation framework",
+    "conclusion": "A real-time edge-level adaptation framework for robust formation control.",
+    "key_insight": "Topological Online Learning for Displacement-based formation control",
+    "methodology": "Topological Online Learning for Displacement-based formation control",
+    "key_findings": "A robust formation control framework"
+  }
+}

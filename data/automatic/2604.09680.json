@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2604.09680",
+  "doi": null,
+  "title": "Hybrid Hierarchical Federated Learning over 5G/NextG Wireless Networking",
+  "year": 2026,
+  "venue": "IEEE Transactions on Mobile Computing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "74497fab0cbedca38d6c7aa0",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2604.09680v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.09680v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.09680",
+  "source_sha256": "913d60831f22e2b5ada62373f7a42e4169398dd6999bd85e57589e2901710692",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "hybrid hierarchical federated learning",
+    "motivation": "to improve training efficiency",
+    "novelty": "HHFL outperforms traditional HFL",
+    "key_insight": "hybrid hierarchical federated learning",
+    "methodology": "hybrid hierarchical federated learning",
+    "key_findings": "HHFL outperforms traditional HFL"
+  }
+}

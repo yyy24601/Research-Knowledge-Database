@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2609.03117",
+  "doi": "10.1109/tpami.2026.3692624",
+  "title": "Kernel Reboot: Breaking the Boundaries of Neural Tangent Kernels for Neural Fields",
+  "year": 2026,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "898e69886f876624db4aa025",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2609.03117v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.03117v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.03117",
+  "source_sha256": "998cf45544ac2f25dd5fc80aae2812148b47aad8c52b0b1b3a2284157405b661",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We develop three algorithms that address the gap between analytic kernels and practical few-shot reconstruction.",
+    "research_problem": "NTK-driven neural fields",
+    "research_question": "We develop three algorithms that address these gaps.",
+    "motivation": "A non-linear and meta-learnable neural field",
+    "conclusion": "We develop three algorithms that address these gaps."
+  }
+}

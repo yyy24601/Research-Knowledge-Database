@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2606.28445",
+  "doi": null,
+  "title": "LoRA-Tuned Large Language Models for Dementia Detection via Multi-View Speech-Derived Features",
+  "year": 2026,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "7292838546d4b3c3877508ea",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2606.28445v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.28445v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.28445",
+  "source_sha256": "792b250a7abc2ae1099f2a8bd8ee93696982a545b5d155d65042e0274123ca5e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A low-rank adaptation large language model that performs structured multi-view reasoning over four complementary speech signals",
+    "research_problem": "A low-rank adaptation large language model",
+    "research_question": "A low-rank adaptation (LoRA)-tuned large language model",
+    "motivation": "A low-rank adaptation (LoRA)-tuned large language model",
+    "novelty": "A low-rank adaptation large language model that performs structured multi-view reasoning over four complementary speech signals",
+    "key_insight": "A low-rank adaptation (LoRA)-tuned large language model",
+    "contributions": "A low-rank adaptation (LoRA)-tuned large language model",
+    "methodology": "A low-rank adaptation (LoRA)-tuned large language model",
+    "key_findings": "A low-rank adaptation large language model"
+  }
+}

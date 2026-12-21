@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2508.20664",
+  "doi": null,
+  "title": "Task-Oriented Edge-Assisted Cross-System Design for Real-Time Human-Robot Interaction in Industrial Metaverse",
+  "year": 2026,
+  "venue": "IEEE Transactions on Mobile Computing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "8c99ad436861af5ce64a958f",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2508.20664v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.20664v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.20664",
+  "source_sha256": "6a940896c9150ca68e61620679cb5ad1948ff0b19c70a1f952b61efaf80e521e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A task-oriented edge-assisted cross-system framework using digital twins to enable responsive interactions.",
+    "research_problem": "A task-oriented edge-assisted cross-system framework using digital twins to enable responsive interactions",
+    "research_question": "A task-oriented edge-assisted cross-system framework using digital twins to enable responsive interactions",
+    "motivation": "A task-oriented edge-assisted cross-system framework",
+    "novelty": "A task-oriented edge-assisted cross-system framework using digital twins to enable responsive interactions",
+    "conclusion": "A task-oriented edge-assisted cross-system framework using digital twins to enable responsive interactions",
+    "research_gap": "A task-oriented edge-assisted cross-system framework using digital twins",
+    "key_insight": "A task-oriented edge-assisted cross-system framework using digital twins to enable responsive interactions",
+    "contributions": "A task-oriented edge-assisted cross-system framework using digital twins to enable responsive interactions",
+    "methodology": "A task-oriented edge-assisted cross-system framework using digital twins",
+    "key_findings": "A task-oriented edge-assisted cross-system framework using digital twins to enable responsive interactions"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2602.19938",
+  "doi": "10.1109/tpami.2026.3761303",
+  "title": "A Replicate-and-Quantize Strategy for Plug-and-Play Load Balancing of Sparse Mixture-of-Experts LLMs",
+  "year": 2026,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "920663bf96d3b072440dbf76",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2602.19938v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.19938v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.19938",
+  "source_sha256": "b440184911193d6a99151950651fc036907c389ba3646b2651f4cfc446e0918c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "We propose Replicate-and-Quantize (R&Q) for dynamic workload rebalancing",
+    "motivation": "A systematic analysis of expert routing during inference",
+    "novelty": "We propose Replicate-and-Quantize (R&Q) for dynamic workload rebalancing.",
+    "conclusion": "We propose Replicate-and-Quantize (R&Q) for dynamic workload rebalancing.",
+    "research_gap": "We propose Replicate-and-Quantize (R&Q)",
+    "contributions": "We propose Replicate-and-Quantize (R&Q) for dynamic workload rebalancing",
+    "key_findings": "We propose Replicate-and-Quantize (R&Q)"
+  }
+}

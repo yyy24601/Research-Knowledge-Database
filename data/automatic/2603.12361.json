@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.12361",
+  "doi": null,
+  "title": "GNN-DIP: Neural Corridor Selection for Decomposition-Based Motion Planning",
+  "year": 2026,
+  "venue": "IROS",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "7e8900cea16f77f455098ddf",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2603.12361v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.12361v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.12361",
+  "source_sha256": "3134825c3f7548eb76f05a03e26fa4fbded6c1033cf85d02cf3fd82276d92a19",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "GNN-DIP is a framework for motion planning through narrow passages."
+  }
+}

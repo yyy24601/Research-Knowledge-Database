@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2502.01890",
+  "doi": null,
+  "title": "3D Cell Oversegmentation Correction via Geo-Wasserstein Divergence",
+  "year": 2026,
+  "venue": "WACV",
+  "ccf": null,
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "7751f6e4fa53461495a1a643",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2502.01890v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.01890v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.01890",
+  "source_sha256": "c09f7d954f5899cda8115996962418d4b4d251fff2ccdd96ab1c3b22b86fdf3f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve 3D cell segmentation quality",
+    "methodology": "A geometric framework to identify and correct oversegmentation errors"
+  }
+}

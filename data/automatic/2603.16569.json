@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2603.16569",
+  "doi": null,
+  "title": "Deep Tabular Representation Corrector",
+  "year": 2026,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "7301faa7a6bd23413d5edca6",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2603.16569v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.16569v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.16569",
+  "source_sha256": "7ec89c20fd0c9ab6a47f7c41f9f07ba87b38976f5f4dd6ebef51f0ca1a75c867",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve the representations of deep tabular models without altering its parameters in a model-agnostic manner",
+    "key_insight": "A novel deep Tabular Representation Corrector, TRC",
+    "methodology": "A novel deep Tabular Representation Corrector, TRC"
+  }
+}

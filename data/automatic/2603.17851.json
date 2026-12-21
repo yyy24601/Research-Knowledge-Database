@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.17851",
+  "doi": null,
+  "title": "DexViTac: Collecting Human Visuo-Tactile-Kinematic Demonstrations for Contact-Rich Dexterous Manipulation",
+  "year": 2026,
+  "venue": "IROS",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "82259fcb70b3760e6d82df9a",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2603.17851v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.17851v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.17851",
+  "source_sha256": "79694fbc98456c8c638204df16c67c208a23782af4827a936e1a2b322e192792",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve the performance of DexViTac"
+  }
+}

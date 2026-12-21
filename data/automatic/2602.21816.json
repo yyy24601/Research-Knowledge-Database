@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2602.21816",
+  "doi": null,
+  "title": "Self-Curriculum Model-based Reinforcement Learning for Shape Control of Deformable Linear Objects",
+  "year": 2026,
+  "venue": "IROS",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "7dad9864b815065a0c51b2e5",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2602.21816v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.21816v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.21816",
+  "source_sha256": "2e1048ad1f375f118e1b61b481ff6b7848ecbfd72e0a535463ee380270b7e2ff",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A two-stage framework combining Reinforcement Learning and online visual servoing.",
+    "research_problem": "Precise shape control of Deformable Linear Objects",
+    "research_question": "A two-stage framework combining Reinforcement Learning and online visual servoing",
+    "motivation": "to improve the quality of the model learning process",
+    "novelty": "A two-stage framework combining Reinforcement Learning and online visual servoing",
+    "conclusion": "We propose a two-stage framework combining Reinforcement Learning and online visual servoing.",
+    "research_gap": "Precise shape control of Deformable Linear Objects",
+    "key_insight": "Reinforcement Learning and online visual servoing",
+    "contributions": "A two-stage framework combining Reinforcement Learning and online visual servoing",
+    "methodology": "Reinforcement Learning (RL) and online visual servoing",
+    "key_findings": "A two-stage framework combining Reinforcement Learning and online visual servoing"
+  }
+}

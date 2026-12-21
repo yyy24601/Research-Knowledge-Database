@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.27313",
+  "doi": null,
+  "title": "MetaTune: Adjoint-based Meta-tuning via Robotic Differentiable Dynamics",
+  "year": 2026,
+  "venue": "IROS",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "6b0e849530bda24c598a4b0d",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2603.27313v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.27313v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.27313",
+  "source_sha256": "ad2783307da5a49a8460280c2968dc1b44422681b297db796e9224d01498a6f4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve control performance"
+  }
+}

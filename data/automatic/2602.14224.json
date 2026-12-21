@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2602.14224",
+  "doi": null,
+  "title": "The Interspeech 2026 Audio Reasoning Challenge: Evaluating Reasoning Process Quality for Audio Reasoning Models and Agents",
+  "year": 2026,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "9060be1505d4be1e8174d83c",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2602.14224v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.14224v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.14224",
+  "source_sha256": "9dbb94bd43f9cbcc517a4b4efc609e084312b9c203ccc7e17b521e5be0e0d0ff",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A collaborative task to evaluate CoT quality in the audio domain.",
+    "research_question": "The Audio Reasoning Challenge",
+    "motivation": "to address the \"black-box\" limitation",
+    "novelty": "The Audio Reasoning Challenge",
+    "conclusion": "The Audio Reasoning Challenge at Interspeech 2026",
+    "methodology": "156 teams from 18 countries and regions",
+    "key_findings": "The Audio Reasoning Challenge at Interspeech 2026"
+  }
+}

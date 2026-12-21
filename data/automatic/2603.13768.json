@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2603.13768",
+  "doi": null,
+  "title": "Causal Tracing of Audio-Text Fusion in Large Audio Language Models",
+  "year": 2026,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "6abd7d856e2493f73d615b0f",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2603.13768v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.13768v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.13768",
+  "source_sha256": "7d98f394a8a6ba224f4104c0b96a60f259b7b0255602838cae526c3a4d4f5a14",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We investigate the causal effects of individual hidden states on internal information flow of large audio language models during audio comprehension.",
+    "research_problem": "A causal tracing study of internal information flow of large audio language models during audio comprehension",
+    "research_question": "Identify the causal effects of individual hidden states",
+    "motivation": "To investigate the internal information flow of large audio language models during audio comprehension",
+    "novelty": "A causal tracing study of the internal information flow of large audio language models during audio comprehension.",
+    "conclusion": "A causal tracing study of the internal information flow of large audio language models during audio comprehension.",
+    "key_insight": "A causal tracing study of internal information flow of large audio language models during audio comprehension",
+    "contributions": "A new method for assessing the internal information flow of large audio language models during audio comprehension",
+    "methodology": "A causal tracing method",
+    "key_findings": "A causal tracing study of internal information flow of large audio language models during audio comprehension"
+  }
+}

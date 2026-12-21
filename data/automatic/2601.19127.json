@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2601.19127",
+  "doi": null,
+  "title": "Implicit Non-Causal Factors are Out via Dataset Splitting for Domain Generalization Object Detection",
+  "year": 2026,
+  "venue": "International Journal of Computer Vision",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "6edd718a84d243c564af207e",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2601.19127v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.19127v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.19127",
+  "source_sha256": "8f971e948589bee3cbd21088df144cdbb9e10b51c0fb9a10a3c640b0846b8763",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "We propose an improved DAL method, i.e., GB-DAL",
+    "research_question": "We propose an improved DAL method, i.e., GB-DAL",
+    "motivation": "A better DAL method",
+    "novelty": "We propose an improved DAL method, i.e., GB-DAL.",
+    "conclusion": "We propose an improved DAL method, i.e., GB-DAL.",
+    "research_gap": "We propose an improved DAL method, i.e., GB-DAL.",
+    "key_findings": "We propose an improved DAL method, i.e., GB-DAL"
+  }
+}

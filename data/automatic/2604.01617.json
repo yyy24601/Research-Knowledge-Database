@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2604.01617",
+  "doi": null,
+  "title": "STABLE: Efficient Hybrid Nearest Neighbor Search via Magnitude-Uniformity and Cardinality-Robustness",
+  "year": 2026,
+  "venue": "IEEE Transactions on Knowledge and Data Engineering",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "8d504fc8f814f1300a87cf2f",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2604.01617v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.01617v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.01617",
+  "source_sha256": "fbffa9dc000f4bed4cf21866e49d4357e7a888858ae15f4b46af11a21655127a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "STABLE is a foundational search technology for large-scale heterogeneous data"
+  }
+}

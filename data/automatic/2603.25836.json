@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.25836",
+  "doi": null,
+  "title": "Automated Gradient-Driven Parameter Sharing for Low-Resource Multilingual Speech-to-Text Translation",
+  "year": 2026,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "8b9b17904c1bba16decb1f1f",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2603.25836v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.25836v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.25836",
+  "source_sha256": "8307276e78a24baf44b3e0ea6d2c418e8877cb9330dcf31f70877ce20463a9ab",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A method for automatically identifying layer-specific sharing patterns in low-resource speech-to-text translation."
+  }
+}
