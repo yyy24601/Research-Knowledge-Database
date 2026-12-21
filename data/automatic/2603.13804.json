@@ -3,9 +3,9 @@
   "doi": null,
   "title": "Memory-efficient Continual Learning with Prototypical Exemplar Condensation",
   "year": 2026,
-  "venue": "arXiv",
-  "ccf": null,
-  "icore": null,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
   "topics": [
     "CLRD",
     "continual-learning",
@@ -14,7 +14,7 @@
     "replay"
   ],
   "paper_id": "c3aa647afb839efba3d933f3",
-  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
   "source_url": "https://arxiv.org/abs/2603.13804v2",
   "locator": "Abstract",
   "scope": "abstract",
