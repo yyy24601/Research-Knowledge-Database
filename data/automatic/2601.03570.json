@@ -1,6 +1,6 @@
 {
   "arxiv_id": "2601.03570",
-  "doi": null,
+  "doi": "10.18653/2026.emnlp-main.2437",
   "title": "How Do Large Language Models Learn Concepts During Continual Pre-Training?",
   "year": 2026,
   "venue": "EMNLP",
@@ -10,8 +10,8 @@
     "CLRD",
     "foundation-model"
   ],
-  "paper_id": "412543c0682a3e1af7014b22",
-  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "paper_id": "a488ee2529e24459c0113674",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
   "source_url": "https://arxiv.org/abs/2601.03570v3",
   "locator": "Abstract",
   "scope": "abstract",

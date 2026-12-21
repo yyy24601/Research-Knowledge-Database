@@ -13693,7 +13693,7 @@ Distinct cards: 15033; focus-topic candidates: 10572; intersection candidates: 6
 | SCORE: SubDistribution-aware Collaborative Knowledge Reinforcing for Cloth-Hybrid Lifelong Person Re-Identification | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://arxiv.org/abs/2609.12577v1) |
 | SIMS: Scale-Invariant Merit-Function-Based Scalarization for Multi-Task Learning | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://arxiv.org/abs/2609.12599v1) |
 | Geometric-to-Semantic Spherical Transfer Learning for Cortical Sulci Labeling | abstract | machine_candidate_unreviewed | 11 | [Abstract](https://arxiv.org/abs/2609.12627v1) |
-| LifeMem: Enabling Lifelong Experience Reuse for LLM Agents | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2609.12655v1) |
+| LifeMem: Enabling Lifelong Experience Reuse for LLM Agents | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2609.12655v2) |
 | MPT: Missing Prototype Tracking via Barycentric Reconstruction in Vehicular Federated Learning | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2609.12771v1) |
 | Transpilation-Aware Runtime Prediction for Noisy Quantum Circuit Simulation | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2609.12980v2) |
 | Label-Guided Knowledge Distillation for 3D-CNNs in Action Recognition | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2609.13024v1) |
