@@ -1,17 +1,17 @@
 {
   "arxiv_id": "2302.09779",
-  "doi": null,
+  "doi": "10.1109/icra48891.2023.10160283",
   "title": "Incremental Few-Shot Object Detection via Simple Fine-Tuning Approach",
   "year": 2023,
-  "venue": "arXiv",
-  "ccf": null,
-  "icore": null,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
   "topics": [
     "CLRD",
     "few-shot-learning"
   ],
-  "paper_id": "cca9c7b17a76d9c8c612c117",
-  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "paper_id": "247dccd702e53c8afd99f1f0",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
   "source_url": "https://arxiv.org/abs/2302.09779v1",
   "locator": "Abstract",
   "scope": "abstract",
