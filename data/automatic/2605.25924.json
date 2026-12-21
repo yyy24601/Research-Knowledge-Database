@@ -1,18 +1,16 @@
 {
   "arxiv_id": "2605.25924",
-  "doi": null,
+  "doi": "10.18653/2026.findings-aacl.24",
   "title": "Does Continued Pretraining on a Learner Corpus Improve Automated Essay Scoring on English Proficiency Tests? Evidence from EFCAMDAT",
   "year": 2026,
   "venue": "ACL",
   "ccf": "A",
   "icore": "A*",
   "topics": [
-    "CLRD",
-    "RRL",
-    "domain-adaptation"
+    "CLRD"
   ],
-  "paper_id": "f1a7c5fd2e6ab0ff49f68573",
-  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "paper_id": "f55a59b1a7bbe250eb7257be",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
   "source_url": "https://arxiv.org/abs/2605.25924v2",
   "locator": "Abstract",
   "scope": "abstract",
