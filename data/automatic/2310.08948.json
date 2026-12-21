@@ -2,8 +2,8 @@
   "arxiv_id": "2310.08948",
   "doi": "10.1016/j.eswa.2025.129416",
   "title": "Federated Class-Incremental Learning with Prompting",
-  "year": 2025,
-  "venue": "ESWA",
+  "year": 2026,
+  "venue": "Expert Systems with Applications",
   "ccf": "C",
   "icore": null,
   "topics": [
@@ -14,7 +14,7 @@
     "parameter-efficient"
   ],
   "paper_id": "84d4fc1b73e5f4032888f94e",
-  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
   "source_url": "https://arxiv.org/abs/2310.08948v2",
   "locator": "Abstract",
   "scope": "abstract",

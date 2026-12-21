@@ -1,6 +1,6 @@
 {
   "arxiv_id": "2611.03528",
-  "doi": null,
+  "doi": "10.1016/j.artmed.2026.103465",
   "title": "Contrastive Adapter Training and Consensus Knowledge Distillation for Multi-Source-Free Domain Adaptation in Skin Cancer Diagnosis",
   "year": 2026,
   "venue": "Artificial Intelligence in Medicine",
@@ -8,11 +8,16 @@
   "icore": null,
   "topics": [
     "CLRD",
+    "Mechanism",
+    "RRL",
+    "domain-adaptation",
+    "model-compression",
     "parameter-efficient",
-    "regularization"
+    "regularization",
+    "self-supervised-learning"
   ],
-  "paper_id": "10d0fc98bec016d35be1c30b",
-  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "paper_id": "5e0218bba677bf15606120f6",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
   "source_url": "https://arxiv.org/abs/2611.03528v1",
   "locator": "Abstract",
   "scope": "abstract",
