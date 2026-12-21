@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2303.12287",
+  "doi": null,
+  "title": "Hardness of Independent Learning and Sparse Equilibrium Computation in Markov Games",
+  "year": 2023,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "d0470f18a5a8d40b03557d90",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2303.12287v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.12287v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.12287",
+  "source_sha256": "d297ba7f452c3f17585d80009fa38f38ec48eadd9079fe91edefe990de7a44ec",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new algorithm for Markov games that can achieve no-regret in general-sum Markov games."
+  }
+}

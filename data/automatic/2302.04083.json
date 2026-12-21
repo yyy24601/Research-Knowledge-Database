@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2302.04083",
+  "doi": null,
+  "title": "Improving the Model Consistency of Decentralized Federated Learning",
+  "year": 2023,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "c71d4674d523e9ddc8e8eebe",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2302.04083v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.04083v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.04083",
+  "source_sha256": "d57666d2bdaca308ec9bbda36128d0789ad037f4e7021f8bab79a3c70631ffbf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "DFedSAM and DFedSAM-MGS",
+    "novelty": "DFedSAM and DFedSAM-MGS",
+    "research_gap": "DFedSAM and DFedSAM-MGS",
+    "key_insight": "DFedSAM and DFedSAM-MGS",
+    "methodology": "DFedSAM and DFedSAM-MGS"
+  }
+}

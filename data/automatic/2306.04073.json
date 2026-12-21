@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2306.04073",
+  "doi": null,
+  "title": "Patch-level Routing in Mixture-of-Experts is Provably Sample-efficient for Convolutional Neural Networks",
+  "year": 2023,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "ebf086f40e36ea12137386bf",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2306.04073v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.04073v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.04073",
+  "source_sha256": "bb0b63436b17c4017cb01f6832426bd602eb3b33c9762cbf37b7f93070189495",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a method for supervised classification that reduces the number of training samples to achieve desirable generalization.",
+    "motivation": "to improve training and inference"
+  }
+}

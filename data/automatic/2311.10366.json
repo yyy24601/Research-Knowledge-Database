@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2311.10366",
+  "doi": null,
+  "title": "Breaking Temporal Consistency: Generating Video Universal Adversarial Perturbations Using Image Models",
+  "year": 2023,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "cad37dc80ddfb8f991635086",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2311.10366v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.10366v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.10366",
+  "source_sha256": "3bd755dbe337c5c4eb20f028b8b37e55275bffc9fa719d2b6eedcf67ec9b678d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To address the vulnerability of image models to adversarial attacks"
+  }
+}

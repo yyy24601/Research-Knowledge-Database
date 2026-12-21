@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2309.16200",
+  "doi": null,
+  "title": "Max-Sliced Mutual Information",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "cafd47c34caf3a1a865c7ac9",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2309.16200v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2309.16200v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2309.16200",
+  "source_sha256": "a62d64882a7431c8f761d57bfd09b564e45f634491d0575a37465aa779390d11",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A scalable information-theoretic generalization of CCA.",
+    "research_problem": "Max-Sliced Mutual Information",
+    "research_question": "Max-Sliced Mutual Information",
+    "motivation": "A scalable information-theoretic generalization of CCA",
+    "novelty": "Max-Sliced Mutual Information",
+    "conclusion": "Max-Sliced Mutual Information",
+    "research_gap": "Max-Sliced Mutual Information",
+    "key_insight": "Max-sliced mutual information",
+    "contributions": "Max-Sliced Mutual Information",
+    "methodology": "Max-sliced mutual information",
+    "key_findings": "Max-Sliced Mutual Information"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2305.15947",
+  "doi": null,
+  "title": "Online learning of long-range dependencies",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "e9c03050de8c65840d3a679d",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2305.15947v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.15947v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.15947",
+  "source_sha256": "4fd0d386c1c450bd47a3e12c7e2014f150fa6c444baec53ee75aec14e51f078f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a high-performance online learning algorithm that doubles the memory and computational requirements of a single inference pass.",
+    "motivation": "to learn long-range dependencies",
+    "contributions": "High-performance online learning algorithm"
+  }
+}

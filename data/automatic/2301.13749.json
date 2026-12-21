@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2301.13749",
+  "doi": null,
+  "title": "Multi-Fidelity Covariance Estimation in the Log-Euclidean Geometry",
+  "year": 2023,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "covariance-estimation"
+  ],
+  "paper_id": "e35c8c5ca48dfcf1b527c9bb",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2301.13749v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2301.13749v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2301.13749",
+  "source_sha256": "6a6479a54b40ce742f2914e0a3a9fa53dcedfe74c100a8c5df2dc27dc0dafbff",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A multi-fidelity estimator of covariance matrices that uses log-Euclidean geometry of the symmetric positive-definite manifold.",
+    "research_problem": "A multi-fidelity estimator of covariance matrices",
+    "research_question": "A multi-fidelity estimator of covariance matrices",
+    "motivation": "A multi-fidelity estimator of covariance matrices",
+    "research_gap": "A multi-fidelity estimator of covariance matrices",
+    "key_insight": "A multi-fidelity estimator of covariance matrices",
+    "contributions": "A multi-fidelity estimator of covariance matrices",
+    "methodology": "A multi-fidelity estimator of covariance matrices",
+    "key_findings": "A multi-fidelity estimator of covariance matrices"
+  }
+}

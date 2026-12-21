@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2212.00794",
+  "doi": null,
+  "title": "Scaling Language-Image Pre-training via Masking",
+  "year": 2023,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "d17061637f28153a428b9ec8",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2212.00794v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2212.00794v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2212.00794",
+  "source_sha256": "90f54b2bab289bb87eb6ce7891a0aa0f15f19c99e530c55e8a9a5bcd66fd92c2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "Scaling behavior of vision-language learning",
+    "motivation": "to improve accuracy and speed",
+    "novelty": "Fast Language-Image Pre-training",
+    "conclusion": "We propose a faster and more efficient method for training CLIP.",
+    "key_insight": "Fast Language-Image Pre-training",
+    "contributions": "Fast Language-Image Pre-training",
+    "key_findings": "Fast Language-Image Pre-training (FLIP) improves both accuracy and speed over the no-masking baseline",
+    "future_work": "A simple and more efficient method for training CLIP"
+  }
+}

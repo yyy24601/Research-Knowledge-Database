@@ -1,0 +1,29 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tmag.2025.3627210",
+  "title": "Efficient Surrogate Modeling for High-Dimensional Parametric Problems Based on Multi-Level Fidelity Simulation Combined With Incremental Learning",
+  "year": 2026,
+  "venue": "IEEE Transactions on Magnetics",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "101f13f19f24515fc7dec82b",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://openalex.org/W4415707637",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4415707637",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4415707637",
+  "source_sha256": "ea4d0e60ae176d12153afb4eaaef5692e5fa12ac730009c6dc2ea9bd3f6ed7cd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A multi-level fidelity simulation strategy combined with incremental learning is proposed to generate training samples for accurate surrogate models."
+  }
+}

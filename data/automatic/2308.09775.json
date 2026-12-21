@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2308.09775",
+  "doi": null,
+  "title": "Long-range Multimodal Pretraining for Movie Understanding",
+  "year": 2023,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "f1c55f174eca7a3f99bdc530",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2308.09775v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2308.09775v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2308.09775",
+  "source_sha256": "da0751eed9772c1587f2247857744437e333c6cac7fd9139d207725a38de0cff",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Long-range Multimodal Pretraining",
+    "research_question": "Long-range Multimodal Pretraining",
+    "motivation": "to train transferable multimodal encoders",
+    "novelty": "Long-range Multimodal Pretraining",
+    "key_insight": "Long-range Multimodal Pretraining",
+    "contributions": "Long-range Multimodal Pretraining",
+    "methodology": "Long-range Multimodal Pretraining",
+    "key_findings": "Long-range Multimodal Pretraining"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.5281/zenodo.25173602",
+  "title": "ESP Fault Diagnosis: Multi-Paradigm AI Benchmark on ESPset",
+  "year": 2026,
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "0c6a6a5ccf3854acf9cc0d0b",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://openalex.org/W7252270844",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7252270844",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7252270844",
+  "source_sha256": "163cc144c027b7e95ec2bca0cceb8175a3bd46db3cea6abfa369044c0395678a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Fault diagnosis of electrical submersible pumps",
+    "research_question": "Fault diagnosis of electrical submersible pumps",
+    "key_insight": "Fault diagnosis of electrical submersible pumps"
+  }
+}

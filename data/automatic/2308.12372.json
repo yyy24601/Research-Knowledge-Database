@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2308.12372",
+  "doi": null,
+  "title": "Vision Transformer Adapters for Generalizable Multitask Learning",
+  "year": 2023,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "multi-task-learning",
+    "transferability-estimation"
+  ],
+  "paper_id": "ecc2351edbc2722ee740b3ce",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2308.12372v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2308.12372v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2308.12372",
+  "source_sha256": "4d5ab082d93f1cb618d56cc205094990dddbdeceb2c042ccf44a0fd55448a595",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "multitasking vision transformer adapters",
+    "motivation": "to learn generalizable task affinities",
+    "research_gap": "Adapters that learn generalizable task affinities",
+    "contributions": "Adapters that learn generalizable task affinities",
+    "methodology": "A task-adapted attention mechanism"
+  }
+}

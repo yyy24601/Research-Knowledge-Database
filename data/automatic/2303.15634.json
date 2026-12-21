@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2303.15634",
+  "doi": null,
+  "title": "Learning Rate Schedules in the Presence of Distribution Shift",
+  "year": 2023,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "d7c09bc2d8408839cf87b0df",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2303.15634v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.15634v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.15634",
+  "source_sha256": "87188e0910f046292f3df115a4d014407f3b90ba4d874b84f270be34381bd9c4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Learning rate schedules that minimize regret for SGD-based online learning",
+    "motivation": "Learning rate schedules that minimize regret for SGD-based online learning",
+    "key_insight": "Learning rate schedules that minimize regret for SGD-based online learning",
+    "contributions": "Learning rate schedules that minimize regret for SGD-based online learning",
+    "methodology": "Learning rate schedules that minimize regret for SGD-based online learning"
+  }
+}

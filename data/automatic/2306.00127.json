@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2306.00127",
+  "doi": null,
+  "title": "Surrogate Model Extension (SME): A Fast and Accurate Weight Update Attack on Federated Learning",
+  "year": 2023,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "e53d0fc79f58734e5b0e517e",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2306.00127v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.00127v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.00127",
+  "source_sha256": "5c500b4de9ea5a73d87e39fb93ffb23f3749d7b34a47d54f5d14d89cafad7820",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to extend gradient inversion attacks to weight updates in FL"
+  }
+}

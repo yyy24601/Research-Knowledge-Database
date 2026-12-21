@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2212.06751",
+  "doi": "10.24963/ijcai.2023/487",
+  "title": "Speeding Up Multi-Objective Hyperparameter Optimization by Task Similarity-Based Meta-Learning for the Tree-Structured Parzen Estimator",
+  "year": 2023,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "e2e33959d248b8cc25894fdf",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2212.06751v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2212.06751v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2212.06751",
+  "source_sha256": "ed397fa678b2cb70cf711bcde4748e31bf84b49bc052bea98504c8b92a4ad7aa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "meta-learning for hyperparameter optimization",
+    "motivation": "to accelerate meta-learning for hyperparameter optimization",
+    "methodology": "A simple yet powerful MO tree-structured Parzen estimator"
+  }
+}

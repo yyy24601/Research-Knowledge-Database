@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2308.06262",
+  "doi": null,
+  "title": "Foundation Model is Efficient Multimodal Multitask Model Selector",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "multi-task-learning",
+    "transferability-estimation"
+  ],
+  "paper_id": "c7693eec5ae022f402f0127d",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2308.06262v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2308.06262v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2308.06262",
+  "source_sha256": "8bd442319fed8393f017918b6eab1a44de5f9db313e2a49025b6578b19d468ea",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A task-based model selector",
+    "motivation": "to evaluate model transferability",
+    "research_gap": "A novel multi-task model selector",
+    "key_insight": "A multi-task model selector",
+    "contributions": "efficient multi-task model selector"
+  }
+}

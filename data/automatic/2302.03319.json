@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2302.03319",
+  "doi": null,
+  "title": "Leveraging Demonstrations to Improve Online Learning: Quality Matters",
+  "year": 2023,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "ddb96123254d2d73758b9173",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2302.03319v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.03319v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.03319",
+  "source_sha256": "cb30b2727956c77239a45aa87d1ae4ff9cc52963ca2f97c12a6279bc6f1049e3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A prototypical online learning algorithm and model",
+    "research_question": "The extent to which offline demonstration data can improve online learning",
+    "motivation": "A prototypical online learning algorithm and model",
+    "novelty": "A practical, approximate informed TS algorithm",
+    "key_insight": "A prototypical online learning algorithm and model",
+    "contributions": "A prototypical online learning algorithm and model",
+    "methodology": "A prototypical online learning algorithm and model"
+  }
+}

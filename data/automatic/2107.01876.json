@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2107.01876",
+  "doi": null,
+  "title": "Which Invariance Should We Transfer? A Causal Minimax Learning Approach",
+  "year": 2023,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "d5e0d346a84f60dc77dfb2e8",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2107.01876v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2107.01876v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2107.01876",
+  "source_sha256": "8757d34405be5ead294f17318fac5b726bbabe8bc6e0e375acd639ed7781ef4c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new method to search for the optimal subset of the whole stable set.",
+    "motivation": "to achieve optimal generalization ability",
+    "research_gap": "A comprehensive minimax analysis from a causal perspective",
+    "key_insight": "A comprehensive minimax analysis from a causal perspective",
+    "methodology": "A comprehensive minimax analysis from a causal perspective"
+  }
+}

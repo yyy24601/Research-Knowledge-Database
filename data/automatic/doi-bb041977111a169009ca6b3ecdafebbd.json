@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1080/09540099550039318",
+  "title": "Catastrophic Forgetting, Rehearsal and Pseudorehearsal",
+  "year": 1995,
+  "venue": "Connection Science",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "48d73357f2b682b648f684ca",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://openalex.org/W2116522068",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W2116522068",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W2116522068",
+  "source_sha256": "fc987aaceb39d20147ba8eec417ff37f59a78705b0425662ac489ff8e11afd78",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A method for retraining previously learned information in neural networks.",
+    "research_question": "The problem of catastrophic forgetting",
+    "motivation": "to explore the problem of catastrophic forgetting"
+  }
+}

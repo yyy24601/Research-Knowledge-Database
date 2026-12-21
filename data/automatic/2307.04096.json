@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2307.04096",
+  "doi": null,
+  "title": "Optimal Transport Posterior Alignment for Cross-lingual Semantic Parsing",
+  "year": 2023,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "c853852fd2424d3cc3035ec7",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2307.04096v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2307.04096v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2307.04096",
+  "source_sha256": "7c27a94c2a31da0504750ee88a58fd2463b521c913c81030963e7141406d147c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Cross-lingual semantic parsing"
+  }
+}

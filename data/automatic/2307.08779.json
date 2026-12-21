@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2307.08779",
+  "doi": null,
+  "title": "Similarity Min-Max: Zero-Shot Day-Night Domain Adaptation",
+  "year": 2023,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "c922e1e04a0a1de69df9ea70",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2307.08779v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2307.08779v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2307.08779",
+  "source_sha256": "acb98dadb89ed5ce96754291cb9e27eb97fd941fa1a5230f00e738075d276cf1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new method for zero-shot day-night domain adaptation",
+    "research_problem": "Zero-shot day-night domain adaptation",
+    "research_question": "a more complicated scenario with border applicability",
+    "motivation": "to improve model generalizability",
+    "conclusion": "We propose a similarity min-max paradigm that considers both aspects, resulting in a significant improvement of model generalizability",
+    "research_gap": "relying on any nighttime data",
+    "key_insight": "Zero-shot day-night domain adaptation",
+    "contributions": "Zero-shot day-night domain adaptation",
+    "methodology": "Zero-shot day-night domain adaptation",
+    "key_findings": "a new approach to zero-shot day-night domain adaptation"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2308.11744",
+  "doi": null,
+  "title": "Efficient Controllable Multi-Task Architectures",
+  "year": 2023,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "ea0f73f390f27f201e5104f5",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2308.11744v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2308.11744v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2308.11744",
+  "source_sha256": "f7d62ff1a0cd09250e8ac94283319c23aa223ee4bcce5fb2fe257dbbe6e9a9f9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to train a multi-task model"
+  }
+}

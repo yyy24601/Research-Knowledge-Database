@@ -1,0 +1,36 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1080/87559129.2026.2776032",
+  "title": "AI-Driven Development of Functional Foods for Alleviating Neurodegenerative Diseases: Machine Learning-Based Screening of Food-Derived Natural Actives",
+  "year": 2026,
+  "venue": "Food Reviews International",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "20590d8828729a2e0b19a9cb",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://openalex.org/W7251559740",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7251559740",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7251559740",
+  "source_sha256": "f6b7dd9cebbcb8c2816e29093bcc2ddebb461e13107c99096d9877ebd21af8dc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A review of machine learning-driven screening technologies for identifying food-derived natural actives in neurodegenerative diseases.",
+    "research_problem": "Efficient screening of food-derived natural actives in neurodegenerative diseases",
+    "research_question": "The mechanisms and targets of Food-derived natural actives in neurodegenerative diseases",
+    "motivation": "to advance functional food development for neurodegenerative diseases",
+    "novelty": "Efficient screening of FNAs",
+    "conclusion": "The use of machine learning in advancing functional food development for neurodegenerative diseases",
+    "contributions": "Machine learning has emerged as a transformative technology",
+    "key_findings": "A review of machine learning-driven screening technologies for advancing functional food development for neurodegenerative diseases"
+  }
+}

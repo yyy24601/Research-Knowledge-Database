@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.5281/zenodo.25062218",
+  "title": "Trained models for \"Learning to Transfer or to Adapt? Zero- and Few-Shot Cross-Cancer Survival Prediction from Histology and Transcriptomics\"",
+  "year": 2026,
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "0088fe8107159f25432f31f3",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://openalex.org/W7250354477",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7250354477",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7250354477",
+  "source_sha256": "edb1fcc9107031f4c9a1ce68276bc822da3fb25865449d2fc1208d6110ab054d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn from histology and transcriptomics",
+    "conclusion": "supervised pretraining and Reptile meta-learning",
+    "key_findings": "RNA inputs are log2(CPM+1) profiles of 13,204 genes"
+  }
+}

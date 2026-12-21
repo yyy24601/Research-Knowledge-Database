@@ -1,0 +1,36 @@
+{
+  "arxiv_id": null,
+  "doi": "10.5281/zenodo.24223782",
+  "title": "Data and code reproducibility package for Few-shot retinal disease diagnosis from OCTA projections: foundation-model embeddings versus hand-crafted features",
+  "year": 2026,
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "10d5acede651c80cb6e21d1b",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://openalex.org/W7226983226",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7226983226",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7226983226",
+  "source_sha256": "206c14b173ba89357c90ef380f58230682469aa0d0edc8ea8dc3a74b296466d2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "The data and code for the article are based on the OCTA-500 dataset.",
+    "research_problem": "Foundation-model embeddings versus hand-crafted features",
+    "motivation": "to make every number reported in the article justifiable, traceable and reproducible",
+    "novelty": "foundation-model embeddings versus hand-crafted features",
+    "conclusion": "The data and code for the article are based on the OCTA-500 dataset.",
+    "key_insight": "foundation-model embeddings versus hand-crafted features",
+    "methodology": "foundation-model embeddings versus hand-crafted features",
+    "key_findings": "The authors conclude that the results of the study are consistent with the results of the previous study."
+  }
+}

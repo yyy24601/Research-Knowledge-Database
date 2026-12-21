@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2306.01121",
+  "doi": null,
+  "title": "Differentially Private Episodic Reinforcement Learning with Heavy-tailed Rewards",
+  "year": 2023,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "covariance-estimation"
+  ],
+  "paper_id": "c988375e7ac05e30b7535ef9",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2306.01121v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.01121v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.01121",
+  "source_sha256": "0e02c3442eaee1a250214adf5b637b2f49074c2446f629fe3396a45e1bd82f21",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose two frameworks for heavy-tailed Markov decision processes with heavy-tailed rewards under the constraint of differential privacy.",
+    "research_problem": "We study the problem of (finite horizon tabular) Markov decision processes with heavy-tailed rewards under the constraint of differential privacy",
+    "research_question": "We study the problem of (finite horizon tabular) Markov decision processes with heavy-tailed rewards under the constraint of differential privacy",
+    "motivation": "We study the problem of (finite horizon tabular) Markov decision processes with heavy-tailed rewards under the constraint of differential privacy",
+    "conclusion": "We propose two frameworks for heavy-tailed Markov decision processes with heavy-tailed rewards under the constraint of differential privacy.",
+    "research_gap": "We propose two frameworks for heavy-tailed Markov decision processes with heavy-tailed rewards under the constraint of differential privacy.",
+    "key_insight": "We propose two frameworks for heavy-tailed Markov decision processes",
+    "contributions": "We propose two frameworks for heavy-tailed Markov decision processes",
+    "methodology": "We propose two frameworks for heavy-tailed Markov decision processes, i.e., value iteration and policy optimization.",
+    "key_findings": "We propose two frameworks for heavy-tailed Markov decision processes"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2205.13462",
+  "doi": null,
+  "title": "FedBR: Improving Federated Learning on Heterogeneous Data via Local Learning Bias Reduction",
+  "year": 2023,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "f76086d58c48a19aefd39e0b",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2205.13462v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2205.13462v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2205.13462",
+  "source_sha256": "73cf10f0cde2eed2570c83de357ef91be8706f9e95ba55c54af3460afb6764e8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve communication efficiency"
+  }
+}

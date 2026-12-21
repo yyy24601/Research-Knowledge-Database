@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1038/s41598-026-76632-4",
+  "title": "Validation-aligned coreset selection for budgeted few-shot classification",
+  "year": 2026,
+  "venue": "Scientific Reports",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "23bb11923f551699c7e7d53a",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://openalex.org/W7169783963",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7169783963",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7169783963",
+  "source_sha256": "aa7d4afc6a0f7dac1a53d15f53176297b59a7a0da1777e57aa608b1b65162c4b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Validation-Aligned Coreset Selection (VACS) achieves a 70% accuracy with distance-weighted 3-nearest-neighbour classification.",
+    "research_problem": "Selector choice as a training-only algorithm-selection problem",
+    "research_question": "selector choice as a training-only algorithm-selection problem",
+    "motivation": "A training-only algorithm-selection problem",
+    "conclusion": "Validation-Aligned Coreset Selection (VACS) achieves 70.6% accuracy with distance-weighted 3-nearest-neighbour classification",
+    "key_insight": "Validation-Aligned Coreset Selection",
+    "contributions": "Validation-Aligned Coreset Selection",
+    "methodology": "Validation-Aligned Coreset Selection",
+    "key_findings": "Validation-Aligned Coreset Selection achieves 70.6% accuracy"
+  }
+}

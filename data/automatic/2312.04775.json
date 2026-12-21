@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2312.04775",
+  "doi": null,
+  "title": "How to Determine the Most Powerful Pre-trained Language Model without Brute Force Fine-tuning? An Empirical Survey",
+  "year": 2023,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "d760e3eb3d5f8958ceb9a66b",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2312.04775v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2312.04775v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2312.04775",
+  "source_sha256": "fcd352dd4f2bf2fe533d4960972cb2df6d0f2bea39d129c0cb04395875a0c8cd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A thorough survey of existing transferability estimation methods, based on the GLUE benchmark.",
+    "motivation": "to evaluate transferability estimation methods",
+    "novelty": "The strengths and weaknesses of existing methods",
+    "key_insight": "A thorough survey of existing transferability estimation methods",
+    "contributions": "A thorough survey of existing transferability estimation methods"
+  }
+}

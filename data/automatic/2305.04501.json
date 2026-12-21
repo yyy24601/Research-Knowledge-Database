@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2305.04501",
+  "doi": null,
+  "title": "SEGA: Structural Entropy Guided Anchor View for Graph Contrastive Learning",
+  "year": 2023,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "f23395d0007b001d626a5393",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2305.04501v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.04501v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.04501",
+  "source_sha256": "1f1ea8e915956d76bfbaba1abc469ce1ece64275d51e25f06f23819dcf697f4e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel anchor view for graph contrastive learning",
+    "motivation": "to improve the performance of graph contrastive learning",
+    "novelty": "The anchor view maintains the essential information of input graphs for contrastive learning",
+    "conclusion": "We define the definition of the anchor view, termed textbfSEGA, for graph contrastive learning.",
+    "research_gap": "A novel anchor view for graph contrastive learning",
+    "key_insight": "A graph contrastive learning anchor view",
+    "contributions": "A novel anchor view for graph contrastive learning",
+    "methodology": "A graph contrastive learning method",
+    "key_findings": "A novel anchor view for graph contrastive learning"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2402.08369",
+  "doi": null,
+  "title": "One-shot Imitation in a Non-Stationary Environment via Multi-Modal Skill",
+  "year": 2023,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "d53ba461710bfedd2d08bdb2",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2402.08369v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.08369v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.08369",
+  "source_sha256": "75c34f4734223e2ccdf08b0f428d6564552c32270e8757f88d26d2776ad9137d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel skill-based imitation learning framework for learning complex tasks.",
+    "motivation": "to learn a new task from a single demonstration",
+    "methodology": "A vision-language model"
+  }
+}

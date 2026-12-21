@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2206.10206",
+  "doi": null,
+  "title": "Personalized Subgraph Federated Learning",
+  "year": 2023,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "f7742c4e910cb41d7e16f980",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2206.10206v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2206.10206v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2206.10206",
+  "source_sha256": "2f2b099ea2ce0ba97b7508695655e1217a6f53e1a4d900f7270f7f1acb6cb061",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "FEDerated Personalized sUBgraph learning",
+    "motivation": "to improve the interrelated local GNNs",
+    "novelty": "FEDerated Personalized sUBgraph learning",
+    "research_gap": "FEDerated Personalized sUBgraph learning",
+    "key_insight": "FEDerated Personalized sUBgraph learning",
+    "contributions": "FEDerated Personalized sUBgraph learning",
+    "methodology": "FEDerated Personalized sUBgraph learning"
+  }
+}

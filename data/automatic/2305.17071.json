@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2305.17071",
+  "doi": null,
+  "title": "Adversarial Attacks on Online Learning to Rank with Click Feedback",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "f4a352d3e9ede65a0fbeda27",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2305.17071v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.17071v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.17071",
+  "source_sha256": "4415dbe5827a93f53a495705f0b03f0d07cf6a7d06be9a7a1db1359b40120f58",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel attack strategy against UCB-based OLTR algorithms.",
+    "research_problem": "A general attack strategy against any algorithm",
+    "research_question": "A general attack strategy against any algorithm",
+    "motivation": "to develop a novel attack strategy against OLTR algorithms",
+    "key_insight": "A general attack strategy against any algorithm",
+    "contributions": "Attack strategies against multiple variants of online learning to rank",
+    "methodology": "Attack strategies against online learning to rank"
+  }
+}

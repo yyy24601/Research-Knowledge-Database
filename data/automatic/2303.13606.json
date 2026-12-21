@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2303.13606",
+  "doi": null,
+  "title": "Adaptive Similarity Bootstrapping for Self-Distillation based Representation Learning",
+  "year": 2023,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "f630674e70faadee52822136",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2303.13606v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.13606v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.13606",
+  "source_sha256": "08bae5c4a9202668fb81e0d56b6a24abc745893edb8e597215afd4a3e387be48",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "Adaptive bootstrap neighbor bootstrap"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2312.17174",
+  "doi": null,
+  "title": "Visual Explanations of Image-Text Representations via Multi-Modal Information Bottleneck Attribution",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "e017b5293b09d08fb8eee4b6",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2312.17174v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2312.17174v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2312.17174",
+  "source_sha256": "67159b73a4a7403ac768b86ad971beb982fb8f6973d7e663cf5b9681ae00eeb2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the interpretability of vision-language pretrained models",
+    "novelty": "M2IB attribution improves attribution accuracy and improves interpretability of vision-language pretrained models when applied to safety-critical settings",
+    "key_findings": "M2IB attribution improves attribution accuracy and improves interpretability of vision-language pretrained models"
+  }
+}

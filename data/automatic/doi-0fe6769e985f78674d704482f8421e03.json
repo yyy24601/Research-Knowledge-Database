@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.5370/kiee.2026.75.12.3515",
+  "title": "TDR Cable Fault Detection under Unknown Termination Conditions Using Unbalanced Optimal Transport and a Normal Prototype Bank",
+  "year": 2026,
+  "venue": "The Transactions of The Korean Institute of Electrical Engineers",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "distribution-alignment",
+    "prototype-learning"
+  ],
+  "paper_id": "0e72136a63bceaaf646d87b9",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://openalex.org/W7250251060",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7250251060",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7250251060",
+  "source_sha256": "9357cd39ce94a096f0e28ec47f39b4e882a78b15487c241ed640cc6ecbc5f6ee",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel anomaly detector that does not require termination information.",
+    "research_problem": "Anomaly detector that requires no termination information",
+    "research_question": "Anomaly detector that requires no termination information",
+    "novelty": "Anomaly detector that requires no termination information",
+    "conclusion": "Anomaly detector that requires no termination information",
+    "key_insight": "Anomaly detector that requires no termination information",
+    "contributions": "Anomaly detector that requires no termination information",
+    "key_findings": "Anomaly detector that requires no termination information"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1080/09540090412331271199",
+  "title": "Self-refreshing memory in artificial neural networks: learning temporal sequences without catastrophic forgetting",
+  "year": 2004,
+  "venue": "Connection Science",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "85f04177e162472ee8666ddb",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://openalex.org/W2169969772",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W2169969772",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W2169969772",
+  "source_sha256": "c49408692122fc0bb1952620c8ab23c9841f1a68033c7e5890c8223664a24183",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A self-refreshing mechanism for static learning of ‘static’ patterns is proposed.",
+    "research_problem": "catastrophic forgetting in sequential learning of ‘static’ (i.e. non-temporally ordered) patterns",
+    "research_question": "a self-refreshing mechanism for static learning",
+    "novelty": "Self-refreshing mechanism for static learning",
+    "conclusion": "Self-refreshing mechanisms eliminate catastrophic forgetting in sequence learning",
+    "key_insight": "A self-refreshing mechanism for static learning",
+    "contributions": "Self-refreshing mechanism for static learning",
+    "key_findings": "a close similarity between human and simulated behaviour"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2301.11518",
+  "doi": null,
+  "title": "Online Learning in Stackelberg Games with an Omniscient Follower",
+  "year": 2023,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "f215f57e8785e251887e004b",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2301.11518v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2301.11518v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2301.11518",
+  "source_sha256": "a59400ad821481169e9a3bc4a1507dcf47b60e097c0e2a92760f28db48c70004",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn to minimize cumulative regret",
+    "novelty": "We analyze the sample complexity of regret minimization in a repeated Stackelberg game.",
+    "conclusion": "We analyze the sample complexity of regret minimization in a repeated Stackelberg game."
+  }
+}
