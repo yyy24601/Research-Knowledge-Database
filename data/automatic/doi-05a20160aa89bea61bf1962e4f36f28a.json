@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.52202/075280-0750",
+  "title": "Augmented Memory Replay-based Continual Learning Approaches for Network Intrusion Detection",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "078002ab90db6ebc80cc4939",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://www.semanticscholar.org/paper/79fb05186e5c6fdd7694fba586489ecba0b7e409",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/79fb05186e5c6fdd7694fba586489ecba0b7e409",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "79fb05186e5c6fdd7694fba586489ecba0b7e409",
+  "source_sha256": "9816d9091ddf01c7b17d12b13022d5a2aa86930b892b8cbd7387e7a9a849d974",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "We propose a novel approach to reduce the number of virtual stochastic gradient descent parameter computations needed to discover maximally interfering samples for CL."
+  }
+}

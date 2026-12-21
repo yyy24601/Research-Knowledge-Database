@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/cvpr54509.2026.01015",
+  "title": "An Optimal Transport-driven Approach for Cultivating Latent Space in Online Incremental Learning",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "8f2241183e4fd65101492dc9",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://www.semanticscholar.org/paper/bc0a8045c8fda4bba8220b443745642181cf8974",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/bc0a8045c8fda4bba8220b443745642181cf8974",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "bc0a8045c8fda4bba8220b443745642181cf8974",
+  "source_sha256": "0c3d78883cca86b4c8434c07de35b7f8d29795427f36ce1a08a8c32ecb40c446",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new online Mixture Model learning framework based on Optimal Transport theory",
+    "research_question": "A Mixture Model Learning Framework",
+    "motivation": "to overcome the challenge of multimodal distribution",
+    "novelty": "A Mixture Model Learning Framework",
+    "contributions": "A more precise characterization of complex data streams",
+    "methodology": "Mixture Model learning framework",
+    "key_findings": "A Mixture Model Learning Framework"
+  }
+}

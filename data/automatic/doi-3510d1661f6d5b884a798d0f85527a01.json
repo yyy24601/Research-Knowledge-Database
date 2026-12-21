@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/cvpr52729.2023.01102",
+  "title": "Annealing-based Label-Transfer Learning for Open World Object Detection",
+  "year": 2023,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "transfer"
+  ],
+  "paper_id": "d481237f5993936c2940bce7",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://www.semanticscholar.org/paper/5e44774b2143152b0f5021a700a1c746314bee44",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/5e44774b2143152b0f5021a700a1c746314bee44",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "5e44774b2143152b0f5021a700a1c746314bee44",
+  "source_sha256": "fa075291b4d57d26ffde1abff414f5b768bb6df694a1842f7915f13e573cb899",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Learning object detection without manual selection",
+    "motivation": "to learn object detection without manual selection",
+    "key_insight": "A simple yet effective Annealing-based Label-Transfer framework",
+    "methodology": "Annealing-based Label-Transfer framework"
+  }
+}

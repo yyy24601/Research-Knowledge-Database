@@ -1,0 +1,29 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/cvpr52729.2023.00755",
+  "title": "Adaptive Plasticity Improvement for Continual Learning",
+  "year": 2023,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "8d1c4c943aa387b90c59da72",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://www.semanticscholar.org/paper/bf38b2c1cf90300dba27590a55fc9d61277f48f7",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/bf38b2c1cf90300dba27590a55fc9d61277f48f7",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "bf38b2c1cf90300dba27590a55fc9d61277f48f7",
+  "source_sha256": "07b13dd7a11da148c9b2cc935ef4dafc78394453d79446157f7977b120bcc1b4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to overcome CF on old tasks"
+  }
+}
