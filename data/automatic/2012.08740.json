@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2012.08740",
+  "doi": null,
+  "title": "Interpretable Clustering on Dynamic Graphs with Recurrent Graph Neural Networks",
+  "year": 2021,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "3aadb6e4486cbee8753771bb",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2012.08740v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2012.08740v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2012.08740",
+  "source_sha256": "43f8d494e226830e9b94a281bc0637129813dfafbde9c6597aeed700ccbbaa05",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Clustering nodes in a dynamic graph",
+    "research_question": "The problem of clustering nodes in a dynamic graph",
+    "motivation": "to improve graph clustering",
+    "key_insight": "A dynamic stochastic block model that captures these changes",
+    "methodology": "A dynamic stochastic block model"
+  }
+}

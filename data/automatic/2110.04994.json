@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2110.04994",
+  "doi": null,
+  "title": "Omnidata: A Scalable Pipeline for Making Multi-Task Mid-Level Vision Datasets from 3D Scans",
+  "year": 2021,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "27a60707ecf92a9a21b2fbee",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2110.04994v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2110.04994v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2110.04994",
+  "source_sha256": "1a6850875f10cc1b75d09a00351511172654e096c2721e7319e97b9fb981aad5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to \"steer\" the generated datasets to emphasize specific information"
+  }
+}

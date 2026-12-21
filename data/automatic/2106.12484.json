@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2106.12484",
+  "doi": null,
+  "title": "From Canonical Correlation Analysis to Self-supervised Graph Neural Networks",
+  "year": 2021,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "4158f6342b7ac49c4c8a9632",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2106.12484v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2106.12484v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2106.12484",
+  "source_sha256": "028190874f5f48e24d36f2e69212893c8f84dca26428a04306a52365fbeeb3f6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel feature-level objective for self-supervised representation learning with graph data.",
+    "research_problem": "self-supervised representation learning with graph data",
+    "motivation": "to learn self-supervised representations"
+  }
+}

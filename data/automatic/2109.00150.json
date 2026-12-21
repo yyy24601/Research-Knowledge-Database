@@ -1,5 +1,6 @@
 {
   "arxiv_id": "2109.00150",
+  "doi": null,
   "title": "Federated Reconnaissance: Efficient, Distributed, Class-Incremental Learning",
   "year": 2021,
   "venue": "arXiv",
@@ -15,11 +16,13 @@
     "prototype-learning"
   ],
   "paper_id": "3632734eca2ff414868baa86",
-  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
-  "source_url": "http://arxiv.org/abs/2109.00150v1",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2109.00150v1",
   "locator": "Abstract",
   "scope": "abstract",
-  "source_version": "http://arxiv.org/abs/2109.00150v1",
+  "source_version": "https://arxiv.org/abs/2109.00150v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2109.00150",
   "source_sha256": "1d06a66ec67fa2c418604a98aab4de969cae22aea7b28624dbf82afc1bd65976",
   "extractor": "google/flan-t5-base",
   "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",

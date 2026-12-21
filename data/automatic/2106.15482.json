@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2106.15482",
+  "doi": null,
+  "title": "Personalized Federated Learning with Gaussian Processes",
+  "year": 2021,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "4160f47aa95196f4dd5076d7",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2106.15482v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2106.15482v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2106.15482",
+  "source_sha256": "a5c1d286699f6747ce8286f009af179e66264bb9985fc09d7d2718be773563eb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a Gaussian process with deep kernel learning for Personalized Federated Learning."
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2106.06620",
+  "doi": null,
+  "title": "Robust Representation Learning via Perceptual Similarity Metrics",
+  "year": 2021,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "4267ad9ec1e9d70bb6ef52f3",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2106.06620v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2106.06620v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2106.06620",
+  "source_sha256": "ddac88d529d55adc8ca12c8cb8acb797afe3f25f30342685b8ba3d537be8da02",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "We propose Contrastive Input Morphing (CIM)",
+    "key_findings": "We propose Contrastive Input Morphing (CIM)"
+  }
+}

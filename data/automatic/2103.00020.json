@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2103.00020",
+  "doi": null,
+  "title": "Learning Transferable Visual Models From Natural Language Supervision",
+  "year": 2021,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "metric-learning",
+    "representation-learning",
+    "self-supervised-learning",
+    "transfer-learning",
+    "transferability-estimation"
+  ],
+  "paper_id": "360bbfe1714469c6870884fd",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2103.00020v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2103.00020v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2103.00020",
+  "source_sha256": "f57ced1b7f2be5f0911d6e6dd5cd70629c794e5bd533811813cdb59fae0e0f92",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Learning from raw text about images",
+    "motivation": "to learn SOTA image representations from scratch",
+    "novelty": "A pre-trained model that can be used to learn SOTA image representations from scratch",
+    "key_insight": "Learning directly from raw text about images",
+    "contributions": "Learning from raw text about images"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2110.01471",
+  "doi": null,
+  "title": "Fine-Grained Neural Network Explanation by Identifying Input Features with Predictive Information",
+  "year": 2021,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "2d358cd209eb178015dc16ef",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2110.01471v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2110.01471v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2110.01471",
+  "source_sha256": "bd7f1016cbb48af5eaa55e62c6c7c980158820f17ed8d5d93bc3497a5055c748",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "identifying the importance of input features for the network's prediction",
+    "motivation": "Agnostic to network architecture"
+  }
+}

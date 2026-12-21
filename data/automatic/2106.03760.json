@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2106.03760",
+  "doi": null,
+  "title": "DSelect-k: Differentiable Selection in the Mixture of Experts with Applications to Multi-Task Learning",
+  "year": 2021,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "expert-routing",
+    "multi-task-learning"
+  ],
+  "paper_id": "200ebc80d10b6a587371c899",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2106.03760v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2106.03760v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2106.03760",
+  "source_sha256": "0ebc2ac88c1249238a44bf2ded458e7b73414fc0d592fc6e89f74ad274f2d666",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "DSelect-k is a continuous differentiable and sparse gate for MoE"
+  }
+}

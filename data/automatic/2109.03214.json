@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2109.03214",
+  "doi": null,
+  "title": "Robust Predictable Control",
+  "year": 2021,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "1e6f6d9cdbf337c3e2e96731",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2109.03214v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2109.03214v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2109.03214",
+  "source_sha256": "86cd848143d5ccd28a16161e91decec6b08e9d9cccede92fe43f2b5b61193e22",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a method for learning simple policies.",
+    "research_problem": "A method for learning simple policies",
+    "motivation": "to learn simple policies",
+    "key_insight": "A method for learning simple policies",
+    "contributions": "A method for learning simple policies",
+    "methodology": "RL algorithms lack an explicit mechanism for compression",
+    "key_findings": "We propose a method (RPC) for learning simple policies."
+  }
+}

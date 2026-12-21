@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2103.07162",
+  "doi": null,
+  "title": "Is BERT a Cross-Disciplinary Knowledge Learner? A Surprising Finding of Pre-trained Models' Transferability",
+  "year": 2021,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "3f0eaf8523ecb710b4f28a3b",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2103.07162v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2103.07162v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2103.07162",
+  "source_sha256": "eabeedb8a7017cba9c1db332b495b149e6a9671052bc2936a0291caf47b7b372",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A paper on the transferability of pre-trained models to general token sequence classification applications.",
+    "motivation": "To verify pre-trained models' transferability to general token sequence classification applications",
+    "key_insight": "A paper on the transferability of pre-trained models to general token sequence classification applications.",
+    "methodology": "A paper on the transferability of pre-trained models to general token sequence classification applications."
+  }
+}

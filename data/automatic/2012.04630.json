@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2012.04630",
+  "doi": null,
+  "title": "CASTing Your Model: Learning to Localize Improves Self-Supervised Representations",
+  "year": 2021,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "1b6fa666a1498b46d3afc56c",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2012.04630v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2012.04630v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2012.04630",
+  "source_sha256": "167039f1c1f2e821eda79e7d6b24adfaf626fe7bb0c0814fbaeb1b7b39f7af0b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Contrastive Attention-Supervised Tuning (CAST) to overcome contrastive image-based learning limitations.",
+    "research_problem": "Contrastive Attention-Supervised Tuning",
+    "research_question": "Contrastive Attention-Supervised Tuning",
+    "motivation": "To improve the features learned by self-supervised learning methods on scene images",
+    "novelty": "Contrastive Attention-Supervised Tuning",
+    "conclusion": "Contrastive Attention-Supervised Tuning",
+    "research_gap": "Contrastive Attention-Supervised Tuning",
+    "key_insight": "Contrastive Attention-Supervised Tuning",
+    "contributions": "Contrastive Attention-Supervised Tuning",
+    "methodology": "Contrastive Attention-Supervised Tuning",
+    "key_findings": "Contrastive Attention-Supervised Tuning"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2103.16372",
+  "doi": null,
+  "title": "Source-Free Domain Adaptation for Semantic Segmentation",
+  "year": 2021,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "40bbe7fc51a2c4fd9204a197",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2103.16372v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2103.16372v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2103.16372",
+  "source_sha256": "6c0cb911097cd293a95fc25a17d95a40fdce548db112b5ef8da4e346460d45d3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A source-free domain adaptation framework for semantic segmentation."
+  }
+}

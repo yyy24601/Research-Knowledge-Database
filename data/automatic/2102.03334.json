@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2102.03334",
+  "doi": null,
+  "title": "ViLT: Vision-and-Language Transformer Without Convolution or Region Supervision",
+  "year": 2021,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "representation-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "42ea18cd174ba53fdc7b9e45",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2102.03334v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2102.03334v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2102.03334",
+  "source_sha256": "68d303cbb6c4f6c7c849ddd0637aa6b22c8f1297deb6faf0aa2aceb1aee4b66e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Vision-and-Language Pre-training",
+    "research_question": "Vision-and-Language Transformer",
+    "motivation": "to improve downstream task performance",
+    "novelty": "Vision-and-Language Transformer",
+    "key_insight": "Vision-and-Language Transformer",
+    "contributions": "Vision-and-Language Pre-training",
+    "key_findings": "Vision-and-Language Transformer"
+  }
+}

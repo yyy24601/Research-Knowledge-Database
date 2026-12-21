@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2111.06977",
+  "doi": null,
+  "title": "Scalable Diverse Model Selection for Accessible Transfer Learning",
+  "year": 2021,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "2fde2e8dd4dc84a4d8619099",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2111.06977v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2111.06977v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2111.06977",
+  "source_sha256": "0b256bd0e4eb899fd65a6626c394c7582111dbf365abadb30ad7889ead08cfb0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new approach to model selection for transfer learning.",
+    "research_problem": "We propose a new approach to model selection and transferability estimation.",
+    "research_question": "We propose a framework for evaluating model selection and transferability estimation methods.",
+    "motivation": "to improve model selection and transferability estimation methods",
+    "novelty": "We propose a new approach to model selection and transferability estimation that outperforms existing methods on diverse model selection.",
+    "conclusion": "We propose a new approach to model selection and transferability estimation.",
+    "research_gap": "We propose a new approach to model selection and transferability estimation.",
+    "key_insight": "We propose a new approach to model selection and transferability estimation.",
+    "contributions": "We propose a new approach to model selection and transferability estimation.",
+    "methodology": "We propose a new method for evaluating model selection and transferability estimation.",
+    "key_findings": "We propose a new approach to model selection and transferability estimation that outperforms existing methods on diverse model selection.",
+    "future_work": "We propose a new approach to model selection and transferability estimation."
+  }
+}

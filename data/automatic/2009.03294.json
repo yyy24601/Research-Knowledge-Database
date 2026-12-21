@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2009.03294",
+  "doi": null,
+  "title": "GraphNorm: A Principled Approach to Accelerating Graph Neural Network Training",
+  "year": 2021,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "36145192ea6b874194fb8f71",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2009.03294v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2009.03294v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2009.03294",
+  "source_sha256": "b455cfe4b0c5cf25a2091ff121e4aafed99bee8c4ce4bf7097b6a0c0d47a33c2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new normalization method for Graph Neural Networks.",
+    "research_problem": "We study what normalization is effective for Graph Neural Networks",
+    "research_question": "We study what normalization is effective for Graph Neural Networks",
+    "motivation": "We study what normalization is effective for Graph Neural Networks",
+    "novelty": "We propose GraphNorm with a learnable shift.",
+    "conclusion": "We propose a new normalization method for Graph Neural Networks.",
+    "research_gap": "We propose a new normalization method for Graph Neural Networks.",
+    "key_insight": "We propose GraphNorm with a learnable shift.",
+    "contributions": "We study what normalization is effective for Graph Neural Networks",
+    "key_findings": "We propose GraphNorm with a learnable shift."
+  }
+}

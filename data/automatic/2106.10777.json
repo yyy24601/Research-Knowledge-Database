@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2106.10777",
+  "doi": null,
+  "title": "Manifold Matching via Deep Metric Learning for Generative Modeling",
+  "year": 2021,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "metric-learning"
+  ],
+  "paper_id": "1e74ff129086e748b58353e3",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2106.10777v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2106.10777v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2106.10777",
+  "source_sha256": "8f01d88f7c787132a0d49c9fc0efe257a7926a162a115557d859bdcd0468e40a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A manifold matching approach to generative models.",
+    "research_problem": "A manifold matching approach to generative models",
+    "research_question": "A manifold matching approach to generative models",
+    "motivation": "to improve visual quality",
+    "novelty": "A manifold matching approach to generative models",
+    "conclusion": "We apply the approach to both unsupervised and supervised learning tasks.",
+    "key_insight": "A manifold matching approach to generative models",
+    "contributions": "A manifold matching approach to generative models",
+    "methodology": "A distribution generator (or data generator) and a metric generator",
+    "key_findings": "A manifold matching approach to generative models"
+  }
+}

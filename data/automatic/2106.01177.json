@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2106.01177",
+  "doi": null,
+  "title": "Learning to Time-Decode in Spiking Neural Networks Through the Information Bottleneck",
+  "year": 2021,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "2a5157550cae90b65d6be4a5",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2106.01177v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2106.01177v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2106.01177",
+  "source_sha256": "3a48bb6a98c57577ab2911be60835cebe9f374ba036ca069f9278dd122ea4bf6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A hybrid variational autoencoder architecture based on a decoding Artificial Neural Network (ANN) and a encoding SNN.",
+    "research_problem": "A hybrid variational autoencoder architecture",
+    "research_question": "A hybrid variational autoencoder architecture",
+    "novelty": "A hybrid variational autoencoder architecture",
+    "conclusion": "A hybrid variational autoencoder architecture",
+    "research_gap": "A hybrid variational autoencoder architecture",
+    "key_insight": "A hybrid variational autoencoder architecture",
+    "contributions": "A hybrid variational autoencoder architecture",
+    "methodology": "A hybrid variational autoencoder architecture",
+    "key_findings": "A hybrid variational autoencoder architecture"
+  }
+}
