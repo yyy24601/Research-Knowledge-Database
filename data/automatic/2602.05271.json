@@ -1,5 +1,6 @@
 {
   "arxiv_id": "2602.05271",
+  "doi": null,
   "title": "Unlocking Prototype Potential: An Efficient Tuning Framework for Few-Shot Class-Incremental Learning",
   "year": 2026,
   "venue": "arXiv",
@@ -16,20 +17,24 @@
     "prototype-learning"
   ],
   "paper_id": "89706712b482ce55898c9612",
-  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
-  "source_url": "http://arxiv.org/abs/2602.05271v1",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://www.semanticscholar.org/paper/a78dc6c37373a81f2d9c96c4d906dd436e416a84",
   "locator": "Abstract",
   "scope": "abstract",
-  "source_version": "http://arxiv.org/abs/2602.05271v1",
-  "source_sha256": "539d7783208030094e994eb38afeeff848e80534e25d019b4b2f80abe2494e86",
+  "source_version": "https://www.semanticscholar.org/paper/a78dc6c37373a81f2d9c96c4d906dd436e416a84",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "a78dc6c37373a81f2d9c96c4d906dd436e416a84",
+  "source_sha256": "c4318f06275bb177e69d84a50bb48dea1101037da630b4f60280cc5aa1b0c917",
   "extractor": "google/flan-t5-base",
   "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
   "status": "machine_candidate_unreviewed",
   "claim_type": "candidate_author_reported",
   "fields": {
-    "motivation": "to improve discriminative capacity of prototypes for ongoing incremental classes",
-    "research_gap": "A novel shift in perspective",
-    "contributions": "A novel shift in perspective",
-    "methodology": "A prototype fine-tuning framework"
+    "abstract_summary": "A discriminative prototype tuning framework for class-incremental learning.",
+    "research_problem": "discriminative prototype tuning framework",
+    "motivation": "to optimize class prototypes while retaining sufficient flexibility for class-specific adjustments",
+    "novelty": "The proposed framework optimizes class prototypes while keeping the feature extractor fixed.",
+    "contributions": "discriminative prototype tuning framework",
+    "methodology": "A discriminative prototype tuning framework"
   }
 }
