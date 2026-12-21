@@ -1,6 +1,6 @@
 {
   "arxiv_id": "1909.03742",
-  "doi": null,
+  "doi": "10.1016/j.neucom.2020.01.093",
   "title": "Efficient Continual Learning in Neural Networks with Embedding Regularization",
   "year": 2020,
   "venue": "Neurocomputing",
@@ -11,8 +11,8 @@
     "continual-learning",
     "regularization"
   ],
-  "paper_id": "efc52790c66f0244520e16a3",
-  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "paper_id": "2f0c3ae944e3a34dcbb3d710",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
   "source_url": "https://arxiv.org/abs/1909.03742v2",
   "locator": "Abstract",
   "scope": "abstract",
