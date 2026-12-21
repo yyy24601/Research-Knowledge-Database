@@ -7,12 +7,15 @@
   "ccf": "B",
   "icore": "A*",
   "topics": [
+    "CLRD",
     "RRL",
     "continual-learning",
-    "domain-adaptation"
+    "domain-adaptation",
+    "domain-il",
+    "regularization"
   ],
   "paper_id": "cedd1fb8543254b5e2475cbf",
-  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
   "source_url": "https://arxiv.org/abs/2605.24460v2",
   "locator": "Abstract",
   "scope": "abstract",
