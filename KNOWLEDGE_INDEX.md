@@ -3419,7 +3419,7 @@ Distinct cards: 14855; focus-topic candidates: 10557; intersection candidates: 6
 | Learning to Modulate pre-trained Models in RL | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2306.14884v2) |
 | Understanding In-Context Learning via Supportive Pretraining Data | abstract | machine_candidate_unreviewed | 11 | [Abstract](https://arxiv.org/abs/2306.15091v1) |
 | Continual Learning for Out-of-Distribution Pedestrian Detection | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://arxiv.org/abs/2306.15117v1) |
-| FedET: A Communication-Efficient Federated Class-Incremental Learning Framework Based on Enhanced Transformer | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://doi.org/10.24963/ijcai.2023/443) |
+| FedET: A Communication-Efficient Federated Class-Incremental Learning Framework Based on Enhanced Transformer | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/2306.15347v1) |
 | Mean Field Theory in Deep Metric Learning | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://arxiv.org/abs/2306.15368v1) |
 | Master-ASR: Achieving Multilingual Scalability and Low-Resource Adaptation in ASR with Modular Learning | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2306.15686v1) |
 | Incremental Learning on Food Instance Segmentation | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2306.15910v1) |
@@ -5008,7 +5008,7 @@ Distinct cards: 14855; focus-topic candidates: 10557; intersection candidates: 6
 | Beyond Traditional Single Object Tracking: A Survey | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2405.10439v1) |
 | Time-Varying Constraint-Aware Reinforcement Learning for Energy Storage Control | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2405.10536v1) |
 | Cyclical Weight Consolidation: Towards Solving Catastrophic Forgetting in Serial Federated Learning | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2405.10647v1) |
-| ActiveLLM: Large Language Model-Based Active Learning for Textual Few-Shot Scenarios | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://doi.org/10.1162/tacl.a.63) |
+| ActiveLLM: Large Language Model-based Active Learning for Textual Few-Shot Scenarios | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2405.10808v2) |
 | A Versatile Framework for Analyzing Galaxy Image Data by Implanting Human-in-the-loop on a Large Vision Model | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://arxiv.org/abs/2405.10890v1) |
 | Multimodal CLIP Inference for Meta-Few-Shot Image Classification | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2405.10954v1) |
 | Overcoming Catastrophic Forgetting by Exemplar Selection in Task-oriented Dialogue System | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://arxiv.org/abs/2405.10992v1) |
@@ -9268,7 +9268,7 @@ Distinct cards: 14855; focus-topic candidates: 10557; intersection candidates: 6
 | Preserving Cross-Modal Consistency for CLIP-based Class-Incremental Learning | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2511.10974v1) |
 | Detection of Bark Beetle Attacks using Hyperspectral PRISMA Data and Few-Shot Learning | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2511.11096v1) |
 | Improving Continual Learning of Knowledge Graph Embeddings via Informed Initialization | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://arxiv.org/abs/2511.11118v1) |
-| BOFA: Bridge-Layer Orthogonal Low-Rank Fusion for CLIP-Based Class-Incremental Learning | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://doi.org/10.1609/aaai.v40i27.39461) |
+| BOFA: Bridge-Layer Orthogonal Low-Rank Fusion for CLIP-Based Class-Incremental Learning | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2511.11421v2) |
 | Retrofit: Continual Learning with Controlled Forgetting for Binary Security Detection and Analysis | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2511.11439v3) |
 | Adaptive Intrusion Detection for Evolving RPL IoT Attacks Using Incremental Learning | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2511.11464v1) |
 | DAOpt: Modeling and Evaluation of Data-Driven Optimization under Uncertainty with LLMs | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2511.11576v1) |

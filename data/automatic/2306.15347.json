@@ -13,14 +13,14 @@
     "continual-learning"
   ],
   "paper_id": "a3d5a4800d6185be0d4e2f06",
-  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
-  "source_url": "https://doi.org/10.24963/ijcai.2023/443",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2306.15347v1",
   "locator": "Abstract",
   "scope": "abstract",
-  "source_version": "https://doi.org/10.24963/ijcai.2023/443",
-  "source_provider": "crossref",
-  "source_identifier": "10.24963/ijcai.2023/443",
-  "source_sha256": "f61c3bfd75746c62bcb150ae330a26fbb43bb0758de498df6bb0dcbfd5f36ccf",
+  "source_version": "https://arxiv.org/abs/2306.15347v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.15347",
+  "source_sha256": "8d2f8783f4304797228c41317d9f778344a20d073b7cb18f66a25c9627736b3f",
   "extractor": "google/flan-t5-base",
   "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
   "status": "machine_candidate_unreviewed",
@@ -28,7 +28,8 @@
   "fields": {
     "abstract_summary": "A novel framework for federated learning that simultaneously achieves high accuracy and low communication cost.",
     "research_question": "A novel framework, Federated Enhanced Transformer (FedET)",
+    "motivation": "to address local forgetting and global forgetting",
     "novelty": "High accuracy and low communication cost",
-    "contributions": "A novel framework for federated learning"
+    "contributions": "A novel framework for enhancing the accuracy of Federated Learning"
   }
 }
