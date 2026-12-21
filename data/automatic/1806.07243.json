@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "1806.07243",
+  "doi": null,
+  "title": "Learning Conditioned Graph Structures for Interpretable Visual Question Answering",
+  "year": 2018,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "c1a993e6eab73498474bfaa9",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1806.07243v6",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1806.07243v6",
+  "source_provider": "arxiv",
+  "source_identifier": "1806.07243",
+  "source_sha256": "f168d8a1c8304a037a7bcbcdd7d31ecd9aa883b6ecce1dd129fd436304e083a4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a graph-based approach for Visual Question Answering.",
+    "research_problem": "A graph-based approach for Visual Question Answering",
+    "research_question": "We propose a novel graph-based approach for Visual Question Answering.",
+    "motivation": "A graph-based approach for Visual Question Answering",
+    "novelty": "We propose a graph-based approach for Visual Question Answering.",
+    "conclusion": "We propose a novel graph-based approach for Visual Question Answering.",
+    "research_gap": "We propose a novel graph-based approach for Visual Question Answering.",
+    "key_insight": "We propose a graph-based approach for Visual Question Answering.",
+    "contributions": "A graph-based approach for Visual Question Answering",
+    "methodology": "A graph-based approach for Visual Question Answering",
+    "key_findings": "We propose a graph-based approach for Visual Question Answering."
+  }
+}

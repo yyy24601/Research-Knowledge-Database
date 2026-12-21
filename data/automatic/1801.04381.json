@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1801.04381",
+  "doi": null,
+  "title": "MobileNetV2: Inverted Residuals and Linear Bottlenecks",
+  "year": 2018,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "9ad73434d404e3e730919d1c",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1801.04381v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1801.04381v4",
+  "source_provider": "arxiv",
+  "source_identifier": "1801.04381",
+  "source_sha256": "ab9b63efdb47d359f7904bd64e11125d1ea4ce2a1890274bc1e6418e48614319",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_findings": "We evaluate our performance on Imagenet classification, COCO object detection, VOC image segmentation."
+  }
+}

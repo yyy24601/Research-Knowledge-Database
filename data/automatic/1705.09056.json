@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1705.09056",
+  "doi": null,
+  "title": "Can Decentralized Algorithms Outperform Centralized Algorithms? A Case Study for Decentralized Parallel Stochastic Gradient Descent",
+  "year": 2017,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "c82e4b0ae087a7144060eaff",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1705.09056v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1705.09056v5",
+  "source_provider": "arxiv",
+  "source_identifier": "1705.09056",
+  "source_sha256": "2fbfaad4e498e8e2204ca3279976b97f8bcca21972207e16a8acb605edc39f36",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "decentralized algorithms might outperform centralized algorithms for distributed stochastic gradient descent",
+    "research_question": "can decentralized algorithms be faster than its centralized counterpart?",
+    "motivation": "to explore the possibility of decentralized algorithms being faster than centralized algorithms"
+  }
+}

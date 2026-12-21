@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1610.02132",
+  "doi": null,
+  "title": "QSGD: Communication-Efficient SGD via Gradient Quantization and Encoding",
+  "year": 2017,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "92b517755b8f73da60204c82",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1610.02132v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1610.02132v4",
+  "source_provider": "arxiv",
+  "source_identifier": "1610.02132",
+  "source_sha256": "84aee9700b218cbf9942720713de9060d0e3a1bde05d104d64ec8981380f5389",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to trade off compression and convergence time"
+  }
+}

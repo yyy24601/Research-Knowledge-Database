@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "1806.11538",
+  "doi": null,
+  "title": "Factorizable Net: An Efficient Subgraph-based Framework for Scene Graph Generation",
+  "year": 2018,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "b89c0201d8bac4afa8cd9c6a",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1806.11538v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1806.11538v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1806.11538",
+  "source_sha256": "bd452203d8f4c8fc8e6093ff4a6ce22f7469d2019a385ba138f7644b61261eb2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A subgraph-based connection graph to describe the scene graph during the inference.",
+    "research_question": "A subgraph-based connection graph",
+    "motivation": "To improve the efficiency of scene graph generation",
+    "research_gap": "A subgraph-based connection graph",
+    "key_insight": "A subgraph-based connection graph",
+    "contributions": "A subgraph-based connection graph",
+    "methodology": "A subgraph-based connection graph",
+    "key_findings": "A subgraph-based connection graph"
+  }
+}

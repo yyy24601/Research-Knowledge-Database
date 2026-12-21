@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "1711.11586",
+  "doi": null,
+  "title": "Toward Multimodal Image-to-Image Translation",
+  "year": 2017,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "1a853d4694cc660f4cc06c49",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1711.11586v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1711.11586v4",
+  "source_provider": "arxiv",
+  "source_identifier": "1711.11586",
+  "source_sha256": "6eadbf0f30eb55732d91715568903d8a34eedf1e143f388e73fe2ece17e71f5f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A generative modeling method for ambiguous image-to-image translation.",
+    "research_problem": "A emphdistribution of possible outputs in a conditional generative modeling setting",
+    "research_question": "A emphdistribution of possible outputs in a conditional generative modeling setting",
+    "motivation": "A emphdistribution of possible outputs in a conditional generative modeling setting",
+    "conclusion": "We propose a emphdistribution of possible outputs in a conditional generative modeling setting.",
+    "key_insight": "A emphdistribution of possible outputs in a conditional generative modeling setting",
+    "contributions": "A emphdistribution of possible outputs in a conditional generative modeling setting",
+    "key_findings": "A emphdistribution of possible outputs in a conditional generative modeling setting"
+  }
+}

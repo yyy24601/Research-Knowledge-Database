@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1808.05174",
+  "doi": null,
+  "title": "Recycle-GAN: Unsupervised Video Retargeting",
+  "year": 2018,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "83802ddbeba0addd88292d9b",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1808.05174v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1808.05174v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1808.05174",
+  "source_sha256": "4584d84a1c9ea49d45475f4a55a7bf0e54e1dc9edac8c2db38e903bb0cb224e9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_insight": "A data-driven approach for unsupervised video retargeting",
+    "contributions": "A data-driven approach for unsupervised video retargeting",
+    "methodology": "A data-driven approach for unsupervised video retargeting"
+  }
+}

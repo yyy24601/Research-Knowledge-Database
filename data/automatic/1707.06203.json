@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1707.06203",
+  "doi": null,
+  "title": "Imagination-Augmented Agents for Deep Reinforcement Learning",
+  "year": 2017,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "680bb500f542ab9f7cd9c5a2",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1707.06203v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1707.06203v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1707.06203",
+  "source_sha256": "6c5bab7098b35e212a95ea3eafa9353c03c3d3ea3824f3f97cb63319acea5e4c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_findings": "Improved data efficiency, performance, and robustness to model misspecification"
+  }
+}

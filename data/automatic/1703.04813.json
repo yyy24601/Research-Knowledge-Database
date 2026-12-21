@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "1703.04813",
+  "doi": null,
+  "title": "Learned Optimizers that Scale and Generalize",
+  "year": 2017,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "21887d0c01bbdece34c903a9",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1703.04813v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1703.04813v4",
+  "source_provider": "arxiv",
+  "source_identifier": "1703.04813",
+  "source_sha256": "dc421d1a0a3ceb7516e2cd35a7bdb38fbc25caebe35df73177258cae5fe61e05",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A learned gradient descent optimizer that generalizes well to new tasks",
+    "motivation": "A learned gradient descent optimizer that generalizes well to new tasks",
+    "novelty": "A learned gradient descent optimizer that generalizes well to new tasks",
+    "research_gap": "A learned gradient descent optimizer that generalizes well to new tasks",
+    "key_findings": "A learned gradient descent optimizer that generalizes well to new tasks"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "1804.04732",
+  "doi": null,
+  "title": "Multimodal Unsupervised Image-to-Image Translation",
+  "year": 2018,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "d3f7ee99e6c66c810b97147b",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1804.04732v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1804.04732v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1804.04732",
+  "source_sha256": "fd094cbb8122b156e136143458e71daa95a45216cc53363ba8e98d85da0b2d44",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a Multimodal Unsupervised Image-to-Image Translation framework that combines content code with a random style code from the style space of the target domain.",
+    "research_problem": "Unsupervised image-to-image translation",
+    "key_insight": "Multimodal Unsupervised Image-to-image Translation",
+    "contributions": "Multimodal Unsupervised Image-to-Image Translation",
+    "methodology": "Multimodal Unsupervised Image-to-image Translation"
+  }
+}

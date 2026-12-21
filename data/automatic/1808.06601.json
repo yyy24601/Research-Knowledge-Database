@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1808.06601",
+  "doi": null,
+  "title": "Video-to-Video Synthesis",
+  "year": 2018,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "e1bc2f3e457ceaf95034551b",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1808.06601v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1808.06601v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1808.06601",
+  "source_sha256": "5ac769f91bf7167d8e07cf2bb9c2e7ab6e8980480602ab2523b4dc3ef854aec4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Video-to-video synthesis",
+    "motivation": "A novel video-to-video synthesis approach",
+    "contributions": "A novel video-to-video synthesis approach"
+  }
+}

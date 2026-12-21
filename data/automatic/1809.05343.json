@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "1809.05343",
+  "doi": null,
+  "title": "Adaptive Sampling Towards Fast Graph Representation Learning",
+  "year": 2018,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "b153e64b0f5d673752dcd79c",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1809.05343v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1809.05343v3",
+  "source_provider": "arxiv",
+  "source_identifier": "1809.05343",
+  "source_sha256": "a211c75358765bc6c6c6d8fb0eca490f643b85c92e7b24973e9f72e22dd3e710",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We develop an adaptive layer-wise sampling method for GCN training.",
+    "research_problem": "A layer-wise sampling method for Graph Convolutional Networks",
+    "motivation": "A new method for accelerating the training of graph convolutional networks",
+    "novelty": "A layer-wise sampling method for GCN training",
+    "research_gap": "A layer-wise sampling method for Graph Convolutional Networks",
+    "key_insight": "A layer-wise sampling method for GCN training",
+    "contributions": "A novel and economical approach to promote message passing over distant nodes by applying skip connections",
+    "methodology": "A layer-wise sampling method",
+    "key_findings": "We propose an adaptive layer-wise sampling method for GCN training."
+  }
+}

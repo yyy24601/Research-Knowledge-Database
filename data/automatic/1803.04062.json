@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "1803.04062",
+  "doi": null,
+  "title": "Pseudo-task Augmentation: From Deep Multitask Learning to Intratask Sharing---and Back",
+  "year": 2018,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "79ba86c316ec817598f0d3ec",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1803.04062v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1803.04062v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1803.04062",
+  "source_sha256": "7965d9f01f74ac72bf16b393146c4d7050c8bc61c84b841f18deaee4105270ec",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A method for boosting performance in deep multitask learning.",
+    "research_problem": "A method for deep multitask learning",
+    "research_question": "A method for deep multitask learning",
+    "conclusion": "A broad application and efficient way to boost performance in deep learning systems"
+  }
+}

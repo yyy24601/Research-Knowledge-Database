@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "1805.00833",
+  "doi": null,
+  "title": "Learnable PINs: Cross-Modal Embeddings for Person Identity",
+  "year": 2018,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "625b7860f5ba8611270ecf05",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1805.00833v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1805.00833v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1805.00833",
+  "source_sha256": "958b2f1a6eca57172f9dbfe65307a164aaae52a0a0a94d77218905dc604ef2d2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Joint Embedding of Face and Voice",
+    "research_problem": "A joint embedding of face and voice",
+    "research_question": "A joint embedding of face and voice",
+    "motivation": "A joint embedding of face and voice",
+    "novelty": "A Joint Embedding of Face and Voice",
+    "conclusion": "A Joint Embedding of Face and Voice",
+    "key_insight": "A Joint Embedding of Face and Voice",
+    "contributions": "A joint embedding of face and voice",
+    "methodology": "A joint embedding of face and voice",
+    "key_findings": "A Joint Embedding of Face and Voice"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "1706.07880",
+  "doi": null,
+  "title": "Collaborative Deep Learning in Fixed Topology Networks",
+  "year": 2017,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "de0b1381fb8f9c0cc3ec4ef1",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1706.07880v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1706.07880v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1706.07880",
+  "source_sha256": "98eb705cd708af810765c23e0a9f8fad8eafcdcb63c05707cac4ff5f73e663f2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A new consensus-based distributed SGD algorithm for collaborative deep learning over fixed topology networks",
+    "research_question": "A new consensus-based distributed SGD algorithm for collaborative deep learning over fixed topology networks",
+    "motivation": "to handle the enormous growth in data and model sizes",
+    "key_insight": "A consensus-based distributed SGD (CDSGD) algorithm for collaborative deep learning over fixed topology networks",
+    "contributions": "A new consensus-based distributed SGD algorithm for collaborative deep learning over fixed topology networks",
+    "methodology": "A consensus-based distributed SGD",
+    "key_findings": "A consensus-based distributed SGD algorithm for collaborative deep learning over fixed topology networks"
+  }
+}

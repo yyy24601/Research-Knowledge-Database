@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "1802.09691",
+  "doi": null,
+  "title": "Link Prediction Based on Graph Neural Networks",
+  "year": 2018,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "c4e38b9f69644c1003057bd8",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1802.09691v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1802.09691v3",
+  "source_provider": "arxiv",
+  "source_identifier": "1802.09691",
+  "source_sha256": "fedc23498a4ef50dc77f1e5c3c9ddafef2e4a2c2ad861bd8f798dff098808344",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel $$-decaying heuristic theory for link prediction.",
+    "research_problem": "We study this heuristic learning paradigm for link prediction",
+    "research_question": "We study this heuristic learning paradigm for link prediction",
+    "motivation": "We develop a novel $$-decaying heuristic theory.",
+    "novelty": "We develop a novel $$-decaying heuristic theory.",
+    "research_gap": "We develop a novel $$-decaying heuristic theory.",
+    "key_insight": "We develop a novel $$-decaying heuristic theory.",
+    "contributions": "We study this heuristic learning paradigm for link prediction",
+    "methodology": "We develop a novel $$-decaying heuristic theory."
+  }
+}

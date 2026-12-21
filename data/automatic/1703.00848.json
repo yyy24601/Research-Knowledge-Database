@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "1703.00848",
+  "doi": null,
+  "title": "Unsupervised Image-to-Image Translation Networks",
+  "year": 2017,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "4a47b0e2644db4ccdd263957",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1703.00848v6",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1703.00848v6",
+  "source_provider": "arxiv",
+  "source_identifier": "1703.00848",
+  "source_sha256": "ef9d95fdd9335e55b06d52aa3b7d0959f318ac769ddf9ea6f1239b0c152e1844",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A shared-latent space assumption is proposed to overcome the problem of inferting the joint distribution of images in different domains.",
+    "research_problem": "unsupervised image-to-image translation",
+    "research_question": "A shared-latent space assumption",
+    "motivation": "to learn a joint distribution of images in different domains",
+    "novelty": "A shared-latent space assumption",
+    "key_insight": "A shared-latent space assumption",
+    "contributions": "Unsupervised Image-to-Image Translation",
+    "key_findings": "A shared-latent space assumption"
+  }
+}

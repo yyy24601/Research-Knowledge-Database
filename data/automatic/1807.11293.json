@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "1807.11293",
+  "doi": null,
+  "title": "Improving Spatiotemporal Self-Supervision by Deep Reinforcement Learning",
+  "year": 2018,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "462b42d93f678936a8cbfa72",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1807.11293v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1807.11293v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1807.11293",
+  "source_sha256": "79ec9819803000b73cb2de4ecc33798233779f8a2463917c840ede8255b90a21",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A sampling policy that adapts to the state of the network",
+    "research_question": "A sampling policy that adapts to the state of the network",
+    "motivation": "to train powerful feature representations",
+    "novelty": "A sampling policy that adapts to the state of the network",
+    "key_insight": "A sampling policy that adapts to the state of the network",
+    "contributions": "A sampling policy that adapts to the state of the network",
+    "methodology": "A sampling policy that adapts to the state of the network",
+    "key_findings": "A sampling policy that adapts to the state of the network"
+  }
+}

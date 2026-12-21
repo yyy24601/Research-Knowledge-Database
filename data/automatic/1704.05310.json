@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1704.05310",
+  "doi": null,
+  "title": "Unsupervised Learning by Predicting Noise",
+  "year": 2017,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "b17080f72ba0aabe998c9ed4",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1704.05310v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1704.05310v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1704.05310",
+  "source_sha256": "30e2d76a73a1304c1ed6a3cb0f5eb131a4c8f7a331005cf4017f00ceef385ea5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A generic framework to train deep networks, end-to-end, without supervision."
+  }
+}

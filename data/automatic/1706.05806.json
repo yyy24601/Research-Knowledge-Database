@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "1706.05806",
+  "doi": null,
+  "title": "SVCCA: Singular Vector Canonical Correlation Analysis for Deep Learning Dynamics and Interpretability",
+  "year": 2017,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "497fb43b2ba7ed6411bb15bc",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1706.05806v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1706.05806v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1706.05806",
+  "source_sha256": "3bb1d135baf0dbd7276c3d6fbca29b81a89c8b193d2dddb45b1ee51a40603b3c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Singular Vector Canonical Correlation Analysis",
+    "research_question": "SINGULAR VECTOR CORRELATING AANALYSIS",
+    "motivation": "to measure the intrinsic dimensionality of layers",
+    "novelty": "SINGULAR VECTOR CORRELATED CORREL AANALYSIS",
+    "conclusion": "Singular Vector Canonical Correlation Analysis",
+    "key_insight": "Singular Vector Canonical Correlation Analysis",
+    "contributions": "Singular Vector Canonical Correlation Analysis",
+    "methodology": "Singular Vector Canonical Correlation Analysis",
+    "key_findings": "Learning dynamics throughout training"
+  }
+}

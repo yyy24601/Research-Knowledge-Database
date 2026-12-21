@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "1806.02473",
+  "doi": null,
+  "title": "Graph Convolutional Policy Network for Goal-Directed Molecular Graph Generation",
+  "year": 2018,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "d7cdb2c8e77f21caf2733a55",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1806.02473v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1806.02473v3",
+  "source_provider": "arxiv",
+  "source_identifier": "1806.02473",
+  "source_sha256": "fb595800256bbd9231411b5f5cbe0923e40dadfc96674260fdec890de5f1acfb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Graph Convolutional Policy Network",
+    "research_question": "Graph Convolutional Policy Network",
+    "motivation": "goal-directed graph generation",
+    "conclusion": "We propose Graph Convolutional Policy Network (GCPN) for goal-directed graph generation through reinforcement learning.",
+    "key_insight": "Graph Convolutional Policy Network",
+    "contributions": "Graph Convolutional Policy Network",
+    "methodology": "Graph Convolutional Policy Network"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "1706.00826",
+  "doi": null,
+  "title": "One-Sided Unsupervised Domain Mapping",
+  "year": 2017,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "d584a1b4fe68cd7bbbef4f98",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1706.00826v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1706.00826v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1706.00826",
+  "source_sha256": "61da0f08edc6c340de8644ce06b18b1bad17bc81e4a0328b9ea44b5a95c4210b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A method for unsupervised domain mapping without learning G_AB$.",
+    "research_problem": "A method of learning $G_AB$ without learning $G_BA$",
+    "research_question": "A method of learning $G_AB$ without learning $G_BA$",
+    "motivation": "to learn a mapping",
+    "research_gap": "A method of learning $G_AB$ without learning $G_BA$",
+    "key_insight": "A method of learning $G_AB$ without learning $G_BA$",
+    "contributions": "A method of learning $G_AB$ without learning $G_BA$",
+    "methodology": "A method of learning $G_AB$ without learning $G_BA$",
+    "key_findings": "A method of learning $G_AB$ without learning $G_BA$"
+  }
+}

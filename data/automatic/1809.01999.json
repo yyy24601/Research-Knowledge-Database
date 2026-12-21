@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "1809.01999",
+  "doi": null,
+  "title": "Recurrent World Models Facilitate Policy Evolution",
+  "year": 2018,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "702c9e91e58cc30d287718b2",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1809.01999v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1809.01999v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1809.01999",
+  "source_sha256": "b10a3f0aeb8948cc64bdf1cd3858ccf83b148cc3d6e685cc23c15ad7cab3cbc0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A generative recurrent neural network",
+    "motivation": "to model popular reinforcement learning environments",
+    "key_insight": "A generative recurrent neural network",
+    "methodology": "A generative recurrent neural network"
+  }
+}

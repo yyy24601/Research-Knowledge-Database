@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1803.00816",
+  "doi": null,
+  "title": "NetGAN: Generating Graphs via Random Walks",
+  "year": 2018,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "b79f9a6b750a68219350ef88",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1803.00816v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1803.00816v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1803.00816",
+  "source_sha256": "150a1a3e78243397fbf856e29d73b4966f5f3677f5bf8f87a6e5cff33b4fdd6d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn the distribution of biased random walks over the input graph"
+  }
+}

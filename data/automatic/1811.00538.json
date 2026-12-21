@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1811.00538",
+  "doi": null,
+  "title": "Out of the Box: Reasoning with Graph Convolution Nets for Factual Visual Question Answering",
+  "year": 2018,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "a3db4c36a9d5968aa3dcf6be",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1811.00538v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1811.00538v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1811.00538",
+  "source_sha256": "5c3c68e214229366057e40bd27dffaea53e05e93ed4282f350b810b0521f28cc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel fact-based' visual question answering task",
+    "research_question": "A novel task for visual question answering",
+    "motivation": "To advance research in this direction"
+  }
+}

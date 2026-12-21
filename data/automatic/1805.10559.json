@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "1805.10559",
+  "doi": null,
+  "title": "cpSGD: Communication-efficient and differentially-private distributed SGD",
+  "year": 2018,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "e470018b28ef5b1777eab776",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1805.10559v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1805.10559v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1805.10559",
+  "source_sha256": "9504a6f32396c3d0d64af7d454a365b9d90dd68d20dd1475c1e8d9853afd559a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel distributed stochastic gradient descent algorithm for mobile devices.",
+    "research_problem": "We study algorithms that achieve both communication efficiency and differential privacy",
+    "research_question": "We study algorithms that achieve both communication efficiency and differential privacy",
+    "motivation": "to improve communication efficiency and differential privacy",
+    "conclusion": "We study algorithms that achieve both communication efficiency and differential privacy.",
+    "contributions": "We study algorithms that achieve both communication efficiency and differential privacy",
+    "methodology": "Distributed stochastic gradient descent",
+    "key_findings": "We study algorithms that achieve both communication efficiency and differential privacy"
+  }
+}

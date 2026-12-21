@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "1806.03536",
+  "doi": null,
+  "title": "Representation Learning on Graphs with Jumping Knowledge Networks",
+  "year": 2018,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "a955ecddcaa4bd9fd80e4b82",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1806.03536v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1806.03536v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1806.03536",
+  "source_sha256": "7fd347c79d20d55bc07ad3d7d5f94b5b0826b2dd3528b9a16a2703896b689431",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a neighborhood aggregation architecture that flexibly leverages different neighborhood ranges to enable better structure-aware representation.",
+    "motivation": "to overcome neighborhood aggregation",
+    "conclusion": "We propose a strategy to overcome these properties",
+    "key_insight": "A strategy to overcome neighborhood aggregation",
+    "methodology": "A neighborhood aggregation procedure"
+  }
+}

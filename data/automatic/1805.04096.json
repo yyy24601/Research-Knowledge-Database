@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "1805.04096",
+  "doi": null,
+  "title": "Fighting Fake News: Image Splice Detection via Learned Self-Consistency",
+  "year": 2018,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "a4899292f5f918440c153edb",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1805.04096v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1805.04096v3",
+  "source_provider": "arxiv",
+  "source_identifier": "1805.04096",
+  "source_sha256": "a9ea31f3d0ae8d78b5b5437b7b7d2e19cbfea33d98cda3f8ae144f828385923e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Learning to detect visual image manipulations",
+    "research_question": "Detecting and localizing image splices",
+    "motivation": "to learn to detect and localize image splices",
+    "novelty": "A self-consistent model for detecting and localizing image splices",
+    "key_findings": "A self-consistent model for detecting and localizing image splices"
+  }
+}

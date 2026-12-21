@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1706.01427",
+  "doi": null,
+  "title": "A simple neural network module for relational reasoning",
+  "year": 2017,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "9469a15685696c04585f1759",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1706.01427v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1706.01427v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1706.01427",
+  "source_sha256": "11337081de8ba480db48e44620104c16f6c73a0444707a9d16089a631aaf307b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel architecture for deep learning that can learn to reason about entities and their relations."
+  }
+}

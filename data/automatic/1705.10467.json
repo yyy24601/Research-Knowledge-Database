@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "1705.10467",
+  "doi": null,
+  "title": "Federated Multi-Task Learning",
+  "year": 2017,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning",
+    "multi-task-learning"
+  ],
+  "paper_id": "6d3ed9193dc303b9885a5444",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1705.10467v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1705.10467v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1705.10467",
+  "source_sha256": "966d754b6e98678f6efd90c25ab462168f3a97b21699387d0e6ca4cae8fd36e3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel systems-aware optimization method for multi-task learning.",
+    "motivation": "to improve the training of machine learning models over distributed networks of devices",
+    "conclusion": "MOCHA is robust to practical systems issues"
+  }
+}

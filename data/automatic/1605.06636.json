@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "1605.06636",
+  "doi": null,
+  "title": "Deep Transfer Learning with Joint Adaptation Networks",
+  "year": 2017,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "e3aae6c54dad82b2965d3069",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1605.06636v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1605.06636v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1605.06636",
+  "source_sha256": "87851b9f304d72d73d8d0bc2f7efb9341c68f0b3092b70f849bdfb810087f91f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn transferable features",
+    "novelty": "A joint adaptation network"
+  }
+}

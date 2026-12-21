@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "1707.06887",
+  "doi": null,
+  "title": "A Distributional Perspective on Reinforcement Learning",
+  "year": 2017,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "67f1c25466b5a0b32e32475a",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1707.06887v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1707.06887v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1707.06887",
+  "source_sha256": "9c47643ac1b9a7ca77e562e5818614234bfe13b87f134ecde538bcf60fdbb656",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A new algorithm for approximate reinforcement learning",
+    "contributions": "The importance of the value distribution in approximate reinforcement learning"
+  }
+}

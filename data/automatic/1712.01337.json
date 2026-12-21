@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "1712.01337",
+  "doi": null,
+  "title": "Self-supervised Learning of Motion Capture",
+  "year": 2017,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "b23b93c53dd434ea67da79af",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1712.01337v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1712.01337v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1712.01337",
+  "source_sha256": "59a8ab3432d0e0379f2dcdc9860ea93bfc4f07031866b61ab1df0060ba4e0c3c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A learning based motion capture model for single camera input",
+    "research_question": "A learning based motion capture model for single camera input",
+    "motivation": "A learning based motion capture model for single camera input",
+    "research_gap": "A learning based motion capture model for single camera input",
+    "key_insight": "A learning based motion capture model for single camera input",
+    "contributions": "Learning based motion capture model for single camera input",
+    "methodology": "Learning based motion capture model"
+  }
+}
