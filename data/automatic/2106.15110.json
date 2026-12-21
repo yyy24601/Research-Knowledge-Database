@@ -3,14 +3,14 @@
   "doi": "10.1162/tacl_a_00459",
   "title": "Time-Aware Language Models as Temporal Knowledge Bases",
   "year": 2022,
-  "venue": "TACL",
-  "ccf": "B",
-  "icore": null,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
   "topics": [
     "CLRD"
   ],
   "paper_id": "33d47a7e25f11b14d9c493b4",
-  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
   "source_url": "https://arxiv.org/abs/2106.15110v2",
   "locator": "Abstract",
   "scope": "abstract",

@@ -3,7 +3,7 @@
   "doi": "10.1016/j.cviu.2022.103582",
   "title": "Balanced softmax cross-entropy for incremental learning with and without memory",
   "year": 2022,
-  "venue": "CVIU",
+  "venue": "Computer Vision and Image Understanding",
   "ccf": "B",
   "icore": null,
   "topics": [
@@ -11,7 +11,7 @@
     "continual-learning"
   ],
   "paper_id": "f2456eec5642e2f355f75415",
-  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
   "source_url": "https://arxiv.org/abs/2103.12532v5",
   "locator": "Abstract",
   "scope": "abstract",

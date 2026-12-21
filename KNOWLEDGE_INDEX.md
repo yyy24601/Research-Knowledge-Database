@@ -2,7 +2,7 @@
 
 Machine candidates are not reviewed. Missing fields are unknown.
 
-Distinct cards: 15047; focus-topic candidates: 10572; intersection candidates: 633; minimum screening fields: 1647.
+Distinct cards: 15048; focus-topic candidates: 10572; intersection candidates: 633; minimum screening fields: 1647.
 
 [Detailed progress and field coverage](data/progress.json)
 
@@ -11232,6 +11232,7 @@ Distinct cards: 15047; focus-topic candidates: 10572; intersection candidates: 6
 | Grouter: Decoupling Routing from Representation for Accelerated MoE Training | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/2603.06626v2) |
 | RECAP: Local Hebbian Prototype Learning as a Self-Organizing Readout for Reservoir Dynamics | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2603.06639v2) |
 | PaLMR: Towards Faithful Visual Reasoning via Multimodal Process Alignment | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2603.06652v2) |
+| Digital Twin-Enabled Mobility-Aware Cooperative Caching in Vehicular Edge Computing | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://arxiv.org/abs/2603.06653v1) |
 | GameVerse: Can Vision-Language Models Learn from Video-based Reflection? | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2603.06656v2) |
 | DynaTokens: Controlling Token Dynamics for Continual Video-Language Understanding | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2603.06662v4) |
 | XAI and Few-shot-based Hybrid Classification Model for Plant Leaf Disease Prognosis | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2603.06676v1) |

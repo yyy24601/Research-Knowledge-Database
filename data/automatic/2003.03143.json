@@ -2,7 +2,7 @@
   "arxiv_id": "2003.03143",
   "doi": "10.1109/tnnls.2021.3111019",
   "title": "Triple Memory Networks: a Brain-Inspired Method for Continual Learning",
-  "year": 2021,
+  "year": 2022,
   "venue": "TNNLS",
   "ccf": "B",
   "icore": null,
@@ -11,7 +11,7 @@
     "continual-learning"
   ],
   "paper_id": "7f9cad1e1608d8d51ad4eeec",
-  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
   "source_url": "https://arxiv.org/abs/2003.03143v1",
   "locator": "Abstract",
   "scope": "abstract",

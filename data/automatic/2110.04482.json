@@ -2,7 +2,7 @@
   "arxiv_id": "2110.04482",
   "doi": "10.1109/icassp43922.2022.9746968",
   "title": "Towards Lifelong Learning of Multilingual Text-To-Speech Synthesis",
-  "year": 2021,
+  "year": 2022,
   "venue": "ICASSP",
   "ccf": "B",
   "icore": null,
@@ -10,7 +10,7 @@
     "CLRD"
   ],
   "paper_id": "74cc5e1037bed2e1165a02fc",
-  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
   "source_url": "https://arxiv.org/abs/2110.04482v2",
   "locator": "Abstract",
   "scope": "abstract",

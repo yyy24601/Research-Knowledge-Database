@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2603.06653",
+  "doi": null,
+  "title": "Digital Twin-Enabled Mobility-Aware Cooperative Caching in Vehicular Edge Computing",
+  "year": 2026,
+  "venue": "IEEE Transactions on Mobile Computing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "federated-learning",
+    "reinforcement-learning"
+  ],
+  "paper_id": "e0cecb4fa8c6fa0151ab6115",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2603.06653v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.06653v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.06653",
+  "source_sha256": "a54a1c7ceae5069a2a7ec28fa337fa2883d70e3699130a4964927b053b9a374d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Asynchronous federated learning-based predictive edge caching with deep reinforcement learning is a novel approach to improve the overall efficiency of vehicular edge caching systems.",
+    "research_problem": "Predictive Edge Caching with Deep Reinforcement Learning",
+    "motivation": "Asynchronous federated learning-driven predictive edge caching with deep reinforcement learning",
+    "novelty": "Asynchronous federated learning-driven predictive edge caching with deep reinforcement learning",
+    "research_gap": "Asynchronous federated learning-driven Predictive Edge Caching with Deep Reinforcement Learning",
+    "key_insight": "Asynchronous Federated Learning-driven Predictive Edge Caching with Deep Reinforcement Learning",
+    "contributions": "Asynchronous federated learning-driven predictive edge caching with deep reinforcement learning",
+    "methodology": "Asynchronous federated learning-driven Predictive Edge Caching with Deep Reinforcement Learning",
+    "key_findings": "Asynchronous federated learning-driven predictive edge caching with deep reinforcement learning"
+  }
+}
