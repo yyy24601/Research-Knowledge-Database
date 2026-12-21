@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2210.06458",
+  "doi": null,
+  "title": "Efficient Knowledge Distillation from Model Checkpoints",
+  "year": 2022,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "a8d5047652b5a14a82282416",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2210.06458v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2210.06458v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2210.06458",
+  "source_sha256": "e096d30811439f5433530f957f8009c5e26f7e62c2deb736d69d926107b76b63",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve knowledge distillation"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2109.02934",
+  "doi": null,
+  "title": "Fishr: Invariant Gradient Variances for Out-of-Distribution Generalization",
+  "year": 2022,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "b37a7fefd1090b30b79618d5",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2109.02934v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2109.02934v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2109.02934",
+  "source_sha256": "12609e39c9078e19807b64f7647fe0636acdf8e4eda9982a0962cbabb94546e7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn robust models that generalize well under changes in the data distribution"
+  }
+}

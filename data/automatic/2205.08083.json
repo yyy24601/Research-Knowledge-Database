@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2205.08083",
+  "doi": null,
+  "title": "Region-Aware Metric Learning for Open World Semantic Segmentation via Meta-Channel Aggregation",
+  "year": 2022,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "metric-learning"
+  ],
+  "paper_id": "a9f107a033158bfb3c45c17c",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2205.08083v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2205.08083v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2205.08083",
+  "source_sha256": "32e44f4c031540a9b75cc2bc65dcff227cbd8bcc5ec0640986a742876fff1613",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "region-aware metric learning",
+    "research_question": "region-aware metric learning",
+    "motivation": "region-aware metric learning",
+    "novelty": "region-aware metric learning",
+    "conclusion": "region-aware metric learning",
+    "key_insight": "region-aware metric learning",
+    "contributions": "region-aware metric learning",
+    "methodology": "region-aware metric learning",
+    "key_findings": "region-aware metric learning"
+  }
+}

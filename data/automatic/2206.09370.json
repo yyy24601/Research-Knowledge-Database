@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2206.09370",
+  "doi": null,
+  "title": "Frank-Wolfe-based Algorithms for Approximating Tyler's M-estimator",
+  "year": 2022,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "covariance-estimation"
+  ],
+  "paper_id": "af500e99afc8f24b8b25b5ce",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2206.09370v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2206.09370v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2206.09370",
+  "source_sha256": "19f9ae5773e2eb2cf4bcf2546085ad8cd233856ae5145f324405cdcd73f10f21",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to prove that Frank-Wolfe-based algorithms for computing Tyler's estimator are feasible",
+    "novelty": "The first Frank-Wolfe-based algorithms for computing Tyler's estimator",
+    "research_gap": "AFW and GAFW are proved to converge with linear rates",
+    "key_insight": "Frank-Wolfe-based algorithms for computing Tyler's estimator",
+    "contributions": "AFW and GAFW are proved to converge with linear rates",
+    "methodology": "Frank-Wolfe-based algorithms",
+    "key_findings": "Provably converge to the optimal solution with sublinear rate"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2205.15288",
+  "doi": null,
+  "title": "Self-Supervised Visual Representation Learning with Semantic Grouping",
+  "year": 2022,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "bbdfefde799c6775378d1e94",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2205.15288v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2205.15288v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2205.15288",
+  "source_sha256": "a3358a87be1e0467c27cd2dab54d585041d9b93c14e5b737c325b7e862cb06cb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Learning visual representations from unlabeled scene-centric data",
+    "research_question": "The problem of learning visual representations from unlabeled scene-centric data",
+    "motivation": "to learn visual representations from unlabeled scene-centric data",
+    "key_insight": "Contrastive learning from data-driven semantic slots",
+    "contributions": "Learning visual representations from unlabeled scene-centric data"
+  }
+}

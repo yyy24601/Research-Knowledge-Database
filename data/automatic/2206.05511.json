@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2206.05511",
+  "doi": "10.18653/v1/2022.findings-acl.284",
+  "title": "Improving the Adversarial Robustness of NLP Models by Information Bottleneck",
+  "year": 2022,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "c7c28544adc49c0a89aaa5b2",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2206.05511v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2206.05511v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2206.05511",
+  "source_sha256": "9529f64790e3416212b91bcef259e822c1d201e159c8be9f3feb488342bcc878",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel information bottleneck-based defense method for adversarial learning.",
+    "research_problem": "capturing task-specific robust features",
+    "motivation": "to improve robust accuracy"
+  }
+}

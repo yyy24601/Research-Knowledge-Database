@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2201.02639",
+  "doi": null,
+  "title": "MERLOT Reserve: Neural Script Knowledge through Vision and Language and Sound",
+  "year": 2022,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "df39b22e48168ac77110d1f5",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2201.02639v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2201.02639v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2201.02639",
+  "source_sha256": "8462af7d4abf0ee043de86e507b3d085f62860b8a354bf31ecaa4cc845f46307",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "MERLOT Reserve learns strong multimodal representations",
+    "key_findings": "MERLOT Reserve learns strong multimodal representations"
+  }
+}

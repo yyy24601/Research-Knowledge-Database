@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2205.02215",
+  "doi": null,
+  "title": "FedNest: Federated Bilevel, Minimax, and Compositional Optimization",
+  "year": 2022,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "b7b090233bc194b3c3a46109",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2205.02215v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2205.02215v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2205.02215",
+  "source_sha256": "3e17db991e44d715622739430b3ee7d241152586cfdb5344cc38212807e9858b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_insight": "federated alternating stochastic gradient method",
+    "methodology": "federated alternating stochastic gradient method"
+  }
+}

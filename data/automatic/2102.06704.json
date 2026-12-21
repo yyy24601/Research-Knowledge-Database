@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2102.06704",
+  "doi": null,
+  "title": "Proximal and Federated Random Reshuffling",
+  "year": 2022,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "e1cffbf950538f0c6cbb0df0",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2102.06704v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2102.06704v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2102.06704",
+  "source_sha256": "4d01433f572e3761586fc24655765b8ca06e8e39937f6038684fd8e24fc9ded6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose two new algorithms for finite-sum minimization: Proximal and Federated Random Reshuffing.",
+    "research_problem": "Proximal and Federated Random Reshuffing",
+    "research_question": "Proximal and Federated Random Reshuffing",
+    "motivation": "We propose two new algorithms: Proximal and Federated Random Reshuffing",
+    "conclusion": "We propose two new algorithms: Proximal and Federated Random Reshuffing",
+    "key_insight": "Proximal and Federated Random Reshuffing",
+    "contributions": "Proximal and Federated Random Reshuffing",
+    "methodology": "Proximal and Federated Random Reshuffing",
+    "key_findings": "ProxRR has a clear advantage over Proximal and Local SGD"
+  }
+}

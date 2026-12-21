@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2111.02358",
+  "doi": null,
+  "title": "VLMo: Unified Vision-Language Pre-Training with Mixture-of-Modality-Experts",
+  "year": 2022,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "expert-routing",
+    "self-supervised-learning"
+  ],
+  "paper_id": "b425de0aa5a321c3d3ca5230",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2111.02358v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2111.02358v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2111.02358",
+  "source_sha256": "b690b0f30cf3b6fb8305289becf654881ac219f8be140f5edefe21e40e6787af",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Vision-language pretrained model",
+    "research_question": "A unified Vision-Language pretrained Model (VLMo)",
+    "motivation": "to learn a dual encoder and a fusion encoder",
+    "key_insight": "unified Vision-Language pretrained Model",
+    "contributions": "unified Vision-Language pretrained Model",
+    "methodology": "unified Vision-Language pretrained Model (VLMo)",
+    "key_findings": "A unified Vision-Language pretrained Model (VLMo)"
+  }
+}

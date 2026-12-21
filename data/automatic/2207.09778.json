@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2207.09778",
+  "doi": null,
+  "title": "CoSMix: Compositional Semantic Mix for Domain Adaptation in 3D LiDAR Segmentation",
+  "year": 2022,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "dca05a716f01b3ed9d124678",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2207.09778v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2207.09778v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2207.09778",
+  "source_sha256": "7bfcc6b8f58078689f20300696c07cbc72181d1322db4cd5878f35bf480dab9d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve model generalization for autonomous driving"
+  }
+}

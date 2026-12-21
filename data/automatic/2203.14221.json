@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2203.14221",
+  "doi": null,
+  "title": "How Severe is Benchmark-Sensitivity in Video Self-Supervised Learning?",
+  "year": 2022,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "e34d14c8ffce4ac90e49d3d9",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2203.14221v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2203.14221v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2203.14221",
+  "source_sha256": "c6f5725213f62c33ce6a9433c8f613d790c6b945b371dffa6c529851ec79893b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to explore the generalizability of video self-supervised learning",
+    "research_gap": "A study of video self-supervised learning",
+    "key_insight": "A study of video self-supervised learning",
+    "contributions": "We distill the SEVERE-benchmark"
+  }
+}

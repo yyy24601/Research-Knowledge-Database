@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2203.16258",
+  "doi": null,
+  "title": "Image-to-Lidar Self-Supervised Distillation for Autonomous Driving Data",
+  "year": 2022,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "b0634fe15e706e43350bbfaf",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2203.16258v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2203.16258v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2203.16258",
+  "source_sha256": "73ed4069eff75af5e9f4492a25eea6f7b582e0cc357c0067523c3be53c1ce817",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to provide a self-supervised pre-training method for 3D perception models",
+    "methodology": "Self-supervised pre-training method for 3D perception models"
+  }
+}

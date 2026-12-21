@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2210.03885",
+  "doi": null,
+  "title": "Meta-DMoE: Adapting to Domain Shift by Meta-Distillation from Mixture-of-Experts",
+  "year": 2022,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "c6fd2f99c5521dab7e0b7925",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2210.03885v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2210.03885v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2210.03885",
+  "source_sha256": "a6a1a88d56c32e73ad2440bd8c1f1c4f8a2dcd4f60ef14c06aac58127977bf0e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address domain shift",
+    "novelty": "A knowledge distillation process to address domain shift",
+    "research_gap": "A knowledge distillation process to address domain shift",
+    "key_insight": "Knowledge distillation process to address domain shift",
+    "contributions": "Learning knowledge from multiple source domains",
+    "methodology": "A knowledge distillation process to address domain shift",
+    "key_findings": "A knowledge distillation process to address domain shift"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2203.00680",
+  "doi": null,
+  "title": "CrossPoint: Self-Supervised Cross-Modal Contrastive Learning for 3D Point Cloud Understanding",
+  "year": 2022,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "dcc756dece787b4004f08dbe",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2203.00680v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2203.00680v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2203.00680",
+  "source_sha256": "10ced9301fbdcb435263ada847381c7c8c85cf7111d89e5bd159f7a9acc8727a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn transferable 3D point cloud representations"
+  }
+}

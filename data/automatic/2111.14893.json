@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2111.14893",
+  "doi": null,
+  "title": "Learning Multiple Dense Prediction Tasks from Partially Annotated Data",
+  "year": 2022,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "b030977b18b699bb1953dc73",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2111.14893v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2111.14893v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2111.14893",
+  "source_sha256": "e31ccb329be055498404e2da9e86b75320252589583404d5f65336cbbd6211c3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A label efficient approach to multi-task learning of dense prediction problems",
+    "motivation": "A label efficient approach to multi-task learning",
+    "research_gap": "A label efficient approach to multi-task learning",
+    "key_insight": "A label efficient approach to multi-task learning",
+    "contributions": "A label efficient approach to multi-task learning"
+  }
+}
