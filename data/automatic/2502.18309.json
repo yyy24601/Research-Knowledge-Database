@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2502.18309",
+  "doi": "10.1109/tmm.2026.3710113",
+  "title": "GCDance: Genre-Controlled Music-Driven 3D Full Body Dance Generation",
+  "year": 2026,
+  "venue": "IEEE Transactions on Multimedia",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "69fc2b9fe6c1ff4ae7ea37c6",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2502.18309v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.18309v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.18309",
+  "source_sha256": "945e1d8c86f2b2832167a4694a51c4960d1bd6b4ac3a67dce71a871404f4c61a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to bridge the gap between music-driven dance generation and textual control"
+  }
+}

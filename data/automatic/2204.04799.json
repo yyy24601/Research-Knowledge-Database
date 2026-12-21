@@ -3,9 +3,9 @@
   "doi": null,
   "title": "DualPrompt: Complementary Prompting for Rehearsal-free Continual Learning",
   "year": 2022,
-  "venue": "ECCV",
-  "ccf": "B",
-  "icore": "A*",
+  "venue": null,
+  "ccf": null,
+  "icore": null,
   "topics": [
     "CLRD",
     "continual-learning",
@@ -13,7 +13,7 @@
     "replay"
   ],
   "paper_id": "7426d69ab59f0fa6ccc6bd73",
-  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
   "source_url": "https://arxiv.org/abs/2204.04799v2",
   "locator": "Abstract",
   "scope": "abstract",

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1145/3796522",
+  "title": "A Systematic Literature Review of Parameter-Efficient Fine-Tuning for Large Code Models",
+  "year": 2026,
+  "venue": "ACM Transactions on Software Engineering and Methodology",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "6742f7a02e12c90612f393bf",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://doi.org/10.1145/3796522",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1145/3796522",
+  "source_provider": "crossref",
+  "source_identifier": "10.1145/3796522",
+  "source_sha256": "72549e477b47a4d23a84f8eda0ac1664a4213fb88be7db9d2b4819eacda98320",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Parameter-Efficient Fine-Tuning",
+    "research_question": "Parameter-Efficient Fine-Tuning",
+    "novelty": "Parameter-Efficient Fine-Tuning",
+    "conclusion": "Parameter-Efficient Fine-Tuning",
+    "key_insight": "Parameter-Efficient Fine-Tuning",
+    "contributions": "Parameter-Efficient Fine-Tuning",
+    "methodology": "Parameter-Efficient Fine-Tuning",
+    "key_findings": "Parameter-Efficient Fine-Tuning",
+    "future_work": "Parameter-Efficient Fine-Tuning"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2609.00745",
+  "doi": "10.1007/s11263-026-03000-0",
+  "title": "Feed-Forward Multi-view Multi-person Reconstruction with Contrastive Human-Aware 3D Representation",
+  "year": 2026,
+  "venue": "International Journal of Computer Vision",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "66a0c9273b81cec2a483e4a8",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2609.00745v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.00745v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.00745",
+  "source_sha256": "017796b8b23edcb24050306d0378af868d534f7b826e6fd8f221cae6fa93be93",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new top-down paradigm for multi-view human reconstruction.",
+    "research_problem": "A new top-down paradigm for multi-view human reconstruction",
+    "motivation": "A top-down paradigm for multi-view human reconstruction",
+    "contributions": "A new top-down paradigm for multi-view human reconstruction"
+  }
+}

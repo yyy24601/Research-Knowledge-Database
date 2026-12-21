@@ -3,14 +3,14 @@
   "doi": null,
   "title": "Tendency-driven Mutual Exclusivity for Weakly Supervised Incremental Semantic Segmentation",
   "year": 2024,
-  "venue": "ECCV",
-  "ccf": "B",
-  "icore": "A*",
+  "venue": null,
+  "ccf": null,
+  "icore": null,
   "topics": [
     "CLRD"
   ],
   "paper_id": "a8d2b00cd8073ef7c80a12a9",
-  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
   "source_url": "https://arxiv.org/abs/2404.11981v2",
   "locator": "Abstract",
   "scope": "abstract",

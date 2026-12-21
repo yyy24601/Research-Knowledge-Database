@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2603.00978",
+  "doi": "10.1109/tpami.2026.3757200",
+  "title": "EraseAnything++: Enabling Concept Erasure in Rectified Flow Transformers Leveraging Multi-Object Optimization",
+  "year": 2026,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "68c0a859ff7e1fb0488ec4e2",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2603.00978v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.00978v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.00978",
+  "source_sha256": "068fed14a49da8a092174ec9725c424c5e690b2dd4bd424f942243b01dcc9206",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "EraseAnything++ is a unified framework for concept erasure in image and video diffusion models with flow-matching objectives.",
+    "research_problem": "Concept erasure in large-scale text-to-image and text-to-video diffusion models"
+  }
+}

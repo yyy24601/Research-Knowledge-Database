@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2608.23995",
+  "doi": null,
+  "title": "Physics-Informed WiFi Sensing for Robust 3D Human Pose Estimation in Mobile and Cross-Environment Settings",
+  "year": 2026,
+  "venue": "IEEE Transactions on Mobile Computing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "6a9ac18128bf238e3964dda4",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2608.23995v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.23995v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.23995",
+  "source_sha256": "90073474483c81f7b7b6d2198ee1e0f208a33d4492f84a5067e5df4e11b9ba23",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A physics-informed wireless sensing framework for robust 3D human pose estimation",
+    "key_insight": "Physic-informed wireless sensing framework for robust 3D human pose estimation",
+    "contributions": "Physic-informed wireless sensing framework for robust 3D human pose estimation",
+    "methodology": "Physic-informed WiFi sensing framework"
+  }
+}

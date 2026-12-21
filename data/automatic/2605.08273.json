@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2605.08273",
+  "doi": null,
+  "title": "Efficient Prompt Learning for Traffic Forecasting",
+  "year": 2026,
+  "venue": "The VLDB Journal",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "distribution-alignment",
+    "domain-generalization",
+    "graph-learning"
+  ],
+  "paper_id": "6a1c52918c16b81bf85784b5",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2605.08273v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.08273v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.08273",
+  "source_sha256": "076779e18f328786ff6016e061b2665fba1fac9840649bfeaf595df3ec72fe65",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve traffic prediction accuracy and computational efficiency"
+  }
+}

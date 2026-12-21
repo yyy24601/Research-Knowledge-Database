@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2611.35010",
+  "doi": null,
+  "title": "A Novel Hybrid Inference Scheme for Diffusion-Based AIGC Services in MEC Networks",
+  "year": 2026,
+  "venue": "IEEE Transactions on Mobile Computing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "69ff9fd37cdb67f3db59a33e",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2611.35010v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.35010v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.35010",
+  "source_sha256": "ed71b69bbd26050bef61a7c9b22fa4c62fd910d14c298bb6b2928c50cc3151e0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel Hybrid Inference Scheme for MEC-enabled AIGC services",
+    "research_question": "A novel Hybrid Inference Scheme for MEC-enabled AIGC services",
+    "motivation": "A novel Hybrid Inference Scheme for MEC-enabled AIGC services",
+    "novelty": "A novel Hybrid Inference Scheme for MEC-enabled AIGC services",
+    "research_gap": "A novel Hybrid Inference Scheme for MEC-enabled AIGC services",
+    "contributions": "A novel Hybrid Inference Scheme for MEC-enabled AIGC services",
+    "methodology": "A novel Hybrid Inference Scheme for MEC-enabled AIGC services"
+  }
+}

@@ -3,14 +3,14 @@
   "doi": null,
   "title": "Continual Learners are Incremental Model Generalizers",
   "year": 2023,
-  "venue": "ICML",
-  "ccf": "A",
-  "icore": "A*",
+  "venue": null,
+  "ccf": null,
+  "icore": null,
   "topics": [
     "CLRD"
   ],
   "paper_id": "972b131b2aefddbd3c300d11",
-  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
   "source_url": "https://arxiv.org/abs/2306.12026v1",
   "locator": "Abstract",
   "scope": "abstract",

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2506.16160",
+  "doi": null,
+  "title": "Align the GAP: Prior-based Unified Multi-Task Remote Physiological Measurement Framework For Domain Generalization and Personalization",
+  "year": 2026,
+  "venue": "International Journal of Computer Vision",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "68eb143fce6b087c7c7c426a",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2506.16160v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.16160v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.16160",
+  "source_sha256": "5f5a71ed42c587dcd3dce38d01ddbcd37dfa246fc2eb655f3dd3bc07b334da5a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a unified framework for multi-source synsemantic domain generalization and TTPtextbfA using textbfPriors (textbf",
+    "research_problem": "A unified framework for multi-source synsemantic domain generalization",
+    "research_question": "A unified framework for multi-source synsemantic domain generalization",
+    "motivation": "to enhance the generalizability of these metrics and attracts increasing attention",
+    "novelty": "A unified framework for multi-source synsemantic domain generalization and TTPtextbfA",
+    "conclusion": "We proposed a unified framework for MSSDtextbfG and TTPtextbfA employing textbfPriors (textbfG",
+    "key_insight": "unified framework for MSSDtextbfG and TTPtextbfA",
+    "contributions": "A unified framework for multi-source synsemantic domain generalization and test-time personalized adaptation",
+    "methodology": "A unified framework for multi-source synsemantic domain generalization and TTPtextbfA",
+    "key_findings": "A unified framework for multi-source synsemantic domain generalization and test-time personalized adaptation"
+  }
+}

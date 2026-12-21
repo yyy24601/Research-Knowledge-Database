@@ -3,9 +3,9 @@
   "doi": null,
   "title": "CODA-Prompt: COntinual Decomposed Attention-based Prompting for Rehearsal-Free Continual Learning",
   "year": 2023,
-  "venue": "CVPR",
-  "ccf": "A",
-  "icore": "A*",
+  "venue": null,
+  "ccf": null,
+  "icore": null,
   "topics": [
     "CLRD",
     "continual-learning",
@@ -13,7 +13,7 @@
     "replay"
   ],
   "paper_id": "ec4e8e2179e4c8fa186284d2",
-  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
   "source_url": "https://arxiv.org/abs/2211.13218v2",
   "locator": "Abstract",
   "scope": "abstract",

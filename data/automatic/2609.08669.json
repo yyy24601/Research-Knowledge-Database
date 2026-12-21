@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2609.08669",
+  "doi": null,
+  "title": "Learning to build covering structures with continuous adjustments",
+  "year": 2026,
+  "venue": "IROS",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "64164b8d7e244c292c5b8fd9",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2609.08669v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.08669v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.08669",
+  "source_sha256": "47fee6cabb37798e47cd52b65c27a2e6f4c170e66e43b28af546be71567e8a16",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Reinforcement Learning for Robotic Construction",
+    "motivation": "A reinforcement learning approach that forgoes predefined plans entirely",
+    "contributions": "Reinforcement Learning for Robotic Construction"
+  }
+}

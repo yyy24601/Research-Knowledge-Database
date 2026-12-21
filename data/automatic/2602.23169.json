@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.23169",
+  "doi": null,
+  "title": "Learning Continuous Wasserstein Barycenter Space for Generalized All-in-One Image Restoration",
+  "year": 2026,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "65c354871121511661fc5fbd",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2602.23169v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.23169v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.23169",
+  "source_sha256": "752d80d8d63c324bff1dad8d83cc00665a56859c5938c78f8149cda7a6c0eb9d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to tackle the challenge of globalization across degradations"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2603.23888",
+  "doi": null,
+  "title": "SiftMoE: Similarity-Aware Energy-Efficient Expert Selection for Wireless Distributed MoE Inference",
+  "year": 2026,
+  "venue": "IEEE Transactions on Mobile Computing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "694c6e09eaeda44ced709831",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2603.23888v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.23888v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.23888",
+  "source_sha256": "b7d267e7e01da04e590042c2fce0f448900a150f28e53cd2e5b5581df885b371",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Motivated by the similarity of experts",
+    "conclusion": "SiftMoE effectively reduces energy consumption while maintaining inference accuracy"
+  }
+}
