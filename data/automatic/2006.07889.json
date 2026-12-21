@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2006.07889",
+  "doi": null,
+  "title": "Graph Meta Learning via Local Subgraphs",
+  "year": 2020,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "9912d4f17e0f7b15323173c0",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2006.07889v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2006.07889v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2006.07889",
+  "source_sha256": "0b13e01a1b7c5a75d97552e2ec401f8aed79f4a99efa4f6164848f6d0bd20570",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "G-Meta is a novel meta-learning algorithm for graphs.",
+    "motivation": "G-Meta is a novel meta-learning algorithm for graphs",
+    "novelty": "G-Meta outperforms existing methods by up to 16.3%",
+    "conclusion": "G-Meta outperforms existing methods by up to 16.3%",
+    "key_findings": "G-Meta outperforms existing methods by up to 16.3%"
+  }
+}

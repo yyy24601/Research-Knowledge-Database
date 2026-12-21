@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2005.05238",
+  "doi": null,
+  "title": "FedSplit: An algorithmic framework for fast federated optimization",
+  "year": 2020,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "dd5339d462310805c258fc2a",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2005.05238v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2005.05238v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2005.05238",
+  "source_sha256": "fa987b3a5dd2594b4f6c1019b0aa3c869cde5e9b192289e50b8e46425a2df1aa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Motivated by federated learning",
+    "novelty": "The fixed points of FedSplit are correct"
+  }
+}

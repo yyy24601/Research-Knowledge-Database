@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2010.01028",
+  "doi": null,
+  "title": "Hard Negative Mixing for Contrastive Learning",
+  "year": 2020,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "eba03f20516de81746fed605",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2010.01028v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2010.01028v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2010.01028",
+  "source_sha256": "b45dd48d4ebbaf4669d21c4de63e88917ba14685eb28cb6364c3baffb2dd0740",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "contributions": "hard negatives are needed to facilitate better and faster learning",
+    "methodology": "A state-of-the-art self-supervised learning method"
+  }
+}

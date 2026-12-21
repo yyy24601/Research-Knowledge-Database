@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2006.16228",
+  "doi": null,
+  "title": "Self-Supervised MultiModal Versatile Networks",
+  "year": 2020,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "7dbc19ca9ed430254abd4b4e",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2006.16228v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2006.16228v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2006.16228",
+  "source_sha256": "456846788956a6189d82ed01f8bd8e77af8e3634a3088664cad09d65bbfd52c4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A multimodal versatile network",
+    "motivation": "A multimodal versatile network",
+    "novelty": "A multimodal versatile network",
+    "key_insight": "A multimodal versatile network",
+    "contributions": "A Multimodal Versatile Network",
+    "methodology": "A multimodal versatile network",
+    "key_findings": "A Multimodal Versatile Network"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2006.10511",
+  "doi": null,
+  "title": "Contrastive learning of global and local features for medical image segmentation with limited annotations",
+  "year": 2020,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "self-supervised-learning"
+  ],
+  "paper_id": "d1188a7139260dec4fff3284",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2006.10511v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2006.10511v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2006.10511",
+  "source_sha256": "28ae7db6b7d925ac2c09e68b980a1ec4605376bac030a8f20a77cdc1df73938d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to extend the contrastive learning framework for segmentation of volumetric medical images",
+    "methodology": "Domain-specific and problem-specific cues"
+  }
+}

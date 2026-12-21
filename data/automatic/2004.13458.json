@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2004.13458",
+  "doi": null,
+  "title": "DiVA: Diverse Visual Feature Aggregation for Deep Metric Learning",
+  "year": 2020,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "metric-learning"
+  ],
+  "paper_id": "9f206978a10bbafe12ed1e9a",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2004.13458v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2004.13458v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2004.13458",
+  "source_sha256": "227ac1eff76fc64a0e61e66d1f8a1d30bbbe26cc50d097182a6d9e4d87af8b3d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A single model to aggregate training signals",
+    "motivation": "to learn a single model to aggregate their training signals",
+    "methodology": "A single model to aggregate their training signals"
+  }
+}

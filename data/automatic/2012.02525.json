@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2012.02525",
+  "doi": null,
+  "title": "Practical No-box Adversarial Attacks against DNNs",
+  "year": 2020,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "6de5dc840c7efddab8675f27",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2012.02525v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2012.02525v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2012.02525",
+  "source_sha256": "ee311f4e39ad7d292e38788dd965ce7e9398e688c1f95fa0ff9448c61b0d5ef0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose three mechanisms for training with a very small dataset and find that prototypical reconstruction is the most effective.",
+    "research_problem": "No-Box adversarial examples",
+    "research_question": "No-Box adversarial examples",
+    "motivation": "A stronger threat model",
+    "conclusion": "We propose three mechanisms for training with a very small dataset and find that prototypical reconstruction is the most effective.",
+    "research_gap": "No-box adversarial examples",
+    "key_insight": "No-box adversarial examples"
+  }
+}

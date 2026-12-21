@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2006.10029",
+  "doi": null,
+  "title": "Big Self-Supervised Models are Strong Semi-Supervised Learners",
+  "year": 2020,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "94f53e0c5e7d1076ee1ee8c9",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2006.10029v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2006.10029v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2006.10029",
+  "source_sha256": "1d6e0f6fe734aaf46bfcbce0c4129640e1bc2df2e9f8875347625fafce2f82bc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a semi-supervised learning algorithm for ImageNet that uses unlabeled data in a task-agnostic way.",
+    "research_problem": "Semi-supervised learning on ImageNet",
+    "research_question": "A paradigm for semi-supervised learning on ImageNet",
+    "contributions": "A paradigm for semi-supervised learning on ImageNet",
+    "methodology": "unsupervised pretraining followed by supervised fine-tuning"
+  }
+}

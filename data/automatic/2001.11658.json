@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2001.11658",
+  "doi": null,
+  "title": "Symmetrical Synthesis for Deep Metric Learning",
+  "year": 2020,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "metric-learning"
+  ],
+  "paper_id": "ce6132177da40443c773bf0a",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2001.11658v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2001.11658v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2001.11658",
+  "source_sha256": "4d23f1228bc1445f453d177c20cb9f4a5363a742f5d9141cff3056f9ce3c7e81",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel method of synthetic hard sample generation called symmetrical synthesis."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2003.02546",
+  "doi": null,
+  "title": "Embedding Expansion: Augmentation in Embedding Space for Deep Metric Learning",
+  "year": 2020,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "metric-learning"
+  ],
+  "paper_id": "8ae9763ae0b36ed47b5d8687",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2003.02546v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2003.02546v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2003.02546",
+  "source_sha256": "c126e24ffb1122f73a7ea2b0a5cc042c8042be75627413906310a90e0f99ac77",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the metric learning loss"
+  }
+}

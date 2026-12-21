@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2006.05849",
+  "doi": null,
+  "title": "Self-Supervised Relational Reasoning for Representation Learning",
+  "year": 2020,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "984a4cc39ebf2fd3c4df8062",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2006.05849v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2006.05849v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2006.05849",
+  "source_sha256": "d3122e8e9e45412eedc421f7e858cabc8a409847bae2c0df62868e3d363c1427",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A novel self-supervised formulation of relational reasoning",
+    "contributions": "A novel self-supervised formulation of relational reasoning",
+    "methodology": "Self-supervised relational reasoning"
+  }
+}

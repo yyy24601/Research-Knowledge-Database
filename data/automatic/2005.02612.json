@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2005.02612",
+  "doi": null,
+  "title": "Deep Divergence Learning",
+  "year": 2020,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "metric-learning"
+  ],
+  "paper_id": "c33c46405d24301df810ea0a",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2005.02612v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2005.02612v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2005.02612",
+  "source_sha256": "4af66c49f7ad9ab6f7e2ed7a982609d8fdcf8b6d0319d9a6cab0dd9734706ef1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A new way to learn general functional Bregman divergences",
+    "research_gap": "A deep learning framework for learning general functional Bregman divergences",
+    "key_insight": "A deep learning framework for learning general functional Bregman divergences"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2009.12829",
+  "doi": null,
+  "title": "Domain Generalization for Medical Imaging Classification with Linear-Dependency Regularization",
+  "year": 2020,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "8fcb8f86f2f1474c7aece018",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2009.12829v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2009.12829v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2009.12829",
+  "source_sha256": "c5485afee1fc7ca896af0be0184b33dae5f69c28d45797b10cfee5098511061b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_insight": "A novel linear-dependency regularization term"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2011.00597",
+  "doi": null,
+  "title": "COOT: Cooperative Hierarchical Transformer for Video-Text Representation Learning",
+  "year": 2020,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "ea5b5275f3fb22100e6970e4",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2011.00597v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2011.00597v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2011.00597",
+  "source_sha256": "08cc6b09615f5ae1a76b00321b8d079df3154dfab42f64a308c23c3b14a3f521",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Cooperative hierarchical transformers model the interactions between different levels of granularity and different modalities."
+  }
+}

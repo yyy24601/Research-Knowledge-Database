@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2010.10154",
+  "doi": null,
+  "title": "Federated Bayesian Optimization via Thompson Sampling",
+  "year": 2020,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "f2afdec8a4a3ab1747d835d3",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2010.10154v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2010.10154v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2010.10154",
+  "source_sha256": "470e5438cd4ce0528fa8432a573df2a1e915e98a797587de48e78103e82ad788",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A principled approach to federated learning for black-box optimization."
+  }
+}

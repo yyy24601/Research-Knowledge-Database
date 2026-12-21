@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2007.15618",
+  "doi": null,
+  "title": "Outlier Robust Mean Estimation with Subgaussian Rates via Stability",
+  "year": 2020,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "covariance-estimation"
+  ],
+  "paper_id": "e968db6d79e9f6e3834f8811",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2007.15618v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2007.15618v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2007.15618",
+  "source_sha256": "16122a7cf44879aacfecc003a8b5dd4814dda7110a3d2e7f09a4e4ba2430dc40",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Outlier robust high-dimensional mean estimation under a finite covariance assumption"
+  }
+}

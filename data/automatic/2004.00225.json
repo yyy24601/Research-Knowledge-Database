@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2004.00225",
+  "doi": null,
+  "title": "MetaPoison: Practical General-purpose Clean-label Data Poisoning",
+  "year": 2020,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "80c0ae40569e3c33e67e52dc",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2004.00225v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2004.00225v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2004.00225",
+  "source_sha256": "4d077892e6d50a118788f9460528c346c4313ed06ec83b323114cd5698e3bb3b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn a first-order method for data poisoning neural networks"
+  }
+}

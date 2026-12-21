@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2007.08489",
+  "doi": null,
+  "title": "Do Adversarially Robust ImageNet Models Transfer Better?",
+  "year": 2020,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "6621bde53ffc95e9521f49a6",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2007.08489v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2007.08489v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2007.08489",
+  "source_sha256": "2ada50525a9e71952e63ce57e866fe02278815adcf53756adc70f9bbfe771e9b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We find that adversarially robust models perform better than standard-trained models when used for transfer learning.",
+    "research_problem": "A robust ImageNet classifier",
+    "motivation": "to improve transfer learning performance",
+    "methodology": "A adversarially robust model"
+  }
+}

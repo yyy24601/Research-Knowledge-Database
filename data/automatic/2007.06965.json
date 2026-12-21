@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2007.06965",
+  "doi": null,
+  "title": "Automated Synthetic-to-Real Generalization",
+  "year": 2020,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "b333ea08cdb26d2f1334855f",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2007.06965v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2007.06965v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2007.06965",
+  "source_sha256": "c5ee34135b5ef9de64fb0644bfe6823d24a0f2eb6bf74ebf2ba1580a61ed7309",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "synthetically trained model to maintain similar representations with ImageNet pre-trained model"
+  }
+}

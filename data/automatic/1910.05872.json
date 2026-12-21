@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1910.05872",
+  "doi": null,
+  "title": "Self-supervised Label Augmentation via Input Transformations",
+  "year": 2020,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "a57ee9d1d539af5299a245ba",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1910.05872v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1910.05872v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1910.05872",
+  "source_sha256": "aeff3626453e8e804c52de0cc18ad4f2370c4cb0baa4059ec3789570d9a9a628",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a self-supervised learning framework that can be used to improve model accuracy even under fully-labeled datasets.",
+    "research_problem": "We propose a new self-distillation technique that can be used to improve the model accuracy even under fully-labeled datasets.",
+    "motivation": "to improve model accuracy"
+  }
+}

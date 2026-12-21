@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1906.05849",
+  "doi": null,
+  "title": "Contrastive Multiview Coding",
+  "year": 2020,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "9eda348d8bb2edf237c1594f",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1906.05849v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1906.05849v5",
+  "source_provider": "arxiv",
+  "source_identifier": "1906.05849",
+  "source_sha256": "051754e7d3c659fc31c22154b59005739b1afd1aed075323480f369b02e03804",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn a powerful representation",
+    "conclusion": "We analyze key properties of the approach that make it work",
+    "key_findings": "We analyze key properties of the approach that make it work"
+  }
+}

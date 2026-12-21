@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2007.08294",
+  "doi": null,
+  "title": "Self-supervised Auxiliary Learning with Meta-paths for Heterogeneous Graphs",
+  "year": 2020,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "9a8d876e85bfacd833e806b1",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2007.08294v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2007.08294v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2007.08294",
+  "source_sha256": "4ea66bd219358d4804364f7227cf611712ed1624c9ba119d907e680eaee04768",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel self-supervised auxiliary learning method for learning graph neural networks on heterogeneous graphs.",
+    "research_problem": "A novel self-supervised auxiliary learning method for graph neural networks on heterogeneous graphs",
+    "research_question": "A novel self-supervised auxiliary learning method using meta-paths",
+    "motivation": "A novel self-supervised auxiliary learning method for learning graph neural networks on heterogeneous graphs",
+    "novelty": "A novel self-supervised auxiliary learning method using meta-paths",
+    "conclusion": "A novel self-supervised auxiliary learning method using meta-paths",
+    "research_gap": "A novel self-supervised auxiliary learning method using meta-paths",
+    "key_insight": "A novel self-supervised auxiliary learning method using meta-paths",
+    "contributions": "A novel self-supervised auxiliary learning method using meta-paths",
+    "methodology": "A novel self-supervised auxiliary learning method using meta-paths",
+    "key_findings": "A novel self-supervised auxiliary learning method using meta-paths"
+  }
+}

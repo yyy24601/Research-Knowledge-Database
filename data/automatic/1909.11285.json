@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "1909.11285",
+  "doi": null,
+  "title": "A Dictionary Approach to Domain-Invariant Learning in Deep Networks",
+  "year": 2020,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "d4d76a4aee3aaa7e9690cd6e",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1909.11285v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1909.11285v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1909.11285",
+  "source_sha256": "b8f2477c408d0766527de107eedbce7332ca178699e19461b9d1746ee62408d4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "domain-invariant deep learning",
+    "research_question": "domain-invariant deep learning",
+    "motivation": "to model domain-invariant deep learning",
+    "key_insight": "domain-invariant deep learning",
+    "contributions": "domain-invariant deep learning"
+  }
+}

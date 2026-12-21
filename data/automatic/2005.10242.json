@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2005.10242",
+  "doi": null,
+  "title": "Understanding Contrastive Representation Learning through Alignment and Uniformity on the Hypersphere",
+  "year": 2020,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "e118c5763fa3b2a16da9806d",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2005.10242v10",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2005.10242v10",
+  "source_provider": "arxiv",
+  "source_identifier": "2005.10242",
+  "source_sha256": "3ff0943cfad56117b4f0107bec861c2f47f1c5ac999f870e0cd9346f991f3a12",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Contrastive representation learning optimizes alignment and uniformity of the distribution of the (normalized) features on the hypersphere.",
+    "conclusion": "Contrastive representation learning optimizes these properties, and analyze their positive effects on downstream tasks.",
+    "key_findings": "Contrastive representation learning optimizes these properties"
+  }
+}

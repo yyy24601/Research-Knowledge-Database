@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2008.01469",
+  "doi": null,
+  "title": "Spherical Feature Transform for Deep Metric Learning",
+  "year": 2020,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "metric-learning"
+  ],
+  "paper_id": "c995b9442a851b8fd396c6d3",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2008.01469v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2008.01469v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2008.01469",
+  "source_sha256": "92099216ce6e1ee21d718291badf60c47245344d88d8fffdcc1d1587af7b6d41",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel spherical feature transform approach for deep metric learning",
+    "research_problem": "A novel spherical feature transform approach",
+    "research_question": "A novel spherical feature transform approach",
+    "motivation": "A novel spherical feature transform approach",
+    "novelty": "A novel spherical feature transform approach",
+    "conclusion": "A novel spherical feature transform approach",
+    "research_gap": "A novel spherical feature transform approach",
+    "key_insight": "A novel spherical feature transform approach",
+    "contributions": "A novel spherical feature transform approach",
+    "methodology": "A novel spherical feature transform approach",
+    "key_findings": "A novel spherical feature transform approach"
+  }
+}

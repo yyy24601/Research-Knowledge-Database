@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2006.09136",
+  "doi": null,
+  "title": "When Does Self-Supervision Help Graph Convolutional Networks?",
+  "year": 2020,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "bebc02d9059af926b1df5a41",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2006.09136v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2006.09136v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2006.09136",
+  "source_sha256": "93dd13d8b8b7ba93a654a4a57d31ceb71b18a1a243d754b8ac07a215bd97d7f6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose to integrate self-supervision into graph convolutional networks.",
+    "research_problem": "Self-supervision in graph convolutional networks",
+    "motivation": "to introduce self-supervision into graph convolutional networks",
+    "contributions": "Self-supervision benefits graph convolutional networks in gaining more generalizability and robustness"
+  }
+}

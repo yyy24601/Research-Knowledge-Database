@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1911.12423",
+  "doi": null,
+  "title": "AdaShare: Learning What To Share For Efficient Deep Multi-Task Learning",
+  "year": 2020,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "80386042bff374eb4e887d45",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1911.12423v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1911.12423v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1911.12423",
+  "source_sha256": "c469f7d2137f2f4991ba662bfdcf4039f3a19058173dbf1149ebfcbfc531d647",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn the best multi-task learning pattern"
+  }
+}

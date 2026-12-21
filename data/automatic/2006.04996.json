@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2006.04996",
+  "doi": null,
+  "title": "Implicit Class-Conditioned Domain Alignment for Unsupervised Domain Adaptation",
+  "year": 2020,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "693d6c2a195f617b0c94b08e",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2006.04996v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2006.04996v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2006.04996",
+  "source_sha256": "c55a22c1fd5a596785960ffa392b5cede9236ca99865a49b80c0fd81e2c8e9f1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an approach for unsupervised domain adaptation from a class-conditioned domain alignment perspective.",
+    "motivation": "A method for unsupervised domain adaptation",
+    "key_insight": "A method for unsupervised domain adaptation",
+    "contributions": "A method for unsupervised domain adaptation",
+    "methodology": "A sampling-based implicit alignment approach"
+  }
+}

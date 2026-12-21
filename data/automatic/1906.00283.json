@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1906.00283",
+  "doi": null,
+  "title": "Learning to Generate Grounded Visual Captions without Localization Supervision",
+  "year": 2020,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "d58b1b0817411e1a0acd5e7d",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/1906.00283v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1906.00283v3",
+  "source_provider": "arxiv",
+  "source_identifier": "1906.00283",
+  "source_sha256": "77083fb7cffba4e5ed7bf602b96ee53e1a48ff5f02c1edf43d51e107105434ac",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve grounding accuracy"
+  }
+}
