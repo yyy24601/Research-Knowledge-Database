@@ -3,7 +3,7 @@
   "doi": null,
   "title": "SphereVideo: Prototype-anchored Hyperspherical Boundary for Continual AI-generated Video Detection",
   "year": 2026,
-  "venue": "arXiv",
+  "venue": "Proceedings of the 34th ACM International Conference on Multimedia",
   "ccf": null,
   "icore": null,
   "topics": [
@@ -12,7 +12,7 @@
     "prototype-learning"
   ],
   "paper_id": "3584a4bc1bd0a307f1889bc4",
-  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
   "source_url": "https://arxiv.org/abs/2608.01334v1",
   "locator": "Abstract",
   "scope": "abstract",
