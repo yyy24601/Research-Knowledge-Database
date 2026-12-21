@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2103.16047",
+  "doi": null,
+  "title": "Noise-resistant Deep Metric Learning with Ranking-based Instance Selection",
+  "year": 2021,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "metric-learning"
+  ],
+  "paper_id": "83afe63764436aae8c735327",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2103.16047v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2103.16047v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2103.16047",
+  "source_sha256": "7d33957c8902e8051fe4adcdb6e0ca4d0219ee02e497750a87ef9d277a1fd251",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "PRISM is a noise-resistant training technique for deep metric learning.",
+    "research_problem": "Noise-resistant training technique for deep metric learning",
+    "motivation": "Noise-resistant training technique for DML",
+    "conclusion": "PRISM is a noise-resistant training technique for DML",
+    "research_gap": "Noise-resistant training technique for DML",
+    "key_insight": "Probabilistic Ranking-based Instance Selection with Memory",
+    "contributions": "Probabilistic Ranking-based Instance Selection with Memory",
+    "key_findings": "PRISM provides a noise-resistant training technique for deep metric learning"
+  }
+}

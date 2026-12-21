@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2103.03230",
+  "doi": null,
+  "title": "Barlow Twins: Self-Supervised Learning via Redundancy Reduction",
+  "year": 2021,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "9e4a643bbdbb440a6c225425",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2103.03230v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2103.03230v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2103.03230",
+  "source_sha256": "5bc34ce22f305c2be5e508bd71f46be237f604a03fddbceb9e0ffd36aef036a1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A successful approach to self-supervised learning",
+    "contributions": "A method for self-supervised learning"
+  }
+}

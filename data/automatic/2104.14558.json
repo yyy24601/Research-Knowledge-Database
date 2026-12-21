@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2104.14558",
+  "doi": null,
+  "title": "A Large-Scale Study on Unsupervised Spatiotemporal Representation Learning",
+  "year": 2021,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "87cba6f83d9a77958fbcc07d",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2104.14558v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2104.14558v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2104.14558",
+  "source_sha256": "f63696147eb8fbbf766d03e260f6bdea6894be144f60d7832ee4ed13b0b5d6f7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "unsupervised spatiotemporal representation learning from videos",
+    "research_question": "unsupervised spatiotemporal representation learning from videos",
+    "motivation": "to generalize all these methods to space-time",
+    "key_insight": "unsupervised spatiotemporal representation learning from videos",
+    "contributions": "unsupervised spatiotemporal representation learning from videos",
+    "methodology": "unsupervised spatiotemporal representation learning from videos"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2011.10043",
+  "doi": null,
+  "title": "Propagate Yourself: Exploring Pixel-Level Consistency for Unsupervised Visual Representation Learning",
+  "year": 2021,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "875c0383e6ad9941b6d9ae65",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2011.10043v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2011.10043v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2011.10043",
+  "source_sha256": "b4472cdaffb1c22233c10892dc52ed442e4bbf526847601b636116ec7036a0d5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose pixel-level pretext tasks for learning dense feature representations.",
+    "research_problem": "pixel-level pretext tasks for learning dense feature representations",
+    "research_question": "pixel-level pretext tasks for learning dense feature representations",
+    "motivation": "a new path forward in unsupervised visual representation learning",
+    "novelty": "pixel-level pretext tasks for learning dense feature representations",
+    "conclusion": "pixel-level pretext tasks for learning dense feature representations",
+    "research_gap": "pixel-level pretext tasks for learning dense feature representations",
+    "key_insight": "pixel-level pretext tasks for learning dense feature representations",
+    "contributions": "pixel-level pretext tasks for learning dense feature representations",
+    "methodology": "pixel-level pretext tasks for learning dense feature representations",
+    "key_findings": "pixel-level pretext tasks for learning dense feature representations"
+  }
+}

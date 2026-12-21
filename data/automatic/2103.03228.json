@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2103.03228",
+  "doi": null,
+  "title": "One for One, or All for All: Equilibria and Optimality of Collaboration in Federated Learning",
+  "year": 2021,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "5c8dbcd55668abb7f3e273e4",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2103.03228v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2103.03228v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2103.03228",
+  "source_sha256": "83ce0b38af8b110ee644b0229796efcb70eb6e5831abddf3c0fd5bf09b079f7d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To bring about collaboration across large populations of learning agents"
+  }
+}

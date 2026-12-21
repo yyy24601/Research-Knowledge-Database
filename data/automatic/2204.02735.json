@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2204.02735",
+  "doi": null,
+  "title": "Distilling Robust and Non-Robust Features in Adversarial Examples by Information Bottleneck",
+  "year": 2021,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "9ecff5d3a3d1c4c8724b6175",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2204.02735v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2204.02735v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2204.02735",
+  "source_sha256": "b5f2c2f780fc005e17b0651afa2b9bb9b2f97265b5cf7fcf415a8b705ade8f65",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To distill feature representation into the robust and non-robust features"
+  }
+}

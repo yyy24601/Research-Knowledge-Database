@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2106.13401",
+  "doi": null,
+  "title": "Decomposed Mutual Information Estimation for Contrastive Representation Learning",
+  "year": 2021,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "7d38784f903bb0c2af10b01b",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2106.13401v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2106.13401v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2106.13401",
+  "source_sha256": "55c3c033b5217cc48e5555bab0a3e9a9dc7b6867e892fd9ff0ef47fad738e364",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Decomposed Estimation of Mutual Information",
+    "research_problem": "Decomposed Estimation of Mutual Information",
+    "research_question": "Decomposed Estimation of Mutual Information",
+    "motivation": "Decomposed Estimation of Mutual Information",
+    "key_insight": "Decomposed Estimation of Mutual Information",
+    "contributions": "Decomposed Estimation of Mutual Information",
+    "methodology": "Decomposed Estimation of Mutual Information",
+    "key_findings": "Decomposed Estimation of Mutual Information"
+  }
+}

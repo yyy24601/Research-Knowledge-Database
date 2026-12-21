@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2103.05905",
+  "doi": null,
+  "title": "VideoMoCo: Contrastive Video Representation Learning with Temporally Adversarial Examples",
+  "year": 2021,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "588fdaffa8b0c026ec6e1324",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2103.05905v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2103.05905v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2103.05905",
+  "source_sha256": "f51e8a78223064ff3560ba717d60b0282613bbe8e0de08b0bbeb48d62361296a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose VideoMoCo for unsupervised video representation learning.",
+    "research_problem": "We propose VideoMoCo for unsupervised video representation learning.",
+    "research_question": "We propose VideoMoCo for unsupervised video representation learning.",
+    "motivation": "We propose VideoMoCo for unsupervised video representation learning.",
+    "novelty": "We propose VideoMoCo for unsupervised video representation learning.",
+    "conclusion": "We propose VideoMoCo for unsupervised video representation learning.",
+    "key_insight": "We propose VideoMoCo for unsupervised video representation learning.",
+    "contributions": "VideoMoCo improves MoCo temporally based on contrastive learning"
+  }
+}

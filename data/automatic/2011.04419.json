@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2011.04419",
+  "doi": null,
+  "title": "Towards Domain-Agnostic Contrastive Learning",
+  "year": 2021,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "8fc24d1a3d552fe7ffed4511",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2011.04419v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2011.04419v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2011.04419",
+  "source_sha256": "096579a3533fb933a4300caff58b78132a8a479ac46c09a3b3c2185b4d85a1ce",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_insight": "Domain-agnostic approach to contrastive learning",
+    "key_findings": "DACL outperforms Gaussian-noise based contrastive learning methods"
+  }
+}

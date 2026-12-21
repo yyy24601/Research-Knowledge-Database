@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2104.08457",
+  "doi": null,
+  "title": "Moving on from OntoNotes: Coreference Resolution Model Transfer",
+  "year": 2021,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "6412a35afbc4e89b9f229d5d",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2104.08457v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2104.08457v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2104.08457",
+  "source_sha256": "250604a40af7e2783f11131a975691c6a1c9e844e1d5d646fdbd7492802b8db4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new benchmark for coref training on a single target dataset.",
+    "novelty": "The number of annotated documents available in the target dataset",
+    "contributions": "Transferability of coref models based on the number of annotated documents"
+  }
+}

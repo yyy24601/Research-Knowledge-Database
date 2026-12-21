@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2012.10782",
+  "doi": null,
+  "title": "Three Ways to Improve Semantic Segmentation with Self-Supervised Depth Estimation",
+  "year": 2021,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "72f4efd392f533fdd45cf57a",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2012.10782v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2012.10782v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2012.10782",
+  "source_sha256": "f70b0b42546c729c68274bfb7340c3d852d9b48edea92ca01ba3c3170b3b4310",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Self-supervised semantic segmentation",
+    "motivation": "to improve semantic segmentation",
+    "key_insight": "Self-supervised deep neural networks for semantic segmentation",
+    "contributions": "Self-supervised semantic segmentation",
+    "methodology": "Self-supervised depth estimation"
+  }
+}

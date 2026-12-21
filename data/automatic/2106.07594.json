@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2106.07594",
+  "doi": null,
+  "title": "Graph Contrastive Learning Automated",
+  "year": 2021,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "715d4be57b7c869166ce9c47",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2106.07594v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2106.07594v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2106.07594",
+  "source_sha256": "bbbfed5d623ed3366e22d25e478cd63c7536aa6dc3e892c3cdebffa955b71bb6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to fill in this crucial gap",
+    "conclusion": "JOint Augmentation Optimization (JOAO) is instantiated as min-max optimization"
+  }
+}

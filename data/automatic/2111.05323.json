@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2111.05323",
+  "doi": null,
+  "title": "Variational Multi-Task Learning with Gumbel-Softmax Priors",
+  "year": 2021,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "4ea2fd16de74d94572c2b9af",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2111.05323v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2111.05323v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2111.05323",
+  "source_sha256": "4f8fc8671fb118eb4521f8c0ea43815fc32692d47d365ecf4ec2fd8e86de3e24",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose variational multi-task learning (VMTL) for multi-task learning.",
+    "research_problem": "We propose variational multi-task learning (VMTL)",
+    "research_question": "We propose variational multi-task learning (VMTL)",
+    "motivation": "A general probabilistic inference framework for learning multiple related tasks",
+    "conclusion": "We propose variational multi-task learning (VMTL)",
+    "research_gap": "We propose variational multi-task learning (VMTL)",
+    "key_insight": "Variational multi-task learning",
+    "contributions": "Variational multi-task learning",
+    "methodology": "Variational multi-task learning",
+    "key_findings": "We propose variational multi-task learning (VMTL)"
+  }
+}

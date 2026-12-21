@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2105.13977",
+  "doi": null,
+  "title": "Perturbation Theory for the Information Bottleneck",
+  "year": 2021,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "9be8a0bd82a9c1fcd185c6fb",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2105.13977v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2105.13977v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2105.13977",
+  "source_sha256": "5f87774d3e41091db2f476029a9142655c825eb3f45539ee3c230d2a29e347ca",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The information bottleneck method",
+    "motivation": "to understand learning phenomena",
+    "novelty": "The limit of maximum relevant information per bit extracted from data",
+    "key_insight": "perturbation theory for the information bottleneck method",
+    "contributions": "perturbation theory for the information bottleneck method",
+    "methodology": "The information bottleneck (IB) method",
+    "key_findings": "The limit of maximum relevant information per bit extracted from data"
+  }
+}

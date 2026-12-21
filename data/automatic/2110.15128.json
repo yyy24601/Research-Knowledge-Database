@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2110.15128",
+  "doi": null,
+  "title": "Contrast and Mix: Temporal Contrastive Video Domain Adaptation with Background Mixing",
+  "year": 2021,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "a089ee05f7aa88e0a26b0b4c",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2110.15128v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2110.15128v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2110.15128",
+  "source_sha256": "84a50a27e5e6c249c4d62b61d463aeb99cde8f4892746bebaf1180ea574ee466",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn discriminative invariant feature representations for unsupervised video domain adaptation"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2008.03800",
+  "doi": null,
+  "title": "Spatiotemporal Contrastive Video Representation Learning",
+  "year": 2021,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "84a4dee4588c5d061b41b9cd",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2008.03800v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2008.03800v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2008.03800",
+  "source_sha256": "2ece7e8fa9a90cac7faa14b3036997a55ab09fc03ecebe8a4a1cff95d10b0fa4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a self-supervised Contrastive Video Representation Learning method to learn spatiotemporal visual representations from unlabeled videos.",
+    "motivation": "to learn spatiotemporal visual representations from unlabeled videos"
+  }
+}

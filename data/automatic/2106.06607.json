@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2106.06607",
+  "doi": null,
+  "title": "Invariance Principle Meets Information Bottleneck for Out-of-Distribution Generalization",
+  "year": 2021,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "990b10cf9645e4583d7cd70b",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2106.06607v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2106.06607v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2106.06607",
+  "source_sha256": "882d14fb809f00900567e7900c61c279342440457b59de9bf813d6e0b2f04e60",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an approach that incorporates both the invariance principle from causality and the information bottleneck constraint along with invariance to address key failures in linear regression tasks.",
+    "research_problem": "Invariance principle-based approaches fail in common classification tasks",
+    "motivation": "to address out-of-distribution generalization failures",
+    "novelty": "Invariance principle-based approaches fail in common classification tasks",
+    "research_gap": "invariance principle-based approaches fail in common classification tasks",
+    "contributions": "Invariance principle-based approaches fail in common classification tasks",
+    "methodology": "invariance principle-based approaches",
+    "key_findings": "Invariance principle-based approaches fail in common classification tasks"
+  }
+}

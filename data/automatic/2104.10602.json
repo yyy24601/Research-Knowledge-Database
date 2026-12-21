@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2104.10602",
+  "doi": null,
+  "title": "Visualizing Adapted Knowledge in Domain Transfer",
+  "year": 2021,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "5610a345716b28e5611b0e72",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2104.10602v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2104.10602v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2104.10602",
+  "source_sha256": "abec5199b8c6b9b6eb763b21c62690b363d93e76d273de0b65432981e642bbb9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A method for generating source-style images using target images and the two models",
+    "motivation": "to understand the adaptation process",
+    "novelty": "The adapted knowledge is encoded in the translation."
+  }
+}

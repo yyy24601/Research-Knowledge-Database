@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2106.14305",
+  "doi": null,
+  "title": "Unsupervised Skill Discovery with Bottleneck Option Learning",
+  "year": 2021,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "584be12c22cd779fe4e0fd20",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2106.14305v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2106.14305v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2106.14305",
+  "source_sha256": "38421743263baecc2ed2e6892712dce6fc20dc9562a9a61d87b3d594a861ec5e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "contributions": "A novel unsupervised skill discovery method"
+  }
+}

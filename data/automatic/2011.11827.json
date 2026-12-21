@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2011.11827",
+  "doi": null,
+  "title": "REPAINT: Knowledge Transfer in Deep Reinforcement Learning",
+  "year": 2021,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "485a463ee14f0d1044bc697a",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2011.11827v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2011.11827v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2011.11827",
+  "source_sha256": "f90f8d5598cec9545cec970ca0c397d64a73835100465b3ff8949038704f431e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel learning algorithm for knowledge transfer in deep reinforcement learning.",
+    "research_problem": "REPresentation And INstance Transfer",
+    "research_question": "A novel learning algorithm for knowledge transfer in deep reinforcement learning",
+    "motivation": "A method for accelerating learning processes for complex tasks by leveraging previously learned tasks",
+    "novelty": "A novel learning algorithm for knowledge transfer in deep reinforcement learning",
+    "key_insight": "A novel algorithm for knowledge transfer in deep reinforcement learning",
+    "contributions": "A novel learning algorithm for knowledge transfer",
+    "methodology": "REPresentation And INstance Transfer",
+    "key_findings": "A novel learning algorithm for deep reinforcement learning"
+  }
+}

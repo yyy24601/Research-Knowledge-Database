@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2107.07651",
+  "doi": null,
+  "title": "Align before Fuse: Vision and Language Representation Learning with Momentum Distillation",
+  "year": 2021,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "62ab36b8c7b5586fbed7cff8",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2107.07651v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2107.07651v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2107.07651",
+  "source_sha256": "efc7e3dc7b37d0fd8df9c1cd10a5b11d6447f977056f47167d6f9004953b9ee1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A comparative loss to ALign the image and text representations BEfore Fusing"
+  }
+}

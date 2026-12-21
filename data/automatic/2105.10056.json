@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2105.10056",
+  "doi": null,
+  "title": "Data-Free Knowledge Distillation for Heterogeneous Federated Learning",
+  "year": 2021,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "49349023cf1898ec8dd0b2b2",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2105.10056v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2105.10056v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2105.10056",
+  "source_sha256": "c3fb91547e13995203dcbadf15ba48b4d4132d9567a34fb892e26b667243f962",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A data-free knowledge distillation approach to address heterogeneous Federated Learning.",
+    "research_question": "A data-free knowledge distillation approach to address heterogeneous FL",
+    "motivation": "to address heterogeneous FL",
+    "novelty": "A data-free knowledge distillation approach to address heterogeneous FL"
+  }
+}

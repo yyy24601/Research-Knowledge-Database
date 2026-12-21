@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2106.06089",
+  "doi": null,
+  "title": "Gradient Disaggregation: Breaking Privacy in Federated Learning by Reconstructing the User Participant Matrix",
+  "year": 2021,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "5b9de6ad1e29dd88bd92bbe2",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2106.06089v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2106.06089v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2106.06089",
+  "source_sha256": "bb8d85b31b5b1052cc395307315097f2d7fba0558d1c1d20fdeeed843a68388f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "We demonstrate that aggregated model updates in federated learning may be insecure."
+  }
+}
