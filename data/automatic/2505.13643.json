@@ -1,16 +1,18 @@
 {
   "arxiv_id": "2505.13643",
-  "doi": null,
+  "doi": "10.1109/ijcnn64981.2025.11228519",
   "title": "FedCTTA: A Collaborative Approach to Continual Test-Time Adaptation in Federated Learning",
   "year": 2025,
   "venue": "IJCNN",
   "ccf": "C",
   "icore": "B",
   "topics": [
-    "CLRD"
+    "CLRD",
+    "RRL",
+    "federated-learning"
   ],
-  "paper_id": "c62961c709b6e65f75cacc0f",
-  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "paper_id": "a40a721717885a05a48fc52e",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
   "source_url": "https://arxiv.org/abs/2505.13643v1",
   "locator": "Abstract",
   "scope": "abstract",
