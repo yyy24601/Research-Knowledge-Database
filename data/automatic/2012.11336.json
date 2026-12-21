@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2012.11336",
+  "doi": null,
+  "title": "CODE: Contrastive Pre-training with Adversarial Fine-tuning for Zero-shot Expert Linking",
+  "year": 2022,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "graph-learning",
+    "transferability-estimation"
+  ],
+  "paper_id": "1aa8089adc73a2e5682d55bb",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2012.11336v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2012.11336v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2012.11336",
+  "source_sha256": "a058d1c5441c82bbab428e174172982c4aa5a1252b0ee6298b15316c8aec21e1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the quality of expert finding"
+  }
+}

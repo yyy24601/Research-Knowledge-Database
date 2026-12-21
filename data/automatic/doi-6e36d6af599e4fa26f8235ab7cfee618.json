@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.3724/cjlcd.2026-0236",
+  "title": "Few-shot classification with discriminative evidence calibration and enhanced query-graph reasoning",
+  "year": 2026,
+  "venue": "Chinese Journal of Liquid Crystals and Displays",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "23dba1953ae86240da1cf8c3",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://openalex.org/W7252836432",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7252836432",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7252836432",
+  "source_sha256": "ca674ce86d38cc500a602c8a5069aeb7d0b1eb26368d0e7a4c3b5ddf757b24d6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Discriminative Evidence Calibration and Fused Query-Graph Propagation",
+    "research_problem": "discriminative evidence calibration and fused query-graph propagation",
+    "research_question": "discriminative evidence calibration and fused query-graph propagation",
+    "key_insight": "Discriminative Evidence Calibration and Fused Query-Graph Propagation",
+    "key_findings": "discriminative evidence calibration and fused query-graph propagation"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2203.02053",
+  "doi": null,
+  "title": "Mind the Gap: Understanding the Modality Gap in Multi-modal Contrastive Representation Learning",
+  "year": 2022,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "2dd4f5e72c45cec838602b7c",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2203.02053v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2203.02053v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2203.02053",
+  "source_sha256": "c366905aa939d790cdbd05fc584f994caea4a2a11e90e46d240b82fb25e3a02e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Modality gap is a geometric phenomenon of the representation space of multi-modal models.",
+    "motivation": "to explore the geometric phenomenon of the representation space of multi-modal models",
+    "methodology": "model initialization and contrastive learning optimization"
+  }
+}

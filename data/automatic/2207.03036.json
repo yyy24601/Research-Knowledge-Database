@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2207.03036",
+  "doi": null,
+  "title": "Not All Models Are Equal: Predicting Model Transferability in a Self-challenging Fisher Space",
+  "year": 2022,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "multi-task-learning",
+    "transferability-estimation"
+  ],
+  "paper_id": "2fe3a233c539f743aab23ba4",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2207.03036v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2207.03036v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2207.03036",
+  "source_sha256": "8fa8c0c0bffcb07c16b491222d93073276e4d25838efb7e62ed651eb96469b0a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new transferability metric, textbfSelf-challenging textbfFisher textbfDiscriminant textbfA",
+    "motivation": "to improve the performance of pre-trained deep neural networks"
+  }
+}

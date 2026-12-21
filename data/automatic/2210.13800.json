@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2210.13800",
+  "doi": null,
+  "title": "Referee: Reference-Free Sentence Summarization with Sharper Controllability through Symbolic Knowledge Distillation",
+  "year": 2022,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "2cb4cd37113b0f10a69ebc71",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2210.13800v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2210.13800v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2210.13800",
+  "source_sha256": "ee20e29358571bfcc329db403621d84f01ebba97596f848352f7c72ed9f29e44",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Iterative distillation of knowledge",
+    "conclusion": "Iterative distillation of knowledge can lead to considerably smaller, but better summarizers with sharper controllability.",
+    "key_findings": "Iterative distillation of knowledge can lead to considerably smaller, but better summarizers with sharper controllability."
+  }
+}

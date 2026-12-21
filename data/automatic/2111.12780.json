@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2111.12780",
+  "doi": null,
+  "title": "Transferability Estimation using Bhattacharyya Class Separability",
+  "year": 2022,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "17e4fef9b47e4e7c296aae2f",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2111.12780v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2111.12780v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2111.12780",
+  "source_sha256": "a0f55237e7a08d4770db37b833c0d5e6bb89c4a75fd513b5a6ce06de9f20b254",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "We propose Gaussian Bhattacharyya Coefficient (GBC) for quantifying transferability between a source model and a target dataset.",
+    "research_question": "We propose Gaussian Bhattacharyya Coefficient (GBC) for quantifying transferability between a source model and a target dataset.",
+    "motivation": "We propose Gaussian Bhattacharyya Coefficient (GBC) for quantitating transferability between a source model and a target dataset.",
+    "novelty": "We propose Gaussian Bhattacharyya Coefficient (GBC) for quantifying transferability between a source model and a target dataset.",
+    "conclusion": "We propose Gaussian Bhattacharyya Coefficient (GBC) for quantifying transferability between a source model and a target dataset.",
+    "research_gap": "We propose Gaussian Bhattacharyya Coefficient (GBC) for quantifying transferability between a source model and a target dataset.",
+    "key_insight": "We propose Gaussian Bhattacharyya Coefficient (GBC) for quantifying transferability between a source model and a target dataset.",
+    "contributions": "We propose Gaussian Bhattacharyya Coefficient (GBC) for quantifying transferability between a source model and a target dataset.",
+    "methodology": "We propose Gaussian Bhattacharyya Coefficient (GBC) for quantifying transferability between a source model and a target dataset.",
+    "key_findings": "We propose Gaussian Bhattacharyya Coefficient (GBC) for quantifying transferability between a source model and a target dataset."
+  }
+}

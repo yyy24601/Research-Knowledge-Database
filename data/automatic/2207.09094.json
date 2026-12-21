@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2207.09094",
+  "doi": null,
+  "title": "MoEC: Mixture of Expert Clusters",
+  "year": 2023,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "fd112552b087acaa878e7be0",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2207.09094v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2207.09094v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2207.09094",
+  "source_sha256": "c8019c2bd5b340465b18d1eb14569c565a6ed671a25c56006b7bb8b2a08a6dfc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Mixture of Expert Clusters",
+    "motivation": "to improve performance by scaling up experts",
+    "key_insight": "Mixture of Expert Clusters",
+    "contributions": "Mixture of Expert Clusters",
+    "methodology": "Mixture of Expert Clusters"
+  }
+}

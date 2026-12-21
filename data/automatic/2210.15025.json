@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2210.15025",
+  "doi": null,
+  "title": "Addressing Heterogeneity in Federated Learning via Distributional Transformation",
+  "year": 2022,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "11022f37ce2f22f67e9b076c",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2210.15025v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2210.15025v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2210.15025",
+  "source_sha256": "2d1a334e5772b5f6f84d327dca4a5f3a1e14a2f4bbfa283f65893980a15857ad",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve FL performance",
+    "novelty": "DisTrans improves FL performance",
+    "contributions": "DisTrans improves FL performance"
+  }
+}

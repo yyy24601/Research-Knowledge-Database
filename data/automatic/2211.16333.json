@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2211.16333",
+  "doi": null,
+  "title": "Outlier-Robust Sparse Mean Estimation for Heavy-Tailed Distributions",
+  "year": 2022,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "covariance-estimation"
+  ],
+  "paper_id": "38e36175708ad686f0d3f683",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2211.16333v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2211.16333v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2211.16333",
+  "source_sha256": "48156cfcf1a3a01e58ac3aab93b29b8d5f6eb5fd5603561e6253faf184b7f8aa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A robust sparse mean estimator for heavy-tailed distributions",
+    "motivation": "A robust sparse mean estimator for heavy-tailed distributions",
+    "research_gap": "robust sparse mean estimation for heavy-tailed distributions",
+    "key_insight": "A robust sparse mean estimator for heavy-tailed distributions",
+    "contributions": "Robust mean estimation for heavy-tailed distributions",
+    "methodology": "A robust sparse mean estimator for heavy-tailed distributions",
+    "key_findings": "A robust sparse mean estimator for heavy-tailed distributions"
+  }
+}

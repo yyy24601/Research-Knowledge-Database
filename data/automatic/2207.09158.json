@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2207.09158",
+  "doi": null,
+  "title": "FedX: Unsupervised Federated Learning with Cross Knowledge Distillation",
+  "year": 2022,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "285c897359e7746b91d2e9f0",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2207.09158v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2207.09158v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2207.09158",
+  "source_sha256": "6c525651fe0249ab15d1f13df6f99138c570bc4753d662a42d7034513dbb2ab3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A federated learning framework for unsupervised learning.",
+    "research_problem": "A federated learning framework",
+    "motivation": "A federated learning framework",
+    "novelty": "A federated learning framework",
+    "conclusion": "A federated learning framework",
+    "contributions": "A federated learning framework",
+    "methodology": "A federated learning framework",
+    "key_findings": "A federated learning framework"
+  }
+}

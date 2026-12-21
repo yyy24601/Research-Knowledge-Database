@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2204.01403",
+  "doi": null,
+  "title": "How stable are Transferability Metrics evaluations?",
+  "year": 2022,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "19f8a1380db569d5f06eff81",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2204.01403v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2204.01403v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2204.01403",
+  "source_sha256": "94610b555970e6cf1a57916f1daf6f315c89bc40e4029479ca8740e13e7dbbcd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "We propose better evaluations by aggregating across many experiments",
+    "contributions": "We propose better evaluations by aggregating across many experiments",
+    "methodology": "systematically constructing a broad range of 715k experimental setup variations",
+    "key_findings": "We propose better evaluations by aggregating across many experiments"
+  }
+}

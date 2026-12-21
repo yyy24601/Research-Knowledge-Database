@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2203.16209",
+  "doi": null,
+  "title": "Fair Contrastive Learning for Facial Attribute Classification",
+  "year": 2022,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "305339ad438bafd098d93d8d",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2203.16209v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2203.16209v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2203.16209",
+  "source_sha256": "9611b74966b906d42fd1bcdfb0314d6e96348f84449191e75f26139a72248e8e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Fair Supervised Contrastive Loss",
+    "research_question": "Fair Supervised Contrastive Loss",
+    "motivation": "Fair Supervised Contrastive Loss",
+    "novelty": "Fair Supervised Contrastive Loss",
+    "conclusion": "Fair Supervised Contrastive Loss",
+    "research_gap": "Fair Supervised Contrastive Loss",
+    "key_insight": "Fair Supervised Contrastive Loss",
+    "contributions": "Fair Supervised Contrastive Loss",
+    "methodology": "Fair Supervised Contrastive Loss",
+    "key_findings": "Fair Supervised Contrastive Loss"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2207.02159",
+  "doi": null,
+  "title": "Robustness Analysis of Video-Language Models Against Visual and Language Perturbations",
+  "year": 2022,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "18d15d8d3dabcdd0a8fc74c6",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2207.02159v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2207.02159v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2207.02159",
+  "source_sha256": "bd97398c8f943c708a78eb0c06bcf88a60632b18d8a40c4551a28c4924b566ec",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Robust video-language learning",
+    "research_question": "Robust video-language learning",
+    "motivation": "to provide a benchmark and guide future research in robust video-language learning",
+    "conclusion": "Robust video-language learning",
+    "research_gap": "robustness of video-language models against various real-world perturbations",
+    "key_insight": "Robust video-language learning",
+    "contributions": "Robustness of video-language models against real-world perturbations",
+    "methodology": "Text-to-video retrieval",
+    "key_findings": "Robust video-language learning",
+    "future_work": "Robust video-language learning"
+  }
+}

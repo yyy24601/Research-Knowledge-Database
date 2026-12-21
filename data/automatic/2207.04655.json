@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2207.04655",
+  "doi": null,
+  "title": "Personalizing Federated Medical Image Segmentation via Local Calibration",
+  "year": 2022,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "2d8565f79936b2a13f87a8dc",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2207.04655v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2207.04655v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2207.04655",
+  "source_sha256": "7fb69375b010d4a9e6cf513ee51e6b1b514898c6e5d3f7946459f8536d452db5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a personalized federated framework with LC-Fed to leverage the inter-site in-consistencies in both textitfeature- and prediction-levels to boost the segmentation.",
+    "research_problem": "Personalized federated learning with LC-Fed",
+    "motivation": "to improve the local accuracy",
+    "novelty": "Personalized FL with LC-Fed",
+    "conclusion": "We propose a personalized federated framework with textbfLocal textbfCalibration (LC-Fed) to leverage the inter-site in-consist",
+    "research_gap": "Personalized federated learning with LC-Fed",
+    "key_findings": "We propose a personalized federated framework with textbfLocal textbfCalibration (LC-Fed) to leverage the inter-site in-consist"
+  }
+}

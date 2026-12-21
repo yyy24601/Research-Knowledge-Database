@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2203.16708",
+  "doi": null,
+  "title": "Task Adaptive Parameter Sharing for Multi-Task Learning",
+  "year": 2022,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "1b4af0ca00f500669ae69cb5",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2203.16708v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2203.16708v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2203.16708",
+  "source_sha256": "20236992a39d5d3b48ed0fa13610779fe13ce32af85a5ddf40fc533546d67068",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Task Adaptive Parameter Sharing (TAPS) is a general method for learning multiple downstream tasks by adaptively modifying a small, task-specific subset of layers.",
+    "research_problem": "Task Adaptive Parameter Sharing",
+    "research_question": "Task Adaptive Parameter Sharing",
+    "motivation": "To efficiently learn multiple downstream tasks",
+    "key_insight": "Task Adaptive Parameter Sharing",
+    "contributions": "Task Adaptive Parameter Sharing",
+    "methodology": "Task Adaptive Parameter Sharing",
+    "key_findings": "Task Adaptive Parameter Sharing"
+  }
+}

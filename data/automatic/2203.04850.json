@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2203.04850",
+  "doi": null,
+  "title": "Federated Minimax Optimization: Improved Convergence Analyses and Algorithms",
+  "year": 2022,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "2872a177a69aa0a038476b2c",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2203.04850v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2203.04850v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2203.04850",
+  "source_sha256": "c211ebed8ba9f729dc30e1a0b5306091362a18005c956203ac1b7ec9fe436014",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "We analyze Local stochastic gradient descent ascent (SGDA)",
+    "research_question": "We analyze Local stochastic gradient descent ascent (SGDA)",
+    "research_gap": "We analyze Local stochastic gradient descent ascent (SGDA)",
+    "key_insight": "We analyze Local stochastic gradient descent ascent (SGDA)",
+    "contributions": "We improve the convergence and communication guarantees in the existing literature.",
+    "methodology": "We analyze Local stochastic gradient descent ascent (SGDA)"
+  }
+}

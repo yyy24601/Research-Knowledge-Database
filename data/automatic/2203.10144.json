@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2203.10144",
+  "doi": null,
+  "title": "Closing the Generalization Gap of Cross-silo Federated Medical Image Segmentation",
+  "year": 2022,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "0ddcf49151731d8d58532f19",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2203.10144v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2203.10144v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2203.10144",
+  "source_sha256": "f9c16b0f0ffb253f075ea20808006a202ec152be88451329fc90abbe3b7dd49b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel training framework FedSM",
+    "research_question": "A novel training framework FedSM",
+    "motivation": "to solve the client drift issue",
+    "novelty": "A novel training framework FedSM",
+    "research_gap": "A novel training framework FedSM",
+    "key_insight": "A novel training framework FedSM",
+    "contributions": "A novel training framework FedSM",
+    "methodology": "a novel training framework FedSM",
+    "key_findings": "A novel training framework FedSM"
+  }
+}
