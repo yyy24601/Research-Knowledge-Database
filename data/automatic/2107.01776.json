@@ -3,14 +3,14 @@
   "doi": "10.1109/icme52920.2022.9859995",
   "title": "Continual Contrastive Learning for Image Classification",
   "year": 2022,
-  "venue": "ICME",
-  "ccf": "B",
-  "icore": "A",
+  "venue": "IEEE International Conference on Multimedia and Expo (ICME)",
+  "ccf": null,
+  "icore": null,
   "topics": [
     "CLRD"
   ],
   "paper_id": "1aeab44a4f509ed10368e924",
-  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
   "source_url": "https://arxiv.org/abs/2107.01776v4",
   "locator": "Abstract",
   "scope": "abstract",

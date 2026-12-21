@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2603.11811",
+  "doi": null,
+  "title": "RADAR: Closed-Loop Robotic Data Generation via Semantic Planning and Autonomous Causal Environment Reset",
+  "year": 2026,
+  "venue": "IROS",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "dcfe9b23279f0d82b0c34fae",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2603.11811v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.11811v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.11811",
+  "source_sha256": "d25c7eccb7218878a306f8974692b1aacdc26ced136626db6ea40f3dacf35b90",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Robust Autonomous Data Acquisition for Robotics (RADAR) is a fully autonomous, closed-loop data generation engine that completely eliminates human intervention from the collection cycle.",
+    "research_problem": "Robust Autonomous Data Acquisition for Robotics",
+    "research_question": "Robust Autonomous Data Acquisition for Robotics",
+    "motivation": "to break the bottleneck of human-in-the-loop collection paradigms",
+    "novelty": "Robust Autonomous Data Acquisition for Robotics",
+    "conclusion": "Robust Autonomous Data Acquisition for Robotics",
+    "research_gap": "Robust Autonomous Data Acquisition for Robotics",
+    "key_insight": "Robust Autonomous Data Acquisition for Robotics",
+    "contributions": "Robust Autonomous Data Acquisition for Robotics",
+    "methodology": "Robust Autonomous Data Acquisition for Robotics",
+    "key_findings": "Robust Autonomous Data Acquisition for Robotics"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.04648",
+  "doi": null,
+  "title": "Mechanism Design for Federated Learning with Non-Monotonic Network Effects",
+  "year": 2026,
+  "venue": "IEEE Transactions on Mobile Computing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "dd1a17a2c21ceffe49ed10ca",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2601.04648v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.04648v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.04648",
+  "source_sha256": "046350ef50a7c48ca80920f5679c9bf3e0f3f8d9fc202470e4a33308e26c61d0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To address the gap in model performance design for federated learning",
+    "key_insight": "Motivate mechanism design for federated learning",
+    "methodology": "A Model Trading and Sharing framework"
+  }
+}

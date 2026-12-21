@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.12493",
+  "doi": null,
+  "title": "Histopath-C: Towards Realistic Domain Shifts for Histopathology Vision-Language Adaptation",
+  "year": 2026,
+  "venue": "WACV",
+  "ccf": null,
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "e05f6cdfa441b1ece5148463",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2601.12493v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.12493v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.12493",
+  "source_sha256": "b1975677a6fccb672f4d746f11d19d73aaa3f3fc28710901a1abcb2d2c976ee4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve histopathology vision"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2606.00489",
+  "doi": null,
+  "title": "3D Segment Anything Model with Visual Mamba for Diagnosing Placenta Accreta Spectrum",
+  "year": 2026,
+  "venue": "IEEE Transactions on Image Processing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "dc63f5d54590405d46a79423",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2606.00489v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.00489v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.00489",
+  "source_sha256": "d2791917c577e1510a5d408bd55f857333a15ac859c5d4220cb5c51a57fe87d7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel feature learning framework for effective lesion segmentation for PAS diagnosis.",
+    "research_question": "a novel feature learning framework for effective lesion segmentation",
+    "motivation": "to improve PAS diagnosis",
+    "research_gap": "MRI-based PAS diagnosis"
+  }
+}

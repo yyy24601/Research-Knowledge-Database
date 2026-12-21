@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2507.02288",
+  "doi": "10.1109/tpami.2026.3661049",
+  "title": "Prompt Disentanglement via Language Guidance and Representation Alignment for Domain Generalization",
+  "year": 2026,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "db9595a07905f7c2453cf4f9",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2507.02288v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.02288v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.02288",
+  "source_sha256": "d310c76d7af96379ab66135c6579d3e7d874de38af467f2254627d879c7b69e5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel framework for text-guided visual prompt tuning using a large language model.",
+    "motivation": "To improve domain generalization",
+    "novelty": "We propose a novel framework for text feature-guided visual prompt tuning",
+    "conclusion": "We propose a novel framework for text feature-guided visual prompt tuning",
+    "research_gap": "A novel framework for text-guided visual prompt tuning",
+    "key_insight": "A novel framework for text-guided visual prompt tuning",
+    "contributions": "A novel framework for text-guided visual prompt tuning",
+    "methodology": "A novel framework for text-guided visual prompt tuning",
+    "key_findings": "We propose a novel framework for text feature-guided visual prompt tuning"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2606.21935",
+  "doi": null,
+  "title": "CoRDE: Concept-Prior Routed Diffusion Experts for Structural Generalization in Robot Manipulation",
+  "year": 2026,
+  "venue": "IROS",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "expert-routing",
+    "gradient-conflict",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "da7ba885027f0fe3ebc057d6",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2606.21935v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.21935v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.21935",
+  "source_sha256": "8662f3df4e96ae2866736dc7e50977e76cc1e4958b91ca668b26c1a0c6a9f083",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A structure-guided variational distillation framework for a structured model of diffusion.",
+    "research_problem": "Concept-prior Routed Diffusion Experts",
+    "motivation": "To address gradient conflicts between distinct semantic sub-stages",
+    "research_gap": "Structure-guided variational distillation framework",
+    "key_insight": "Concept-prior Routed Diffusion Experts",
+    "contributions": "CoRDE systematically reduces routing collapse",
+    "methodology": "Concept-prior Routed Diffusion Experts"
+  }
+}

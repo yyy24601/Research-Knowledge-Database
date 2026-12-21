@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.03371",
+  "doi": null,
+  "title": "Multi-Resolution Alignment for Voxel Sparsity in Camera-Based 3D Semantic Scene Completion",
+  "year": 2026,
+  "venue": "IEEE Transactions on Image Processing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "de37c94b2422f4d6ef8e04f1",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2602.03371v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.03371v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.03371",
+  "source_sha256": "6026bd439a25aa7879e2a5655606e6b1b43dcd519ff4a8f9fe13d3da0aabdb43",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to mitigate voxel sparsity",
+    "key_findings": "A voxel-level scene perception foundation for perception-prediction-planning autonomous driving systems"
+  }
+}

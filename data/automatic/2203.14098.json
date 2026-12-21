@@ -2,7 +2,7 @@
   "arxiv_id": "2203.14098",
   "doi": "10.1109/tpami.2022.3163806",
   "title": "Uncertainty-aware Contrastive Distillation for Incremental Semantic Segmentation",
-  "year": 2022,
+  "year": 2023,
   "venue": "TPAMI",
   "ccf": "A",
   "icore": null,
@@ -12,7 +12,7 @@
     "uncertainty"
   ],
   "paper_id": "01f9e22c8aedca3e37c4eb8b",
-  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
   "source_url": "https://arxiv.org/abs/2203.14098v2",
   "locator": "Abstract",
   "scope": "abstract",
