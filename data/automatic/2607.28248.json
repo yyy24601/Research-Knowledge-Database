@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2607.28248",
+  "doi": null,
+  "title": "Uncertainty quantification for trustworthy deep learning: Methods and measures",
+  "year": 2027,
+  "venue": "Neural Networks",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "bayesian-learning",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "ccb8d694ab9b803eb446d7b6",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2607.28248v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.28248v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.28248",
+  "source_sha256": "1e5ace3c6cf3d78c70a3454d29bb7b8c7375ecd001c9f434cd92c69e98bae9ae",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A systematic review of methods for Uncertainty Quantification in deep learning.",
+    "research_problem": "Uncertainty Quantification in deep learning",
+    "research_question": "Uncertainty Quantification in deep learning",
+    "motivation": "To provide a systematic review of methods for Uncertainty Quantification in deep learning",
+    "novelty": "A systematic review of methods for Uncertainty Quantification in deep learning",
+    "conclusion": "A systematic review of methods for Uncertainty Quantification in deep learning",
+    "research_gap": "A structured, critical review of methods for Uncertainty Quantification in deep learning",
+    "key_insight": "A systematic review of methods for Uncertainty Quantification in deep learning",
+    "contributions": "A structured, critical review of methods for Uncertainty Quantification in deep learning",
+    "methodology": "A structured, critical review of methods for Uncertainty Quantification in deep learning",
+    "key_findings": "A systematic review of methods for Uncertainty Quantification in deep learning"
+  }
+}

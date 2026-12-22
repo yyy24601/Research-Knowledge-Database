@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2602.00067",
+  "doi": null,
+  "title": "Modality as Heterogeneity: Node Splitting and Graph Rewiring for Multimodal Graph Learning",
+  "year": 2027,
+  "venue": "Neural Networks",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "expert-routing",
+    "graph-learning"
+  ],
+  "paper_id": "b494620d589ee78a66a5e74b",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2602.00067v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.00067v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.00067",
+  "source_sha256": "98bc3bf2ee003c554388da92ca646ab5e5ad4ec5672cd0f8e214f7ba298db1db",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "NSG (Node Splitting Graph)-MoE",
+    "motivation": "A multimodal graph learning framework",
+    "novelty": "NSG-MoE achieves competitive training efficiency",
+    "key_insight": "NSG (Node Splitting Graph)-MoE",
+    "methodology": "NSG (Node Splitting Graph)-MoE",
+    "key_findings": "NSG-MoE consistently surpasses strong baselines"
+  }
+}
