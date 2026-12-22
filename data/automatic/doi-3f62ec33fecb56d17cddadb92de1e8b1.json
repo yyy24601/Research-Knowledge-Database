@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1093/ejhf/xuag193.873",
+  "title": "Catastrophic health expenditure for acute heart failure hospitalisation in sub-Saharan Africa",
+  "year": 2026,
+  "venue": "European Journal of Heart Failure",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ec63ccd77c0ccea14e0f9590",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://doi.org/10.1093/ejhf/xuag193.873",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1093/ejhf/xuag193.873",
+  "source_provider": "crossref",
+  "source_identifier": "10.1093/ejhf/xuag193.873",
+  "source_sha256": "3b02e9402c97f235fe76e4cc028258f65e802dd7111f8e6515980ee961ea670e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "The cost of hospitalization at an academic hospital in West Africa is 1.6 times that of the cost of board, investigations and medications.",
+    "motivation": "To assess the economic burden of hospitalization in West Africa",
+    "novelty": "The cost of hospitalization at an academic hospital in West Africa is 1.6 times the cost of hospitalization at a low-wage earner hospital.",
+    "research_gap": "The cost of hospitalization at an academic hospital in West Africa",
+    "key_findings": "The cost of hospitalization at an academic hospital in West Africa is 1.6 times the median income"
+  }
+}

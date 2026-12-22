@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.3390/min16070692",
+  "title": "Short-Lived Aeolian Excavation and Catastrophic Flooding in Gale Crater: Implications for Reshaping Mars by Wind- and Water-Driven Perturbations During the Late Noachian Period",
+  "year": 2026,
+  "venue": "Minerals",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "348fa381c700af1f72d91b53",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://doi.org/10.3390/min16070692",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.3390/min16070692",
+  "source_provider": "crossref",
+  "source_identifier": "10.3390/min16070692",
+  "source_sha256": "b707bda723445f818c445813942f6b1a7674b56d6d9b8274a74159f2fcc27b41",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Aeolis Mons, and the ancestral crater floor.",
+    "novelty": "crater boundaries, and altered the southern hemisphere",
+    "contributions": "reshaping of large portions of Mars"
+  }
+}

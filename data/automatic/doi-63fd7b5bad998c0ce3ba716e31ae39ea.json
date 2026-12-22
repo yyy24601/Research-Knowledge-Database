@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1088/2631-8695/ae72fc",
+  "title": "LoRA-FosSm: mitigating catastrophic forgetting for continual bearing fault diagnosis",
+  "year": 2026,
+  "venue": "Engineering Research Express",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "b095072bffa687ee3dbd8ebc",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://doi.org/10.1088/2631-8695/ae72fc",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1088/2631-8695/ae72fc",
+  "source_provider": "crossref",
+  "source_identifier": "10.1088/2631-8695/ae72fc",
+  "source_sha256": "3939d0306ce1c9d0a152576fb8d8384e2ee66affaefe537c8d87aad4389eb3a1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the accuracy and BWT of bearing fault diagnosis",
+    "contributions": "A novel class-incremental learning framework that effectively mitigates catastrophic forgetting",
+    "methodology": "Learning through F eature o rthogonal s ubspace"
+  }
+}

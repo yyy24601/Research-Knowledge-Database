@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1038/s41467-020-17866-2",
+  "title": "Brain-inspired replay for continual learning with artificial neural networks",
+  "year": 2020,
+  "venue": "Nature Communications",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "d0ec5580517817ffd93edf28",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://doi.org/10.1038/s41467-020-17866-2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1038/s41467-020-17866-2",
+  "source_provider": "crossref",
+  "source_identifier": "10.1038/s41467-020-17866-2",
+  "source_sha256": "31eaf03f35274d6bc829e59bde50b22d5b2916d3a612cff004eb6070388bbf8d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "neural networks suffer from catastrophic forgetting",
+    "motivation": "to improve the performance of neural networks",
+    "contributions": "A novel model for replay in the brain"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "arxiv_id": null,
+  "doi": "10.3390/cancers18122008",
+  "title": "Risk Factors for Catastrophic Health Events in Head and Neck Cancer: A Scoping Review to Inform Risk Prediction",
+  "year": 2026,
+  "venue": "Cancers",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "05161c20fa31c54b2b1bac9c",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://www.semanticscholar.org/paper/1c0c420aad0499efd72cf79f83ea82ff6ff84fff",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/1c0c420aad0499efd72cf79f83ea82ff6ff84fff",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "1c0c420aad0499efd72cf79f83ea82ff6ff84fff",
+  "source_sha256": "9b8c5707986586900e45e6604d971d75561d65c40a63887bf3d4e051de6b9871",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A review of journal articles published between January 2015 and May 2025 to identify the four domains of catastrophic health events for head and neck cancer.",
+    "research_question": "The types of catastrophic health events patients with head and neck cancer can experience and risk factors associated with these events",
+    "motivation": "to identify high-risk patients during routine HNC care",
+    "novelty": "Identifying catastrophic health events for head and neck cancer",
+    "conclusion": "The authors conclude that catastrophic health events are at risk for head and neck cancer patients.",
+    "contributions": "Identifying catastrophic health events for head and neck cancer",
+    "methodology": "Review of journal articles"
+  }
+}
