@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2603.19305",
+  "doi": null,
+  "title": "PhyGile: Physics-Prefix Guided Motion Generation for Agile General Humanoid Motion Tracking",
+  "year": 2026,
+  "venue": "IROS",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "e64da8f2eb2b499271528503",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2603.19305v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.19305v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.19305",
+  "source_sha256": "ef207d4522e9ce65071ba51519d38aec6ee184b600868dc9c177f4eeaeb22dd5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "PhyGile expands the frontier of text-driven humanoid control",
+    "key_findings": "PhyGile expands the frontier of text-driven humanoid control"
+  }
+}

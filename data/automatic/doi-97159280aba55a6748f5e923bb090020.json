@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tip.2026.3761530",
+  "title": "Robust Balance Between Generalization and Personalization in Federated Parameter-Efficient Fine-Tuning",
+  "year": 2026,
+  "venue": "IEEE Transactions on Image Processing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "0bf1c340e1b3d3eb17e8022f",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://www.semanticscholar.org/paper/9ade1c274b2cf4daf7ad21518dabc6310801b139",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/9ade1c274b2cf4daf7ad21518dabc6310801b139",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "9ade1c274b2cf4daf7ad21518dabc6310801b139",
+  "source_sha256": "fa29c6e98022cb7d80493d2806a6cac37431222c15e552f7653f2935995ae9fc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "balancing generalization and personalization under data heterogeneity",
+    "motivation": "to achieve a robust balance between generalization and personalization under data heterogeneity",
+    "novelty": "Textual Low Rank Adaptation and Dynamic Visual Fusion",
+    "research_gap": "Textual Low Rank Adaptation and Dynamic Visual Fusion"
+  }
+}

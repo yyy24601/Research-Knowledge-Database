@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1093/bioinformatics/btag920",
+  "title": "muat: portable transformer-based method for tumour classification and representation learning from somatic variants.",
+  "year": 2026,
+  "venue": "Bioinformatics",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "2164a3c797d835b47af371bf",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://www.semanticscholar.org/paper/c8992176adfa7746e8ed97f7626dc7d60fa0c5f5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/c8992176adfa7746e8ed97f7626dc7d60fa0c5f5",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "c8992176adfa7746e8ed97f7626dc7d60fa0c5f5",
+  "source_sha256": "a7037f08503318a43082af58c81cf28754071114eb8059d544e09f5656d2cabd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the quality of tumour classification and representation learning",
+    "novelty": "Muat classifies 17 tumour types with 86.4% top-1 accuracy",
+    "key_findings": "Muat classifies 17 tumour types with 86.4% top-1 accuracy"
+  }
+}

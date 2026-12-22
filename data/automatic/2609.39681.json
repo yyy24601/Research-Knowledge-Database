@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2609.39681",
+  "doi": "10.1007/s11263-026-03046-0",
+  "title": "MC-PanDA++: Simpler, Stronger, and More Robust Domain-Adaptive Panoptic Segmentation",
+  "year": 2026,
+  "venue": "International Journal of Computer Vision",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "e9aa4d2a004b18ac1834460e",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2609.39681v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.39681v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.39681",
+  "source_sha256": "a525aef603112d2d905f9639ae80a2dd8698fa26432a919c5752dada3ebd0289",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "MC-PanDA++ addresses the problem of a state-of-the-art mask transformer that is vulnerable to confirmation bias in consistency learning.",
+    "motivation": "to bridge the distribution gap",
+    "research_gap": "state-of-the-art mask transformers"
+  }
+}

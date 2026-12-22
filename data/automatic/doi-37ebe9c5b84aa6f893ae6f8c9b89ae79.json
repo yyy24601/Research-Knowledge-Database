@@ -1,0 +1,34 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tpami.2026.3762926",
+  "title": "Unified Relational Graph Learning for Molecular Representation under Property Cliffs.",
+  "year": 2026,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "0dd1571285d4883c50f07ba2",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://www.semanticscholar.org/paper/839d0a54c708e72f5371b0bcd28625eb5eef5c53",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/839d0a54c708e72f5371b0bcd28625eb5eef5c53",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "839d0a54c708e72f5371b0bcd28625eb5eef5c53",
+  "source_sha256": "a4000571768b1fe8c428ab3e9e68647c98183d0e79e3030d6c971cccb8c9dcba",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A relational framework for molecular representation learning with a cliff-aware objective.",
+    "research_problem": "Unified Relational Graph learning with Cliff-aware objective",
+    "conclusion": "Unified Relational Graph learning with Cliff-aware objective",
+    "key_insight": "Unified Relational Graph learning with Cliff-aware objective",
+    "contributions": "Unified Relational Graph learning with Cliff-aware objective",
+    "methodology": "Unified Relational Graph learning with Cliff-aware objective"
+  }
+}

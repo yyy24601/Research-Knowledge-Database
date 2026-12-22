@@ -1,0 +1,36 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tdsc.2024.3358081",
+  "title": "Hijack Vertical Federated Learning Models as One Party",
+  "year": 2026,
+  "venue": "IEEE Transactions on Dependable and Secure Computing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "2d1a0d620950d04d52b52c5f",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://www.semanticscholar.org/paper/52050fc14b3c3257690b3d1ee1284c91068c6d24",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/52050fc14b3c3257690b3d1ee1284c91068c6d24",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "52050fc14b3c3257690b3d1ee1284c91068c6d24",
+  "source_sha256": "85b0a8a3dee6bf05a436cd522c777f8126a8ac943a5aff05df498a120afbae8d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "The vulnerability of Vertical Federated Learning (VFL) when there is only one malicious party",
+    "research_question": "The vulnerability of Vertical Federated Learning (VFL) when there is only one malicious party",
+    "motivation": "To explore the vulnerability of vertical federated learning",
+    "novelty": "A replay attack and the generation attack",
+    "research_gap": "A vulnerability of Vertical Federated Learning",
+    "key_insight": "A vulnerability of Vertical Federated Learning",
+    "contributions": "Exploring the threat of BGP in vertical federated learning",
+    "key_findings": "The effectiveness of our attacks"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tdsc.2022.3194704",
+  "title": "Subnetwork-Lossless Robust Watermarking for Hostile Theft Attacks in Deep Transfer Learning Models",
+  "year": 2026,
+  "venue": "IEEE Transactions on Dependable and Secure Computing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "66823e96306a5698259bd259",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://www.semanticscholar.org/paper/1abb29cbdc9e990ee832af5d16e1246dba1b8f0c",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/1abb29cbdc9e990ee832af5d16e1246dba1b8f0c",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "1abb29cbdc9e990ee832af5d16e1246dba1b8f0c",
+  "source_sha256": "2d448805e2d500ddbf8882a046a9117a9eb06352973540bfffa9410c408064a4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a subnetwork-lossless robust DNN watermarking framework, which can exploit out-of-distribution guidance data augmentation to boost the robustness of watermarking.",
+    "research_problem": "Subnetwork-lossless robust DNN watermarking",
+    "research_question": "We propose a subnetwork-lossless robust DNN watermarking framework, which can exploit out-of-distribution guidance data augmentation to boost the robustness of watermarking",
+    "motivation": "to improve the IP protection",
+    "novelty": "We propose a subnetwork-lossless robust DNN watermarking framework, which can exploit out-of-distribution guidance data augmentation to boost the robustness of watermarking.",
+    "conclusion": "We propose a subnetwork-lossless robust DNN watermarking framework, which can exploit out-of-distribution guidance data augmentation to boost the robustness of watermarking.",
+    "research_gap": "We propose a subnetwork-lossless robust DNN watermarking framework, which can exploit out-of-distribution guidance data augmentation to boost the robustness of watermarking.",
+    "key_insight": "Subnetwork-lossless robust DNN watermarking",
+    "contributions": "Improve the robustness of DNN watermarking",
+    "methodology": "Subnetwork-lossless robust DNN watermarking",
+    "key_findings": "We propose a subnetwork-lossless robust DNN watermarking framework, which can exploit out-of-distribution guidance data augmentation to boost the robustness of watermarking."
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tmc.2025.3612427",
+  "title": "Unity is Power: Semi-Asynchronous Collaborative Training of Large-Scale Models With Structured Pruning in Resource-Limited Clients",
+  "year": 2026,
+  "venue": "IEEE Transactions on Mobile Computing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "657e95b5ae3f408bbf62a9da",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://www.semanticscholar.org/paper/f3a24d0b3ab3ea026314c61183c87a1b99748f54",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/f3a24d0b3ab3ea026314c61183c87a1b99748f54",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "f3a24d0b3ab3ea026314c61183c87a1b99748f54",
+  "source_sha256": "b34ea03b57fbee5a06d19c785979558f78fb8c115b1f066fdf2a5ff413668ccc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "collaboratively train large-scale models on dispersed datasets",
+    "motivation": "to improve both efficiency and accuracy in resource-adaptive collaborative learning",
+    "novelty": "inline-formula>tex-math notation=\"LaTeX\">$Cotext-S2P$/tex-math>altern",
+    "key_insight": "inline-formula>tex-math notation=\"LaTeX\">$Cotext-S2P$/tex-math>altern",
+    "contributions": "improves both efficiency and accuracy in resource-adaptive collaborative learning",
+    "methodology": "inline-formula>tex-math notation=\"LaTeX\">$Cotext-S2P$/tex-math>altern",
+    "key_findings": "inline-formula>tex-math notation=\"LaTeX\">$Cotext-S2P$/tex-math>altern"
+  }
+}

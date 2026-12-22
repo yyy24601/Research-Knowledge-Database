@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2610.30680",
+  "doi": null,
+  "title": "Zero-Shot Domain Generalization via Domain Prompt Learning",
+  "year": 2026,
+  "venue": "International Journal of Computer Vision",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-generalization",
+    "self-supervised-learning"
+  ],
+  "paper_id": "e3c80757a2367318cdfa69fa",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2610.30680v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.30680v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.30680",
+  "source_sha256": "ea2f1d39b1708b9a89e65bc5da6d0d41d0c08d19ae59c04c4fb84a890d042f55",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "underlineDomain underlinePrompt Learning (DoP)",
+    "motivation": "to improve the generalization of the model to any unseen domains",
+    "novelty": "We propose underlineDomain underlinePrompt Learning (DoP)",
+    "conclusion": "We propose underlineDomain underlinePrompt Learning (DoP)",
+    "research_gap": "limiting the practical applicability of DG",
+    "key_findings": "We propose underlineDomain underlinePrompt Learning (DoP)"
+  }
+}

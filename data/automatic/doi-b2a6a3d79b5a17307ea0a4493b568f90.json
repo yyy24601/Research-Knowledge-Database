@@ -1,0 +1,36 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1016/j.jaccas.2026.111931",
+  "title": "A Rare Ventricular Thrombus Prompting Empiric Treatment for Suspected Catastrophic Antiphospholipid Syndrome.",
+  "year": 2026,
+  "venue": "JACC: Case Reports",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "aec10f0b7c2c2133c39d0d2d",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://www.semanticscholar.org/paper/385908a92f76a6fb8168e33e39a96422a20efe08",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/385908a92f76a6fb8168e33e39a96422a20efe08",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "385908a92f76a6fb8168e33e39a96422a20efe08",
+  "source_sha256": "1a7c24bdceffd226088ba5de6dbd98030af020c308b65807ed2073b2ef1bb29f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A young man with non-ST-segment elevation myocardial infarction developed a left ventricular thrombus at an atypical papillary muscle location.",
+    "research_question": "Atypical or actively embolizing ventricular thrombi warrant urgent hypercoagulable evaluation",
+    "novelty": "Empiric CAPS-directed therapy can be justified before serologic confirmation",
+    "conclusion": "Atypical or actively embolizing ventricular thrombi warrant urgent hypercoagulable evaluation and consideration of empiric CAPS-directed therapy.",
+    "key_insight": "Empiric CAPS-directed therapy",
+    "contributions": "Atypical or actively embolizing ventricular thrombi warrant urgent hypercoagulable evaluation",
+    "methodology": "empiric CAPS-directed therapy",
+    "key_findings": "Atypical or actively embolizing ventricular thrombi warrant urgent hypercoagulable evaluation"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tpami.2026.3763578",
+  "title": "UCVCIM2: Unsupervised Cross-View Contribution Imbalance Modeling and Mitigation for Deep Multi-view Clustering.",
+  "year": 2026,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "99f45865a48251bc57a3181d",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://www.semanticscholar.org/paper/69a04b121d0fac370a162c3893397e720ce83fb6",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/69a04b121d0fac370a162c3893397e720ce83fb6",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "69a04b121d0fac370a162c3893397e720ce83fb6",
+  "source_sha256": "afbfcd7dd8edfa52f99d7345d24543ca9122e93da0cd2962dc1e89815eb4b7cb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose UCVCIM2 (Unsupervised Cross-View Contribution Imbalance Modeling and Mitigation) to identify and mitigate view contribution imbalance in deep multi-view clustering.",
+    "motivation": "To identify and mitigate view contribution imbalance",
+    "novelty": "UCVCIM2 can effectively identify view contribution imbalance and mitigate it through contribution-aware optimization.",
+    "conclusion": "We propose UCVCIM2 (Unsupervised Cross-View Contribution Imbalance Modeling and Mitigation) to identify and mitigate view contribution imbalance in deep multi-view clustering.",
+    "key_findings": "UCVCIM2 can effectively identify view contribution imbalance and mitigate it through contribution-aware optimization"
+  }
+}

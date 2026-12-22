@@ -1,0 +1,29 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tpami.2026.3759443",
+  "title": "MonoAGP: Perspective Geometry-Guided Monocular 3D Object Detection.",
+  "year": 2026,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "431feb4ea226d8a55152dacf",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://www.semanticscholar.org/paper/17dc35c24686af41ef97d96c152733bac66f3e2c",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/17dc35c24686af41ef97d96c152733bac66f3e2c",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "17dc35c24686af41ef97d96c152733bac66f3e2c",
+  "source_sha256": "3bf9ba8dd8c886a4e913ae140beb78b0dedd29212c87e85e1f583edac38fa5d4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "MonoAGP can effectively improve monocular 3D object detection"
+  }
+}

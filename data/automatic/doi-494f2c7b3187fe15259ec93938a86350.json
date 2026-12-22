@@ -1,0 +1,29 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tpami.2025.3596160",
+  "title": "Stereo-Talker: Audio-Driven 3D Human Synthesis With Prior-Guided Mixture-of-Experts",
+  "year": 2026,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "95a526b2384462ca66ccc086",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://www.semanticscholar.org/paper/00be52e15a33339a83e5b2b859613e5482d1469c",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/00be52e15a33339a83e5b2b859613e5482d1469c",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "00be52e15a33339a83e5b2b859613e5482d1469c",
+  "source_sha256": "9eb2c5b36a4002ac00997b5b474ce2b3f6dfd7cfe715483cd11368b299ce9652",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to generate 3D talking videos"
+  }
+}

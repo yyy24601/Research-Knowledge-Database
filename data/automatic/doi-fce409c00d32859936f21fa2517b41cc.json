@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tpami.2025.3611795",
+  "title": "Toward Optimal Mixture of Experts System for 3D Object Detection: A Game of Accuracy, Efficiency and Adaptivity",
+  "year": 2026,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "261f594e4a2d45090bba93ca",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://www.semanticscholar.org/paper/4e1b8c9bdc7a0cfd28f9e854d462cbaab1935d9f",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/4e1b8c9bdc7a0cfd28f9e854d462cbaab1935d9f",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "4e1b8c9bdc7a0cfd28f9e854d462cbaab1935d9f",
+  "source_sha256": "876289b42bc683514f793825a895fa51fc9bb2a5da4dee9bbe69a4796e08aa16",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel edge-based Mixture-of-Experts Optimal Sensing System",
+    "research_problem": "Co-achieving accuracy, latency and scene adaptivity",
+    "research_question": "The challenge of co-achieving accuracy, latency and scene adaptivity",
+    "motivation": "Co-achieving accuracy, latency and scene adaptivity",
+    "conclusion": "EMOS is the new state of the art"
+  }
+}

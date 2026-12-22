@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2604.01635",
+  "doi": null,
+  "title": "Diffusion-Guided Adversarial Perturbation Injection for Generalizable Defense Against Facial Manipulations",
+  "year": 2026,
+  "venue": "IEEE Transactions on Dependable and Secure Computing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "e9f215bccc7015e371f2f492",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2604.01635v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.01635v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.01635",
+  "source_sha256": "003c93e4b33bca2bd12db647f42bbd53ee9f73c767dd23b2a740fcb36295d87c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "AEGIS provides a robust defense against facial deepfake manipulation",
+    "conclusion": "AEGIS provides a robust defense against facial deepfake manipulation",
+    "key_findings": "AEGIS provides strong defense effectiveness while maintaining high perceptual quality"
+  }
+}

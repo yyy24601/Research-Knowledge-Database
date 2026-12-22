@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2611.22094",
+  "doi": null,
+  "title": "When AUC Meets Generative Reconstruction: A Unified Principle for Balanced Visual Representation Learning",
+  "year": 2026,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "representation-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "e872bfec24b30e18008bd196",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2611.22094v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.22094v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.22094",
+  "source_sha256": "e68cc2fc3eea5d57e181ac3ac766d613b9d916e984135a4fa1bf0101af8d83e4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A unified representation-learning paradigm",
+    "research_gap": "generative reconstruction emphasizes perceptual fidelity but lacks explicit comparative supervision",
+    "contributions": "A unified representation-learning paradigm",
+    "methodology": "unified representation-learning paradigm"
+  }
+}

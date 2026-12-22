@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tip.2026.3761551",
+  "title": "Scalable Deep Multi-view Clustering with Adaptive Neighborhoods Exploration.",
+  "year": 2026,
+  "venue": "IEEE Transactions on Image Processing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "45de6e799e5f592a70d8e3b7",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://www.semanticscholar.org/paper/a598931d0c0d616d33d55e0f418904a98230b0b0",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/a598931d0c0d616d33d55e0f418904a98230b0b0",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "a598931d0c0d616d33d55e0f418904a98230b0b0",
+  "source_sha256": "5162fb42577863417f0bc0fe191f8ff27bda72af0e3d8de2d8f19b37b955faf1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "ANGEL is a scalable inductive DMVC method that integrates complementary information from multiple views to reveal underlying data structures.",
+    "research_problem": "ANGEL (adaptive neighborhoods exploration)",
+    "conclusion": "ANGEL is a scalable inductive DMVC method",
+    "contributions": "SMART SMART SMART SMART SMART SMART SMART SMART SMART SMART SMART SMART SMART SMART SMART SMART",
+    "key_findings": "ANGEL (adaptive neighborhoods exploration)"
+  }
+}

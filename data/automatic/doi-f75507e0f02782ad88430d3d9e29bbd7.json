@@ -1,0 +1,40 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tip.2026.3757242",
+  "title": "Self-Supervised Trusted Dual Information Bottleneck for Multi-Modal Clustering",
+  "year": 2026,
+  "venue": "IEEE Transactions on Image Processing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "distribution-alignment",
+    "information-theory"
+  ],
+  "paper_id": "841a6523f08dcf708efe0c3d",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://www.semanticscholar.org/paper/76286f446469958e724e8bcf568f57e38ef80db3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/76286f446469958e724e8bcf568f57e38ef80db3",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "76286f446469958e724e8bcf568f57e38ef80db3",
+  "source_sha256": "aeb22456b7407b0ae1fd6bc7c9bd9b591f1371f11db9c24e7799e891fb8c1acb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Self-supervised Trusted Dual Information Bottleneck (STDIB) framework for multi-modal clustering",
+    "research_problem": "Self-supervised Trusted Dual Information Bottleneck",
+    "research_question": "Self-supervised Trusted Dual Information Bottleneck",
+    "motivation": "to address critical challenges",
+    "novelty": "Self-supervised Trusted Dual Information Bottleneck",
+    "conclusion": "Self-supervised Trusted Dual Information Bottleneck",
+    "research_gap": "We propose a Self-supervised Trusted Dual Information Bottleneck framework.",
+    "key_insight": "Self-supervised Trusted Dual Information Bottleneck",
+    "contributions": "Self-supervised Trusted Dual Information Bottleneck",
+    "methodology": "Self-supervised Trusted Dual Information Bottleneck",
+    "key_findings": "Self-supervised Trusted Dual Information Bottleneck"
+  }
+}

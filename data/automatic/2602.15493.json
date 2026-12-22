@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2602.15493",
+  "doi": "10.1109/tifs.2026.3746873",
+  "title": "LEADER: Lightweight End-to-End Attention-Gated Dual Encoder-Decoder Network for Robust Minutiae Extraction",
+  "year": 2026,
+  "venue": "IEEE Transactions on Information Forensics and Security",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "domain-generalization",
+    "representation-learning"
+  ],
+  "paper_id": "e76e52721fa38d4c0231a403",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2602.15493v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.15493v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.15493",
+  "source_sha256": "bf7eeb7af7e6a4e448df8afdefa20c056b727a546a8acc6a61222eecae3171bb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A novel architecture for fingerprint classification",
+    "novelty": "LEADER (Lightweight End-to-end Attention-gated Dual Encoder-decodeR)",
+    "conclusion": "LEADER outperforms leading commercial systems in computational efficiency",
+    "contributions": "LEADER (Lightweight End-to-end Attention-gated Dual Encoder-decodeR)",
+    "key_findings": "LEADER outperforms leading commercial software in computational efficiency"
+  }
+}

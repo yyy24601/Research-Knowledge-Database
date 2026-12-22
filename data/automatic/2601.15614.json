@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2601.15614",
+  "doi": "10.1109/iros61738.2026.11776698",
+  "title": "AION: Aerial Indoor Object-Goal Navigation Using Dual-Policy Reinforcement Learning",
+  "year": 2026,
+  "venue": "IROS",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "e48e65437281c748c01fd922",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2601.15614v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.15614v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.15614",
+  "source_sha256": "17189d5e8379ac6db81ae473bd71e478ccc118a9b034015a139b0cdebb3bbc06",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "AION is an end-to-end dual-policy reinforcement learning framework for vision-based aerial Object-Goal Navigation.",
+    "motivation": "Aerial robots offer superior maneuverability and search efficiency"
+  }
+}
