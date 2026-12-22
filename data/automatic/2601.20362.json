@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2601.20362",
+  "doi": null,
+  "title": "Switchcodec: Adaptive residual-expert sparse quantization for high-fidelity neural audio coding",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "097b79d2707afd3ae10f5c8d",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2601.20362v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.20362v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.20362",
+  "source_sha256": "41b6bd72d38387c110e98431a56861102a5ceacd834c9b6a8953841968a3d855",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "SwitchCodec is a neural audio codec based on Residual Experts Vector Quantization (REVQ).",
+    "motivation": "A neural audio codec based on Residual Experts Vector Quantization"
+  }
+}

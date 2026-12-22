@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2601.19573",
+  "doi": "10.1109/icassp55912.2026.11463587",
+  "title": "Audio Deepfake Detection at the First Greeting: \"Hi!\"",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "091f38a843eeaaa0ec9f9b13",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2601.19573v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.19573v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.19573",
+  "source_sha256": "16050f7a34cc89632b2706844909dadb6f8fd359bc364a9dcb27f9ad2b0f89c3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel lightweight extension of Multi-Granularity Adaptive Time-Frequency Attention",
+    "research_question": "A novel lightweight extension of Multi-Granularity Adaptive Time-Frequency Attention",
+    "motivation": "A novel lightweight extension of Multi-Granularity Adaptive Time-Frequency Attention",
+    "novelty": "A novel lightweight extension of Multi-Granularity Adaptive Time-Frequency Attention",
+    "contributions": "A novel lightweight extension of Multi-Granularity Adaptive Time-Frequency Attention",
+    "methodology": "A novel lightweight extension of Multi-Granularity Adaptive Time-Frequency Attention",
+    "key_findings": "A novel lightweight extension of Multi-Granularity Adaptive Time-Frequency Attention"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2601.19198",
+  "doi": null,
+  "title": "Propagating Similarity, Mitigating Uncertainty: Similarity Propagation-enhanced Uncertainty for Multimodal Recommendation",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "11b7667dab96734ba796e90d",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2601.19198v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.19198v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.19198",
+  "source_sha256": "8352f825782cd9f00fec30df1966ef7372a790caa636932fc0e619dcdafb6a38",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel framework for enhancing uncertainty for multimodal recommendation.",
+    "research_problem": "Similarity Propagation-enhanced Uncertainty for Multimodal Recommendation",
+    "motivation": "to improve multimodal recommendation",
+    "key_insight": "Similarity Propagation-enhanced Uncertainty for Multimodal Recommendation",
+    "contributions": "Similarity Propagation-enhanced Uncertainty for Multimodal Recommendation",
+    "methodology": "Similarity Propagation-enhanced Uncertainty for Multimodal Recommendation",
+    "key_findings": "Similarity Propagation-enhanced Uncertainty for Multimodal Recommendation"
+  }
+}

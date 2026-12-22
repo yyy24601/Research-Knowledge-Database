@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2601.22319",
+  "doi": null,
+  "title": "Optimizing Domain-Adaptive Self-Supervised Learning for Clinical Voice-Based Disease Classification",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "self-supervised-learning"
+  ],
+  "paper_id": "089d58f62c66e5524ef599a3",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2601.22319v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.22319v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.22319",
+  "source_sha256": "0ae0f74f0027c8ac15df4212a8a95b7c9e15c25d591c116b85a14347b2b50c6e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We optimize domain-adaptive self-supervised learning with Masked Autoencoders to improve robustness and masking performance.",
+    "research_problem": "domain-adaptive self-supervised learning",
+    "research_question": "domain-adaptive self-supervised learning",
+    "novelty": "MA-Error loss improves robustness and content-aware masking boosts performance",
+    "conclusion": "We optimize domain-adaptive self-supervised learning with Masked Autoencoders",
+    "research_gap": "Domain-adaptive self-supervised learning",
+    "contributions": "Optimized domain-adaptive self-supervised learning with Masked Autoencoders",
+    "key_findings": "MA-Error loss improves robustness and content-aware masking boosts performance"
+  }
+}

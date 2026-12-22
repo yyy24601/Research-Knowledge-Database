@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2606.04944",
+  "doi": "10.1145/3819238",
+  "title": "Dual-Stream MLP is All You Need for CTR Prediction",
+  "year": 2026,
+  "venue": "ACM Transactions on Knowledge Discovery from Data",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "04f1c344d555211e364a72cb",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2606.04944v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.04944v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.04944",
+  "source_sha256": "9f5aa12ebb58faca6ee361bbdb2c9dca88f35be69c8a6fca61c0bbdec0d65581",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve click-through rate prediction"
+  }
+}

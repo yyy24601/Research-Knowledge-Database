@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2504.21723",
+  "doi": null,
+  "title": "Task-Agnostic Semantic Communications Relying on Information Bottleneck and Federated Meta-Learning",
+  "year": 2026,
+  "venue": "IEEE Transactions on Wireless Communications",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "information-theory",
+    "meta-learning"
+  ],
+  "paper_id": "1204481d6e60c41e7236a85d",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2504.21723v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.21723v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.21723",
+  "source_sha256": "da8dbed3c8980695ffe456dc0881430177bc8247a72fde3909313e98104bc49d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a task-agnostic SemCom framework that can handle diverse tasks with multiple modalities.",
+    "research_question": "A task-agnostic SemCom framework that can handle diverse tasks with multiple modalities",
+    "motivation": "A task-agnostic SemCom framework that can handle diverse tasks with multiple modalities",
+    "novelty": "A task-agnostic SemCom framework that can handle diverse tasks with multiple modalities",
+    "conclusion": "We propose a task-agnostic SemCom framework that can handle diverse tasks with multiple modalities.",
+    "research_gap": "A task-agnostic SemCom framework that can handle diverse tasks with multiple modalities",
+    "key_insight": "A task-agnostic SemCom framework that can handle diverse tasks with multiple modalities",
+    "contributions": "A task-agnostic SemCom framework that can handle diverse tasks with multiple modalities",
+    "methodology": "A task-agnostic SemCom framework that can handle diverse tasks with multiple modalities",
+    "key_findings": "A task-agnostic SemCom framework that can handle diverse tasks with multiple modalities"
+  }
+}

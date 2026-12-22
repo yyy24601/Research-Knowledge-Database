@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2610.34701",
+  "doi": null,
+  "title": "Movable-Element Multi-Functional RIS-Assisted Hybrid RSMA-NOMA: A Constrained Hybrid Reinforcement Learning Approach",
+  "year": 2026,
+  "venue": "IEEE Transactions on Communications",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "113a595aef61b7133c7b1ae8",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2610.34701v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.34701v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.34701",
+  "source_sha256": "4271df679af287fc13f0df15273b4c7eec0ca60fdc87abaa356cbeb2567c2bae",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a movable-element multi-functional reconfigurable intelligent surface architecture (MM-RIS) and CRAFTS framework to optimize energy efficiency and constraint satisfaction.",
+    "research_problem": "MM-RIS architecture and CRAFTS framework",
+    "motivation": "to enhance communication flexibility and energy self-sustainability",
+    "contributions": "MM-RIS architecture and CRAFTS framework substantially improve energy efficiency and constraint satisfaction"
+  }
+}

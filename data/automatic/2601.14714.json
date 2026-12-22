@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.14714",
+  "doi": null,
+  "title": "Unified Multimodal and Multilingual Retrieval via Multi-Task Learning with NLU Integration",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "03e3064154030b7baa0e0809",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2601.14714v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.14714v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.14714",
+  "source_sha256": "501bc39f6edde266d0af269a5363bf57c705defe69f0a0c219aba0c7ece5c7fa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To address these limitations",
+    "novelty": "A Multi-Task Learning Framework",
+    "contributions": "A Multi-Task Learning Framework"
+  }
+}

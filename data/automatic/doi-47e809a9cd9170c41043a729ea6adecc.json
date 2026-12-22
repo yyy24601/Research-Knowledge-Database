@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1145/3857795",
+  "title": "Integrating Video-Language Model with Mixture of Low-Rank Experts for Video Commonsense Captioning",
+  "year": 2026,
+  "venue": "ACM Transactions on Multimedia Computing, Communications, and Applications",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "0d2d37b0caa4fd04c40afd51",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://doi.org/10.1145/3857795",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1145/3857795",
+  "source_provider": "crossref",
+  "source_identifier": "10.1145/3857795",
+  "source_sha256": "2c07ab96d35e56d4157b6c6eae72a32178b8f7cad957ea4d051cb64a019081c7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel and affordable solution to the video commonsense captioning task.",
+    "motivation": "A novel and affordable solution"
+  }
+}

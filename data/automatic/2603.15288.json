@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2603.15288",
+  "doi": null,
+  "title": "Neural Network-Based Time-Frequency-Bin-Wise Linear Combination of Beamformers for Underdetermined Target Source Extraction",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "covariance-estimation"
+  ],
+  "paper_id": "00ae9382579107d48f1c17b2",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2603.15288v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.15288v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.15288",
+  "source_sha256": "af3746fdc05fa04682e90e409b149f0a2f440f2cc53218197aaba7d853378463",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A neural network-based time-frequency-bin-wise linear combination framework that constructs minimum power distortionless response beamformers without explicit noise covariance estimation.",
+    "research_problem": "A neural network-based time-frequency-bin-wise linear combination framework",
+    "research_question": "A neural network-based time-frequency-bin-wise linear combination framework",
+    "motivation": "A neural network-based time-frequency-bin-wise linear combination framework",
+    "novelty": "A neural network-based time-frequency-bin-wise linear combination framework that constructs minimum power distortionless response beamformers without explicit noise covariance estimation",
+    "conclusion": "We propose a neural network-based time-frequency-bin-wise linear combination framework that constructs minimum power distortionless response beamformers without explicit noise covariance estimation.",
+    "research_gap": "A neural network-based time-frequency-bin-wise linear combination framework that constructs minimum power distortionless response beamformers without explicit noise covariance estimation",
+    "key_insight": "A neural network-based time-frequency-bin-wise linear combination framework",
+    "contributions": "A neural network-based time-frequency-bin-wise linear combination framework that constructs minimum power distortionless response beamformers without explicit noise covariance estimation",
+    "key_findings": "A neural network-based time-frequency-bin-wise linear combination framework that constructs minimum power distortionless response beamformers without explicit noise covariance estimation"
+  }
+}

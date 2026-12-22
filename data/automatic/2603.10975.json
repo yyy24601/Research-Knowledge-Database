@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2603.10975",
+  "doi": null,
+  "title": "VCR: Variance-Driven Channel Recalibration for Robust Low-Light Enhancement",
+  "year": 2026,
+  "venue": "IEEE Transactions on Circuits and Systems for Video Technology",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "011a4d757d5de8b05387e7ea",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2603.10975v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.10975v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.10975",
+  "source_sha256": "8c568a750f692ec5257f30b923611c8474c19de1a5f5cb86c33a0574965d55fe",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel framework for low-light image enhancement.",
+    "research_problem": "Variance-Driven Channel Recalibration for Robust Low-Light Enhancement",
+    "motivation": "to address channel-level inconsistency between luminance and color",
+    "novelty": "VCR achieves state-of-the-art performance compared with existing methods",
+    "conclusion": "VCR achieves state-of-the-art performance compared with existing methods",
+    "key_insight": "Variance-Driven Channel Recalibration for Robust Low-Light Enhancement",
+    "contributions": "Variance-Driven Channel Recalibration for Robust Low-Light Enhancement",
+    "methodology": "Variance-Driven Channel Recalibration for Robust Low-Light Enhancement",
+    "key_findings": "Variance-Driven Channel Recalibration for Robust Low-Light Enhancement"
+  }
+}

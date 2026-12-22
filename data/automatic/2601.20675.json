@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.20675",
+  "doi": null,
+  "title": "bi-modal textual prompt learning for vision-language models in remote sensing",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "0ecd32dc9effef5c3abac894",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2601.20675v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.20675v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.20675",
+  "source_sha256": "09b14dda10ba9c46472d30b5e334568b5235a651ac0570909ea06a5d3370aa34",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "BiMoRS is a lightweight bi-modal prompt learning framework for remote sensing.",
+    "motivation": "to improve the performance of prompt learning",
+    "conclusion": "BiMoRS is a lightweight bi-modal prompt learning framework tailored for remote sensing imagery"
+  }
+}

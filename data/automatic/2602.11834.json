@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.11834",
+  "doi": null,
+  "title": "EqDeepRx: Learning a Scalable and Interference Mitigating MIMO Receiver",
+  "year": 2026,
+  "venue": "IEEE Transactions on Wireless Communications",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "covariance-estimation"
+  ],
+  "paper_id": "101bb500d39f8bfdd15889ae",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2602.11834v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.11834v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.11834",
+  "source_sha256": "a29c9afb96f935cbb25b515be4936b1688a0fdae953819f862eb1839d2b23c59",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A practical deep-learning-aided multiple-input multiple-output receiver",
+    "novelty": "EqDeepRx is a practical deep-learning-aided multiple-input multiple-output receiver, built by augmenting linear receiver processing with carefully engineered ML blocks.",
+    "research_gap": "A practical deep-learning-aided multiple-input multiple-output receiver",
+    "contributions": "EqDeepRx is a practical deep-learning-aided multiple-input multiple-output receiver",
+    "key_findings": "A practical deep-learning-aided multiple-input multiple-output receiver"
+  }
+}

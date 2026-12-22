@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2604.00508",
+  "doi": null,
+  "title": "A Decoupled Basis-Vector-Driven Generative Framework for Dynamic Multi-Objective Optimization",
+  "year": 2026,
+  "venue": "IEEE Transactions on Evolutionary Computation",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "gradient-conflict",
+    "transfer-learning"
+  ],
+  "paper_id": "03b09e7ac84c90d0a64fb338",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2604.00508v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.00508v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.00508",
+  "source_sha256": "9f8038c501a575d4ba5a8b26e35bfc902b105a11a59ffe327a13817c43539bea",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A decoupled basis-vector-driven generative framework for continuous tracking of moving Pareto fronts.",
+    "research_problem": "A decoupled basis-vector-driven generative framework",
+    "research_question": "A decoupled basis-vector-driven generative framework",
+    "motivation": "A decoupled basis-vector-driven generative framework",
+    "novelty": "A decoupled basis-vector-driven generative framework",
+    "conclusion": "A decoupled basis-vector-driven generative framework",
+    "key_insight": "A decoupled basis-vector-driven generative framework",
+    "contributions": "A decoupled basis-vector-driven generative framework",
+    "key_findings": "A decoupled basis-vector-driven generative framework"
+  }
+}

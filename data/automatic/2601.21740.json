@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2601.21740",
+  "doi": null,
+  "title": "MIDI-LLaMA: An Instruction-Following Multimodal LLM for Symbolic Music Understanding",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "06838567e538241169b03db6",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2601.21740v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.21740v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.21740",
+  "source_sha256": "9a6874b3a9fe2d1e1d35570cddbf965d1f2b503f502f93186a03563e44680422",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "MIDI-LLaMA is the first instruction-following MLLM for symbolic music understanding.",
+    "motivation": "MIDI-LLaMA is the first instruction-following MLLM for symbolic music understanding.",
+    "novelty": "MIDI-LLaMA is the first instruction-following MLLM for symbolic music understanding.",
+    "conclusion": "MIDI-LLaMA enhances musical understanding",
+    "key_findings": "MIDI-LLaMA enhances musical understanding"
+  }
+}

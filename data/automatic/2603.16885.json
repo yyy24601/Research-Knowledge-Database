@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2603.16885",
+  "doi": null,
+  "title": "DECODE: Dual-Enhanced Conditioned Diffusion for EEG Forecasting",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "0cb44c1c8f4f9dcc85f6a2bb",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2603.16885v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.16885v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.16885",
+  "source_sha256": "6f7aa98605a271b19ff877b357eaf00c3ea4ce46ea7b07719f14c19da173712c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel framework for predicting neural responses to cognitive events.",
+    "motivation": "A novel framework for neural prediction",
+    "key_insight": "Dual-Enhanced COnditioned Diffusion",
+    "contributions": "Dual-Enhanced COnditioned Diffusion for EEG"
+  }
+}
