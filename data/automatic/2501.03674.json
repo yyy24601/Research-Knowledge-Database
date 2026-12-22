@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2501.03674",
+  "doi": null,
+  "title": "Action Quality Assessment via Hierarchical Pose-guided Multi-stage Contrastive Regression",
+  "year": 2025,
+  "venue": "IEEE Transactions on Image Processing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "0d1bbbb66c522a40a883cecf",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2501.03674v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.03674v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.03674",
+  "source_sha256": "08ebdbcc7557f5574bb823ce5ece98f3b4e7722dcf8107f4cd45ddc8d7c9dfe2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the current low-quality human pose labels",
+    "novelty": "Hierarchically pose-guided multi-stage contrastive regression",
+    "methodology": "Hierarchically pose-guided multi-stage contrastive regression"
+  }
+}

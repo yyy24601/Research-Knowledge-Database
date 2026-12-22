@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2407.06204",
+  "doi": "10.1109/tkde.2025.3554028",
+  "title": "A Survey on Mixture of Experts in Large Language Models",
+  "year": 2025,
+  "venue": "IEEE Transactions on Knowledge and Data Engineering",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "174b83c61ff781bb1391aad5",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2407.06204v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.06204v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.06204",
+  "source_sha256": "2d8a78879a4c0f94b4d7d35c3a49d3b4c726dd57ca0feaef802e4a96cdafc5d5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Survey of the Mixture of Experts in Large Language Models",
+    "research_problem": "A-Survey-on-Mixture-of-Experts-in-LLMs",
+    "research_question": "A-Survey-on-Mixture-of-Experts-in-LLMs",
+    "motivation": "to provide a systematic and comprehensive review of the literature on mixture of experts",
+    "novelty": "The mixture of experts",
+    "conclusion": "A Survey on the Mixture of Experts in Large Language Models",
+    "research_gap": "lacks a systematic and comprehensive review of the literature on MoE",
+    "key_insight": "A-Survey on Mixture-of-Experts-in-LLMs",
+    "contributions": "A systematic and comprehensive review of the literature on MoE",
+    "key_findings": "A-Survey on Mixture-of-Experts-in-LLMs",
+    "future_work": "A-Survey on Mixture-of-Experts-in-LLMs"
+  }
+}

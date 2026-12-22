@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2503.19676",
+  "doi": "10.1109/tmc.2025.3581983",
+  "title": "AIGC-assisted Federated Learning for Vehicular Edge Intelligence: Vehicle Selection, Resource Allocation and Model Augmentation",
+  "year": 2025,
+  "venue": "IEEE Transactions on Mobile Computing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "107a04230e8db0e0d77aa186",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2503.19676v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.19676v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.19676",
+  "source_sha256": "c86e63de0e9f0f3d71c1a63fd9e8bf779dd83cacd6b09dc3d71b5127661e3ac7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose AIGC-assisted Federated Learning for Vehicular Edge Intelligence (GenFV) and propose a weighted policy using the Earth Mover's Distance to quantify data distribution heterogene",
+    "research_problem": "A novel data synthesis technique for federated learning for vehicular edge intelligence",
+    "research_question": "We propose AIGC-assisted Federated Learning for Vehicular Edge Intelligence (GenFV)",
+    "motivation": "A novel data synthesis technique to enhance FL model performance",
+    "novelty": "We propose AIGC-assisted Federated Learning for Vehicular Edge Intelligence (GenFV) and propose a weighted policy using the Earth Mover's Distance to quantify data distribution heterogene",
+    "conclusion": "We propose AIGC-assisted Federated Learning for Vehicular Edge Intelligence (GenFV) and propose a weighted policy using the Earth Mover's Distance to quantify data distribution heterogene",
+    "research_gap": "We propose AIGC-assisted Federated Learning for Vehicular Edge Intelligence (GenFV)",
+    "key_insight": "AIGC-assisted Federated Learning for Vehicular Edge Intelligence",
+    "contributions": "A novel data synthesis technique to enhance federated learning for vehicular edge intelligence",
+    "methodology": "A weighted policy using the Earth Mover's Distance",
+    "key_findings": "We propose AIGC-assisted Federated Learning for Vehicular Edge Intelligence (GenFV)"
+  }
+}

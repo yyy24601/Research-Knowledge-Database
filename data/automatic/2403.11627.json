@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2403.11627",
+  "doi": "10.1109/tip.2025.3633153",
+  "title": "LoRA-Composer: Leveraging Low-Rank Adaptation for Multi-Concept Customization in Training-Free Diffusion Models",
+  "year": 2025,
+  "venue": "IEEE Transactions on Image Processing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "18a547b25b796c7ba2201c6a",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2403.11627v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.11627v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.11627",
+  "source_sha256": "f0ec14f7c23a8792108b69ca0c4a97b6882b07d12e63c1786d256a126758b8b5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve multi-concept customization",
+    "conclusion": "LoRA-Composer improves the harmony among different concepts within generated images",
+    "key_findings": "LoRA-Composer improves the harmony among different concepts within generated images"
+  }
+}

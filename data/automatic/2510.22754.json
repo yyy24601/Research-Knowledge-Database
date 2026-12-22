@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2510.22754",
+  "doi": null,
+  "title": "TWC-SLAM: Multi-Agent Cooperative SLAM with Text Semantics and WiFi Features Integration for Similar Indoor Environments",
+  "year": 2025,
+  "venue": "IROS",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "1799e59b09b2908cdde60f0e",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://arxiv.org/abs/2510.22754v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.22754v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.22754",
+  "source_sha256": "ae326f25fee08858b0c733df897e27e40b0de708ccf275dd9117f2b407540fe4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To mitigate inaccuracies in shared location identification"
+  }
+}
