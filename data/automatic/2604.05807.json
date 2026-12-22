@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2604.05807",
+  "doi": null,
+  "title": "Constraint-Driven Warm-Freeze for Efficient Transfer Learning in Photovoltaic Systems",
+  "year": 2026,
+  "venue": "IJCNN",
+  "ccf": "C",
+  "icore": "B",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "parameter-efficient-adaptation",
+    "transfer-learning"
+  ],
+  "paper_id": "2128a1f2886a287e131475c4",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2604.05807v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.05807v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.05807",
+  "source_sha256": "af5c60760b7b755140680e378f73699c6a48c6c1612d6eb46abf65424429cdd5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Constraint-Driven Warm-Freeze (CDWF) is a budget-aware adaptation framework for detecting photovoltaic surveillance and MPPT control signals.",
+    "research_problem": "Constraint-Driven Warm-Freeze",
+    "research_question": "Constraint-Driven Warm-Freeze",
+    "motivation": "to bridge the gap between parameter-efficient fine-tuning and hardware budgets",
+    "novelty": "Constraint-Driven Warm-Freeze",
+    "research_gap": "Constraint-Driven Warm-Freeze",
+    "key_insight": "Constraint-Driven Warm-Freeze",
+    "contributions": "Constraint-Driven Warm-Freeze",
+    "methodology": "Constraint-Driven Warm-Freeze",
+    "key_findings": "Constraint-Driven Warm-Freeze"
+  }
+}
