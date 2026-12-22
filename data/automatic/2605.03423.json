@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2605.03423",
+  "doi": null,
+  "title": "Adaptive Dual-Path Framework for Covert Semantic Communication",
+  "year": 2026,
+  "venue": "IEEE Transactions on Communications",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "41e6edd52e2c46c685ae37ea",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2605.03423v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.03423v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.03423",
+  "source_sha256": "c8b961497b47c4dcf9ffa7dcc49f88d8d2447adced74c43fda2a4087de3c8198",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel adaptive dual-path framework for covert semantic communication.",
+    "research_problem": "A novel adaptive dual-path framework for covert semantic communication",
+    "research_question": "A novel adaptive dual-path framework for covert semantic communication",
+    "motivation": "A novel adaptive dual-path framework for covert semantic communication",
+    "novelty": "A novel adaptive dual-path framework for covert semantic communication",
+    "conclusion": "A novel adaptive dual-path framework for covert semantic communication",
+    "key_insight": "A novel adaptive dual-path framework for covert semantic communication",
+    "contributions": "A novel adaptive dual-path framework for covert semantic communication",
+    "methodology": "A novel adaptive dual-path framework for covert semantic communication",
+    "key_findings": "A novel adaptive dual-path framework for covert semantic communication"
+  }
+}

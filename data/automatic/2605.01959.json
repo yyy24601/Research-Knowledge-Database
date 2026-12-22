@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.01959",
+  "doi": null,
+  "title": "Flexi-LoRA with Input-Adaptive Ranks: Efficient Finetuning for Speech and Reasoning Tasks",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "expert-routing",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "40c8333359db90a816dab883",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2605.01959v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.01959v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.01959",
+  "source_sha256": "915e0a47cdc5c86608d6952646dbd6d535e271a49078d8bfb74d2497b0c783de",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A novel approach to parameter-efficient fine-tuning",
+    "key_findings": "Flexi-LoRA consistently outperforms static LoRA while using fewer parameters"
+  }
+}

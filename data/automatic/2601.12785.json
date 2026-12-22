@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2601.12785",
+  "doi": null,
+  "title": "Distilling Time Series Foundation Models for Efficient Forecasting",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "41ee9f5613f504f03cde42fe",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2601.12785v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.12785v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.12785",
+  "source_sha256": "a504aff7a13b1468def40d2dea37dab8f74e61f823c9f0781c29217a3c38eb05",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "DistilTS is the first distillation framework specifically designed for time series forecasting.",
+    "motivation": "to address two key challenges"
+  }
+}

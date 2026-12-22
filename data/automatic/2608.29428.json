@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2608.29428",
+  "doi": "10.1162/neco.a.1604",
+  "title": "Behavioral Latency as Weak Event-Time Supervision for EEG Reaction-Time Decoding",
+  "year": 2026,
+  "venue": "Neural Computation",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "3fb24ca79f307c3abe8d962a",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2608.29428v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.29428v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.29428",
+  "source_sha256": "85ca158739babcfad8b011f0cdd609a36f6ca741b06739f3460fe1eaba9d0550",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Event-time posterior modeling improves EEG-based reaction-time prediction by estimating a posterior over response-relevant event times.",
+    "research_problem": "Event-time posterior modeling for single-trial EEG dynamics",
+    "research_question": "Event-time posterior modeling for single-trial EEG dynamics",
+    "novelty": "Event-time posterior modeling improves EEG-based reaction-time prediction",
+    "conclusion": "Event-time posterior modeling improves EEG-based reaction-time prediction",
+    "key_insight": "Event-time posterior modeling",
+    "contributions": "Event-time posterior modeling improves EEG-based reaction-time prediction",
+    "methodology": "Event-time posterior modeling",
+    "key_findings": "Event-time posterior modeling improves EEG-based reaction-time prediction"
+  }
+}

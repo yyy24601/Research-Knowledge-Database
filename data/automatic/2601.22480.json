@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2601.22480",
+  "doi": null,
+  "title": "Rethinking Speech Representation Aggregation in Speech Enhancement: A Phonetic Mutual Information Perspective",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "3aa9b0d996659b7e990bbdd9",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2601.22480v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.22480v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.22480",
+  "source_sha256": "b3245150a19ab5925a1098e06658025e5d36ee1f19d4e71dc36578c238442bac",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a decoupled approach to improve word error rate by utilizing linguistic aggregation.",
+    "motivation": "To improve Word Error Rate",
+    "conclusion": "We propose a decoupled approach to improve Word Error Rate over jointly optimized baselines.",
+    "key_insight": "We propose a decoupled approach to optimize speech enhancement models by utilizing linguistic aggregation.",
+    "contributions": "The decoupled approach improves Word Error Rate",
+    "key_findings": "We propose a decoupled approach to improve Word Error Rate over jointly optimized baselines."
+  }
+}

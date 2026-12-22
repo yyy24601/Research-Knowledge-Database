@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2606.09123",
+  "doi": "10.1109/tgrs.2026.3739775",
+  "title": "An Enhanced Geometric-Spectral Feature Learning Framework for Airborne Multispectral Point Cloud Classification",
+  "year": 2026,
+  "venue": "IEEE Transactions on Geoscience and Remote Sensing",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "428525a8c23c7e3d36e4b4b0",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2606.09123v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.09123v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.09123",
+  "source_sha256": "359f2b8f8b07400705deb01097fd02a984c679dd928bdfa1fa3ded0a9a802ec5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an enhanced geometric-spectral feature learning framework based on attention mechanisms for airborne MPC classification.",
+    "research_problem": "A two-stream feature fusion method with attention mechanisms",
+    "research_question": "A two-stream feature fusion method with attention mechanisms",
+    "motivation": "to improve the representation power of classification models",
+    "novelty": "A two-stream feature fusion method with attention mechanisms",
+    "key_insight": "A two-stream feature fusion method with attention mechanisms",
+    "contributions": "A two-stream feature fusion method with attention mechanisms",
+    "methodology": "A two-stream feature fusion method with attention mechanisms",
+    "key_findings": "A two-stream feature fusion method with attention mechanisms"
+  }
+}

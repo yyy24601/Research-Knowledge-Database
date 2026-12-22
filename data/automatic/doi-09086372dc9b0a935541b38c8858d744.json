@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1145/3874840",
+  "title": "ParaWash: Parallel Multi-Buffer Washing Optimization for Multi-Port Fully Programmable Valve Array Biochips",
+  "year": 2026,
+  "venue": "ACM Transactions on Design Automation of Electronic Systems",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "42648b9e603be9130003112b",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://doi.org/10.1145/3874840",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1145/3874840",
+  "source_provider": "crossref",
+  "source_identifier": "10.1145/3874840",
+  "source_sha256": "636d64010b9dd7bef4c5f51647f9ce632d4f39d75c5a4a8a2b5566218b256095",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "ParaWash achieves better overall washing performance than representative existing methods",
+    "conclusion": "ParaWash achieves better overall washing performance than representative existing methods",
+    "key_findings": "ParaWash achieves better overall washing performance than representative existing methods"
+  }
+}

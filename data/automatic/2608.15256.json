@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2608.15256",
+  "doi": null,
+  "title": "Decentralized Federated Learning for Heterogeneous Multi-Task Semantic Communication",
+  "year": 2026,
+  "venue": "IEEE Transactions on Communications",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "federated-learning",
+    "transfer-learning"
+  ],
+  "paper_id": "3b3be214cec11461d7bc627a",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2608.15256v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.15256v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.15256",
+  "source_sha256": "5913e9c830516f7ca161830f2aef3c6fcf5752c6ec0050f05c7c1f2d50295264",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A personalized DSC framework that cuts off cross-task interference.",
+    "research_problem": "A personalized DSC framework that cuts off cross-task interference",
+    "research_question": "A personalized DSC framework that cuts off cross-task interference",
+    "motivation": "A personalized DSC framework that cuts off cross-task interference",
+    "novelty": "A personalized DSC framework that cuts off cross-task interference",
+    "conclusion": "A personalized DSC framework that cuts off cross-task interference",
+    "research_gap": "A personalized DSC framework that cuts off cross-task interference",
+    "key_insight": "A personalized DSC framework that cuts off cross-task interference",
+    "contributions": "A personalized DSC framework that cuts off cross-task interference",
+    "methodology": "A personalized DSC framework that cuts off cross-task interference",
+    "key_findings": "A personalized DSC framework that cuts off cross-task interference"
+  }
+}
