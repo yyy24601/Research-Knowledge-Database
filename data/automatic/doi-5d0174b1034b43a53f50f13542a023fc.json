@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1016/j.neunet.2026.110037",
+  "title": "From local class knowledge preservation to global alignment: Reliable knowledge in federated graph learning.",
+  "year": 2026,
+  "venue": "Neural Networks",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "2d14801ac9e9560650687b92",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://www.semanticscholar.org/paper/cc75cc3db6c10ba8c98e8b71547e6c7a49ce0dad",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/cc75cc3db6c10ba8c98e8b71547e6c7a49ce0dad",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "cc75cc3db6c10ba8c98e8b71547e6c7a49ce0dad",
+  "source_sha256": "aace20fd6c1a0b31ad3685159cf517794bea4658d6ab2d1df1bc91e1e8a5e0b1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve global model performance",
+    "novelty": "FedCKC is a novel federated class knowledge condensation and alignment framework"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2606.19150",
+  "doi": "10.1109/ijcnn69854.2026.11728979",
+  "title": "Complementary Attention Head Pruning for Efficient Transformers",
+  "year": 2026,
+  "venue": "IJCNN",
+  "ccf": "C",
+  "icore": "B",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "6ca24e4404840aa1664d2e11",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2606.19150v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.19150v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.19150",
+  "source_sha256": "b06461a8c594bb74d848a10a27c26012d75fa107cb32f4a18ac490fab1236fe5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new post-hoc framework for evaluating attention heads across layers.",
+    "motivation": "To improve the performance of Transformer-based models",
+    "conclusion": "CAHP outperforms competing baselines",
+    "key_findings": "CAHP consistently outperforms competitive baselines, particularly in high-compression regimes"
+  }
+}

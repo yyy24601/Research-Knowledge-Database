@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2610.26954",
+  "doi": null,
+  "title": "Deep Auxiliary Learning via Bilevel Feature Optimization for Label-Efficient Medical Image Segmentation",
+  "year": 2026,
+  "venue": "IEEE Transactions on Medical Imaging",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "73cb59f77ff53ff0241768d3",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2610.26954v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.26954v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.26954",
+  "source_sha256": "0268318c6d0195709484abebca09490c848a354cb4ba461a7cdc7de20bfa8aab",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel auxiliary learning framework enables effective knowledge transfer between tasks via a feature communication module.",
+    "motivation": "to improve segmentation performance",
+    "key_findings": "Auxiliary learning can improve segmentation performance by leveraging related auxiliary tasks"
+  }
+}

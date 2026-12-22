@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2603.13488",
+  "doi": null,
+  "title": "Understanding the strengths and weaknesses of SSL models for audio deepfake model attribution",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "6a4a4c613fdac340341003a7",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2603.13488v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.13488v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.13488",
+  "source_sha256": "114c44d0203dad7da205666b2283a548a1f012abf45a333ce37639c6bd6989c5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We investigate how self-supervised learning (SSL)-derived acoustic features capture architectural signatures in audio deepfakes.",
+    "research_problem": "A systematic study of how self-supervised learning (SSL)-derived acoustic features capture architectural signatures in audio deepfakes",
+    "motivation": "To mitigate the misuse of synthetic speech",
+    "novelty": "A systematic study of how self-supervised learning (SSL)-derived acoustic features capture architectural signatures in audio deepfakes",
+    "key_insight": "A systematic study of how self-supervised learning (SSL)-derived acoustic features capture architectural signatures in audio deepfakes",
+    "contributions": "We reveal the strengths and vulnerabilities of SSL-based deepfake attribution",
+    "methodology": "A systematic study of how self-supervised learning (SSL)-derived acoustic features capture architectural signatures in audio deepfakes",
+    "key_findings": "We investigate how self-supervised learning (SSL)-derived acoustic features capture architectural signatures in audio deepfakes."
+  }
+}

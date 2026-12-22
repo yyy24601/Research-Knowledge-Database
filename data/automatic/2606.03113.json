@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2606.03113",
+  "doi": null,
+  "title": "Experience-Driven Dynamic Exits for LLMs with Reinforcement Learning",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "6d1a97efc36bf07c87a0f9ad",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2606.03113v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.03113v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.03113",
+  "source_sha256": "fbc292a0568f67c9e9b0af2e5272d9d238a834c825ab6c5c1bb07dc5d071302a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a framework that uses offline reinforcement learning to optimize the auto-speculative decoding process.",
+    "research_problem": "A framework that uses offline reinforcement learning",
+    "motivation": "A framework that uses offline reinforcement learning",
+    "novelty": "A framework that uses offline reinforcement learning",
+    "conclusion": "We propose textbfLEDE, a framework that uses offline reinforcement learning.",
+    "contributions": "A framework that uses offline reinforcement learning",
+    "methodology": "A framework that uses offline reinforcement learning",
+    "key_findings": "A framework that uses offline reinforcement learning"
+  }
+}

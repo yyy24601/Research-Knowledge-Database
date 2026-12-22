@@ -1,0 +1,29 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1145/3801927.3858651",
+  "title": "ODIN: A Resource-Aware Control Plane for Open-World Federated Learning in Smart Cities",
+  "year": 2026,
+  "venue": "International Middleware Conference",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "625042bd19c80bd43f94c191",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://www.semanticscholar.org/paper/41708d7fe40a0bf1046ba84cb2716c2733adeef6",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/41708d7fe40a0bf1046ba84cb2716c2733adeef6",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "41708d7fe40a0bf1046ba84cb2716c2733adeef6",
+  "source_sha256": "f30b82f182d7fb2589532f6f48b7e6f2ae199e62b6e7fc073eb77361626f9a59",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve the accuracy of federated edge learning"
+  }
+}

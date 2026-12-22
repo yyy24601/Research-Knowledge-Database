@@ -1,0 +1,29 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tnnls.2026.3710193",
+  "title": "Open-Set Domain Adaptation via Free Boundary Optimal Transport With Support Control",
+  "year": 2026,
+  "venue": "TNNLS",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "2aceed56db829c91e646d81d",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://www.semanticscholar.org/paper/65ef49e5818da0689b78396afad5f1d7b3435f9c",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/65ef49e5818da0689b78396afad5f1d7b3435f9c",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "65ef49e5818da0689b78396afad5f1d7b3435f9c",
+  "source_sha256": "2586598dcb5880a225a9561d234b34ff39fee2d56eff1bbead3818b92e95c3d0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_findings": "The controllable partial OT"
+  }
+}

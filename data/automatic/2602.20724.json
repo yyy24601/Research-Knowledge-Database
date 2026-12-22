@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2602.20724",
+  "doi": null,
+  "title": "Deep Reinforcement Learning Based Block Coordinate Descent for Downlink Weighted Sum-rate Maximization on AI-Native Wireless Networks",
+  "year": 2026,
+  "venue": "IEEE Transactions on Wireless Communications",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "6b1a4da9354aba75a97587d5",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2602.20724v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.20724v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.20724",
+  "source_sha256": "e858e374269ccc23410060ece94747046c40f4e2477b9005db6b1db997444cdc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A deep reinforcement learning-based block coordinate descent algorithm for nonconvex weighted sum-rate maximization.",
+    "research_problem": "Nonconvex weighted sum-rate maximization (WSRM)",
+    "research_question": "A problem with a total power constraint.",
+    "motivation": "A deep reinforcement learning-based block coordinate descent algorithm to address the nonconvex weighted sum-rate maximization problem with a total power constraint",
+    "key_insight": "DRL-based BCD algorithm",
+    "contributions": "DRL-based BCD algorithm",
+    "methodology": "DRL-based BCD algorithm"
+  }
+}

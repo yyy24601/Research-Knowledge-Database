@@ -1,0 +1,34 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tcsvt.2025.3598274",
+  "title": "Adaptive Mixture-of-Experts Distillation for Cross-Satellite Generalizable Incremental Remote Sensing Scene Classification",
+  "year": 2026,
+  "venue": "IEEE Transactions on Circuits and Systems for Video Technology",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "62f83172390c2efea6ef8a23",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://www.semanticscholar.org/paper/57de1f0e117821a7a782e0445239911d9ebc9898",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/57de1f0e117821a7a782e0445239911d9ebc9898",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "57de1f0e117821a7a782e0445239911d9ebc9898",
+  "source_sha256": "ab1f81429306b7061f4887990ca1b44e06ab05da206c2019262fe2b591b4f963",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "adaptive mixture-of-experts distillation",
+    "research_question": "The ensuing domain shift problem",
+    "key_insight": "adaptive mixture-of-experts distillation",
+    "contributions": "adaptive mixture-of-experts distillation",
+    "methodology": "adaptive mixture-of-experts distillation",
+    "key_findings": "adaptive mixture-of-experts distillation"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2511.00540",
+  "doi": null,
+  "title": "Real-IAD Variety: Pushing Industrial Anomaly Detection Dataset to a Modern Era",
+  "year": 2026,
+  "venue": "Pattern Recognition",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "760f8fa7ca5381f08f80e721",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2511.00540v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.00540v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.00540",
+  "source_sha256": "5dd9fcd995d274d9ff3db43169a400c83cbb94fc732afd3c80831b90c43729df",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to bridge the gap",
+    "research_gap": "limited category diversity and insufficient scale",
+    "key_findings": "Real-IAD Variety is the largest and most diverse IAD benchmark"
+  }
+}

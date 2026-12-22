@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.06361",
+  "doi": "10.1109/tsmc.2026.3671163",
+  "title": "CLAIRE: Compressed Latent Autoencoder for Industrial Representation and Evaluation -- A Deep Learning Framework for Smart Manufacturing",
+  "year": 2026,
+  "venue": "IEEE Transactions on Systems, Man, and Cybernetics: Systems",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "6d077e749ff97652682583e1",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2603.06361v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.06361v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.06361",
+  "source_sha256": "b4080e1fe8312caeb3881bc2a8c61ea9f29c8dc0ad3f11806be9cb334da4b5ba",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Accurate fault detection in high-dimensional industrial environments"
+  }
+}

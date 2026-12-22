@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2604.04988",
+  "doi": null,
+  "title": "Prune-Quantize-Distill: An Ordered Pipeline for Efficient Neural Network Compression",
+  "year": 2026,
+  "venue": "IJCNN",
+  "ccf": "C",
+  "icore": "B",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "59a5d61fa17dcdb80ed63fa2",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2604.04988v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.04988v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.04988",
+  "source_sha256": "9e263e108b6f0b51449855305a2b9e0386bd57e5de76753dcce9cc50ba22e4b2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a practical, ordered pipeline that targets measured latency using three widely used techniques: unstructured pruning, INT8 quantization-aware training, and knowledge distillation.",
+    "research_problem": "A practical, ordered pipeline that targets measured latency",
+    "motivation": "A practical, ordered pipeline that targets measured latency",
+    "novelty": "A practical, ordered pipeline that targets measured latency",
+    "contributions": "A practical, ordered pipeline that targets measured latency"
+  }
+}

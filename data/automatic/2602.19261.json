@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2602.19261",
+  "doi": null,
+  "title": "DGPO: RL-Steered Graph Diffusion for Neural Architecture Generation",
+  "year": 2026,
+  "venue": "IJCNN",
+  "ccf": "C",
+  "icore": "B",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "70fb841e4439fa734af72717",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2602.19261v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.19261v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.19261",
+  "source_sha256": "9fe02eaf20a2c5985d1d022174d79a067c2c3bf3a3449b283644a7c14f231183",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Directed Graph Policy Optimization (DGPO) extends reinforcement learning fine-tuning of discrete graph diffusion models to directed acyclic graphs.",
+    "research_problem": "Directed Graph Policy Optimization",
+    "research_question": "Directed Graph Policy Optimization",
+    "motivation": "Directed Graph Policy Optimization",
+    "novelty": "Directed Graph Policy Optimization",
+    "conclusion": "Directed Graph Policy Optimization",
+    "research_gap": "Directed Graph Policy Optimization",
+    "key_insight": "Directed Graph Policy Optimization",
+    "contributions": "Directed Graph Policy Optimization",
+    "methodology": "Directed Graph Policy Optimization",
+    "key_findings": "Directed Graph Policy Optimization"
+  }
+}

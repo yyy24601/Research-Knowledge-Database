@@ -1,0 +1,29 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tnnls.2026.3703349",
+  "title": "ARKG: Adversarially Residual Knowledge Generalization to Open-Set Domain Adaptation",
+  "year": 2026,
+  "venue": "TNNLS",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "2b4abe9d997387c501c7f5cb",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://www.semanticscholar.org/paper/4c21c9abd4b2086389f6cf521e8aa7ef870b7d92",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/4c21c9abd4b2086389f6cf521e8aa7ef870b7d92",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "4c21c9abd4b2086389f6cf521e8aa7ef870b7d92",
+  "source_sha256": "1e473ff50d7b696cdff28a28906f9f631ef9370221c7b0bde95b3fa8f7ae1699",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "contributions": "Recurrent knowledge generalization at the pixel level"
+  }
+}

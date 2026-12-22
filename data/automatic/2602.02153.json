@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.02153",
+  "doi": null,
+  "title": "Learning Beyond the Gaussian Data: Learning Dynamics of Neural Networks on an Expressive and Cumulant-Controllable Data Model",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "697a359e1d373e052f0e6808",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2602.02153v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.02153v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.02153",
+  "source_sha256": "f6f038b62cdc65af000a7688f2fd00d804f72135c4c8464f3cac6b97b1345c26",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a non-Gaussian data model for neural networks that captures low-order statistics and learns high-order cumulants.",
+    "motivation": "to investigate distributional effects in machine learning and signal processing",
+    "novelty": "We construct a non-Gaussian data model with Hermite polynomials and perform controlled online learning experiments with a two-layer NN.",
+    "key_insight": "A non-Gaussian data model",
+    "methodology": "A non-Gaussian data model"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2602.11800",
+  "doi": null,
+  "title": "Temporal Difference Learning with Constrained Initial Representations",
+  "year": 2026,
+  "venue": "Information Sciences",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "6e6ed2ca844945c4c9f67af1",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2602.11800v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.11800v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.11800",
+  "source_sha256": "fa1724ade576b14c2a356959089a1af8a30e9e75a8ce5fb0a9ff97f057c3f6e9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We introduce the Tanh function into the initial layer to fulfill a constraint on the initial representations of the input data.",
+    "research_question": "We present a framework for constrained initial representations",
+    "motivation": "To improve the sample efficiency of off-policy reinforcement learning agents when interacting with the environment",
+    "conclusion": "We present a framework for constrained initial representations",
+    "key_insight": "Constrained Initial Representations framework",
+    "contributions": "We present a framework for constrained initial representations",
+    "key_findings": "We present our Constrained Initial Representations framework, tagged CIR"
+  }
+}

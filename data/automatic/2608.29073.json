@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2608.29073",
+  "doi": "10.1109/tits.2026.3662685",
+  "title": "Revolutionizing Turn-by-Turn Navigation with Cloud-Edge Deep Learning",
+  "year": 2026,
+  "venue": "IEEE Transactions on Intelligent Transportation Systems",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "expert-routing",
+    "multi-task-learning"
+  ],
+  "paper_id": "7c43831fa17f08df7c03dc1b",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2608.29073v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.29073v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.29073",
+  "source_sha256": "2ebed68ffbaf826bb3635beac409c497bcb0099067bc2314613a3af57886a623",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel deep learning framework for driving audio navigation",
+    "motivation": "to overcome the existing audio instruction policy",
+    "novelty": "significantly reduces the yaw rate",
+    "key_insight": "Deep Learning for Turn-by-turn Navigation",
+    "contributions": "Deep learning in driving audio navigation"
+  }
+}

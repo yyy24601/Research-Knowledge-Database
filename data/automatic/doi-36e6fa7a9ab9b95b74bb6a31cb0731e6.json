@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tdsc.2025.3604443",
+  "title": "MoE-FFD: Mixture of Experts for Generalized and Parameter-Efficient Face Forgery Detection",
+  "year": 2026,
+  "venue": "IEEE Transactions on Dependable and Secure Computing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "a3762ec789f7769c271083bf",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://www.semanticscholar.org/paper/01c0aa81249038e75f6e0df7aff718646388b2ad",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/01c0aa81249038e75f6e0df7aff718646388b2ad",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "01c0aa81249038e75f6e0df7aff718646388b2ad",
+  "source_sha256": "3c95840a707134e15c710a7c38eeeaf41a068b982f8c04526a737bb341429b3b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A generalized yet parameter-efficient ViT-based approach to face forgery detection.",
+    "research_question": "A generalized yet parameter-efficient ViT-based approach",
+    "motivation": "A generalized yet parameter-efficient ViT-based approach",
+    "key_insight": "Mixture-of-Experts modules for Face Forgery Detection",
+    "contributions": "Mixture-of-Experts modules for Face Forgery Detection",
+    "methodology": "Mixture-of-Experts modules for Face Forgery Detection",
+    "key_findings": "A generalized yet parameter-efficient ViT-based approach"
+  }
+}

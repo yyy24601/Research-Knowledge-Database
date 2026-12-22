@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2412.20911",
+  "doi": null,
+  "title": "TiGDistill-BEV: Multi-view BEV 3D Object Detection via Target Inner-Geometry Learning Distillation",
+  "year": 2026,
+  "venue": "IEEE Transactions on Circuits and Systems for Video Technology",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "58be1073543f7845edf87a9c",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2412.20911v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2412.20911v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2412.20911",
+  "source_sha256": "d398ca68cdaf6a5c753f3cb7f82f165f5ce7d26360ff19af9c9919f33cfe93cb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel approach to improve 3D object detection by leveraging the strengths of both LiDAR and camera data representations.",
+    "motivation": "to bridge the domain gap between LiDAR and camera data representations",
+    "conclusion": "We introduce the TiGDistill-BEV, a novel approach that effectively bridges the domain gap by leveraging the strengths of both sensors.",
+    "key_findings": "TiGDistill-BEV significantly boosts camera-based only detectors"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2605.02165",
+  "doi": null,
+  "title": "Experience Constrained Hierarchical Federated Reinforcement Learning for Large-scale UAV Teams in Hazardous Environments",
+  "year": 2026,
+  "venue": "IJCNN",
+  "ccf": "C",
+  "icore": "B",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "6a3409368ef79f4411030363",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2605.02165v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.02165v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.02165",
+  "source_sha256": "f0d3a6e9aa3c5445d46202a7c828dce4ec7fdb8f0c8a63d850c97fe88c1e776a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for federated reinforcement learning for unmanned aerial vehicle teams in hazardous environments.",
+    "research_problem": "Experience-Constrained Hierarchical Federated Reinforcement Learning",
+    "research_question": "The role of learner participation in federated reinforcement learning",
+    "motivation": "Increased participation does not necessarily improve learning performance",
+    "novelty": "Increased participation does not necessarily improve learning performance"
+  }
+}

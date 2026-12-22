@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2603.18462",
+  "doi": null,
+  "title": "AlignMamba-2: Enhancing Multimodal Fusion and Sentiment Analysis with Modality-Aware Mamba",
+  "year": 2026,
+  "venue": "Pattern Recognition",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "distribution-alignment",
+    "expert-routing"
+  ],
+  "paper_id": "6ccb91cb5315dc2e04edd971",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2603.18462v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.18462v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.18462",
+  "source_sha256": "ce702be192dc22930cc74d853664757dddaf7b48dbcba89162451f029582efd1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose textbfAlignMamba-2, an efficient and efficient framework for multimodal fusion and sentiment analysis.",
+    "motivation": "to address the challenge of multimodal fusion and sentiment analysis"
+  }
+}

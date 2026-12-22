@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2601.08223",
+  "doi": null,
+  "title": "DNF: Dual-Layer Nested Fingerprinting for Large Language Model Intellectual Property Protection",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "6a0415277fb544b535c56752",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2601.08223v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.08223v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.08223",
+  "source_sha256": "b1851d1c24622c4d7718b45a77a1fd105350b501f7f81cf1ad57aa85d0edf036",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "textscDual-Layer Nested Fingerprinting",
+    "motivation": "A black-box method for intellectual property protection",
+    "novelty": "Compared with existing methods, DNF achieves perfect fingerprint activation while preserving downstream utility",
+    "key_insight": "textscDual-Layer Nested Fingerprinting",
+    "contributions": "textscDual-Layer Nested Fingerprinting"
+  }
+}

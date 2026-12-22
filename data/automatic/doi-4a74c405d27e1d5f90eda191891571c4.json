@@ -1,0 +1,34 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tcyb.2026.3756792",
+  "title": "Similarity and Correlation Learning for Multitask Optimization.",
+  "year": 2026,
+  "venue": "IEEE Transactions on Cybernetics",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "5f5c718fb4cf2c92145524c0",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://www.semanticscholar.org/paper/7971b63a01bd69d223dd4c11a190482ea1d19115",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/7971b63a01bd69d223dd4c11a190482ea1d19115",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "7971b63a01bd69d223dd4c11a190482ea1d19115",
+  "source_sha256": "79a03b55255890c4a2a4042c511bec9a7fdb24efa14b4164d23de8be78bff6c1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel method for multitask optimization, SCLMTO, is proposed.",
+    "research_problem": "A method for evolutionary multitask optimization",
+    "research_question": "A method for multitask optimization",
+    "motivation": "to improve knowledge transfer",
+    "contributions": "A new EMTO algorithm for multitask optimization",
+    "key_findings": "A novel KT-based similarity and correlation learning algorithm for multitask optimization"
+  }
+}

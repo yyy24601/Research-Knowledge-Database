@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2609.31725",
+  "doi": "10.1145/3857356",
+  "title": "SWT: Self-Supervised Video Object Segmentation via Sliding, Wavelet and Transportation",
+  "year": 2026,
+  "venue": "ACM Transactions on Multimedia Computing Communications and Applications",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "distribution-alignment",
+    "self-supervised-learning"
+  ],
+  "paper_id": "7ace8680d9562a15c1b95ff9",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2609.31725v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.31725v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.31725",
+  "source_sha256": "744cd766526a8d0b185f2474ff971fea4c85e0c9d87db86d1ecf29ba8ebd0dbd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "Self-supervised VOS with Sliding window, Wavelet transform and optimal Transport",
+    "motivation": "to train a self-supervised VOS framework",
+    "novelty": "Self-supervised VOS with Sliding window, Wavelet transform and optimal Transport",
+    "key_insight": "Self-supervised VOS with Sliding window, Wavelet transform and optimal Transport",
+    "contributions": "Self-supervised VOS with Sliding window, Wavelet transform and optimal Transport",
+    "methodology": "Self-supervised VOS with Sliding window, Wavelet transform and optimal Transport",
+    "key_findings": "Self-supervised VOS with Sliding window, Wavelet transform and optimal Transport"
+  }
+}

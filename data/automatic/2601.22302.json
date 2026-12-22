@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2601.22302",
+  "doi": "10.1109/tnnls.2026.3658993",
+  "title": "ZK-HybridFL: Zero-Knowledge Proof-Enhanced Hybrid Ledger for Federated Learning",
+  "year": 2026,
+  "venue": "TNNLS",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "6cac2b3ab65198cab2408726",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2601.22302v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.22302v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.22302",
+  "source_sha256": "bb3c325e777f08bb1978e67de3130fe135e453a61229c2da8d5c51d50464d702",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "scalability, security, and update validation",
+    "conclusion": "ZK-HybridFL is a secure decentralized FL framework that integrates a directed acyclic graph ledger with dedicated sidechains and zero-knowledge proofs (ZKPs) for"
+  }
+}

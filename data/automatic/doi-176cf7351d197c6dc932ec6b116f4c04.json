@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tnnls.2026.3756399",
+  "title": "Layer-Wise Contrastive Multiview Clustering With Dynamic Information Flow.",
+  "year": 2026,
+  "venue": "TNNLS",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "information-theory",
+    "self-supervised-learning"
+  ],
+  "paper_id": "5f598eebf9930d81f63acbf1",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://www.semanticscholar.org/paper/a96883a8c6c09f18178fcf212803102422d328ec",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/a96883a8c6c09f18178fcf212803102422d328ec",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "a96883a8c6c09f18178fcf212803102422d328ec",
+  "source_sha256": "55ef48218005db237d82d24fe40caa4f5c31eb71fe57697842d11e8a6f09a7f9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel layer-wise CMVC approach with dynamic information flow is proposed.",
+    "research_question": "The intrinsic process of multiview representations",
+    "motivation": "to capture fine-grained consistent information",
+    "research_gap": "existing CMVC approaches treat DNNs as closed boxes",
+    "contributions": "A novel layer-wise CMVC approach with dynamic information flow"
+  }
+}

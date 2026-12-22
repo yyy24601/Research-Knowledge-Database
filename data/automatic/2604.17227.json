@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2604.17227",
+  "doi": null,
+  "title": "Cloud-native and Distributed Systems for Efficient and Scalable Large Language Models -- A Research Agenda",
+  "year": 2026,
+  "venue": "Software: Practice and Experience",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "6511a8892120dc08cf460e1e",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2604.17227v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.17227v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.17227",
+  "source_sha256": "3a1b299e7a993bb35a5aef1e79799c4b90a3a72a7027e4c0df5a1e890de8f327",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Cloud-native and distributed architectures are the future of large language models.",
+    "motivation": "to support the scalability, efficiency, and optimization of LLMs",
+    "novelty": "Cloud-native and distributed architectures",
+    "conclusion": "A roadmap for future developments",
+    "key_insight": "Cloud-native and distributed architectures",
+    "contributions": "Cloud-native and distributed architectures",
+    "methodology": "Cloud-native and distributed architectures",
+    "key_findings": "Cloud-native and distributed architectures"
+  }
+}

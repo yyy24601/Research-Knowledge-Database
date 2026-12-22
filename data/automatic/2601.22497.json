@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2601.22497",
+  "doi": null,
+  "title": "Fairness-Aware Performance Evaluation for Multi-Party Multi-Objective Optimization",
+  "year": 2026,
+  "venue": "IEEE Transactions on Evolutionary Computation",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "6fc1a8783dd2828746806a55",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2601.22497v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.22497v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.22497",
+  "source_sha256": "91554ffba8158b3d008eebba8a5fdf143b9d5b3913a004078f01a8877280b8a2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A fairness-aware evaluation framework for MPMOPs is proposed.",
+    "research_problem": "A fairness-aware performance evaluation framework for multiobjective optimization problems",
+    "motivation": "A fairness-aware evaluation framework for MPMOPs",
+    "novelty": "A fairness-aware evaluation framework for MPMOPs",
+    "conclusion": "A fairness-aware evaluation framework for MPMOPs",
+    "research_gap": "A fairness-aware evaluation framework grounded in a generalized notion of consensus solutions",
+    "key_insight": "Fairness-aware performance evaluation framework",
+    "contributions": "Fairness-aware performance evaluation framework",
+    "methodology": "A fairness-aware evaluation framework grounded in a generalized notion of consensus solutions",
+    "key_findings": "A fairness-aware evaluation framework for MPMOPs"
+  }
+}

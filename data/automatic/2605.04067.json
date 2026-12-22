@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.04067",
+  "doi": null,
+  "title": "SemiConLens: Visual Analytics for 2D Semiconductor Discovery",
+  "year": 2026,
+  "venue": "Computer Graphics Forum",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "578aecc64d9f1af2660c02a8",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2605.04067v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.04067v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.04067",
+  "source_sha256": "bf1f3b88637c94a58a41220b9ae0242ad497cb1bbad53b7022e4edd54d6e580a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to bridge the gap between human expertise and the power of ML"
+  }
+}
