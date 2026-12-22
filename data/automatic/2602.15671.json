@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2602.15671",
+  "doi": null,
+  "title": "Revisiting Backdoor Threat in Federated Instruction Tuning from a Signal Aggregation Perspective",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "202cdfbb27b0bb474287a2f1",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2602.15671v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.15671v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.15671",
+  "source_sha256": "41d59e2c461a5f4e6530319c0d1915e9bd42d061f67ccc9453a19e8046d6fa13",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel backdoor defense for federated instruction tuning for language models.",
+    "novelty": "A novel backdoor defense designed for attacks from malicious clients is fundamentally ineffective against this threat.",
+    "conclusion": "The severity of the threat is pervasive and insidious",
+    "key_insight": "The Backdoor Signal-to-Noise Ratio",
+    "contributions": "A pervasive and insidious threat",
+    "methodology": "A novel backdoor defense mechanism",
+    "key_findings": "The severity of the threat is a pervasive and insidious threat."
+  }
+}

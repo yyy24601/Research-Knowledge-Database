@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2601.21316",
+  "doi": null,
+  "title": "Heterogeneous Vertiport Selection Optimization for On-Demand Air Taxi Services: A Deep Reinforcement Learning Approach",
+  "year": 2026,
+  "venue": "IEEE Transactions on Intelligent Transportation Systems",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "163ae6e96952f3f2848abca5",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2601.21316v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.21316v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.21316",
+  "source_sha256": "3b215bf88236348a8e0452549f7bd5647b1f7fed50222c39e5ba70fc174c0fa9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to alleviate urban congestion",
+    "research_gap": "a lack of systematic exploration",
+    "key_insight": "Unified Air-Ground Mobility Coordination",
+    "methodology": "Unified Air-Ground Mobility Coordination"
+  }
+}

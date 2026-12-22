@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2607.27496",
+  "doi": "10.1109/icassp55912.2026.11462837",
+  "title": "Identifying common backbones of interactions underlying food webs via non-deterministic alignments",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "18a228fdd40bc409a89eb3df",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2607.27496v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.27496v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.27496",
+  "source_sha256": "bf2f52cfbe496ff4f21f4bd1c4341db4f1285770ef959ad402405cbc2ce09a45",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Identify structural backbones of interactions that persist across ecosystems",
+    "motivation": "to predict ecosystem reorganization and conservation efforts",
+    "key_insight": "a non-deterministic alignment framework",
+    "contributions": "A non-deterministic, non-deterministic alignment framework",
+    "methodology": "a scalable, non-deterministic alignment framework"
+  }
+}

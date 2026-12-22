@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2609.03202",
+  "doi": null,
+  "title": "Adaptive Beam Hopping and Power Control for Dual-Layer Over-the-Air Online Federated Learning in LEO Satellite Networks",
+  "year": 2026,
+  "venue": "IEEE Transactions on Communications",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "205c76896ac0775902bab42c",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2609.03202v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.03202v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.03202",
+  "source_sha256": "3ba32525ef2f6b743fcbdf8ba25cc3346bae4c74f3bb2eb7a953995e7dde499c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A proximal policy optimization framework for adaptive beam hopping and power control in low-Earth orbit satellite networks.",
+    "research_problem": "A dual-layer OTA aggregation architecture",
+    "research_question": "A dual-layer OTA aggregation architecture",
+    "motivation": "A computationally intractable problem",
+    "novelty": "A proximal policy optimization framework for adaptive beam hopping and power control",
+    "key_insight": "A proximal policy optimization framework for adaptive beam hopping and power control",
+    "contributions": "A proximal policy optimization framework for adaptive beam hopping and power control",
+    "methodology": "A proximal policy optimization framework",
+    "key_findings": "A proximal policy optimization framework for adaptive beam hopping and power control"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.01265",
+  "doi": null,
+  "title": "BicKD: Bilateral Contrastive Knowledge Distillation",
+  "year": 2026,
+  "venue": "IJCNN",
+  "ccf": "C",
+  "icore": "B",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "16f1b161e7ca0ff080fa0dd6",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2602.01265v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.01265v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.01265",
+  "source_sha256": "0301e665a0eb13d802f899898603d77fec30bc4c180c776a8a05d7caf4fe93df",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve knowledge transfer",
+    "key_insight": "bilateral contrastive knowledge distillation",
+    "methodology": "bilateral contrastive knowledge distillation"
+  }
+}

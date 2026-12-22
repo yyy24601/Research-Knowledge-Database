@@ -1,0 +1,29 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1145/3797266",
+  "title": "Towards Sustainable Universal Deepfake Detection with Frequency-Domain Masking",
+  "year": 2026,
+  "venue": "ACM Transactions on Multimedia Computing Communications and Applications",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "12843196884cc12ad55b8c92",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://doi.org/10.1145/3797266",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1145/3797266",
+  "source_provider": "crossref",
+  "source_identifier": "10.1145/3797266",
+  "source_sha256": "9530d9cd655940a107223cbc0bcd8aa0e23460b32af53b8a109d66a02cd72296",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to train deepfake detectors"
+  }
+}

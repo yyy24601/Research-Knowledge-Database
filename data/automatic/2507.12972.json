@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2507.12972",
+  "doi": null,
+  "title": "AVFSNet: Audio-Visual Speech Separation for Flexible Number of Speakers with Multi-Scale and Multi-Task Learning",
+  "year": 2026,
+  "venue": "Speech Communication",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "18b8e4854d096654a09cfbcf",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2507.12972v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.12972v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.12972",
+  "source_sha256": "f4f8cc2fe64c858f08b2ee9eb37ce4cfa719ef73081a79553287e12fe0b0213e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "AVFSNet is a speech-separation model that integrates multi-scale encoding and parallel architecture."
+  }
+}
