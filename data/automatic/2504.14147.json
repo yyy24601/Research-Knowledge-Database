@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2504.14147",
+  "doi": "10.1145/3758091",
+  "title": "Explainable Recommendation with Simulated Human Feedback",
+  "year": 2025,
+  "venue": "ACM Transactions on Information Systems",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "ce68a7437780d483eccdd24b",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2504.14147v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.14147v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.14147",
+  "source_sha256": "4bc72ccb0892d8378f6e933ad0c79ea0f6f20a817c121b6cd22034daf254f476",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel human-like feedback-driven optimization framework for explaining human-centered explainable requirements.",
+    "research_problem": "A novel human-like feedback-driven optimization framework",
+    "research_question": "A novel human-like feedback-driven optimization framework",
+    "motivation": "to improve explanation performance",
+    "novelty": "A novel human-like feedback-driven optimization framework",
+    "conclusion": "We propose a novel human-like feedback-driven optimization framework for explaining human-centered explainable requirements without incurring high labor costs.",
+    "research_gap": "A novel human-like feedback-driven optimization framework",
+    "key_insight": "A novel human-like feedback-driven optimization framework",
+    "contributions": "A novel human-like feedback-driven optimization framework",
+    "methodology": "A novel human-like feedback-driven optimization framework",
+    "key_findings": "A novel human-like feedback-driven optimization framework"
+  }
+}

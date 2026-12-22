@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2406.08896",
+  "doi": "10.1109/tpami.2024.3400041",
+  "title": "Blind Super-Resolution via Meta-learning and Markov Chain Monte Carlo Simulation",
+  "year": 2024,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "6a6ac49460f8f97faf026320",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2406.08896v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.08896v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.08896",
+  "source_sha256": "f6193f4fce363303ec51d3302af5f30ffe1a54864f8bc0fb73b58b819898e503",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a meta-learning and Markov Chain Monte Carlo based SISR approach to learn kernel priors from organized randomness.",
+    "research_problem": "meta-learning and Markov Chain Monte Carlo (MCMC) based SISR approach",
+    "research_question": "meta-learning and Markov Chain Monte Carlo (MCMC) based SISR approach",
+    "motivation": "to learn kernel priors from organized randomness",
+    "novelty": "A meta-learning-based alternating optimization procedure",
+    "research_gap": "meta-learning-based alternating optimization",
+    "key_insight": "Meta-learning and Markov Chain Monte Carlo (MCMC) based SISR approach",
+    "methodology": "meta-learning and Markov Chain Monte Carlo (MCMC) based SISR approach",
+    "key_findings": "meta-learning-based alternating optimization"
+  }
+}

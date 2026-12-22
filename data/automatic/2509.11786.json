@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2509.11786",
+  "doi": null,
+  "title": "Anomaly Detection in Industrial Control Systems Based on Cross-Domain Representation Learning",
+  "year": 2025,
+  "venue": "IEEE Transactions on Dependable and Secure Computing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "e447beba0edb8afdd50f3c9b",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2509.11786v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.11786v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.11786",
+  "source_sha256": "7d803191482e58e0034f874c0fdc17465b85f8a70e8ac8bc441c9f77ce03394a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new approach to anomaly detection in industrial control systems is proposed.",
+    "research_problem": "Anomaly detection in industrial control systems",
+    "research_question": "Anomaly detection in industrial control systems",
+    "motivation": "Anomaly detection in industrial control systems",
+    "novelty": "Anomaly detection approach based on cross-domain representation learning in ICSs",
+    "research_gap": "Anomaly detection in industrial control systems",
+    "key_insight": "Anomaly detection approach based on cross-domain representation learning in industrial control systems",
+    "contributions": "Anomaly detection in industrial control systems",
+    "methodology": "Anomaly detection approach based on cross-domain representation learning in industrial control systems",
+    "key_findings": "Anomaly detection in industrial control systems is better than existing approaches"
+  }
+}

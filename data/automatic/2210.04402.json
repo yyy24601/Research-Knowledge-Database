@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2210.04402",
+  "doi": null,
+  "title": "Contrastive Bayesian Analysis for Deep Metric Learning",
+  "year": 2023,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "metric-learning"
+  ],
+  "paper_id": "d8f8e4aacc4623c06a78801e",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2210.04402v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2210.04402v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2210.04402",
+  "source_sha256": "cfc8d9dbfb0c4b7c196a7601c41869a269140a3021f6a02fb3724f82cfcb56df",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a contrastive Bayesian loss function for deep metric learning.",
+    "research_problem": "A new loss function for deep metric learning",
+    "research_question": "A new loss function for deep metric learning",
+    "motivation": "A new loss function for deep metric learning",
+    "novelty": "A new loss function for deep metric learning",
+    "research_gap": "A new loss function for deep metric learning",
+    "key_insight": "A new loss function for deep metric learning",
+    "contributions": "A new loss function for deep metric learning",
+    "methodology": "A contrastive Bayesian analysis",
+    "key_findings": "A new loss function for deep metric learning"
+  }
+}

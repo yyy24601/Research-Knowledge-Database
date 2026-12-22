@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2306.01015",
+  "doi": "10.21437/interspeech.2023-1079",
+  "title": "How to Estimate Model Transferability of Pre-Trained Speech Models?",
+  "year": 2023,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "3435f80cb788096a634f42c9",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2306.01015v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.01015v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.01015",
+  "source_sha256": "486448546ea7d2d27b114e1912fd4e86da8157ca69f9860af6cf7370e6002125",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve the transferability of speech models"
+  }
+}

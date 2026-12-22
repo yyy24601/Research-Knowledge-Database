@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2502.02525",
+  "doi": "10.1109/tpami.2025.3552132",
+  "title": "Diff9D: Diffusion-Based Domain-Generalized Category-Level 9-DoF Object Pose Estimation",
+  "year": 2025,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "ab22231f1b8a20830d8acb43",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2502.02525v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.02525v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.02525",
+  "source_sha256": "b755379a8ebb29c88c0e6694f268f610a2802f289622754c44013d06fb2303f8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Domain-generalized category-level 9-DoF object pose estimation",
+    "novelty": "Domain-generalized category-level 9-DoF object pose estimation"
+  }
+}

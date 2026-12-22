@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2210.05463",
+  "doi": null,
+  "title": "Large-to-small Image Resolution Asymmetry in Deep Metric Learning",
+  "year": 2023,
+  "venue": "WACV",
+  "ccf": null,
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "metric-learning"
+  ],
+  "paper_id": "86d60ea8560599a5f73f214d",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2210.05463v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2210.05463v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2210.05463",
+  "source_sha256": "79c3b958aeb8fbf65b23a08f0b6ffd6af55924611f969dec2fcd3a7bf0cc9cec",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Asymmetric representation network for deep metric learning",
+    "research_problem": "Asymmetric representation network for deep metric learning",
+    "motivation": "to optimize the performance/efficiency trade-off"
+  }
+}

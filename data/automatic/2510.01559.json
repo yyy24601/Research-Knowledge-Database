@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2510.01559",
+  "doi": "10.1109/tip.2025.3611799",
+  "title": "Consistent Assistant Domains Transformer for Source-free Domain Adaptation",
+  "year": 2025,
+  "venue": "IEEE Transactions on Image Processing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "88bb66269b328f8690596034",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2510.01559v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.01559v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.01559",
+  "source_sha256": "5cca6116dc6c413cda894a84112754ab691aaa3312455ad3440925b6da1b56e0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_insight": "Consistent Assistant Domains Transformer for Source-Free Domain adaptation",
+    "contributions": "Consistent Assistant Domains Transformer for Source-Free Domain adaptation"
+  }
+}

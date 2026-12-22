@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tip.2025.3644791",
+  "title": "Embracing the Power of Known Class Bias in Open Set Recognition From a Reconstruction Perspective",
+  "year": 2025,
+  "venue": "IEEE Transactions on Image Processing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "a03b666bd38d0b18ae87a612",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://www.semanticscholar.org/paper/83120a83b75a8101e0b4904cf24956ae3da93c34",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/83120a83b75a8101e0b4904cf24956ae3da93c34",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "83120a83b75a8101e0b4904cf24956ae3da93c34",
+  "source_sha256": "23b73134f89308504a26da1af2317187b12e0cec0ca54f956b06a5d9f9c2d183",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new approach to improve known class bias from the class level, model level and sample level.",
+    "research_problem": "The open set known class bias",
+    "research_question": "The open set known class bias",
+    "motivation": "to improve the known class bias",
+    "conclusion": "We propose the Bias Enhanced Reconstruction Learning framework to enhance the known class bias from the class level, model level and sample level.",
+    "key_insight": "Bias Enhanced Reconstruction Learning",
+    "contributions": "Bias Enhanced Reconstruction Learning",
+    "methodology": "Bias Enhanced Reconstruction Learning",
+    "key_findings": "We propose the Bias Enhanced Reconstruction Learning framework to enhance the known class bias from the class level, model level and sample level."
+  }
+}

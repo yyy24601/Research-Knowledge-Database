@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2403.01582",
+  "doi": "10.1109/tpami.2025.3593943",
+  "title": "Selection, Ensemble, and Adaptation: Advancing Multi-Source-Free Domain Adaptation via Architecture Zoo",
+  "year": 2025,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "88d983d64f5131e771df5ef1",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2403.01582v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.01582v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.01582",
+  "source_sha256": "028a5beb1f7af595fe5d4a8a3efdf9128542fe6617479ba772b35b016912ad20",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new source-free unsupervised transferability estimation framework to address Zoo-MSFDA.",
+    "research_question": "We propose a novel Source-Free Unsupervised Transferability Estimation (SUTE) framework to address Zoo-MSFDA",
+    "motivation": "To address the transferability problem in Zoo-MSFDA",
+    "novelty": "A novel Source-Free Unsupervised Transferability Estimation (SUTE) framework to address Zoo-MSFDA",
+    "conclusion": "We propose a novel Source-Free Unsupervised Transferability Estimation (SUTE) framework to address Zoo-MSFDA.",
+    "research_gap": "A novel Source-Free Unsupervised Transferability Estimation (SUTE) framework to address Zoo-MSFDA",
+    "key_insight": "A novel Source-Free Unsupervised Transferability Estimation (SUTE)",
+    "contributions": "A novel Source-Free Unsupervised Transferability Estimation (SUTE)",
+    "methodology": "A novel Source-Free Unsupervised Transferability Estimation (SUTE) framework",
+    "key_findings": "We propose a novel Source-Free Unsupervised Transferability Estimation (SUTE) framework to address Zoo-MSFDA"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2311.03904",
+  "doi": "10.1109/tip.2023.3318963",
+  "title": "RobustMat: Neural Diffusion for Street Landmark Patch Matching under Challenging Environments",
+  "year": 2023,
+  "venue": "IEEE Transactions on Image Processing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "a8cfe4f845a30506e58540f8",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2311.03904v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.03904v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.03904",
+  "source_sha256": "4c4a35478d729fa19d19f6edf3f4a9308587f859c2ee5bcf76b0477f554805ec",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "RobustMat derives its robustness to perturbations from neural differential equations"
+  }
+}

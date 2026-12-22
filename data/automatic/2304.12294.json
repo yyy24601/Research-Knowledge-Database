@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2304.12294",
+  "doi": "10.1109/tpami.2025.3598711",
+  "title": "Explicit Correspondence Matching for Generalizable Neural Radiance Fields",
+  "year": 2025,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "b64a28efdb038b6f007d8514",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2304.12294v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.12294v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.12294",
+  "source_sha256": "72a31a7f194f44763dcd37cb5dc57cb25e2c47d5823cb6fa88a25bee7d0d05bd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "The explicit correspondence matching information",
+    "key_findings": "Cosine similarity and volume density"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/jsac.2025.3648706",
+  "title": "Semantic Covert Communication: Concealing Sensitive Image Information via Covertness-Oriented Artificial Noise",
+  "year": 2025,
+  "venue": "IEEE Journal on Selected Areas in Communications",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "88a6b76f757ddce2cfd841b8",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://www.semanticscholar.org/paper/392ec2c9011c39c133ec4675b1e3417dc9534559",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/392ec2c9011c39c133ec4675b1e3417dc9534559",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "392ec2c9011c39c133ec4675b1e3417dc9534559",
+  "source_sha256": "edfaa9e1b291c4a0b5cbc559d86e467cf19364d93c4b5e44d0644617bf569b83",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A semantic covert communication scheme utilizing a semantic covert artificial noise module and a deep learning module.",
+    "research_problem": "A semantic covert communication scheme",
+    "research_question": "The semantic covert communication scheme",
+    "motivation": "A semantic covert communication scheme",
+    "contributions": "A semantic covert communication scheme"
+  }
+}

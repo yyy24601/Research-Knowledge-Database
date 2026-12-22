@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2410.14178",
+  "doi": null,
+  "title": "Feature Augmentation based Test-Time Adaptation",
+  "year": 2025,
+  "venue": "WACV",
+  "ccf": null,
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "a4d3980184dc0bcd8dfe1f5a",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2410.14178v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.14178v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.14178",
+  "source_sha256": "d8e01dfc086dfb381d878db73c24aadd82a28b3619a1e987675b83c5b0eb0021",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Feature Augmentation based Test-time Adaptation",
+    "research_question": "Feature Augmentation based Test-time Adaptation",
+    "motivation": "Feature Augmentation based Test-time Adaptation",
+    "conclusion": "We propose Feature Augmentation based Test-time Adaptation (FATA)",
+    "research_gap": "Feature Augmentation based Test-time Adaptation",
+    "key_insight": "Feature Augmentation based Test-time Adaptation",
+    "contributions": "Feature Augmentation based Test-time Adaptation",
+    "methodology": "Feature Augmentation based Test-time Adaptation",
+    "key_findings": "Feature Augmentation based Test-time Adaptation"
+  }
+}

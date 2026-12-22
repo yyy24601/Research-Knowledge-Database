@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2304.02621",
+  "doi": "10.1109/wacv57701.2024.00105",
+  "title": "High-fidelity Pseudo-labels for Boosting Weakly-Supervised Segmentation",
+  "year": 2024,
+  "venue": "WACV",
+  "ccf": null,
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "e7a21fe7e662ab29c9a39a08",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2304.02621v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.02621v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.02621",
+  "source_sha256": "7588d31d9295261373f941bb292762dd1862a90a7b3f6afe9086c377b81c203d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an add-on method for improving class activation maps and feature similarity loss.",
+    "research_problem": "Image-level weakly-supervised semantic segmentation",
+    "research_question": "We propose an add-on method that can boost virtually any WSSS method",
+    "motivation": "to improve image classification",
+    "novelty": "We improve importance sampling and feature similarity loss",
+    "conclusion": "We propose an add-on method that can boost virtually any WSSS method",
+    "research_gap": "A new method for improving class activation maps",
+    "key_insight": "A method for improving class activation maps",
+    "contributions": "improves the region similarity and contour quality of any image-level weakly-supervised semantic segmentation method",
+    "methodology": "A new add-on method for Image-Level WSS",
+    "key_findings": "Improved class activation maps"
+  }
+}

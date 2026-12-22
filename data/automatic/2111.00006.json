@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2111.00006",
+  "doi": null,
+  "title": "Adaptive Hierarchical Similarity Metric Learning with Noisy Labels",
+  "year": 2023,
+  "venue": "IEEE Transactions on Image Processing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "metric-learning"
+  ],
+  "paper_id": "636dcb827509af33008e91d1",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2111.00006v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2111.00006v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2111.00006",
+  "source_sha256": "5913139dcba851bf4cbd0bc58e31a2a620410c79cb91a1c684635085b01a858a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an Adaptive Hierarchical Similarity Metric Learning method that incorporates class-wise divergence and sample-wise consistency.",
+    "research_problem": "Adaptive Hierarchical Similarity Metric Learning",
+    "motivation": "A new method for deep metric learning",
+    "novelty": "A Hierarchical Similarity Metric Learning Method",
+    "research_gap": "A novel method for deep metric learning with binary similarity",
+    "key_insight": "Adaptive Hierarchical Similarity Metric Learning",
+    "contributions": "Adaptive Hierarchical Similarity Metric Learning",
+    "methodology": "Adaptive Hierarchical Similarity Metric Learning"
+  }
+}

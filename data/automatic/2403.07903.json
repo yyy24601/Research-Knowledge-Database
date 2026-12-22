@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2403.07903",
+  "doi": null,
+  "title": "Multiple Access in the Era of Distributed Computing and Edge Intelligence",
+  "year": 2024,
+  "venue": "Proceedings of the IEEE",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "b041c6ed32b3d187525cd469",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2403.07903v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.07903v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.07903",
+  "source_sha256": "a8953cab7a039af222068d9ee4c3c0fd8196435ced0a7fc4a250687a515111b0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "The concept of digital twinning and its role in network management",
+    "key_findings": "a new approach to network slicing"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2507.18436",
+  "doi": "10.1109/iros60139.2025.11247713",
+  "title": "Evaluating the Pre-Dressing Step: Unfolding Medical Garments Via Imitation Learning",
+  "year": 2025,
+  "venue": "IROS",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "882c67116795fd3f810a16cf",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2507.18436v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.18436v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.18436",
+  "source_sha256": "aafb13f9fbbedb11747dea7be7ba4128a900e740fde189cf5859af8eb685d487",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel method for evaluating the pre-dressing step in robotic-assisted dressing.",
+    "research_question": "We propose a pre-dressing step for robotic dressing assistance.",
+    "motivation": "To improve the efficiency of robotic-assisted dressing",
+    "novelty": "We propose a pre-dressing step for robotic dressing assistance.",
+    "conclusion": "We propose a novel method for evaluating the pre-dressing step in robotic-assisted dressing.",
+    "key_insight": "We propose a novel pre-dressing step for robotic dressing assistance.",
+    "contributions": "We propose a novel method for evaluating the pre-dressing step in robotic dressing assistance."
+  }
+}

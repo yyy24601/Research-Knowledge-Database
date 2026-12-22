@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2204.09134",
+  "doi": null,
+  "title": "Diverse Imagenet Models Transfer Better",
+  "year": 2024,
+  "venue": "WACV",
+  "ccf": null,
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "f975bb7c743d1d050c25facd",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2204.09134v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2204.09134v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2204.09134",
+  "source_sha256": "fcf8cb494f87aec90ed512af2677ff6c994a281d19eb0b7a476204766ea9bdfa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to optimize Imagenet accuracy",
+    "novelty": "High diversity of the features learnt by the model promotes transferability",
+    "key_insight": "combining self-supervised and supervised pretraining",
+    "methodology": "Self-supervised and supervised pretraining"
+  }
+}

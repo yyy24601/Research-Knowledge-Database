@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2504.01752",
+  "doi": "10.1109/tmc.2025.3557838",
+  "title": "A Two-Timescale Approach for Wireless Federated Learning with Parameter Freezing and Power Control",
+  "year": 2025,
+  "venue": "IEEE Transactions on Mobile Computing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "96b3c660c413172cc221077b",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2504.01752v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.01752v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.01752",
+  "source_sha256": "40c9d0775c65f2f764cd2a350292c19618e8d8996911fa382b811a95e7796099",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a two-timescale FL framework by joint optimization of parameter freezing and control of transmit power to balance the energy consumption and convergence rate.",
+    "research_problem": "A two-timescale FL framework by joint optimization of parameter freezing and control of transmit power for the unstable parameter to balance the energy consumption and convergence",
+    "motivation": "to balance the energy consumption and convergence",
+    "novelty": "The proposed framework compared with the benchmark schemes",
+    "conclusion": "We propose a two-timescale FL framework by joint optimization of parameter freezing and control of transmit power to balance the energy consumption and convergence rate.",
+    "research_gap": "A two-timescale FL framework by joint optimization of parameter freezing and control of transmit power",
+    "contributions": "The proposed two-timescale FL framework by joint optimization of parameter freezing and control of transmit power to balance the energy consumption and convergence",
+    "key_findings": "We propose a two-timescale FL framework by joint optimization of parameter freezing and control of transmit power to balance the energy consumption and convergence rate."
+  }
+}

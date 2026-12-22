@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2405.06604",
+  "doi": null,
+  "title": "Explaining Text Similarity in Transformer Models",
+  "year": 2024,
+  "venue": "NAACL",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "d4f13aaa016fd26b419a3b37",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2405.06604v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.06604v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.06604",
+  "source_sha256": "566cf29bcf03ee2aa277f4e959c221d42394cd21b391fff8a57209b28aecf152",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new explanation for transformers that can be applied to grammatical and multilingual semantics and biomedical text retrieval.",
+    "research_problem": "The need to understand and explain Transformers' inner prediction mechanisms",
+    "research_question": "grammatical interactions, multilingual semantics, and biomedical text retrieval",
+    "motivation": "to understand and explain Transformers",
+    "novelty": "A new explanation for transformers",
+    "key_insight": "A new layer-wise relevance propagation extension for bilinear similarity models",
+    "key_findings": "A new explanation for transformers is a step toward understanding their inner prediction mechanisms."
+  }
+}

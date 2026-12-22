@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2104.02525",
+  "doi": null,
+  "title": "Searching Efficient Model-guided Deep Network for Image Denoising",
+  "year": 2023,
+  "venue": "IEEE Transactions on Image Processing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "dd1bb8400b0007aaa2d9d792",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2104.02525v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2104.02525v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2104.02525",
+  "source_sha256": "f246c0a2daa529e192b4d22335f333d5b5d3f129ba7e33871023dbbe45560523",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel approach to fill in the optimization gap between the super-network and the sub-architectures and demonstrate its application in image denoising.",
+    "research_problem": "A novel approach to fill in the optimization gap between the super-network and the sub-architectures",
+    "motivation": "to improve image denoising",
+    "novelty": "We propose a novel approach to fill in the optimization gap between the super-network and the sub-architectures",
+    "conclusion": "We propose a novel approach to fill in the optimization gap between the super-network and the sub-architectures and demonstrate its application into image denoising.",
+    "research_gap": "We propose a novel approach to fill in the optimization gap between the super-network and the sub-architectures",
+    "key_insight": "A novel approach to fill in the optimization gap between the super-network and the sub-architectures",
+    "contributions": "A novel approach to fill in the optimization gap between the super-network and the sub-architectures",
+    "methodology": "A novel approach to fill in the optimization gap between the super-network and the sub-architectures",
+    "key_findings": "We propose a novel approach to fill in the optimization gap between the super-network and the sub-architectures"
+  }
+}

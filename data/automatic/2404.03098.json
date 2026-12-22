@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2404.03098",
+  "doi": "10.18653/v1/2024.findings-naacl.262",
+  "title": "Exploring the Trade-off Between Model Performance and Explanation Plausibility of Text Classifiers Using Human Rationales",
+  "year": 2024,
+  "venue": "NAACL",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "00aa921165f4ffdc4441e703",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2404.03098v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.03098v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.03098",
+  "source_sha256": "6cabdc3712669991b5f5a2dc4d8b22ec22e6acc906942693d55bd3456bc872a2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A method for incorporating rationales into text classification models",
+    "contributions": "A method for incorporating rationales into text classification models",
+    "methodology": "A method for incorporating rationales into text classification models"
+  }
+}

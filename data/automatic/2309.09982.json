@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2309.09982",
+  "doi": null,
+  "title": "Introspective Deep Metric Learning",
+  "year": 2024,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "metric-learning"
+  ],
+  "paper_id": "7ff21b7a94b7c3c30201fbdf",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2309.09982v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2309.09982v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2309.09982",
+  "source_sha256": "6c8b04cd97b8ae9ad42fd0660651418e200b089a94b2bca848adbe4073641b42",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for uncertainty-aware comparisons of images.",
+    "research_problem": "A framework for uncertainty-aware comparisons of images",
+    "research_question": "A framework for uncertainty-aware comparisons of images",
+    "motivation": "to improve the performance of deep metric learning through uncertainty modeling",
+    "novelty": "A framework for uncertainty-aware comparisons of images.",
+    "conclusion": "A framework for uncertainty-aware comparisons of images.",
+    "key_insight": "A framework for uncertainty-aware comparisons of images",
+    "contributions": "A framework for uncertainty-aware comparisons of images",
+    "methodology": "A framework for uncertainty-aware comparisons of images",
+    "key_findings": "A framework for uncertainty-aware comparisons of images"
+  }
+}

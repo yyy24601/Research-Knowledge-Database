@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2404.10401",
+  "doi": "10.1109/tmc.2024.3399843",
+  "title": "A Phone-based Distributed Ambient Temperature Measurement System with An Efficient Label-free Automated Training Strategy",
+  "year": 2024,
+  "venue": "IEEE Transactions on Mobile Computing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "a11f567427e8832130f7b117",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2404.10401v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.10401v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.10401",
+  "source_sha256": "e36c427723b87e7ab608e999eb227a4ed57a78fa700816be819551cf4707f806",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A distributed phone-based ambient temperature estimation system.",
+    "research_problem": "A distributed phone-based ambient temperature estimation system",
+    "research_question": "A distributed phone-based ambient temperature estimation system",
+    "motivation": "to improve energy efficiency of buildings",
+    "research_gap": "A distributed phone-based ambient temperature estimation system",
+    "key_insight": "A distributed phone-based ambient temperature estimation system",
+    "contributions": "A distributed phone-based ambient temperature estimation system",
+    "methodology": "Distributed phone-based ambient temperature estimation system",
+    "key_findings": "A distributed phone-based ambient temperature estimation system"
+  }
+}

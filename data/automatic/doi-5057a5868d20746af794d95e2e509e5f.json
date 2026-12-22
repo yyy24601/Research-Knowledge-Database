@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tpami.2025.3649294",
+  "title": "On the Transferability and Discriminability of Representation Learning in Unsupervised Domain Adaptation",
+  "year": 2025,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "8547745ee27b7188b343f3df",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://www.semanticscholar.org/paper/aa1e6f21a6c4ffaf6b06a201f2d57abd1d4a5fd4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/aa1e6f21a6c4ffaf6b06a201f2d57abd1d4a5fd4",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "aa1e6f21a6c4ffaf6b06a201f2d57abd1d4a5fd4",
+  "source_sha256": "c697b3f14ba427651369c6dadcb472e7ba09d4e033ef3ce602e20b060481012d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Domain-Invariant Representation Learning with Global and Local Consistency",
+    "motivation": "To bridge the theoretical gap between domain alignment and discriminability",
+    "key_insight": "Domain-Invariant Representation Learning with Global and Local Consistency",
+    "methodology": "Domain-Invariant Representation Learning with Global and Local Consistency",
+    "key_findings": "Domain-Invariant Representation Learning with Global and Local Consistency"
+  }
+}

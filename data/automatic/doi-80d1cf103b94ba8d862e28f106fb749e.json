@@ -1,0 +1,34 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tmm.2025.3645621",
+  "title": "LEViT: Locally Enhanced Vision Transformer for Efficient Object Re-Identification",
+  "year": 2025,
+  "venue": "IEEE Transactions on Multimedia",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "metric-learning"
+  ],
+  "paper_id": "ae41715b007c8c2ee3372f53",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://www.semanticscholar.org/paper/6c8aa4281599d4aba7419295181938f7de536af9",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/6c8aa4281599d4aba7419295181938f7de536af9",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "6c8aa4281599d4aba7419295181938f7de536af9",
+  "source_sha256": "11e54a3530f0c14f1c49fd41c3adc273a7f645742df283f819b85123b071700a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a Locally Enhanced Vision Transformer (LEViT) for ReID tasks.",
+    "research_problem": "Locally Enhanced Vision Transformer",
+    "motivation": "to improve local information",
+    "key_insight": "Locally Enhanced Vision Transformer",
+    "contributions": "Locally Enhanced Vision Transformer",
+    "methodology": "Locally Enhanced Vision Transformer"
+  }
+}

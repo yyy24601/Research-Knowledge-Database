@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2311.00668",
+  "doi": null,
+  "title": "ProcSim: Proxy-based Confidence for Robust Similarity Learning",
+  "year": 2024,
+  "venue": "WACV",
+  "ccf": null,
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "metric-learning"
+  ],
+  "paper_id": "78b035bb1e25b3c267d92ca5",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2311.00668v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.00668v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.00668",
+  "source_sha256": "947b67d6e62b26a5c1b25c7dcbcbeb3d03798157ea790b746ad95406a1825cd3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A method for training robust DML models based on a normalized distance to its class representative.",
+    "motivation": "to train robust DML models"
+  }
+}

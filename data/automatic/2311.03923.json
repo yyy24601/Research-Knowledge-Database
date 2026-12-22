@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2311.03923",
+  "doi": null,
+  "title": "Hardware Aware Evolutionary Neural Architecture Search using Representation Similarity Metric",
+  "year": 2024,
+  "venue": "WACV",
+  "ccf": null,
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "01fa98eafcc000cea2d070bd",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2311.03923v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.03923v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.03923",
+  "source_sha256": "f66ea69e72ce4aa3fb9b73fc224e1946633b2f9caa304479c3ea261e34cae9c2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address a key challenge in hardware-aware evolution-based NAS",
+    "novelty": "A hardware-aware evolution-based NAS approach",
+    "research_gap": "A hardware-aware evolution-based NAS approach",
+    "contributions": "A hardware-aware evolution-based NAS approach",
+    "key_findings": "A significantly reduced search time compared to the literature"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2612.01778",
+  "doi": "10.21437/interspeech.2025-1059",
+  "title": "DLF-EEND: Dynamic Layer Fusion for End-to-End Speaker Diarization",
+  "year": 2025,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "834822177b6e7a350852d9f1",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2612.01778v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.01778v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.01778",
+  "source_sha256": "f88db0a089f7d79919db8cc19add8a73e569a1f1a02c2268664cbb5d0f05ee5e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "contributions": "Dynamic Layer Fusion for EEND"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2501.11063",
+  "doi": "10.1109/tip.2024.3482182",
+  "title": "Enhancing Sample Utilization in Noise-Robust Deep Metric Learning With Subgroup-Based Positive-Pair Selection",
+  "year": 2024,
+  "venue": "IEEE Transactions on Image Processing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "metric-learning"
+  ],
+  "paper_id": "3fefd232cb5490c57733744c",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2501.11063v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.11063v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.11063",
+  "source_sha256": "b4b3600ab8606e0f7ebcf09c094254e2f246d0e23c7b60ea8570deed5217168e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Noise-robust DML framework with SubGroup-based Positive-pair Selection",
+    "research_question": "The existence of noisy labels in real-world data",
+    "motivation": "Noise-robust DML framework with SubGroup-based Positive-pair Selection",
+    "novelty": "SubGroup-based Positive-pair Selection",
+    "research_gap": "Noise-robust DML framework with SubGroup-based Positive-pair Selection",
+    "key_insight": "SubGroup-based Positive-pair Selection",
+    "contributions": "Noise-robust DML framework with SubGroup-based Positive-pair Selection",
+    "methodology": "SubGroup-based Positive-pair Selection",
+    "key_findings": "SubGroup-based Positive-pair Selection"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2403.02693",
+  "doi": null,
+  "title": "Optimizing Mobile-Friendly Viewport Prediction for Live 360-Degree Video Streaming",
+  "year": 2025,
+  "venue": "IEEE Transactions on Mobile Computing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "d2da0ae69681437a9639bcb3",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2403.02693v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.02693v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.02693",
+  "source_sha256": "b42453623c485766ea6029a4c86124d1253f58a9fe859182f5c87f1885ec6b0c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A viewport prediction approach for adaptive 360-degree video streaming",
+    "motivation": "A mobile-friendly viewport prediction approach",
+    "key_insight": "A mobile-friendly viewport prediction approach",
+    "contributions": "A mobile-friendly viewport prediction approach",
+    "methodology": "A mobile-friendly viewport prediction approach"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2603.23584",
+  "doi": "10.3390/ai6040069",
+  "title": "LineMVGNN: Anti-Money Laundering with Line-Graph-Assisted Multi-View Graph Neural Networks",
+  "year": 2025,
+  "venue": "AI",
+  "ccf": "A",
+  "icore": "Australasian B",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "839fc4b136ddb7e7602369af",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2603.23584v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.23584v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.23584",
+  "source_sha256": "a0b2f4de09bcb1bb46b3b5d54ffad9ad4551ad3d5e25ab08ebf8221237fdf201",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose LineMVGNN, a novel spatial method that considers payment and receipt transactions.",
+    "research_question": "A novel spatial method that considers payment and receipt transactions",
+    "motivation": "A novel spatial method that considers payment and receipt transactions",
+    "conclusion": "We propose LineMVGNN (Line-Graph-Assisted Multi-View Graph Neural Network)",
+    "research_gap": "A novel spatial method that considers payment and receipt transactions"
+  }
+}
