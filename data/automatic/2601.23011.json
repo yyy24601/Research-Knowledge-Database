@@ -1,6 +1,6 @@
 {
   "arxiv_id": "2601.23011",
-  "doi": null,
+  "doi": "10.1038/s41598-026-47492-9",
   "title": "Leveraging Convolutional Sparse Autoencoders for Robust Movement Classification from Low-Density sEMG",
   "year": 2026,
   "venue": "Scientific Reports",
@@ -8,10 +8,12 @@
   "icore": null,
   "topics": [
     "CLRD",
-    "compression"
+    "RRL",
+    "compression",
+    "transfer-learning"
   ],
-  "paper_id": "2539290bc1ac129879a92e62",
-  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "paper_id": "2908770345f5d92d4619bb6e",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
   "source_url": "https://arxiv.org/abs/2601.23011v1",
   "locator": "Abstract",
   "scope": "abstract",
