@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tsc.2025.3646329",
+  "title": "UDA-RCL: Unsupervised Domain Adaptation for Microservice Root Cause Localization Utilizing Multimodal Data",
+  "year": 2025,
+  "venue": "IEEE Transactions on Services Computing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "6d50099b6a5307e15fde7764",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://www.semanticscholar.org/paper/ce2c17457a77474d43b9a8e1f653c8d3d23d80f0",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/ce2c17457a77474d43b9a8e1f653c8d3d23d80f0",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "ce2c17457a77474d43b9a8e1f653c8d3d23d80f0",
+  "source_sha256": "e88bebeb9954a4e3e06681786fc46cfc9d33dc943c2a519acd9e695af7a70142",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Root cause Localization methods",
+    "motivation": "to improve root cause localization accuracy"
+  }
+}

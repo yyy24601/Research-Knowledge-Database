@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2608.26724",
+  "doi": null,
+  "title": "GeoMAD: Geometry-Aware Multi-View Anomaly Detection via Deformable Fusion and Distributional Alignment",
+  "year": 2026,
+  "venue": "BMVC",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "fc2949a00e7a4bb60584c6a7",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2608.26724v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.26724v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.26724",
+  "source_sha256": "48c5dcf176d387b72f66ba66e674efa17a5183db96a23c56bdd74bb943bfef06",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "GeoMAD achieves strong detection and localization performance in unified multi-view anomaly detection"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2405.03193",
+  "doi": null,
+  "title": "Exploring Frequencies via Feature Mixing and Meta-Learning for Improving Adversarial Transferability",
+  "year": 2026,
+  "venue": "IEEE Transactions on Image Processing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "f3df576cf618be7877d55a70",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2405.03193v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.03193v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.03193",
+  "source_sha256": "4b3a9de859187f27b0593e32b9cc29a21efa549bf0928ba3c91f3240b72b7fc7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a cross-frequency meta-optimization approach to improve the transferability of attacks against normal-trained CNNs and defense models.",
+    "research_problem": "A cross-frequency meta-optimization approach",
+    "research_question": "A cross-frequency meta-optimization approach",
+    "motivation": "to improve the transferability of attacks against normal-trained CNNs and defense models",
+    "research_gap": "A cross-frequency meta-optimization approach",
+    "key_insight": "A cross-frequency meta-optimization approach",
+    "contributions": "Enhanced transferability of attacks against normal-trained CNNs and defense models"
+  }
+}

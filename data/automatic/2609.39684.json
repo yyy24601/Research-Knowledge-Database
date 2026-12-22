@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2609.39684",
+  "doi": null,
+  "title": "Unapologetically Distributed: A Call for Decentralized Document Analysis",
+  "year": 2026,
+  "venue": "BMVC",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "federated-learning",
+    "transfer-learning"
+  ],
+  "paper_id": "f06845abbc7a7e1476ba2519",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2609.39684v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.39684v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.39684",
+  "source_sha256": "664ed66eafa6a67ccd1c004b848526b43808b4b1dacb69917ce6b43e1351cb5a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A comprehensive study evaluating distributed learning in Document Analysis",
+    "key_findings": "A comprehensive study evaluating distributed learning in Document Analysis"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2610.34976",
+  "doi": null,
+  "title": "Sparse Recovery Bird's-Eye View Model Soup for Robust Camera-Based 3D Object Detection",
+  "year": 2026,
+  "venue": "IROS",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "effe55294c24b8db78be5cfb",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2610.34976v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.34976v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.34976",
+  "source_sha256": "803375d6f074a2b3f09d8d1f6a1c5f7caad9f9459dbc816b1199c64540bacbb4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Sparse Recovery Bird's-Eye View Model Soup",
+    "research_question": "Sparse Recovery Bird's-Eye View Model Soup",
+    "novelty": "Sparse Recovery Bird's-Eye View Model Soup",
+    "conclusion": "Sparse Recovery Bird's-Eye View Model Soup",
+    "research_gap": "Sparse Recovery Bird's-Eye View Model Soup",
+    "key_insight": "Sparse Recovery Bird's-Eye View Model Soup",
+    "contributions": "Sparse Recovery Bird's-Eye View Model Soup",
+    "methodology": "Sparse Recovery Bird's-Eye View Model Soup",
+    "key_findings": "Sparse Recovery Bird's-Eye View Model Soup"
+  }
+}

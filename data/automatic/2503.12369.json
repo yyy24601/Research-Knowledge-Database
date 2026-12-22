@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2503.12369",
+  "doi": null,
+  "title": "L2COcc: Lightweight Camera-Centric Semantic Scene Completion via Distillation of LiDAR Model",
+  "year": 2025,
+  "venue": "IROS",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "45ca2ba0e59e44f8947f0ea8",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2503.12369v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.12369v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.12369",
+  "source_sha256": "946febbe7ac8e4971df5988c6e55623b848fb7d3fe96e183ba60b837de16f016",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A lightweight camera-centric SSC framework that also accommodates LiDAR inputs."
+  }
+}

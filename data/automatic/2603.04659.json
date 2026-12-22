@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2603.04659",
+  "doi": "10.1109/iros60139.2025.11246312",
+  "title": "GIANT - Global Path Integration and Attentive Graph Networks for Multi-Agent Trajectory Planning",
+  "year": 2025,
+  "venue": "IROS",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "74d39e1198900a69b5a72a24",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2603.04659v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.04659v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.04659",
+  "source_sha256": "0f33635c6e665970b4b06800f8b9e67d859a3a50c11552043a78618141c630d2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel approach to multi-robot collision avoidance",
+    "research_question": "A novel approach to multi-robot collision avoidance",
+    "motivation": "A novel approach to multi-robot collision avoidance",
+    "conclusion": "A novel approach to multi-robot collision avoidance",
+    "key_insight": "A novel approach to multi-robot collision avoidance",
+    "contributions": "A novel approach to multi-robot collision avoidance",
+    "methodology": "A novel approach to multi-robot collision avoidance",
+    "key_findings": "A novel approach to multi-robot collision avoidance"
+  }
+}

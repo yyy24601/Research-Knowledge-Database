@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2610.21969",
+  "doi": "10.1109/tmc.2026.3740612",
+  "title": "Uncertainty-Aware Federated Learning for Joint Communication and Computation in XR Systems",
+  "year": 2026,
+  "venue": "IEEE Transactions on Mobile Computing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "f3f082a000a84c1933907307",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2610.21969v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.21969v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.21969",
+  "source_sha256": "07d271969066516d9c42dc19aa2bafac027d043244d1ded1073c23c1950314a1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A robust network for minimizing worst-case delay"
+  }
+}

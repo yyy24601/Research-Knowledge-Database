@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2606.10916",
+  "doi": null,
+  "title": "Range Penalization: Theoretical Insights with Applications in Federated Learning",
+  "year": 2026,
+  "venue": "IEEE Transactions on Information Theory",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "ece40d42777ac414458fb566",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2606.10916v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.10916v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.10916",
+  "source_sha256": "d72ab1757c047e542edc3057ee69deaf6b1b6ede9f71c2552b7202117a87be2d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A range regularization for federated learning with linear systematic components",
+    "research_question": "A novel range regularization for federated learning",
+    "novelty": "A novel range regularization for federated learning",
+    "conclusion": "The proposed range regularization approach is a novel approach to federated learning.",
+    "methodology": "A range regularization for federated learning with linear systematic components",
+    "key_findings": "A novel range regularization for federated learning"
+  }
+}

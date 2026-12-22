@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2605.02935",
+  "doi": "10.1109/tmc.2025.3558544",
+  "title": "DeRelayL: Sustainable Decentralized Relay Learning",
+  "year": 2025,
+  "venue": "IEEE Transactions on Mobile Computing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "60d89835a0751e0dbb5b3504",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2605.02935v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.02935v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.02935",
+  "source_sha256": "3cbdc66ea6fb0afbc45076a8ee43590efdd0c24cf23d891fc1630c49453252b0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new collaborative model training paradigm called DeRelayL.",
+    "research_question": "The need for a collaborative model training approach",
+    "motivation": "to address the urgent need for a collaborative model training approach",
+    "conclusion": "DeRelayL is a sustainable learning system",
+    "key_findings": "The need for a collaborative model training approach"
+  }
+}

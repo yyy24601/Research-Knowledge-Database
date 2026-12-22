@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2607.29202",
+  "doi": "10.1109/tmm.2025.3590903",
+  "title": "Domain-Division based Progressive Learning for Source-Free Domain Adaptation",
+  "year": 2025,
+  "venue": "IEEE Transactions on Multimedia",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "5dd518809f276d3ba50b44f4",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2607.29202v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.29202v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.29202",
+  "source_sha256": "0aaeea9c835b2f5ab96e66c8dc0231f427ca16ec864368c8b7193c10eff29f50",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a domain-division based progressive learning method called DPL.",
+    "research_problem": "domain-division based progressive learning",
+    "research_question": "domain-division based progressive learning method",
+    "motivation": "to improve the quality of the target data"
+  }
+}

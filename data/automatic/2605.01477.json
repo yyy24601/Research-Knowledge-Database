@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.01477",
+  "doi": null,
+  "title": "Action Agent: Agentic Video Generation Meets Flow-Constrained Diffusion",
+  "year": 2026,
+  "venue": "IROS",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "f8ab73949809c1d5036e837c",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2605.01477v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.01477v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.01477",
+  "source_sha256": "af102949f66a44134477b7b46a00191f72c21da7f77124bf717b59a5facaea1b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_findings": "Action Agent is a scalable and embodiment-aware paradigm for language-guided navigation"
+  }
+}

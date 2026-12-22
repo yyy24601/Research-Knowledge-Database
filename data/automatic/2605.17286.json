@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2605.17286",
+  "doi": null,
+  "title": "HyperVision: A Channel-Adaptive Ground-Based Hyperspectral Vision Pre-trained Backbone",
+  "year": 2026,
+  "venue": "BMVC",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "model-compression",
+    "representation-learning"
+  ],
+  "paper_id": "fa8571511003282f7a179c58",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2605.17286v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.17286v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.17286",
+  "source_sha256": "ca3659b7c8de1b393a371e21e09bf5f14cfbfc476deea13477550f50bd38a2c5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "HyperVision is the first ground-based hyperspectral pre-trained backbone.",
+    "motivation": "to address these challenges and enable universal perception",
+    "novelty": "HyperVision demonstrates exceptional generalization",
+    "conclusion": "HyperVision demonstrates exceptional generalization",
+    "research_gap": "ground-based hyperspectral pre-trained backbones remain absent",
+    "key_findings": "HyperVision demonstrates exceptional generalization"
+  }
+}

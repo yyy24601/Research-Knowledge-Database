@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2402.02212",
+  "doi": null,
+  "title": "A Survey to Recent Progress Towards Understanding In-Context Learning",
+  "year": 2025,
+  "venue": "NAACL",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "2993dc82116601b3a96f03ba",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2402.02212v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.02212v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.02212",
+  "source_sha256": "662901a275596a61379e7d8488c3a4b63c4feb03ce9de5bce7bbd16352dcbf9d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A systematic approach to interpret in-context learning.",
+    "research_problem": "ad-hoc technical solutions to interpret ICL",
+    "research_question": "The underlying mechanism of In-Context Learning",
+    "motivation": "to reinterpret recent efforts from a systematic angle",
+    "novelty": "A systematic definition of in-context learning",
+    "contributions": "A systematic definition of in-context learning",
+    "methodology": "Skill recognition and skill learning",
+    "key_findings": "A systematic definition of in-context learning",
+    "future_work": "reinterpret recent efforts from a systematic angle"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2407.10445",
+  "doi": "10.1109/tdsc.2025.3603639",
+  "title": "I2I Backdoor: Backdoor Attacks against Image-to-Image Tasks",
+  "year": 2025,
+  "venue": "IEEE Transactions on Dependable and Secure Computing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "3af6c89cb35a6964703bc4fc",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2407.10445v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.10445v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.10445",
+  "source_sha256": "973619cf42c79dd8690b2283db0dfa3e672da89791eb2cdd569a2f2bf244ab30",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A backdoor attack against Image-to-Image networks",
+    "research_question": "The vulnerability of Image-to-Image (I2I) networks to backdoor attacks",
+    "motivation": "A more stealthy and severe threat",
+    "key_insight": "A backdoor attack against Image-to-Image (I2I) networks",
+    "methodology": "A universal adversarial perturbation generation algorithm for Image-to-Image networks"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2403.08215",
+  "doi": null,
+  "title": "LIX: Implicitly Infusing Spatial Geometric Prior Knowledge into Visual Semantic Segmentation for Autonomous Driving",
+  "year": 2025,
+  "venue": "IEEE Transactions on Image Processing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "0b48e4e7d3c473ad87f23cc0",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2403.08215v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.08215v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.08215",
+  "source_sha256": "2155cd5a763f45d2605863651ff1517c115a93f25f8b76a7ef0b06dc1891376a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Learning to Infuse ''X''",
+    "motivation": "to improve knowledge distillation",
+    "novelty": "Learning to Infuse ''X''",
+    "research_gap": "Learning to Infuse ''X''",
+    "key_insight": "Learning to Infuse ''X''",
+    "contributions": "Learning to Infuse ''X''",
+    "methodology": "Learning to Infuse ''X''",
+    "key_findings": "Learning to Infuse ''X''"
+  }
+}

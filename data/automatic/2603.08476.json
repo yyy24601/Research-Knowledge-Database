@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2603.08476",
+  "doi": null,
+  "title": "LAR-MoE: Latent-Aligned Routing for Mixture of Experts in Robotic Imitation Learning",
+  "year": 2026,
+  "venue": "IROS",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "f5d0f190e81fd793daa1367c",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2603.08476v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.08476v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.08476",
+  "source_sha256": "2f69cf3ac4d8d692743a96a2f61cb66fa49f4bc1f86045570e7fd03db381572f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Latent-Aligned Routing for Mixture of Experts",
+    "research_problem": "Latent-Aligned Routing for Mixture of Experts",
+    "motivation": "A method for supervised skill decomposition",
+    "novelty": "Latent-Aligned Routing for Mixture of Experts",
+    "conclusion": "Latent-Aligned Routing for Mixture of Experts",
+    "key_insight": "Latent-Aligned Routing for Mixture of Experts",
+    "contributions": "Latent-Aligned Routing for Mixture of Experts",
+    "methodology": "Latent-Aligned Routing for Mixture of Experts",
+    "key_findings": "Latent-Aligned Routing for Mixture of Experts"
+  }
+}

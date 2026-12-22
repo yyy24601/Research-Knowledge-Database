@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2506.20066",
+  "doi": null,
+  "title": "ToSA: Token Merging with Spatial Awareness",
+  "year": 2025,
+  "venue": "IROS",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "6137df093d371d162f976bbd",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2506.20066v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.20066v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.20066",
+  "source_sha256": "868b1f186998e1dc35ec870a1cf7ef5c5679f23c0376bd92e26ce0c38108cabf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "ToSA is a novel token merging method that combines semantic and spatial awareness to guide the token merging process."
+  }
+}

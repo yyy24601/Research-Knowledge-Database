@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2506.02085",
+  "doi": null,
+  "title": "Unveiling Audio Deepfake Origins: A Deep Metric learning And Conformer Network Approach With Ensemble Fusion",
+  "year": 2025,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "metric-learning"
+  ],
+  "paper_id": "0c095933374aa5941c507caa",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2506.02085v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.02085v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.02085",
+  "source_sha256": "0a63e593250a8d8ac0d8ce01613ce44cbecd6bc6d6aff66fe8f97c05c0a32d18",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A novel audio source tracing system",
+    "contributions": "A novel audio source tracing system"
+  }
+}

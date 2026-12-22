@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2609.40347",
+  "doi": null,
+  "title": "Image Classifiers are Efficient Self-Supervised Video Representation Learners",
+  "year": 2026,
+  "venue": "BMVC",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "fbf73d1efb2093dce8055f56",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2609.40347v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.40347v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.40347",
+  "source_sha256": "592d97f1f4c899dca242163384189c5fd2b110d22d179362c0824a1580bf507b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn with unlabeled data"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2506.03681",
+  "doi": "10.21437/interspeech.2025-2580",
+  "title": "Efficient Data Selection for Domain Adaptation of ASR Using Pseudo-Labels and Multi-Stage Filtering",
+  "year": 2025,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "520401e669ea15d085a076a4",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2506.03681v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.03681v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.03681",
+  "source_sha256": "d3cfe98d0faf6f6fe0b5942680bfea90efaf35cd51d06472a3b5b4b90b1bed7d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a robust approach to fine-tuning ASR models for specific domains by filtering pseudo-labeled call center data.",
+    "research_problem": "A robust approach that improves ASR adaptation by filtering pseudo-labeled call center data",
+    "motivation": "A robust approach to fine-tuning ASR models for specific domains",
+    "conclusion": "We propose a robust approach that improves ASR adaptation by filtering pseudo-labeled call center data",
+    "research_gap": "A robust approach that improves ASR adaptation by filtering pseudo-labeled call center data",
+    "key_insight": "A robust approach that improves ASR adaptation by filtering pseudo-labeled call center data",
+    "contributions": "A robust approach that improves ASR adaptation by filtering pseudo-labeled call center data",
+    "methodology": "A robust approach that improves ASR adaptation by filtering pseudo-labeled call center data"
+  }
+}

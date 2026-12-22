@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2504.18782",
+  "doi": null,
+  "title": "CAMeL: Cross-modality Adaptive Meta-Learning for Text-based Person Retrieval",
+  "year": 2025,
+  "venue": "IEEE Transactions on Information Forensics and Security",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "642a46240a180b5029d2c91c",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2504.18782v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.18782v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.18782",
+  "source_sha256": "71f5763c01f89d0f10e08d3da75c61fcfba4ffbe560c8cf6c3949348428fa9ef",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "domain-agnostic pretraining framework based on Cross-modality Adaptive Meta-Learning",
+    "research_question": "domain-agnostic pretraining framework",
+    "motivation": "to enhance the model generalization capability during pretraining to facilitate the downstream tasks",
+    "research_gap": "domain-agnostic pretraining framework based on Cross-modality Adaptive Meta-Learning",
+    "key_insight": "Domain-agnostic pretraining framework",
+    "methodology": "Domain-agnostic pretraining framework"
+  }
+}

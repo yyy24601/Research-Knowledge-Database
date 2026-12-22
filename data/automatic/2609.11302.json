@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2609.11302",
+  "doi": null,
+  "title": "Automatic Lyric Transcription for Greek Songs: Scaling and Task Composition Effects in Whisper Adaptation",
+  "year": 2026,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "f0393983e4f260257ee98919",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2609.11302v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.11302v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.11302",
+  "source_sha256": "e165e9d02c5184355ab492f05b4643aa0f16d3faaa3549086869feadd5b284b2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A controlled study of Whisper adaptation for Greek ALT",
+    "motivation": "A controlled study of Whisper adaptation for Greek ALT",
+    "novelty": "A controlled study of Whisper adaptation for Greek ALT",
+    "research_gap": "No prior benchmark for ALT exists",
+    "key_insight": "A controlled study of Whisper adaptation for Greek ALT",
+    "contributions": "Scaling and multitask learning improve performance in Greek ALT",
+    "methodology": "Whisper adaptation for Greek ALT"
+  }
+}

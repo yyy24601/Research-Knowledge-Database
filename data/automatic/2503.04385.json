@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2503.04385",
+  "doi": null,
+  "title": "Scale-Invariant Adversarial Attack against Arbitrary-scale Super-resolution",
+  "year": 2025,
+  "venue": "IEEE Transactions on Information Forensics and Security",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "4490d5bb8bba6f7cf190ad62",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2503.04385v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.04385v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.04385",
+  "source_sha256": "8a95be492d1818d00678b5e780fe0f4640e55c3a5c1f67f0ae01c8d5e3769265",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address the vulnerability of fixed-scale SR",
+    "conclusion": "SIAGT is a simple yet effective arbitrary-scale super-resolution adversarial attack method with good transferability"
+  }
+}

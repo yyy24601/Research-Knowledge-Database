@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2510.16755",
+  "doi": null,
+  "title": "Adaptive Invariant Extended Kalman Filter for Legged Robot State Estimation",
+  "year": 2025,
+  "venue": "IROS",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "covariance-estimation"
+  ],
+  "paper_id": "4203ba739e17e76a758b7369",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2510.16755v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.16755v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.16755",
+  "source_sha256": "2a1cd4490e90a124a1869a53019764d964c24f2b9f06d032b015dd548edebd2d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel state estimation algorithm for legged robots.",
+    "research_problem": "Adaptive Invariant Extended Kalman Filter",
+    "research_question": "A Adaptive Invariant Extended Kalman Filter",
+    "motivation": "A new method for state estimation for legged robots",
+    "key_insight": "Adaptive Invariant Extended Kalman Filter",
+    "contributions": "Adaptive Invariant Extended Kalman Filter",
+    "methodology": "Adaptive Invariant Extended Kalman Filter"
+  }
+}

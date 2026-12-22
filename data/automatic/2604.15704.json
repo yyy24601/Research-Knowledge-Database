@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2604.15704",
+  "doi": "10.1109/tkde.2025.3543241",
+  "title": "Intent Propagation Contrastive Collaborative Filtering",
+  "year": 2025,
+  "venue": "IEEE Transactions on Knowledge and Data Engineering",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "28ea72131174dec49582b2bd",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2604.15704v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.15704v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.15704",
+  "source_sha256": "922256e19fd094d3fbe5fdb727a40fd609d23f584cd7325716ca70323ace6c08",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose the Intent Propagation Contrastive Collaborative Filtering algorithm to improve the disentanglement process and improve the model's robustness to overfitting.",
+    "research_question": "We propose the Intent Propagation Contrastive Collaborative Filtering (IPCCF) algorithm.",
+    "motivation": "to improve the interpretability of node representations",
+    "novelty": "The proposed approach improves the model's understanding of interactions between nodes",
+    "conclusion": "We propose the Intent Propagation Contrastive Collaborative Filtering (IPCCF) algorithm.",
+    "key_insight": "Intent Propagation Contrastive Collaborative Filtering",
+    "contributions": "Intent Propagation Contrastive Collaborative Filtering",
+    "key_findings": "We propose the Intent Propagation Contrastive Collaborative Filtering (IPCCF) algorithm"
+  }
+}

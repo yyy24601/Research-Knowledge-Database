@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2502.05824",
+  "doi": null,
+  "title": "Aerial Reliable Collaborative Communications for Terrestrial Mobile Users via Evolutionary Multi-Objective Deep Reinforcement Learning",
+  "year": 2025,
+  "venue": "IEEE Transactions on Mobile Computing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "7b7360a807e4bd5174a8e4af",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2502.05824v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.05824v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.05824",
+  "source_sha256": "cd81de3b02afd016286f28726b4a99124f3666f01b5f0cbc6c695fa08967d0dd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A collaborative beamforming method for terrestrial mobile users.",
+    "research_problem": "A collaborative beamforming method for terrestrial mobile users",
+    "research_question": "A collaborative beamforming method for terrestrial mobile users",
+    "motivation": "to improve transmission performance from the UAV to terrestrial mobile users",
+    "novelty": "A new evolutionary multi-objective reinforcement learning algorithm",
+    "research_gap": "A multi-objective optimization problem",
+    "key_insight": "A collaborative beamforming method for terrestrial mobile users",
+    "contributions": "Improved evolutionary multi-objective reinforcement learning algorithm",
+    "methodology": "A collaborative beamforming method",
+    "key_findings": "A collaborative beamforming method for terrestrial mobile users"
+  }
+}

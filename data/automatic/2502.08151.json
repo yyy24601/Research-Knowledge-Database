@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2502.08151",
+  "doi": "10.1109/tifs.2024.3515793",
+  "title": "Local Differential Privacy is Not Enough: A Sample Reconstruction Attack against Federated Learning with Local Differential Privacy",
+  "year": 2025,
+  "venue": "IEEE Transactions on Information Forensics and Security",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "3ff4e1275b451a392c3f3784",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2502.08151v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.08151v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.08151",
+  "source_sha256": "97675d103bfdfbbd5d46dd8110c12767897a4c4854dd30e02f9ad32fa5ee63a6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A sample reconstruction attack against LDP-based FL",
+    "key_insight": "A sample reconstruction attack against LDP-based FL",
+    "methodology": "A sample reconstruction attack against LDP-based FL"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2611.34220",
+  "doi": null,
+  "title": "Variation-aware Temporal Correspondence for Self-Supervised Video Representation Learning",
+  "year": 2026,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "f354b4d1b350a18fb2b49bcf",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2611.34220v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.34220v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.34220",
+  "source_sha256": "bfc6515ae85499bff334427074db127fde660a9d71e49001e069e5902fcac4be",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Variation-aware Temporal Correspondence for video Representation learning framework.",
+    "research_problem": "Variation-aware Temporal Correspondence for video Representation learning",
+    "research_question": "A framework for variation-aware temporal correspondence learning",
+    "motivation": "A framework for variation-aware temporal correspondence learning",
+    "conclusion": "We propose Variation-aware Temporal Correspondence for video Representation learning framework",
+    "key_insight": "Variation-aware Temporal Correspondence for video Representation learning",
+    "contributions": "Variation-aware Temporal Correspondence for video Representation learning",
+    "methodology": "Variation-aware Temporal Correspondence for video Representation learning"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2409.19920",
+  "doi": null,
+  "title": "Playful DoggyBot: Learning Agile and Precise Quadrupedal Locomotion",
+  "year": 2025,
+  "venue": "IROS",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "56c45b19ae1dbcb37aecb084",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2409.19920v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.19920v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.19920",
+  "source_sha256": "042c4b686ce1aa3b7e2b6b065d124e1c5a6129661de44bc7ab6e35c772591339",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "contributions": "A perception-control decoupled system based on Reinforcement Learning",
+    "methodology": "A perception-control decoupled system based on Reinforcement Learning"
+  }
+}

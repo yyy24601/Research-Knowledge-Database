@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2403.17231",
+  "doi": null,
+  "title": "Dyna-LfLH: Learning Agile Navigation in Dynamic Environments from Learned Hallucination",
+  "year": 2025,
+  "venue": "IROS",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "03164b60e5d61071e25cb57f",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2403.17231v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.17231v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.17231",
+  "source_sha256": "2f988894f4c64d05c0f9f901949538782b2dcffe01449f8cd84d37ef56aa3230",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Dynamic Learning from Learned Hallucination",
+    "motivation": "To train motion planners to navigate environments with dense and dynamic obstacles",
+    "novelty": "Dynamic Learning from Learned Hallucination",
+    "conclusion": "Dynamic Learning from Learned Hallucination",
+    "key_insight": "Dynamic Learning from Learned Hallucination",
+    "contributions": "Dynamic Learning from Learned Hallucination",
+    "methodology": "Dynamic Learning from Learned Hallucination",
+    "key_findings": "A 25% improvement in success rate compared to baselines"
+  }
+}

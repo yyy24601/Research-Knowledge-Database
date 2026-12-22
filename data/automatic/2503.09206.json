@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2503.09206",
+  "doi": "10.1109/tpami.2025.3527137",
+  "title": "Robust Asymmetric Heterogeneous Federated Learning with Corrupted Clients",
+  "year": 2025,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "2c69f362e1f1bc8e01911687",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2503.09206v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.09206v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.09206",
+  "source_sha256": "83938465f069e122f78bee91d281cf925bf9db17c003f16ea1c1f2660216309b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel Robust Asymmetric Heterogeneous Federated Learning framework for robust federated learning.",
+    "research_problem": "Robust federated learning task with model heterogeneous and data corrupted clients",
+    "research_question": "A novel Robust Asymmetric Heterogeneous Federated Learning framework",
+    "novelty": "A novel Robust Asymmetric Heterogeneous Federated Learning framework",
+    "conclusion": "A novel Robust Asymmetric Heterogeneous Federated Learning framework",
+    "key_insight": "Robust Asymmetric Heterogeneous Federated Learning",
+    "contributions": "Robust Asymmetric Heterogeneous Federated Learning",
+    "methodology": "Robust Asymmetric Heterogeneous Federated Learning",
+    "key_findings": "Robust Asymmetric Heterogeneous Federated Learning"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2609.29592",
+  "doi": null,
+  "title": "QINA: Quantum-Inspired Nonlinear Adapters for Pretrained Vision Models",
+  "year": 2026,
+  "venue": "BMVC",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "parameter-efficient-adaptation",
+    "transfer-learning"
+  ],
+  "paper_id": "ee383e1de467e2f8d44e8d6e",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2609.29592v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.29592v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.29592",
+  "source_sha256": "3aa7ae2c880beea60ea69f85caa2f0c333fbe595e49fbe25bc7388dfd26b38ae",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a structured nonlinear feature lifting framework that improves adaptation in large pretrained vision models.",
+    "motivation": "to improve representational alignment in large pretrained vision models",
+    "novelty": "Structured nonlinear feature lifting improves adaptation",
+    "key_insight": "Structured nonlinear feature lifting",
+    "contributions": "Improve representational alignment in frozen regimes",
+    "methodology": "Quantum-Inspired Nonlinear Adapters"
+  }
+}

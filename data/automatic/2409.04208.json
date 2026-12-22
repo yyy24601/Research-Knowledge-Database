@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2409.04208",
+  "doi": null,
+  "title": "Learning to Learn Transferable Generative Attack for Person Re-Identification",
+  "year": 2025,
+  "venue": "IEEE Transactions on Image Processing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "21190e479e31a2ed3f37a161",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2409.04208v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.04208v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.04208",
+  "source_sha256": "d0038e65c7abc762e2b14d840376b2699689549159f1b2b0e78618d8b489f6fd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Meta Transferable Generative Attack (MTGA) is proposed to improve the robustness of real-world re-id models by learning cross-model&dataset&test black-box meta attack tasks.",
+    "research_problem": "Meta Transferable Generative Attack",
+    "research_question": "Meta Transferable Generative Attack",
+    "motivation": "to enhance the robustness of real-world re-id models",
+    "novelty": "Meta Transferable Generative Attack",
+    "key_insight": "Meta Transferable Generative Attack",
+    "contributions": "Meta Transferable Generative Attack",
+    "methodology": "Meta Transferable Generative Attack",
+    "key_findings": "Meta Transferable Generative Attack (MTGA)"
+  }
+}
