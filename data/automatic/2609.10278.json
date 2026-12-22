@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2609.10278",
+  "doi": null,
+  "title": "FreqFLD: Towards All-in-One Facial Landmark Detection via Frequency Modulation",
+  "year": 2027,
+  "venue": "Neural Networks",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "46bba057f11b0e55db254ddd",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2609.10278v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.10278v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.10278",
+  "source_sha256": "d7a2106a00edccd71d77ee3148621dae3c35669d1ec0802cf2b71ad7584f3921",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a textbffrequency-modulated framework towards All-in-One facial landmark detection.",
+    "motivation": "to improve facial landmark detection"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.19916",
+  "doi": null,
+  "title": "Fast and Featureless Node Representation Learning with Partial Pairwise Supervision",
+  "year": 2027,
+  "venue": "Neural Networks",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "860f67081cd53a953e13f420",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2605.19916v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.19916v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.19916",
+  "source_sha256": "bd0507ddd2a97600f4834b14f361dd107845ddfec9292805126f6cc8b5da97b6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve node representation learning"
+  }
+}

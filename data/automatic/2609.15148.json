@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2609.15148",
+  "doi": null,
+  "title": "Multi-source Transfer Learning of Time Series with a Shapelet-based Distance Measure",
+  "year": 2027,
+  "venue": "Pattern Recognition",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "transfer-learning",
+    "transferability-estimation"
+  ],
+  "paper_id": "5a26b9889a933196f485fd49",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2609.15148v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.15148v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.15148",
+  "source_sha256": "8304247bb297603e0df96e3ae900c921b745b69e216e90dd0c4d2dee24650e02",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel, training-free source selection method for transfer learning.",
+    "research_problem": "A novel, training-free source selection method for transfer learning",
+    "research_question": "A novel, training-free source selection method named Shapelet Matching",
+    "novelty": "A novel, training-free source selection method named Shapelet Matching.",
+    "conclusion": "We introduce a novel, training-free source selection method named Shapelet Matching.",
+    "key_insight": "A novel, training-free source selection method named Shapelet Matching",
+    "contributions": "A novel, training-free source selection method",
+    "methodology": "A novel, training-free source selection method named Shapelet Matching",
+    "key_findings": "We introduce a novel, training-free source selection method named Shapelet Matching."
+  }
+}

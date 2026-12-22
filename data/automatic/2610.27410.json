@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2610.27410",
+  "doi": "10.1016/j.cad.2026.104182",
+  "title": "Test-time Adaptation for Point Cloud Denoising under Unseen Noise",
+  "year": 2027,
+  "venue": "Computer-Aided Design",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "601ab9774ecc7f1f4cac5e38",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2610.27410v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.27410v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.27410",
+  "source_sha256": "7ef8b6021a74863d94c1628986a74b2f2cc72745207cf0b76d775fa9f945a06c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A test-time adaptive denoising framework",
+    "research_question": "A test-time adaptive denoising framework",
+    "motivation": "to improve the generalization ability of existing denoising approaches",
+    "research_gap": "A test-time adaptive denoising framework",
+    "key_insight": "A test-time adaptive denoising framework",
+    "contributions": "Improves the generalization ability of existing denoising models under unseen noise",
+    "methodology": "A test-time adaptive denoising framework"
+  }
+}

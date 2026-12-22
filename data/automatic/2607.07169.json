@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2607.07169",
+  "doi": null,
+  "title": "TACoS: Weakly Supervised Learning of Two-Dimensional Materials from Scribble Annotations to Precise Segmentation",
+  "year": 2027,
+  "venue": "Pattern Recognition",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "distribution-alignment",
+    "self-supervised-learning"
+  ],
+  "paper_id": "a69c64da0210353aa0537092",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2607.07169v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.07169v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.07169",
+  "source_sha256": "41431b56d89925b43a24b55aff815b86bbf2bfb1d451486ed6f281896196438a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "TACoS is a specialized scribble segmentation framework for 2D material flakes.",
+    "motivation": "TACoS is a specialized scribble segmentation framework tailored for 2D material flakes",
+    "novelty": "TACoS is a specialized scribble segmentation framework tailored for 2D material flakes.",
+    "conclusion": "TACoS is a specialized scribble segmentation framework tailored for 2D material flakes.",
+    "key_findings": "TACoS, a specialized scribble segmentation framework tailored for 2D material flakes"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2609.06035",
+  "doi": null,
+  "title": "SemVul: Semantic-Enhanced Graph Neural Networks for Code Property Graph-based Vulnerability Detection",
+  "year": 2027,
+  "venue": "Journal of Systems and Software",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "9a4613b0d65a59b5463f6d89",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2609.06035v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.06035v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.06035",
+  "source_sha256": "bcdccbd5af55cdaa538cd50df7ec6a5d3fa4fb8758e74394f59273bbd40f2246",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "SemVul outperforms existing approaches and provides better generalization",
+    "key_findings": "SemVul outperforms existing approaches and provides better generalization"
+  }
+}
