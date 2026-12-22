@@ -11237,7 +11237,7 @@ Distinct cards: 15400; focus-topic candidates: 10599; intersection candidates: 6
 | LittleBit-2: Maximizing the Spectral Energy Gain in Sub-1-Bit LLMs via Latent Geometry Alignment | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2603.00042v2) |
 | Breaking the Factorization Barrier in Diffusion Language Models | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2603.00045v3) |
 | Expert Divergence Learning for MoE-based Language Models | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2603.00054v1) |
-| TinyVLM: Zero-Shot Object Detection on Microcontrollers via Vision-Language Distillation with Matryoshka Embeddings | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2603.00136v1) |
+| TinyVLM: Zero-Shot Object Detection on Microcontrollers via Vision-Language Distillation with Matryoshka Embeddings | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2603.00136v2) |
 | MAML-KT: Addressing Cold Start Problem in Knowledge Tracing for New Students via Few-Shot Model-Agnostic Meta Learning | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2603.00137v2) |
 | Latent Replay Detection: Memory-Efficient Continual Object Detection on Microcontrollers via Task-Adaptive Compression | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2603.00138v1) |
 | Disentangled Hierarchical VAE for 3D Human-Human Interaction Generation | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/2603.00144v1) |
