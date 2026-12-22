@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2604.16517",
+  "doi": null,
+  "title": "SmoGVLM: A Small, Graph-enhanced Vision-Language Model",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "2a1174b3157e17e83091b7a3",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2604.16517v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.16517v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.16517",
+  "source_sha256": "07d4113d05979dce720e98804cc98f70de166efb79e4553b97b75a455ab2ecf5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A small, graph-enhanced vision-language model that integrates structured knowledge with visual and textual modalities"
+  }
+}

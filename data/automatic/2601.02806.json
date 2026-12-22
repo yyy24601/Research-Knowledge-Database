@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2601.02806",
+  "doi": null,
+  "title": "Topology-aware Pathological Consistency Matching for Weakly-Paired IHC Virtual Staining",
+  "year": 2026,
+  "venue": "IEEE Transactions on Medical Imaging",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "3107000f826dbd1c41d797a6",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2601.02806v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.02806v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.02806",
+  "source_sha256": "aecf347284be4151bf859095b0581fd14f0ebc9e911c0c65b29a792e8cd4aeb3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a topology-aware framework for H&E-to-IHC virtual staining.",
+    "research_problem": "Topology-aware Consistency Matching and Topological-constrained Pathological Matching",
+    "motivation": "To improve the quality of immunohistochemical staining",
+    "novelty": "We propose a topology-aware framework for H&E-to-IHC virtual staining",
+    "key_insight": "Topology-aware Consistency Matching",
+    "contributions": "Topology-aware Consistency Matching and Topological-constrained Pathological Matching",
+    "methodology": "Topology-aware Consistency Matching"
+  }
+}

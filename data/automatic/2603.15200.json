@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2603.15200",
+  "doi": null,
+  "title": "Physically Motivated Knowledge Distillation for Blind Geometric Correction of Side-Scan Sonar Imagery",
+  "year": 2026,
+  "venue": "IEEE Transactions on Geoscience and Remote Sensing",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "270e430329d5100d8bba57b7",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2603.15200v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.15200v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.15200",
+  "source_sha256": "903b1ea975d2e3be79cbd0ca68f31ec5b6f8786aa7cd6b92d883d58df6c81729",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A knowledge distillation framework for blind geometric correction of SSS imagery.",
+    "research_problem": "Blind geometric correction of Side-Scan sonar imagery",
+    "motivation": "Physically motivated knowledge distillation"
+  }
+}

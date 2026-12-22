@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1145/3822594",
+  "title": "P4Q: Learning to Prompt for Quantization in Low-Bit CLIP",
+  "year": 2026,
+  "venue": "ACM Transactions on Multimedia Computing Communications and Applications",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "2b19e50570cd31c577ecc568",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://doi.org/10.1145/3822594",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1145/3822594",
+  "source_provider": "crossref",
+  "source_identifier": "10.1145/3822594",
+  "source_sha256": "b07a65d4ae5ccf9f8218b61b0398fc790465c33d15d2518ba994d1ff627f7685",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose the “Prompt for Quantization” (P4Q) by integrating parameter-efficient fine-tuning techniques with parameter-efficient fine-tuning techniques to reduce computational costs and bridge domain gaps.",
+    "motivation": "To reduce computational costs and bridge domain gaps"
+  }
+}

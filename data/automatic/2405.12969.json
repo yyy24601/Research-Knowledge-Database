@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2405.12969",
+  "doi": "10.1007/s11704-026-51604-z",
+  "title": "EchoAlign: Bridging Generative and Discriminative Learning under Noisy Labels",
+  "year": 2026,
+  "venue": "Frontiers of Computer Science",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "298bbafdd16dfc221d6023d6",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2405.12969v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.12969v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.12969",
+  "source_sha256": "b0a5436d3554d7cf4f06843f0824ce79451c8a502c1d8eb75431bb319e5f2d1a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A framework that bridges generative and discriminative learning under noisy labels",
+    "novelty": "EchoAlign bridges generative and discriminative learning under noisy labels",
+    "key_findings": "EchoAlign outperforms state-of-the-art methods in most evaluated settings"
+  }
+}

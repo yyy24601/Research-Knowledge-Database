@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2601.19341",
+  "doi": null,
+  "title": "Robust Uncertainty Estimation under Distribution Shift via Difference Reconstruction",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "295a69cf929af28dee065916",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2601.19341v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.19341v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.19341",
+  "source_sha256": "b07444c0f0f1524f8c6b5ee9b2895cbf9c09ceeb77cb1d05997bef525d66be9a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Difference Reconstruction Uncertainty Estimation",
+    "research_question": "Difference Reconstruction Uncertainty Estimation",
+    "motivation": "to improve model reliability",
+    "novelty": "Difference Reconstruction Uncertainty Estimation",
+    "conclusion": "We propose Difference Reconstruction Uncertainty Estimation (DRUE)",
+    "key_insight": "Difference Reconstruction Uncertainty Estimation",
+    "contributions": "Difference Reconstruction Uncertainty Estimation",
+    "methodology": "Difference Reconstruction Uncertainty Estimation",
+    "key_findings": "A method that mitigates information loss and sensitivity to superficial details"
+  }
+}

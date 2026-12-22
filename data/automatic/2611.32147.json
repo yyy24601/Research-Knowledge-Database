@@ -8,10 +8,12 @@
   "icore": null,
   "topics": [
     "CLRD",
-    "foundation-model"
+    "RRL",
+    "foundation-model",
+    "reinforcement-learning"
   ],
   "paper_id": "344191dec0d2bf10e9170755",
-  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
   "source_url": "https://arxiv.org/abs/2611.32147v1",
   "locator": "Abstract",
   "scope": "abstract",

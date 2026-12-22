@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2505.00966",
+  "doi": "10.1109/tcomm.2025.3635771",
+  "title": "SemSpaceFL: A Collaborative Hierarchical Federated Learning Framework for Semantic Communication in 6G LEO Satellites",
+  "year": 2026,
+  "venue": "IEEE Transactions on Communications",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "264f4269bf957aeca4c98a8e",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2505.00966v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.00966v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.00966",
+  "source_sha256": "8e865af2898ba1aa5d86b6b68083d0b5683bb610cc72807ce9705c8694cd96a0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel hierarchical federated learning framework for LEO satellite networks, with integrated semantic communication capabilities.",
+    "motivation": "to train intelligent models",
+    "conclusion": "We propose SemSpaceFL, a novel hierarchical federated learning framework for LEO satellite networks, with integrated semantic communication capabilities."
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.15181",
+  "doi": null,
+  "title": "Time-Archival Camera Virtualization for Sports and Visual Performances",
+  "year": 2026,
+  "venue": "Computer Vision and Image Understanding",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "3a016a6772debeaed7726fbc",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2602.15181v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.15181v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.15181",
+  "source_sha256": "611160ef4e3f5244550fa7a9ff02f92b5625db922192e8b94a9b1d488a6a862f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve visual rendering quality",
+    "key_insight": "neural volume rendering formulation"
+  }
+}

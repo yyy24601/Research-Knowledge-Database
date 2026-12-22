@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1093/jamia/ocag216",
+  "title": "Cross-source classifier gap in medical vision-language models for chest radiography",
+  "year": 2026,
+  "venue": "Journal of the American Medical Informatics Association",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "377d86d2d5fd288d95c42ab0",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://doi.org/10.1093/jamia/ocag216",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1093/jamia/ocag216",
+  "source_provider": "crossref",
+  "source_identifier": "10.1093/jamia/ocag216",
+  "source_sha256": "f28e6d8c2a896c2de8e4ada1d6c7fd7db0006859a49b0ec47aa537835dfa1ec1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A cross-source classifier gap",
+    "motivation": "To measure the cross-source classifier gap",
+    "conclusion": "Image linear probes exceeded report-derived classifiers only for MedCLIP and MedSigLIP."
+  }
+}

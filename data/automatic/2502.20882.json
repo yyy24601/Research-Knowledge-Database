@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2502.20882",
+  "doi": "10.1016/j.bcra.2025.100403",
+  "title": "Managing Federated Learning on Decentralized Infrastructures as a Reputation-based Collaborative Workflow",
+  "year": 2026,
+  "venue": "Blockchain: Research and Applications",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "2e2bb31b544fb09f0d7a7f7b",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2502.20882v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.20882v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.20882",
+  "source_sha256": "1898fbe8079adcbbcbe0f1d72bfd17821d71644b5cb31f144c66674659b2b4d7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "a novel approach to facilitate reliable FL system operations",
+    "motivation": "to facilitate reliable FL system operations",
+    "contributions": "A novel approach to facilitate reliable FL system operations"
+  }
+}

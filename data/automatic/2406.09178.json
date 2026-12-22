@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2406.09178",
+  "doi": "10.1109/tnnls.2025.3622482",
+  "title": "A Physics-informed Demonstration-guided Learning Framework for Granular Material Manipulation",
+  "year": 2026,
+  "venue": "TNNLS",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "3778c91cdc2f6873ec7738b7",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2406.09178v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.09178v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.09178",
+  "source_sha256": "4ed3daf2ab2ccc9584f226012e1e23b79b18b6c69357b23757ee943461077562",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Learning to manipulate granular materials",
+    "research_question": "A differentiable physics-based simulator for granular materials",
+    "motivation": "to train robust policies",
+    "novelty": "A differentiable physics-based simulator for granular materials",
+    "research_gap": "A differentiable physics-based simulator for granular materials",
+    "key_insight": "A differentiable physics-based simulator for granular materials",
+    "contributions": "A differentiable physics-based simulator for granular materials",
+    "methodology": "A differentiable physics-based simulator for granular materials",
+    "key_findings": "A differentiable physics-based simulator for granular materials"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2607.15799",
+  "doi": null,
+  "title": "Knowledge-Assisted Multi-Graph Dependency Learning for Multivariate Time Series Anomaly Detection in Multi-Stage Industrial Processes",
+  "year": 2026,
+  "venue": "IEEE Transactions on Automation Science and Engineering",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "38ff543a7e199cf6675e4ced",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2607.15799v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.15799v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.15799",
+  "source_sha256": "738d645a7b3aa477c0be246ad3db16347c515983368166f465094d3d157f8606",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to enhance dependency modeling and improve anomaly detection performance"
+  }
+}

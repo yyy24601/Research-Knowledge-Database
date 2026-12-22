@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2603.24691",
+  "doi": "10.1016/j.neunet.2026.108877",
+  "title": "BCMDA: Bidirectional Correlation Maps Domain Adaptation for Mixed Domain Semi-Supervised Medical Image Segmentation",
+  "year": 2026,
+  "venue": "Neural Networks",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "distribution-alignment",
+    "domain-adaptation"
+  ],
+  "paper_id": "2ff7688d0a48013193303313",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2603.24691v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.24691v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.24691",
+  "source_sha256": "de81227c08792daeaab3f377908a1d9887df03fc57a880d9b3ffa791a59b9d88",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a bidirectional correlation maps domain adaptation framework to overcome the distributional differences between labeled and unlabeled data.",
+    "research_problem": "Bidirectional correlation maps domain adaptation",
+    "research_question": "We propose the bidirectional correlation maps domain adaptation framework to overcome these issues",
+    "motivation": "to overcome distributional differences between labeled and unlabeled data",
+    "novelty": "We propose the bidirectional correlation maps domain adaptation framework to overcome these issues.",
+    "conclusion": "We propose the bidirectional correlation maps domain adaptation framework to overcome distributional differences between labeled and unlabeled data.",
+    "research_gap": "We propose the bidirectional correlation maps domain adaptation framework to overcome distributional differences between labeled and unlabeled data",
+    "key_insight": "Bidirectional correlation maps domain adaptation",
+    "contributions": "Bidirectional correlation maps domain adaptation",
+    "methodology": "Bidirectional correlation maps domain adaptation",
+    "key_findings": "We propose the bidirectional correlation maps domain adaptation framework to overcome these issues."
+  }
+}

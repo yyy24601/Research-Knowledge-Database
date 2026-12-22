@@ -1,0 +1,39 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1093/comjnl/bxag100",
+  "title": "Cross-domain steganalysis via multi-adversarial domain adaptation",
+  "year": 2026,
+  "venue": "The Computer Journal",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "23c934ac89a3edd7e3978f18",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://doi.org/10.1093/comjnl/bxag100",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1093/comjnl/bxag100",
+  "source_provider": "crossref",
+  "source_identifier": "10.1093/comjnl/bxag100",
+  "source_sha256": "4aac5399c2b9d78856492009394841f4cdf6754bfb056b5b176e4b63b85d7dc9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A cross-domain steganalysis framework based on Multi-Adversarial Domain Adaptation.",
+    "research_problem": "Cross-Domain Steganalysis via Multi-Adversarial Domain Adaptation",
+    "research_question": "A cross-domain steganalysis framework",
+    "motivation": "A cross-domain steganalysis framework",
+    "novelty": "Cross-Domain Steganalysis via Multi-Adversarial Domain Adaptation",
+    "conclusion": "A cross-domain steganalysis framework",
+    "research_gap": "A cross-domain steganalysis framework",
+    "key_insight": "Cross-Domain Steganalysis via Multi-Adversarial Domain Adaptation",
+    "contributions": "Cross-Domain Steganalysis via Multi-Adversarial Domain Adaptation",
+    "methodology": "Cross-Domain Steganalysis via Multi-Adversarial Domain Adaptation",
+    "key_findings": "A cross-domain steganalysis framework"
+  }
+}

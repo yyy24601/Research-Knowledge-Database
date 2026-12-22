@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2601.20041",
+  "doi": null,
+  "title": "CiMRAG: CiM-Aware Domain-Adaptive and Noise-Resilient Retrieval-Augmented Generation for Edge-Based LLMs",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "2ff38b55edd2e611daca13d1",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2601.20041v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.20041v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.20041",
+  "source_sha256": "3e6a42a03a333116897883635a3f35c2a79c9a25816aac7743d15b42d698ada6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for task-oriented noise-resilient Embedding Learning for Retrieval-Augmented Generation in noisy edge environments.",
+    "research_problem": "Task-Oriented Noise-resilient Embedding Learning",
+    "motivation": "to personalize virtual assistants",
+    "key_insight": "Task-Oriented Noise-resilient Embedding Learning",
+    "methodology": "Task-Oriented Noise-resilient Embedding Learning"
+  }
+}

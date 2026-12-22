@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2603.08526",
+  "doi": null,
+  "title": "Towards Effective and Efficient Graph Alignment without Supervision",
+  "year": 2026,
+  "venue": "World Wide Web",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "2e8884da22638be866a65aed",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2603.08526v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.08526v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.08526",
+  "source_sha256": "8e356dc166ff8a85b733d66d1fb53b166485d50dc5efd771da2eb4fb94e71017",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new global representation and alignment'' paradigm to solve the mismatch between the two phases in the alignment process.",
+    "research_question": "We propose textttGlobAlign-E, and its variant, textttGlobAlign-E, for better underlineEficiency",
+    "novelty": "We propose textttGlobAlign-E for better underlineEficiency"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2511.08040",
+  "doi": null,
+  "title": "Automatic Music Mixing using a Generative Model of Effect Embeddings",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "253a33989141bc16a23d7d4d",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2511.08040v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.08040v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.08040",
+  "source_sha256": "27011f7cc230ae484218acb41e8ee3db6115ff8b45d84d5d85714b5839bad35b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A generative framework for mixing music using unprocessed tracks.",
+    "motivation": "to model the conditional distribution of professional mixes"
+  }
+}

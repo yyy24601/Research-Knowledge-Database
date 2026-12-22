@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2604.24386",
+  "doi": null,
+  "title": "An event-based sequence modeling approach to recognizing non-triad chords with oversegmentation minimization",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "326e0947cf7b9e48d4105388",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2604.24386v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.24386v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.24386",
+  "source_sha256": "2196737c2df1675bb96caba9dab70e74e8cba9195c3cdb479485a60f305e50a8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a segment-level sequence-to-sequence prediction task for automatic chord recognition.",
+    "research_problem": "ACR still struggles with oversegmentation, data scarcity, and imbalance",
+    "motivation": "to improve automatic chord recognition",
+    "novelty": "Segment-level sequence-to-sequence prediction task",
+    "research_gap": "ACR still struggles with oversegmentation, data scarcity, and imbalance",
+    "key_insight": "Segment-level sequence-to-sequence prediction task",
+    "methodology": "Segment-level sequence modeling"
+  }
+}

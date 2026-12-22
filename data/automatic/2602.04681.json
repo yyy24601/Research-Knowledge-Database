@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2602.04681",
+  "doi": null,
+  "title": "HFMCA: Orthonormal Feature Learning for EEG-based Brain Decoding",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "371fd4a2dddf6779b07e4f42",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2602.04681v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.04681v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.04681",
+  "source_sha256": "ec20e878a3f0720f2869776d419e1cfed901d0452daeb9eba7aa24469b67825d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A self-supervised framework for electroencephalography recognition",
+    "key_insight": "Hierarchical Functional Maximal Correlation Algorithm",
+    "contributions": "A self-supervised framework for electroencephalography recognition",
+    "methodology": "Hierarchical Functional Maximal Correlation Algorithm"
+  }
+}

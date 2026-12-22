@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2603.26389",
+  "doi": "10.1109/ijcnn69854.2026.11729665",
+  "title": "Maintaining Difficulty: A Margin Scheduler for Triplet Loss in Siamese Networks Training",
+  "year": 2026,
+  "venue": "IJCNN",
+  "ccf": "C",
+  "icore": "B",
+  "topics": [
+    "Mechanism",
+    "metric-learning"
+  ],
+  "paper_id": "2a57d7abc5ac741b1fab25fe",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2603.26389v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.26389v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.26389",
+  "source_sha256": "a32afc368a921b3598581ee7e4973a3f0c611e1ce988832cec5fb7918e6c0b14",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a margin scheduler that adjusts the value of according to the proportion of easy triplets observed at each epoch.",
+    "research_problem": "A margin scheduler that adjusts the value of according to the proportion of easy triplets observed at each epoch",
+    "novelty": "A margin scheduler that adjusts the value of according to the proportion of easy triplets observed at each epoch",
+    "key_insight": "A margin scheduler that adjusts the value of according to the proportion of easy triplets observed at each epoch",
+    "contributions": "A margin scheduler that adjusts the value of according to the proportion of easy triplets observed at each epoch"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.12919",
+  "doi": null,
+  "title": "EPRBench: A High-Quality Benchmark Dataset for Event Stream Based Visual Place Recognition",
+  "year": 2026,
+  "venue": "IEEE Transactions on Circuits and Systems for Video Technology",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "323b73c0fe65431244762c4b",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2602.12919v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.12919v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.12919",
+  "source_sha256": "295c868f89232d3f1448029fde638178dd667b937ae818595cc77645b4cdc996",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "EPRBench is a high-quality benchmark for event stream-based visual place recognition.",
+    "motivation": "to support semantic-aware and language-integrated VPR research",
+    "conclusion": "EPRBench is a high-quality benchmark for event stream-based Visual Place Recognition"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.10763",
+  "doi": null,
+  "title": "Prioritizing Gradient Sign Over Modulus: An Importance-Aware Framework for Wireless Federated Learning",
+  "year": 2026,
+  "venue": "IEEE Transactions on Wireless Communications",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "30e8114e095e8aacdced963c",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2603.10763v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.10763v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.10763",
+  "source_sha256": "8ecf87732a24f15b91574d761f684dd15682247b3582eb52b0b3529a0f264290",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve wireless FL"
+  }
+}

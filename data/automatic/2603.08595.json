@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2603.08595",
+  "doi": "10.1109/tcomm.2026.3726754",
+  "title": "Pinching Antennas-Assisted Low-Latency Federated Learning Over Multi-User Wireless Networks",
+  "year": 2026,
+  "venue": "IEEE Transactions on Communications",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "federated-learning",
+    "gradient-conflict"
+  ],
+  "paper_id": "339d6ebb116348c055173e36",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2603.08595v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.08595v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.08595",
+  "source_sha256": "011fca1623bb9b47189e418d43fb2e31f99ca5d322b8c0df564db9f404a6e931",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel generative model for wireless federated learning.",
+    "research_question": "A novel framework for low-latency wireless FL assisted by PASS",
+    "motivation": "A novel framework for low-latency wireless FL assisted by PASS",
+    "novelty": "A novel framework for low-latency wireless FL assisted by PASS",
+    "conclusion": "A novel framework for low-latency wireless FL assisted by PASS",
+    "research_gap": "A novel framework for low-latency wireless FL assisted by PASS",
+    "key_insight": "A novel framework for low-latency wireless FL assisted by PASS",
+    "contributions": "A novel framework for low-latency wireless FL assisted by PASS",
+    "methodology": "A novel framework for low-latency wireless FL assisted by PASS",
+    "key_findings": "A novel framework for low-latency wireless FL assisted by PASS"
+  }
+}

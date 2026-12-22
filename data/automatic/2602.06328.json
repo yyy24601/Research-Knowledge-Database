@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2602.06328",
+  "doi": null,
+  "title": "Adaptive and Balanced Re-initialization for Long-timescale Continual Test-time Domain Adaptation",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "2264a54e8081bec207a18425",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2602.06328v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.06328v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.06328",
+  "source_sha256": "bd23e4aeb6bb6eae512cdb46775618fd6a868fe0bed1b12c4ea132a24c957cf1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continual test-time domain adaptation",
+    "motivation": "Continual test-time domain adaptation",
+    "novelty": "Adaptive-and-Balanced Re-initialization",
+    "research_gap": "Adaptive-and-Balanced Re-initialization",
+    "key_insight": "Adaptive-and-Balanced Re-initialization",
+    "contributions": "Adaptive-and-Balanced Re-initialization",
+    "methodology": "Adaptive-and-Balanced Re-initialization",
+    "key_findings": "Adaptive-and-Balanced Re-initialization"
+  }
+}

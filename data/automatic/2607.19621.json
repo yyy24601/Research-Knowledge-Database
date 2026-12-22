@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2607.19621",
+  "doi": null,
+  "title": "Understanding Developer Pain Points in Federated Learning: Insights from Stack Overflow and GitHub",
+  "year": 2026,
+  "venue": "Empirical Software Engineering",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "253b6bd7312ec4f98c25a1dc",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2607.19621v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.19621v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.19621",
+  "source_sha256": "bb0c96f5e4e6ff093ba4ef72dc40a80d56ab78232580f493d5afcb4a7e043753",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Stack Overflow and GitHub",
+    "research_question": "Stack Overflow and GitHub",
+    "motivation": "to understand the challenges of Federated Learning",
+    "novelty": "A qualitative study of FL developer challenges",
+    "research_gap": "Stack Overflow and GitHub",
+    "key_insight": "Stack Overflow and GitHub",
+    "methodology": "BERTopic-based topic modeling and difficulty indicators",
+    "key_findings": "Stack Overflow and GitHub issues are the most common topics in FL frameworks."
+  }
+}

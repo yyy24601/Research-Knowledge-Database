@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2604.22072",
+  "doi": null,
+  "title": "Shard the Gradient, Scale the Model: Serverless Federated Aggregation via Gradient Partitioning",
+  "year": 2026,
+  "venue": "IEEE Transactions on Cloud Computing",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "2246cf2f7392333c6b888265",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2604.22072v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.22072v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.22072",
+  "source_sha256": "21ae076b59caa54f85dff4b5d6f35ccb54bfefd5d7af0340ebeb2cfd904cc0c4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A new architecture for federated learning aggregation"
+  }
+}

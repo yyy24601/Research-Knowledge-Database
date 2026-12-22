@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2603.02505",
+  "doi": null,
+  "title": "SGMA: Semantic-Guided Modality-Aware Segmentation for Remote Sensing with Incomplete Multimodal Data",
+  "year": 2026,
+  "venue": "IEEE Transactions on Geoscience and Remote Sensing",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "distribution-alignment",
+    "self-supervised-learning"
+  ],
+  "paper_id": "21fca3372ca5c1458d6b09cf",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2603.02505v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.02505v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.02505",
+  "source_sha256": "74a8ffd011a4bf01d7da07b1ac56cafb87cfc4107e32ce22c43f9c499360556d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Semantic-Guided Modality-Aware (SGMA) is a framework for multimodal learning that addresses the three key challenges of multimodal semantic segmentation: multimodal imbalance, intra-class variation, and cross",
+    "research_problem": "Semantic-Guided Modality-Aware",
+    "research_question": "Semantic-Guided Modality-Aware",
+    "motivation": "to address multimodal imbalance",
+    "novelty": "Semantic-Guided Modality-Aware",
+    "conclusion": "Semantic-Guided Modality-Aware (SGMA) framework",
+    "key_insight": "Semantic-Guided Modality-Aware",
+    "contributions": "Semantic-Guided Modality-Aware",
+    "methodology": "Semantic-Guided Modality-Aware",
+    "key_findings": "Semantic-Guided Modality-Aware"
+  }
+}

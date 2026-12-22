@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2606.16672",
+  "doi": "10.1016/j.cad.2026.104104",
+  "title": "Sinkhorn-CPD: Robust point cloud registration via unbalanced entropic optimal transport",
+  "year": 2026,
+  "venue": "Computer-Aided Design",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "23bfe6bb11221412871964a8",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2606.16672v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.16672v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.16672",
+  "source_sha256": "4a514e499e5e0104fb46c5e63e59b9c3249c4144c96f2ca7e8708c5194d78e47",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve the accuracy of point cloud registration"
+  }
+}
