@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.52202/075280-2957",
+  "title": "An Efficient Dataset Condensation Plugin and Its Application to Continual Learning",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "ed20f2d84aea8b7e3ff1a044",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://openalex.org/W7133244164",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7133244164",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7133244164",
+  "source_sha256": "5bcd6165b686135870394069c1cf9919f280a2c2db7296a1d5e29f90eb0b42b8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A plugin for dataset condensation",
+    "motivation": "to improve downstream applications' performance",
+    "key_insight": "A plugin for dataset condensation",
+    "contributions": "Improves the performance of the network trained on synthetic data",
+    "methodology": "A plugin for dataset condensation"
+  }
+}

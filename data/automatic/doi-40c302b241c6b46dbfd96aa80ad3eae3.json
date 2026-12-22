@@ -1,0 +1,28 @@
+{
+  "arxiv_id": null,
+  "doi": "10.52202/068431-1649",
+  "title": "BMU-MoCo: Bidirectional Momentum Update for Continual Video-Language Modeling",
+  "year": 2022,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "68bbd5683f8dba6c7e9797a8",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://openalex.org/W7133239379",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7133239379",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7133239379",
+  "source_sha256": "730f09d39a923ecb7b3fc7547abdf57551e5b617b553b61dba0e04f646fe5733",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to overcome catastrophic forgetting and heavy resource consumption"
+  }
+}

@@ -1,9 +1,9 @@
 {
   "arxiv_id": "2309.09122",
-  "doi": null,
+  "doi": "10.1145/3581783.3612450",
   "title": "FDCNet: Feature Drift Compensation Network for Class-Incremental Weakly Supervised Object Localization",
   "year": 2023,
-  "venue": "arXiv",
+  "venue": "Proceedings of the 31st ACM International Conference on Multimedia",
   "ccf": null,
   "icore": null,
   "topics": [
@@ -13,8 +13,8 @@
     "continual-learning",
     "representation"
   ],
-  "paper_id": "1948692fe1aa90e3820c10a9",
-  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "paper_id": "b96fffe7cf6a120796bcdf23",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
   "source_url": "https://arxiv.org/abs/2309.09122v1",
   "locator": "Abstract",
   "scope": "abstract",
