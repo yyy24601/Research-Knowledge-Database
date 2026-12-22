@@ -14082,7 +14082,7 @@ Distinct cards: 15048; focus-topic candidates: 10572; intersection candidates: 6
 | Safe-FCL: Continual Risk Awareness and Fine-Grained Safety Aggregation for Federated Continual Learning of LLMs | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2610.19968v1) |
 | AFCS: Atomic-Fact-Conditioned Synthesis for Factual Knowledge Pretraining | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2610.20086v1) |
 | Continual pretraining Prostate MRI ViT Encoder for task alignment | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://arxiv.org/abs/2610.20217v1) |
-| MAEM: Mitigating Recency Bias via a Replay-Free, Capacity-Controlled Dynamic Mixture of Experts for Class-Incremental Graph Learning | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2610.20238v2) |
+| MAEM: Mitigating Recency Bias via a Replay-Free, Capacity-Controlled Dynamic Mixture of Experts for Class-Incremental Graph Learning | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2610.20238v3) |
 | Continual Learning for Reliable In-Sequence Molecular Communication | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2610.20426v1) |
 | Optimal Explicit and Implicit Regularization Strengths in High-Dimensional Continual Linear Regression | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2610.20804v1) |
 | Physical AI: A Survey of Models, Learning, Systems, and Open Challenges | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://arxiv.org/abs/2610.21171v2) |

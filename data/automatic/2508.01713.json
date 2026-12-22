@@ -1,9 +1,9 @@
 {
   "arxiv_id": "2508.01713",
-  "doi": null,
+  "doi": "10.1007/978-3-032-09569-5_25",
   "title": "Dynamic Robot-Assisted Surgery with Hierarchical Class-Incremental Semantic Segmentation",
-  "year": 2025,
-  "venue": "arXiv",
+  "year": 2026,
+  "venue": "Lecture Notes in Computer Science",
   "ccf": null,
   "icore": null,
   "topics": [
@@ -12,8 +12,8 @@
     "class-incremental-learning",
     "continual-learning"
   ],
-  "paper_id": "0fa83c9e98fd8f8b40490aae",
-  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "paper_id": "713a5a400a4bae76bf6715f7",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
   "source_url": "https://arxiv.org/abs/2508.01713v2",
   "locator": "Abstract",
   "scope": "abstract",

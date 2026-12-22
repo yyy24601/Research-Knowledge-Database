@@ -2,10 +2,10 @@
   "arxiv_id": "2511.17973",
   "doi": null,
   "title": "Adversarial Pseudo-replay for Exemplar-free Class-incremental Learning",
-  "year": 2025,
-  "venue": "arXiv",
+  "year": 2026,
+  "venue": "WACV",
   "ccf": null,
-  "icore": null,
+  "icore": "A",
   "topics": [
     "CLRD",
     "class-il",
@@ -14,7 +14,7 @@
     "replay"
   ],
   "paper_id": "721de5468d62c14686e5ac26",
-  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
   "source_url": "https://arxiv.org/abs/2511.17973v1",
   "locator": "Abstract",
   "scope": "abstract",

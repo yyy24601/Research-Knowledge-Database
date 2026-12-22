@@ -3,7 +3,7 @@
   "doi": null,
   "title": "When Classes Evolve: A Benchmark and Framework for Stage-Aware Class-Incremental Learning",
   "year": 2026,
-  "venue": "arXiv",
+  "venue": "Proceedings of the 34th ACM International Conference on Multimedia",
   "ccf": null,
   "icore": null,
   "topics": [
@@ -13,7 +13,7 @@
     "continual-learning"
   ],
   "paper_id": "7e2e98d019eea4919c0b55a9",
-  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
   "source_url": "https://arxiv.org/abs/2602.00573v2",
   "locator": "Abstract",
   "scope": "abstract",
