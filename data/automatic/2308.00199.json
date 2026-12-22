@@ -1,9 +1,9 @@
 {
   "arxiv_id": "2308.00199",
-  "doi": null,
+  "doi": "10.1109/tcds.2023.3299755",
   "title": "CBCL-PR: A Cognitively Inspired Model for Class-Incremental Learning in Robotics",
   "year": 2023,
-  "venue": "arXiv",
+  "venue": "IEEE Transactions on Cognitive and Developmental Systems",
   "ccf": null,
   "icore": null,
   "topics": [
@@ -12,8 +12,8 @@
     "class-incremental-learning",
     "continual-learning"
   ],
-  "paper_id": "5ef7135b960da7dafcd565b0",
-  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "paper_id": "423c2c454cbcfb1a46fb32e4",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
   "source_url": "https://arxiv.org/abs/2308.00199v1",
   "locator": "Abstract",
   "scope": "abstract",
