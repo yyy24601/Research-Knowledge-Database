@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.52202/079017-4133",
+  "title": "An Efficient Memory Module for Graph Few-Shot Class-Incremental Learning",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning",
+    "modular"
+  ],
+  "paper_id": "4ae8e1c032def8d705989239",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://openalex.org/W4415800801",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4415800801",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4415800801",
+  "source_sha256": "faf3a5f28fb5702770034e27d2897f71c69626bad838986ce0ebb916172eff3b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We introduce Mecoin, an efficient method for building and maintaining memory.",
+    "motivation": "to address the catastrophic forgetting problem in graph representation learning",
+    "novelty": "Mecoin shows superior performance in accuracy and forgetting rate",
+    "conclusion": "Mecoin shows superior performance in accuracy and forgetting rate",
+    "key_findings": "Mecoin shows superior performance in accuracy and forgetting rate"
+  }
+}

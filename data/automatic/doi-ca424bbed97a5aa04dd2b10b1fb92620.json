@@ -1,0 +1,34 @@
+{
+  "arxiv_id": null,
+  "doi": "10.52202/068431-0843",
+  "title": "ACIL: Analytic Class-Incremental Learning with Absolute Memorization and Privacy Protection",
+  "year": 2022,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "1ee7a8568903eb3f707ad5b2",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
+  "source_url": "https://openalex.org/W7133192460",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7133192460",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7133192460",
+  "source_sha256": "190cde0e8e4869be4ce7fd44e418d9970ec077ea33b975385603463feb7aab3f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "Absolute memorization of past knowledge",
+    "research_gap": "Absolute memorization of past knowledge",
+    "contributions": "Absolute memorization of past knowledge",
+    "key_findings": "Absolute memorization of past knowledge"
+  }
+}

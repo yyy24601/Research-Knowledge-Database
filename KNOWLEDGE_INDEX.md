@@ -2,7 +2,7 @@
 
 Machine candidates are not reviewed. Missing fields are unknown.
 
-Distinct cards: 15048; focus-topic candidates: 10572; intersection candidates: 633; minimum screening fields: 1647.
+Distinct cards: 15050; focus-topic candidates: 10574; intersection candidates: 634; minimum screening fields: 1647.
 
 [Detailed progress and field coverage](data/progress.json)
 
@@ -14767,7 +14767,7 @@ Distinct cards: 15048; focus-topic candidates: 10572; intersection candidates: 6
 | Learning to Double and Split in Blackjack: A Comparison of Six Reinforcement Learning Algorithms | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://doi.org/10.3390/ai7120541) |
 | Learning domain-heterogeneous speaker recognition systems with personalized continual federated learning | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://doi.org/10.1186/s13636-023-00299-2) |
 | Smart falcon protection using YOLOv11 and few-shot vision transformer with solar-powered camera surveillance | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://doi.org/10.3389/fanim.2026.2004791) |
-| Freeze and Learn: Continual Learning with Selective Freezing for Speech Deepfake Detection | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://www.semanticscholar.org/paper/30c9f2cac7dd6888b6f024e9cd2095ceb1be8e57) |
+| Freeze and Learn: Continual Learning with Selective Freezing for Speech Deepfake Detection | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://openalex.org/W4408354516) |
 | Generative Pseudo-Coreset-Based Continual Learning Algorithm to Mitigate Catastrophic Forgetting | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://openalex.org/W7248769028) |
 | Quantifying Catastrophic Forgetting in Continual Federated Learning | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://openalex.org/W4372346575) |
 | Rescue of Renal Function After Novel RNA Interference Therapy (Lumasiran) for Catastrophic Post–Kidney Transplant Recurrent Oxalate Nephropathy in Primary Hyperoxaluria Type 1 | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://openalex.org/W7161853439) |
@@ -14944,7 +14944,7 @@ Distinct cards: 15048; focus-topic candidates: 10572; intersection candidates: 6
 | Adaptive Plasticity Improvement for Continual Learning | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://www.semanticscholar.org/paper/bf38b2c1cf90300dba27590a55fc9d61277f48f7) |
 | Continual Learning for On-Device Speech Recognition Using Disentangled Conformers | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://openalex.org/W4375868783) |
 | Few-Shot Adversarial Domain Generalization: An Out-of-Distribution Generalization Method for Fault Diagnosis Based on Lightweight Models | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://openalex.org/W7134810012) |
-| A Progressive Model to Enable Continual Learning for Semantic Slot Filling | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://www.semanticscholar.org/paper/1236ed56fbc5e8d0d9905627a15a3406d50a4d54) |
+| A Progressive Model to Enable Continual Learning for Semantic Slot Filling | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://openalex.org/W2971146255) |
 | An End-to-End Architecture for Class-Incremental Object Detection with Knowledge Distillation | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://www.semanticscholar.org/paper/91f30eddc11b399fbdf03c98ac98d939f4d4145d) |
 | Hyperspectral Foundation Models for Agricultural Applications: Paradigms, Challenges, and Future Directions | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://doi.org/10.1002/aisy.70682) |
 | Overcoming catastrophic forgetting in continuous image classification tasks with adapters | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://openalex.org/W7168145767) |
@@ -14984,11 +14984,12 @@ Distinct cards: 15048; focus-topic candidates: 10572; intersection candidates: 6
 | Few-shot Class-incremental Audio Classification Using Stochastic Classifier | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://www.semanticscholar.org/paper/15f681e41ec1ea6857b678f875dbcbf2b5a37698) |
 | DATA-EFFICIENT DETECTION OF EMERGING CYBERATTACKS USING FEW-SHOT LEARNING | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://doi.org/10.32014/2026.2518-1726.491) |
 | Medical response framework for catastrophic burn and radiation mass casualties after a potential Ukraine nuclear event. | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://www.semanticscholar.org/paper/6fe5d3bea23a23c7bf89c12b41fa640b93218fe8) |
+| ACIL: Analytic Class-Incremental Learning with Absolute Memorization and Privacy Protection | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://openalex.org/W7133192460) |
 | FusDom: Combining in-Domain and Out-of-Domain Knowledge for Continuous Self-Supervised Learning | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://openalex.org/W4392902734) |
 | Meta-Learning for Neurological Diseases Using EEG: Few-Shot Algorithms, Evaluation Paradigms, and Clinical Viability | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://openalex.org/W7250109209) |
 | Сriteria for the identification of catastrophic forms of wear of materials according to the data of channels for measuring the moment of friction during tribological tests | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://doi.org/10.14498/tech.2026.3.7) |
 | Low-Resource Speech Recognition of Radiotelephony Communications Based on Continuous Learning of In-Domain and Out-of-Domain Knowledge | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://www.semanticscholar.org/paper/d377f941ff87572dff86526e583f8620f4263a2c) |
-| Continual Unsupervised Domain Adaptation for Audio Deepfake Detection | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://www.semanticscholar.org/paper/f4bcd1a20f8250a22b8cf6ebdfbb486823c88d46) |
+| Continual Unsupervised Domain Adaptation for Audio Deepfake Detection | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://openalex.org/W4408353245) |
 | WildTrust-UAV: uncertainty-aware wildlife detection with privacy-preserving spatial disclosure and verifiable inference provenance | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://doi.org/10.64898/2026.11.12.766079) |
 | Few Can Be More: Few-Shot Learning for 3D Point Cloud Recognition Based on Adaptive Constraint Reduction in Feature Structure | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://doi.org/10.3390/jimaging12120638) |
 | A black-winged kite improved fuzzy clustering handling imbalanced uncertain data | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://doi.org/10.1371/journal.pone.0349753) |
@@ -15043,6 +15044,7 @@ Distinct cards: 15048; focus-topic candidates: 10572; intersection candidates: 6
 | The importance of Technological Education in the Lifelong Learning of Nurses | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://doi.org/10.24283/hjns.202544) |
 | Continual Learning for Multi-Dialect Acoustic Models | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://openalex.org/W3091787298) |
 | Scarce samples learning in traffic object detection based on improved YOLOv8s | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://doi.org/10.1117/12.3126085) |
+| An Efficient Memory Module for Graph Few-Shot Class-Incremental Learning | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://openalex.org/W4415800801) |
 | Successful Thromboembolectomy for PTE in an Adolescent Patient With Catastrophic APS and SLE | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://www.semanticscholar.org/paper/62c2698781d903f20f0e7268949e67ab725645da) |
 | Towards Continual Federated Learning of Monocular Depth for Autonomous Vehicles | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://www.semanticscholar.org/paper/1f301c7f09c7f2abbf8f151ad40c2f9ba3215dbd) |
 | Continual Learning for Particle Accelerators | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://openalex.org/W7125696242) |

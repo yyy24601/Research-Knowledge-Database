@@ -2,9 +2,9 @@
   "arxiv_id": "2509.15523",
   "doi": null,
   "title": "AFT: An Exemplar-Free Class Incremental Learning Method for Environmental Sound Classification",
-  "year": 2025,
-  "venue": "arXiv",
-  "ccf": null,
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
   "icore": null,
   "topics": [
     "CLRD",
@@ -14,7 +14,7 @@
     "replay"
   ],
   "paper_id": "dd4894cb1dbb6def40a47bc8",
-  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_catalog_revision": "781c85ada422386a5c6ea4ffd41f644753d9a13f",
   "source_url": "https://arxiv.org/abs/2509.15523v1",
   "locator": "Abstract",
   "scope": "abstract",
