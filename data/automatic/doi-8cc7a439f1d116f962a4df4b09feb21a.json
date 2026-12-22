@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/cvpr54509.2026.01280",
+  "title": "Beyond the Static-World: Lifelong Learning for All-in-One Medical Image Restoration",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "97ffa540c2b2f2c5dbfe2f24",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://www.semanticscholar.org/paper/8f13e61613bc3dbc81043eecbb31be826e5c45ba",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/8f13e61613bc3dbc81043eecbb31be826e5c45ba",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "8f13e61613bc3dbc81043eecbb31be826e5c45ba",
+  "source_sha256": "bfa3136248d180c87ff1923679dc59b8383387bf1c4198ed1044db234d1d6834",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel life-long learning framework governed by a \"disentangle-optimize-consolidate\" paradigm.",
+    "research_problem": "Resilient On-the-fly Medical Enhancement",
+    "research_question": "Resilient On-the-fly Medical Enhancement",
+    "motivation": "to address spatial modality interference",
+    "novelty": "A novel life-long learning framework",
+    "conclusion": "Resilient On-the-fly Medical Enhancement",
+    "key_insight": "Resilient On-the-fly Medical Enhancement",
+    "contributions": "Resilient On-the-fly Medical Enhancement",
+    "methodology": "Resilient On-the-fly Medical Enhancement",
+    "key_findings": "Resilient On-the-Fly Medical Enhancement"
+  }
+}

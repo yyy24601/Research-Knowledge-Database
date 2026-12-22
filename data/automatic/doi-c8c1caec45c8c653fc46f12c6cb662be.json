@@ -1,0 +1,28 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/cvpr54509.2026.03628",
+  "title": "BriMA: Bridged Modality Adaptation for Multi-Modal Continual Action Quality Assessment",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "22df9a2c5af567f1ca84b428",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://www.semanticscholar.org/paper/7773523378f638580a0cff8a34ac80b5914c6f9c",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/7773523378f638580a0cff8a34ac80b5914c6f9c",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "7773523378f638580a0cff8a34ac80b5914c6f9c",
+  "source_sha256": "37bc7bb89f7c911c554e644d9af2ef83e28ec49519b7bdfb4b6a7f9a233849c6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve performance under realworld deployment constraints"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.52202/075280-2220",
+  "title": "Bilevel Coreset Selection in Continual Learning: A New Formulation and Algorithm",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "4dbdb69dd55766cfc4a2f5ca",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://www.semanticscholar.org/paper/842584729a0d71b5f33bbe0fe31e2539a67bb208",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/842584729a0d71b5f33bbe0fe31e2539a67bb208",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "842584729a0d71b5f33bbe0fe31e2539a67bb208",
+  "source_sha256": "800af74a03139505bad9b58990344f39fb69054a17c35c133c3cb28805082e64",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A new bilevel formulation for coreset selection",
+    "motivation": "to improve the vanilla greedy coreset selection method",
+    "research_gap": "A new bilevel formulation for coreset selection",
+    "contributions": "We propose a new bilevel formulation for coreset selection that significantly outperforms competitive baselines.",
+    "key_findings": "We propose a new bilevel formulation for coreset selection that significantly outperforms competitive baselines."
+  }
+}

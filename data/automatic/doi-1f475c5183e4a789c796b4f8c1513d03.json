@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.3390/ai7070233",
+  "title": "Continual Learning for Precision Livestock Farming: Mitigating Catastrophic Forgetting in Edge-Deployed Behavioral Recognition",
+  "year": 2026,
+  "venue": "AI",
+  "ccf": "A",
+  "icore": "Australasian B",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "25b8604831376d43b89312cf",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://www.semanticscholar.org/paper/8d5973adee90b246fcdc038fe3da7f53d42bbe5a",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/8d5973adee90b246fcdc038fe3da7f53d42bbe5a",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "8d5973adee90b246fcdc038fe3da7f53d42bbe5a",
+  "source_sha256": "6cf80d470a6797da3d90b2f180b13cbd66ed8a445f45d7e8a7668a03e8e1db1a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Continual Learning architecture built on CNN-BiLSTM features extractors for multivariate IMU streams.",
+    "research_question": "A Continual Learning architecture built upon a CNN-BiLSTM feature extractor",
+    "motivation": "to improve livestock behavior",
+    "novelty": "A Continual Learning architecture built upon a CNN-BiLSTM feature extractor",
+    "conclusion": "A Continual Learning architecture built upon a CNN-BiLSTM feature extractor",
+    "research_gap": "A Continual Learning architecture built upon a CNN-BiLSTM feature extractor",
+    "key_findings": "The vulnerability of static paradigms"
+  }
+}

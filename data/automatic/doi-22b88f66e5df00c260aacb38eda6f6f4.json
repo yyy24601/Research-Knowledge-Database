@@ -1,0 +1,39 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1609/aaaiss.v9i1.42908",
+  "title": "Mitigating Catastrophic Forgetting in Robotic Waste Sorting: A Continual Learning Framework with Dynamic Experience Replay",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "cb213d8310cbe3b354be0a3e",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://www.semanticscholar.org/paper/87c432f8f41c26ee87fb46707b0ed4d66679e3b6",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/87c432f8f41c26ee87fb46707b0ed4d66679e3b6",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "87c432f8f41c26ee87fb46707b0ed4d66679e3b6",
+  "source_sha256": "56289e476ab9e5dccb72b33ed6b9221fec5b00957561f4d42113e7ba3debecdf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A continuous learning framework for robotic waste sorting",
+    "research_problem": "A continual learning framework for robotic waste sorting",
+    "research_question": "A continual learning framework for robotic waste sorting",
+    "motivation": "to learn new material categories",
+    "novelty": "A continual learning framework for robotic waste sorting",
+    "conclusion": "A continual learning framework for robotic waste sorting",
+    "key_insight": "A continual learning framework for robotic waste sorting",
+    "contributions": "A continual learning framework for robotic waste sorting",
+    "methodology": "A continual learning framework for robotic waste sorting",
+    "key_findings": "A continuous learning framework for robotic waste sorting"
+  }
+}

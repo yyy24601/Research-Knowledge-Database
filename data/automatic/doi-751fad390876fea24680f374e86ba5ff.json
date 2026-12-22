@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.26740/jeisbi.v7i4.80446",
+  "title": "Few-Shot Named Entity Recognition for Javanese with Prototypical Networks",
+  "year": 2026,
+  "venue": "Journal of Emerging Information System and Business Intelligence (JEISBI)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "f7202d060775b669148025ae",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://www.semanticscholar.org/paper/890e64c986ef0841466f3f23d46cb7ecf1d755bc",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/890e64c986ef0841466f3f23d46cb7ecf1d755bc",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "890e64c986ef0841466f3f23d46cb7ecf1d755bc",
+  "source_sha256": "19a570cf14a8fea3fad89689b5e7a8215b6e52bb3105d27664be331309f0d7f2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A few-shot Javanese Named Entity Recognition system centered on Prototypical Networks.",
+    "research_problem": "Few-shot Javanese Named Entity Recognition",
+    "research_question": "A few-shot Javanese NER system centered on Prototypical Networks",
+    "motivation": "A few-shot Javanese Named Entity Recognition system centered on Prototypical Networks",
+    "novelty": "A few-shot Javanese NER system centered on Prototypical Networks",
+    "conclusion": "A few-shot Javanese NER system centered on Prototypical Networks",
+    "research_gap": "A few-shot Javanese NER system centered on Prototypical Networks",
+    "key_insight": "A few-shot Javanese Named Entity Recognition system centered on Prototypical Networks"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/jbhi.2025.3548691",
+  "title": "WP-FSCIL: A Well-Prepared Few-Shot Class-Incremental Learning Framework for Pill Recognition",
+  "year": 2026,
+  "venue": "IEEE Journal of Biomedical and Health Informatics",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "a813768c6dcead5164a0fca4",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://www.semanticscholar.org/paper/492d85fc1bf6016622b7d4a00b57c64ea69df52e",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/492d85fc1bf6016622b7d4a00b57c64ea69df52e",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "492d85fc1bf6016622b7d4a00b57c64ea69df52e",
+  "source_sha256": "03dfe9cb82f813b465747257b791ff9f793d5a76321df92cc639449f835d2573",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Overfitting, fine-grained classification problems, and catastrophic forgetting",
+    "research_question": "The Well-Prepared Few-shot Class-incremental Learning framework",
+    "novelty": "Well-Prepared Few-shot Class-incremental Learning",
+    "conclusion": "Well-Prepared Few-shot Class-incremental Learning (WP-FSCIL)",
+    "key_insight": "Well-Prepared Few-shot Class-incremental Learning",
+    "contributions": "Well-Prepared Few-shot Class-incremental Learning",
+    "methodology": "Well-Prepared Few-shot Class-incremental Learning",
+    "key_findings": "Well-Prepared Few-shot Class-incremental Learning (WP-FSCIL)"
+  }
+}

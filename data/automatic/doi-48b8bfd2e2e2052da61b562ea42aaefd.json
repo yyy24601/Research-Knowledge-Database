@@ -1,0 +1,36 @@
+{
+  "arxiv_id": null,
+  "doi": "10.5614/itbj.ict.res.appl.2027.21.1.5",
+  "title": "Fractional Memory–driven Velvet Worm Optimized Prototype Networks for Few-shot Indian Script Recognition",
+  "year": 2026,
+  "venue": "Journal of ICT Research and Applications",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "794879b6ca51846983f7022b",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://doi.org/10.5614/itbj.ict.res.appl.2027.21.1.5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.5614/itbj.ict.res.appl.2027.21.1.5",
+  "source_provider": "crossref",
+  "source_identifier": "10.5614/itbj.ict.res.appl.2027.21.1.5",
+  "source_sha256": "0030ff04be3c90123c8135d67ba81c0857447d81573a1a6d9080cc0cfe8c7ac3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a Fractional Memory-Driven Velvet Worm Optimized Prototype Network (FC-VWO-ProtoNet) to improve the class representations while preserving information of the previous improvement cycle",
+    "research_problem": "Few-shot recognition of handwritten Indian scripts",
+    "research_question": "A novel neural network for few-shot recognition of handwritten Indian scripts",
+    "motivation": "A few-shot recognition of handwritten Indian scripts",
+    "research_gap": "A novel neural network for few-shot recognition of handwritten Indian scripts.",
+    "key_insight": "A Fractional Memory-Driven Velvet Worm Optimized Prototype Network",
+    "key_findings": "A novel neural architecture for few-shot recognition of handwritten Indian scripts"
+  }
+}

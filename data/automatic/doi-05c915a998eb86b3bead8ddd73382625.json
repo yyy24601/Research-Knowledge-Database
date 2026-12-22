@@ -1,0 +1,38 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/cvpr54509.2026.02336",
+  "title": "Beyond the Static World: Continual Category Discovery under Visual Drift",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d2618bdd896afc41b5e32264",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://www.semanticscholar.org/paper/5ffa1daecfcbabdbf03caaabbe9526d050895c77",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/5ffa1daecfcbabdbf03caaabbe9526d050895c77",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "5ffa1daecfcbabdbf03caaabbe9526d050895c77",
+  "source_sha256": "f7c0924c7ed034df963c9a0c163908f2f713718a16da06d966768aeb5c053d7c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an adaptive framework for Open Continual Category Discovery (OCCD) that can be used to identify previously unseen concepts from unlabeled data streams.",
+    "research_problem": "Open Continual Category Discovery",
+    "research_question": "We propose an adaptive framework built on three key ideas.",
+    "motivation": "to learn new categories",
+    "novelty": "We propose an adaptive framework built on three key ideas.",
+    "conclusion": "We propose an adaptive framework built on three key ideas.",
+    "research_gap": "We propose an adaptive framework built on three key ideas.",
+    "key_insight": "We propose an adaptive framework built on three key ideas",
+    "contributions": "We propose an adaptive framework built on three key ideas",
+    "methodology": "Open Continual Category Discovery",
+    "key_findings": "We propose an adaptive framework built on three key ideas."
+  }
+}

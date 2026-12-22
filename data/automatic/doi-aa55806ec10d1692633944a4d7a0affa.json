@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/cvpr52734.2025.02385",
+  "title": "BiLoRA: Almost-orthogonal Parameter Spaces for Continual Learning",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "0fa8a92a8b1d430742d345b8",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://www.semanticscholar.org/paper/5e403f6e8d12e9f8d8f51d2940ab2c8ef623643b",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/5e403f6e8d12e9f8d8f51d2940ab2c8ef623643b",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "5e403f6e8d12e9f8d8f51d2940ab2c8ef623643b",
+  "source_sha256": "a39696581308eeff532a67c4113e9c330aa5fdb823b949ae05115c55ad0aa956",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A key challenge is preventing interference between tasks"
+  }
+}

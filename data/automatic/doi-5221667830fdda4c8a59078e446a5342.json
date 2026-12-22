@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/cvpr52729.2023.01538",
+  "title": "Bilateral Memory Consolidation for Continual Learning",
+  "year": 2023,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "regularization"
+  ],
+  "paper_id": "1bf0aa0e6b05e784ce9d916d",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://www.semanticscholar.org/paper/52804cb3771c587620ab077478df99f0dc9d7d1e",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/52804cb3771c587620ab077478df99f0dc9d7d1e",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "52804cb3771c587620ab077478df99f0dc9d7d1e",
+  "source_sha256": "4d1d5c0ec5681fcc193557def165aaf383dd1d7089e69d422843900752b304db",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel Bilateral Memory Consolidation framework that focuses on enhancing memory interaction capabilities.",
+    "motivation": "enhancing memory interaction capabilities",
+    "conclusion": "Bilateral Memory Consolidation (BiMeCo) significantly improves the performance of existing continual learning methods"
+  }
+}

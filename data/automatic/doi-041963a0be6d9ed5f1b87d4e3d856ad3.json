@@ -1,0 +1,40 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/cvpr54509.2026.01685",
+  "title": "Beyond Myopic Alignment: Lookahead Optimization for Online Class-Incremental Learning",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "edc293672e8bd0c2c611ad93",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://www.semanticscholar.org/paper/cd9e2814b0541924a8068b40c31205042e4757fe",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/cd9e2814b0541924a8068b40c31205042e4757fe",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "cd9e2814b0541924a8068b40c31205042e4757fe",
+  "source_sha256": "e1ce1b909f3226da12b4f4c44e6388f10eaaa842864b57c644f3071a846eb913",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel lookahead optimization framework for rehearsal.",
+    "research_problem": "A novel framework for lookahead optimization for rehearsal",
+    "research_question": "A novel framework for lookahead optimization for rehearsal",
+    "motivation": "A novel framework for rehearsal-based learning",
+    "novelty": "A novel framework for lookahead optimization for rehearsal",
+    "conclusion": "A novel framework for lookahead optimization for rehearsal",
+    "research_gap": "A novel framework for lookahead optimization for rehearsal",
+    "key_insight": "Lookahead Optimization for Rehearsal",
+    "contributions": "A novel framework for lookahead optimization for rehearsal",
+    "key_findings": "A novel framework for lookahead optimization for rehearsal"
+  }
+}
