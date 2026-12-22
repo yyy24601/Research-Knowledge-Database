@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2205.07851",
+  "doi": null,
+  "title": "ST-ExpertNet: A Deep Expert Framework for Traffic Prediction",
+  "year": 2023,
+  "venue": "IEEE Transactions on Knowledge and Data Engineering",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "f613dd1a3a8f1d2154467d1e",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2205.07851v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2205.07851v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2205.07851",
+  "source_sha256": "5ec2434b975da97e26d5e6128b678916b548fee2ee053d003cedc38154f449e1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "forecasting the crowd flows",
+    "research_question": "a new perspective on flow prediction",
+    "motivation": "to learn the mixed flow tensors"
+  }
+}

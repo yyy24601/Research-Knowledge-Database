@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2606.00184",
+  "doi": "10.1016/j.comnet.2026.112910",
+  "title": "Passive Reconnaissance of Routing-Layer Defenses in OLSR-Based MANETs using ML",
+  "year": 2027,
+  "venue": "Computer Networks",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "34e113ce99904a6d090c5107",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2606.00184v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.00184v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.00184",
+  "source_sha256": "46d434e7e63fb1b7128344b473f5ce6aad12d3cbd254454288063894f7c2420a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We evaluate a fictitious-node defense against a node-isolation attack, and a trust-based FPNT defense under a different attack setting.",
+    "research_problem": "Detecting routing-layer defenses leaves detectable signatures in network traffic",
+    "motivation": "A fictitious-node defense against a node-isolation attack",
+    "research_gap": "passive detectability is confined to the first mechanism",
+    "key_insight": "A fictitious-node defense against a node-isolation attack",
+    "contributions": "Evaluation of a fictitious-node defense against a node-isolation attack and a trust-based FPNT defense under a different attack setting.",
+    "key_findings": "A fictitious-node defense against a node-isolation attack"
+  }
+}

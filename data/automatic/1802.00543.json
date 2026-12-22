@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "1802.00543",
+  "doi": "10.1093/bioinformatics/bty294",
+  "title": "Modeling polypharmacy side effects with graph convolutional networks",
+  "year": 2018,
+  "venue": "Bioinformatics",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "7bd1fc62f9cfa3e22b096b63",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/1802.00543v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1802.00543v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1802.00543",
+  "source_sha256": "0d7050b5308b93c141a0fa678ed1b4a4959a90d0187fe0a596e837e710c4fc02",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Decagon is a novel multimodal neural network for multirelational link prediction in multimodal networks.",
+    "motivation": "to identify and predict polypharmacy side effects",
+    "conclusion": "Decagon is a novel approach for modeling polypharmacy side effects.",
+    "key_findings": "Decagon is a novel approach for modeling polypharmacy side effects"
+  }
+}

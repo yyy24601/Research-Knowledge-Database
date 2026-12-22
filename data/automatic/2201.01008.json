@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2201.01008",
+  "doi": null,
+  "title": "Learning to Generate Novel Classes for Deep Metric Learning",
+  "year": 2021,
+  "venue": "BMVC",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "metric-learning"
+  ],
+  "paper_id": "451c9905cc40e46619572ba4",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2201.01008v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2201.01008v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2201.01008",
+  "source_sha256": "443b6105a3cb85fa5cadf446a62269439f873175f1f7056a4d59c816f95a297f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "methodology": "A conditional generative model"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2204.07675",
+  "doi": null,
+  "title": "MoEBERT: from BERT to Mixture-of-Experts via Importance-Guided Adaptation",
+  "year": 2022,
+  "venue": "NAACL",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "c367c6a9086fe47f74ee8964",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2204.07675v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2204.07675v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2204.07675",
+  "source_sha256": "fb3286174d911c806383b8fb9adffc8faad9af9e20e2082b52010f32ef2a4adc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve model capacity and inference speed"
+  }
+}

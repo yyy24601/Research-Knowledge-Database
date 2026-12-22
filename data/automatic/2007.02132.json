@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2007.02132",
+  "doi": null,
+  "title": "Self-Assessment of Grasp Affordance Transfer",
+  "year": 2020,
+  "venue": "IROS",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "a08c3d4cfd8b7dc87b81eed5",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2007.02132v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2007.02132v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2007.02132",
+  "source_sha256": "46bfefcff5638240f16f247fce5f52ee47b7e5a04b6e42e500fd5da66ef05681",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A pipeline for SAGAT based on prior experiences to estimate grasp affordances.",
+    "research_problem": "A pipeline for SAGAT based on prior experiences",
+    "research_question": "A pipeline for SAGAT based on prior experiences",
+    "motivation": "A pipeline for SAGAT based on prior experiences",
+    "novelty": "A pipeline for SAGAT based on prior experiences",
+    "research_gap": "A pipeline for SAGAT based on prior experiences",
+    "key_insight": "A pipeline for SAGAT based on prior experiences",
+    "contributions": "A pipeline for SAGAT based on prior experiences",
+    "key_findings": "A pipeline for SAGAT based on prior experiences"
+  }
+}

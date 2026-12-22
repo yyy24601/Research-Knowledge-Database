@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2105.03036",
+  "doi": null,
+  "title": "SpeechMoE: Scaling to Large Acoustic Models with Dynamic Routing Mixture of Experts",
+  "year": 2021,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "c6de643c165d192a76ff3f19",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2105.03036v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2105.03036v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2105.03036",
+  "source_sha256": "b87c281029d4d7e904a0b603f16cc6b88b5df41f60120ae9fb4222cc5d89160c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new router architecture and a new sparsity L1 loss and a mean importance loss for speech recognition.",
+    "motivation": "to improve the diversity of gate values",
+    "key_insight": "A new router architecture",
+    "contributions": "A new router architecture",
+    "methodology": "A new router architecture"
+  }
+}

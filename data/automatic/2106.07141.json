@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2106.07141",
+  "doi": null,
+  "title": "Selection of Source Images Heavily Influences the Effectiveness of Adversarial Attacks",
+  "year": 2021,
+  "venue": "BMVC",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "724862d85d0e5cdd5e435734",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2106.07141v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2106.07141v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2106.07141",
+  "source_sha256": "3506993dd22ca07deff5a5a54df2904d3cde2a4fd1e0e2435c3662dedbe2fec8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A solution for their vulnerability against adversarial examples",
+    "motivation": "to evaluate the robustness of images used to create adversarial examples"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1910.01355",
+  "doi": "10.1109/tc.2020.2994391",
+  "title": "SAFA: a Semi-Asynchronous Protocol for Fast Federated Learning with Low Overhead",
+  "year": 2021,
+  "venue": "IEEE Transactions on Computers",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "e8b127ec277083ef11dd9c70",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/1910.01355v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1910.01355v4",
+  "source_provider": "arxiv",
+  "source_identifier": "1910.01355",
+  "source_sha256": "2bbc2d2c07031a3ca6d6b3fef426298fdc9589c72a3aa0e54655f73ce78a528d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the efficiency of federated learning"
+  }
+}

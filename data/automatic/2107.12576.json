@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2107.12576",
+  "doi": "10.1109/tkde.2022.3151829",
+  "title": "CCGL: Contrastive Cascade Graph Learning",
+  "year": 2022,
+  "venue": "IEEE Transactions on Knowledge and Data Engineering",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "graph-learning",
+    "transferability-estimation"
+  ],
+  "paper_id": "675df0e41f3e01723e44da9e",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2107.12576v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2107.12576v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2107.12576",
+  "source_sha256": "1b345eaa7282294b32a4f4b07f05f1f5394ec4e7e3fdee50ea5a9706058cffa3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Contrastive Cascade Graph Learning",
+    "research_question": "Contrastive Cascade Graph Learning",
+    "motivation": "to improve information cascade modeling",
+    "novelty": "Contrastive Cascade Graph Learning",
+    "conclusion": "Contrastive Cascade Graph Learning",
+    "research_gap": "Contrastive Cascade Graph Learning",
+    "key_insight": "Contrastive Cascade Graph Learning",
+    "contributions": "Contrastive Cascade Graph Learning",
+    "methodology": "Contrastive Cascade Graph Learning",
+    "key_findings": "Contrastive Cascade Graph Learning"
+  }
+}

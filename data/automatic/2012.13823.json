@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2012.13823",
+  "doi": null,
+  "title": "Skeleton-DML: Deep Metric Learning for Skeleton-Based One-Shot Action Recognition",
+  "year": 2022,
+  "venue": "WACV",
+  "ccf": null,
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "metric-learning"
+  ],
+  "paper_id": "81cf0c26f6bab934c3e867df",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2012.13823v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2012.13823v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2012.13823",
+  "source_sha256": "c040b4eea7ce8bc87bd109577ee8c87753e47fd2e4c8ebae7fdc87572447f1b8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "One-shot action recognition"
+  }
+}

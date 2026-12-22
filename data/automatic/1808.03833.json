@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1808.03833",
+  "doi": "10.1007/s11263-019-01188-y",
+  "title": "Self-Supervised Model Adaptation for Multimodal Semantic Segmentation",
+  "year": 2019,
+  "venue": "International Journal of Computer Vision",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "c22dd0058cd43be2b884acea",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/1808.03833v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1808.03833v3",
+  "source_provider": "arxiv",
+  "source_identifier": "1808.03833",
+  "source_sha256": "0d056b302cc7725de602fe9dd4509c50093e14089235705fec71799b22769ebd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn to reliably perceive and understand the scene",
+    "key_insight": "mutimodal semantic segmentation framework",
+    "methodology": "A mutimodal semantic segmentation framework"
+  }
+}

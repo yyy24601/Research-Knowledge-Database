@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2203.16080",
+  "doi": null,
+  "title": "Asymmetric Proxy Loss for Multi-View Acoustic Word Embeddings",
+  "year": 2022,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "metric-learning"
+  ],
+  "paper_id": "4681d9d785c82c7652cfb2c6",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2203.16080v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2203.16080v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2203.16080",
+  "source_sha256": "58d4e05d6b9af5ddae7d324e45e1277d3e0c561737ec61d48625c232d8025663",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose asymmetric-proxy loss for deep metric learning by combining different parts of loss functions asymmetrically while keeping their merits."
+  }
+}

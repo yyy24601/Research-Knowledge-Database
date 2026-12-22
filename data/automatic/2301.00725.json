@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2301.00725",
+  "doi": "10.1109/tpami.2022.3226866",
+  "title": "Learning Invariance from Generated Variance for Unsupervised Person Re-identification",
+  "year": 2023,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "fcde928f006ae63af0df0a45",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2301.00725v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2301.00725v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2301.00725",
+  "source_sha256": "d0007f6d236c305130611c7782bfcd2c2820c2d69d1b065bcde1db253e1f968f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A generative adversarial network that is targeted to generate augmented views for contrastive learning",
+    "motivation": "To replace traditional data augmentation with a generative adversarial network",
+    "research_gap": "A generative adversarial network",
+    "key_insight": "GAN-based augmentation of a person image",
+    "contributions": "GAN-based augmentation of a person image"
+  }
+}

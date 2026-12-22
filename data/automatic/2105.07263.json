@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2105.07263",
+  "doi": null,
+  "title": "A Deep Metric Learning Approach to Account Linking",
+  "year": 2021,
+  "venue": "NAACL",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "metric-learning"
+  ],
+  "paper_id": "8eca2627834886bf591c5582",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2105.07263v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2105.07263v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2105.07263",
+  "source_sha256": "58d18207c2185fb6701d62597345ee3d456c1619a9b61ae2f9f84789beeb512f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel embedding framework for linking social media accounts belonging to the same author.",
+    "research_problem": "A method for linking social media accounts belonging to the same author",
+    "motivation": "to learn a new embedding framework",
+    "conclusion": "A novel embedding framework modeled after established recognition benchmarks in other domains",
+    "key_insight": "A method for linking social media accounts that belong to the same author",
+    "contributions": "A novel learning framework",
+    "methodology": "A novel evaluation framework",
+    "key_findings": "A novel embedding framework modeled after established recognition benchmarks in other domains"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2009.04091",
+  "doi": null,
+  "title": "Deep Metric Learning Meets Deep Clustering: An Novel Unsupervised Approach for Feature Embedding",
+  "year": 2020,
+  "venue": "BMVC",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "metric-learning"
+  ],
+  "paper_id": "c9f826304bc3f001f9df8ee1",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2009.04091v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2009.04091v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2009.04091",
+  "source_sha256": "57170e4525228e754b6a8bbf6f47785d47c807b5ee52daddb1252bb54214f8dd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new unsupervised metric loss method for unsupervised deep distance measurement learning.",
+    "research_problem": "A novel unsupervised metric loss",
+    "research_question": "A novel unsupervised metric loss",
+    "motivation": "A novel unsupervised metric loss",
+    "research_gap": "A novel unsupervised metric loss",
+    "key_insight": "A novel unsupervised metric loss",
+    "contributions": "A novel unsupervised metric loss",
+    "methodology": "A novel unsupervised metric loss"
+  }
+}
