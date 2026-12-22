@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1016/j.neunet.2018.07.013",
+  "title": "Born to Learn: the Inspiration, Progress, and Future of Evolved Plastic Artificial Neural Networks",
+  "year": 2018,
+  "venue": "Neural Networks",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3baee7e84322ef19df12eef4",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://www.semanticscholar.org/paper/ac3b0a08163a0fdd7c43f37502d02411eae0abc0",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/ac3b0a08163a0fdd7c43f37502d02411eae0abc0",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "ac3b0a08163a0fdd7c43f37502d02411eae0abc0",
+  "source_sha256": "384bca47a5ff6a254e8c9debb433b47aa074f05fe71531520db677debebab4ca",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Evolved Plastic Artificial Neural Networks (EPANNs) are a new field in artificial neural networks.",
+    "research_problem": "Evolved Plastic Artificial Neural Networks",
+    "research_question": "Evolved Plastic Artificial Neural Networks",
+    "motivation": "to breed plastic neural networks",
+    "novelty": "Evolved Plastic Artificial Neural Networks",
+    "conclusion": "Evolved Plastic Artificial Neural Networks (EPANNs) are set the conditions for radically new approaches and results.",
+    "key_insight": "Evolved Plastic Artificial Neural Networks",
+    "contributions": "Evolved Plastic Artificial Neural Networks",
+    "methodology": "Evolved Plastic Artificial Neural Networks",
+    "key_findings": "Evolved Plastic Artificial Neural Networks"
+  }
+}

@@ -2,7 +2,7 @@
 
 Machine candidates are not reviewed. Missing fields are unknown.
 
-Distinct cards: 15340; focus-topic candidates: 10597; intersection candidates: 637; minimum screening fields: 1653.
+Distinct cards: 15342; focus-topic candidates: 10599; intersection candidates: 637; minimum screening fields: 1653.
 
 [Detailed progress and field coverage](data/progress.json)
 
@@ -15312,6 +15312,7 @@ Distinct cards: 15340; focus-topic candidates: 10597; intersection candidates: 6
 | Prototype-Guided Cross-Modal Contextualization for Few-Shot Class-Incremental Learning * | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://www.semanticscholar.org/paper/f53875da3dec469f13576672f7c0ce1434810989) |
 | Stable Distillation: Regularizing Continued Pre-Training for Low-Resource Automatic Speech Recognition | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://openalex.org/W4392904753) |
 | AutoCode: Automatically Generated Collaborative Discrete Codes for Enhanced CTR Prediction | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://doi.org/10.1145/3872885) |
+| Bridging Inter-Task Gap of Continual Self-Supervised Learning With External Data | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://www.semanticscholar.org/paper/486785c049e95f24a0dcba14680c0bc52dca5fb8) |
 | Temporal prototype-guided dynamic memory network for multi-step traffic flow forecasting | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://doi.org/10.1177/09544070261509784) |
 | Class-Wise Prototype-Based Analytical Radial Mapping for Explainable Classification | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://openalex.org/W7242328947) |
 | S4Net: Spectral-Spatial Simple Siamese Network for Few-Shot Oil Spill Detection using Hyperspectral Images | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://doi.org/10.62527/joiv.10.6.4740) |
@@ -15320,6 +15321,7 @@ Distinct cards: 15340; focus-topic candidates: 10597; intersection candidates: 6
 | Prototype Learning with Concept Bottleneck Models for Interpretable Insurance Fraud Detection | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://doi.org/10.21203/rs.3.rs-11618494/v1) |
 | An Incremental Class-Learning Approach with Acoustic Novelty Detection for Acoustic Event Recognition | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://doi.org/10.3390/s21196622) |
 | Mac-net: a multi-scale attention and cosine prototype network for few-shot incremental fault diagnosis of rotating machinery | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://openalex.org/W7250135737) |
+| Born to Learn: the Inspiration, Progress, and Future of Evolved Plastic Artificial Neural Networks | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://www.semanticscholar.org/paper/ac3b0a08163a0fdd7c43f37502d02411eae0abc0) |
 | Intelligent monitoring and early warning of crop diseases and pests based on sensing technologies and field applications: A review | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://openalex.org/W7250258700) |
 | Continual Federated Learning Based on Knowledge Distillation | abstract | machine_candidate_unreviewed | 11 | [Abstract](https://doi.org/10.24963/ijcai.2022/303) |
 | A Minimalistic Unified Framework for Incremental Learning across Image Restoration Tasks | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://www.semanticscholar.org/paper/c969ab91165c4d7d9178408ac8689b103cc1e7ce) |

@@ -3,9 +3,9 @@
   "doi": null,
   "title": "When Does Continual Learning Require Learning",
   "year": 2026,
-  "venue": "arXiv",
-  "ccf": null,
-  "icore": null,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
   "topics": [
     "CLRD",
     "RRL",
@@ -13,7 +13,7 @@
     "meta-learning"
   ],
   "paper_id": "2a5ec6d81601a5d9720a26e9",
-  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
   "source_url": "https://arxiv.org/abs/2607.07847v1",
   "locator": "Abstract",
   "scope": "abstract",

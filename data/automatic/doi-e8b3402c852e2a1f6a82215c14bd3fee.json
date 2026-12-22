@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tcsvt.2025.3626544",
+  "title": "Bridging Inter-Task Gap of Continual Self-Supervised Learning With External Data",
+  "year": 2026,
+  "venue": "IEEE Transactions on Circuits and Systems for Video Technology",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ded210c742cda6aa606cde3d",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://www.semanticscholar.org/paper/486785c049e95f24a0dcba14680c0bc52dca5fb8",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/486785c049e95f24a0dcba14680c0bc52dca5fb8",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "486785c049e95f24a0dcba14680c0bc52dca5fb8",
+  "source_sha256": "1cf48119b033828e6e635e9ba52048128d553647d3f772f42537598bcce84162",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to bridge the inter-task gap of continuous learning",
+    "key_insight": "Bridges the inter-task Gap of CCSSL",
+    "contributions": "Bridges the inter-task Gap of CCSSL"
+  }
+}
