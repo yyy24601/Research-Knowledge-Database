@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2509.08454",
+  "doi": null,
+  "title": "Behind the Scenes: Mechanistic Interpretability of LoRA-adapted Whisper for Speech Emotion Recognition",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "4cae635efb1adc1e2840dd4b",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2509.08454v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.08454v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.08454",
+  "source_sha256": "238be121e09930897a87ebadf9706a94429de1152c09deae88967476189787aa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We conduct the first systematic mechanistic interpretability study of Low-Rank Adaptation within the Whisper encoder for speech emotion recognition.",
+    "motivation": "to understand the mechanisms of Low-Rank Adaptation",
+    "contributions": "Mechanistic interpretability study of Low-Rank Adaptation"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2602.14322",
+  "doi": null,
+  "title": "Conformal Signal Temporal Logic for Robust Reinforcement Learning Control: A Case Study",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "reinforcement-learning",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "55aee06b1658e1c12f28e05c",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2602.14322v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.14322v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.14322",
+  "source_sha256": "7837e3c33a667581ef64638ffe34915344efeeaa5b29064f15ae72980bb39d86",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a conformal STL shield that improves the safety and robustness of reinforcement learning control in aerospace applications.",
+    "research_problem": "A conformal STL shield that filters the RL agent's actions",
+    "motivation": "A formal specification monitoring and data driven RL control",
+    "novelty": "A conformal STL shield that filters the RL agent's actions",
+    "contributions": "A conformal STL shield that filters the RL agent's actions",
+    "methodology": "A conformal STL shield",
+    "key_findings": "Conformal STL shield preserves STL satisfaction while maintaining near baseline performance and provides stronger robustness guarantees than the classical STL shield"
+  }
+}

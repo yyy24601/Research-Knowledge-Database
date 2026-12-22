@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2603.19994",
+  "doi": null,
+  "title": "Evaluating Test-Time Adaptation For Facial Expression Recognition Under Natural Cross-Dataset Distribution Shifts",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "473b187a5f21878fa7213d17",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2603.19994v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.19994v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.19994",
+  "source_sha256": "6112cbacce567470c35fe67eb7a14d0b501062519a9d6df6f67e6c5bcb489eaf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We evaluate the effectiveness of TTA methods for FER under natural domain shifts.",
+    "research_problem": "Achieving Test-Time Adaptation for Deep Learning under Natural Domain Shifts",
+    "research_question": "A cross-dataset analysis of TTA methods for FER under natural domain shifts",
+    "motivation": "to evaluate the effectiveness of TTA methods for FER under natural domain shifts",
+    "novelty": "TTA can boost FER performance under natural domain shifts by up to 11.34%",
+    "research_gap": "A cross-dataset analysis of TTA methods for FER under natural domain shifts",
+    "contributions": "TTA can boost FER performance under natural domain shifts",
+    "key_findings": "TTA can boost FER performance under natural domain shifts by up to 11.34%"
+  }
+}

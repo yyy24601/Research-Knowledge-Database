@@ -1,0 +1,38 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1145/3862632",
+  "title": "CJMI: CLIP Visual Feature Refinement and Domain Alignment for Unsupervised Domain Adaptation in FER",
+  "year": 2026,
+  "venue": "ACM Transactions on Multimedia Computing Communications and Applications",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "distribution-alignment",
+    "domain-adaptation"
+  ],
+  "paper_id": "4e3801a9af818979bc8b794c",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://doi.org/10.1145/3862632",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1145/3862632",
+  "source_provider": "crossref",
+  "source_identifier": "10.1145/3862632",
+  "source_sha256": "39e8e7a54675aeda5d1c7c021cd09ccfc8b9bb3ae9e2bd64e7001671688e0212",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a feature extractor for cross-domain Facial Expression Recognition (CDFER) that can learn expression-related features without additional facial priors.",
+    "research_problem": "A feature extractor for cross-domain Facial Expression Recognition",
+    "research_question": "A feature extractor for cross-domain Facial Expression Recognition",
+    "motivation": "to learn expression-related features",
+    "novelty": "A feature extractor with a frozen CLIP encoder, a FER backbone, and a feature refiner",
+    "key_insight": "A feature extractor for cross-domain Facial Expression Recognition",
+    "contributions": "A feature extractor for cross-domain Facial Expression Recognition",
+    "key_findings": "A feature extractor with a frozen CLIP encoder, a FER backbone, and a feature refiner"
+  }
+}

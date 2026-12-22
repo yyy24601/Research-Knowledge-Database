@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2603.26088",
+  "doi": null,
+  "title": "Learnable Instance Attention Filtering for Adaptive Detector Distillation",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "52d2e2fa513722514af77ab7",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2603.26088v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.26088v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.26088",
+  "source_sha256": "81b9f5d1aedd382fcafacea5b76a897b650b17bf976206d69bc852128de7424c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Learning learnable instance selectors to improve learning state and performance in deep vision models",
+    "research_problem": "Learning Instance Attention Filtering for Adaptive Detector Distillation",
+    "research_question": "Learning Instance Attention Filtering for Adaptive Detector Distillation",
+    "motivation": "to improve the performance of deep vision models",
+    "novelty": "Learning Instance Attention Filtering for Adaptive Detector Distillation",
+    "research_gap": "heuristic or teacher-driven",
+    "key_insight": "Learning Instance Attention Filtering for Adaptive Detector Distillation",
+    "contributions": "Learning Instance Attention Filtering for Adaptive Detector Distillation",
+    "methodology": "Learning Instance Attention Filtering for Adaptive Detector Distillation",
+    "key_findings": "Learning Instance Attention Filtering for Adaptive Detector Distillation"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2606.09886",
+  "doi": null,
+  "title": "SHAPE: Coalition-Aware Expert Pruning for Sparse Mixture-of-Experts LLMs",
+  "year": 2026,
+  "venue": "IJCNN",
+  "ccf": "C",
+  "icore": "B",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "50b67edcbb6ecda2c24aa4a4",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2606.09886v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.09886v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.09886",
+  "source_sha256": "9a0ebcb99a58ceca5ed1fcd2dde53bd81ec53e6b4c78727c577520179dd07242",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a task-driven pruning framework that explicitly models emphintra-layer expert cooperation.",
+    "conclusion": "We propose textbfSHAPE, a task-driven pruning framework that explicitly models emphintra-layer expert cooperation",
+    "methodology": "Task-driven pruning framework"
+  }
+}

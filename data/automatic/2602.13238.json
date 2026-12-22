@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.13238",
+  "doi": null,
+  "title": "Securing SIM-Assisted Wireless Networks via Quantum Reinforcement Learning",
+  "year": 2026,
+  "venue": "IEEE Transactions on Communications",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "5135109697caa2b6102e337f",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2602.13238v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.13238v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.13238",
+  "source_sha256": "21a41abc2fc175fbb7935165219d8948e1c3c39f2fedfa8a346bb405d7d759d9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A hybrid quantum proximal policy optimization framework for SIM-assisted secure communications",
+    "motivation": "to optimize transmission power allocation and phase shifts",
+    "key_insight": "quantum proximal policy optimization",
+    "contributions": "A hybrid quantum proximal policy optimization framework for SIM-assisted secure wireless communications",
+    "methodology": "A hybrid quantum proximal policy optimization framework for SIM-assisted secure communications"
+  }
+}

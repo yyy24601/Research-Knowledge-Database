@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2603.03848",
+  "doi": null,
+  "title": "Dual-Interaction-Aware Cooperative Control Strategy for Alleviating Mixed Traffic Congestion",
+  "year": 2026,
+  "venue": "IEEE Transactions on Intelligent Transportation Systems",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "4c2cd18d5825af5338d3a1ed",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2603.03848v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.03848v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.03848",
+  "source_sha256": "41fd3e200b5adb3c78fd671f125ee4df703bf5c056b4420f9e3d1d85be33ef9b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Dual-Interaction-Aware Cooperative Control strategy for Connected and Automated Vehicles in Mixed Traffic Bottleneck scenarios.",
+    "research_problem": "Dual-Interaction-Aware Cooperative Control",
+    "research_question": "A Dual-Interaction-Aware Cooperative Control strategy for Connected and Automated Vehicles in Mixed Traffic Bottleneck scenarios",
+    "motivation": "A Dual-Interaction-Aware Cooperative Control Strategy",
+    "conclusion": "A Dual-Interaction-Aware Cooperative Control strategy for Connected and Automated Vehicles in Mixed Traffic Bottleneck scenarios.",
+    "key_insight": "Dual-Interaction-Aware Cooperative Control",
+    "methodology": "A Dual-Interaction-Aware Cooperative Control strategy"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2501.16098",
+  "doi": "10.1109/icassp55912.2026.11463052",
+  "title": "Meta-Offline and Distributional Multi-Agent RL for Risk-Aware Decision-Making",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "4425858b0a82ae044c1e1089",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2501.16098v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.16098v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.16098",
+  "source_sha256": "d1d7d3b92b0e1b787e0555eda6fa54d2ab452ba1c8cf661090aa18472e20edb3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose meta-conservative quantile regression (M-CQR) for risk-aware decision-making under dynamic topologies and uncertain channels.",
+    "research_problem": "meta-conservative quantile regression",
+    "research_question": "meta-conservative quantile regression",
+    "novelty": "meta-conservative quantile regression",
+    "key_insight": "meta-conservative quantile regression",
+    "contributions": "meta-conservative quantile regression",
+    "methodology": "meta-conservative quantile regression",
+    "key_findings": "meta-conservative quantile regression"
+  }
+}

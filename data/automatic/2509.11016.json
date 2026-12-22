@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2509.11016",
+  "doi": null,
+  "title": "Deep Reinforcement Learning-Assisted Component Auto-Configuration of Differential Evolution Algorithm for Constrained Optimization: A Foundation Model",
+  "year": 2026,
+  "venue": "IEEE Transactions on Evolutionary Computation",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "52abd6777a42321a504cd75c",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2509.11016v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.11016v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.11016",
+  "source_sha256": "85f6ce832e7eb6f243c7e0133cc8ff2780a8ff5713dc6742a6d8c94f163aa298",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a framework for automated component configuration in Differential Evolution algorithm to address constrained optimization problems.",
+    "motivation": "to address the challenges of adaptive optimization"
+  }
+}

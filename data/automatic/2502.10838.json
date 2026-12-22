@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2502.10838",
+  "doi": null,
+  "title": "Generalizable speech deepfake detection via meta-learned LoRA",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-generalization",
+    "meta-learning"
+  ],
+  "paper_id": "565246cd5ea338b469ec1c60",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2502.10838v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.10838v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.10838",
+  "source_sha256": "03719f9f8c79124b91b27678ce27a889c41703e4eddb34cb6e1b44cedc059804",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a meta-learning domain generalization approach to detecting speech deepfakes.",
+    "motivation": "To improve the performance of speech deepfakes detection",
+    "key_insight": "Meta-learning domain generalization",
+    "methodology": "Meta-learning domain generalization"
+  }
+}

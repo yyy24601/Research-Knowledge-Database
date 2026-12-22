@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.14536",
+  "doi": "10.1093/bib/bbag481",
+  "title": "engGNN: A Dual-Graph Neural Network for Omics-Based Disease Classification and Feature Selection",
+  "year": 2026,
+  "venue": "Briefings in Bioinformatics",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "4c39a06b7ebcefea9b91d096",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2601.14536v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.14536v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.14536",
+  "source_sha256": "ed2269daccf76f3f86316264ca9dc80ec4f79cca2ae35e4ab5973829bf3853ac",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to integrate prior knowledge",
+    "novelty": "engGNN provides interpretable feature importance scores",
+    "key_findings": "engGNN provides interpretable feature importance scores that facilitate biologically meaningful discoveries"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1145/3872810",
+  "title": "Graph Representation Learning in the Large Model Era: Foundations, Limitations, and Future Directions",
+  "year": 2026,
+  "venue": "ACM Transactions on Knowledge Discovery from Data",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "46d114922b4b77d10a97bacc",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://doi.org/10.1145/3872810",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1145/3872810",
+  "source_provider": "crossref",
+  "source_identifier": "10.1145/3872810",
+  "source_sha256": "603c290507cc667baf036bcba98e87268b711ab94332dc25c9a76b50cbcd7ebd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The nature of graphs",
+    "conclusion": "We re-examine the reach and limits of graph representation learning.",
+    "key_findings": "We re-examine the reach and limits of graph representation learning"
+  }
+}

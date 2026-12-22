@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.14785",
+  "doi": null,
+  "title": "SA-SSL-MOS: Self-supervised Learning MOS Prediction with Spectral Augmentation for Generalized Multi-Rate Speech Assessment",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "4ef02e1b8c7170f43e5996ed",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2602.14785v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.14785v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.14785",
+  "source_sha256": "51652333b6cd09b4a8b0d2ad995d340fab1a872716c8dd7a455a8983de8c1040",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A spectrogram-augmented SSL model for speech quality assessment with varying sampling frequency (16-48 kHz) is proposed.",
+    "contributions": "Spectrogram-augmented SSL model for multi-rate speech quality assessment"
+  }
+}

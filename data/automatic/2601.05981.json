@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2601.05981",
+  "doi": null,
+  "title": "Adaptive Conditional Contrast-Agnostic Deformable Image Registration with Uncertainty Estimation",
+  "year": 2026,
+  "venue": "IEEE Transactions on Medical Imaging",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "representation-learning",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "56afe5a266c23b9361181ee4",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2601.05981v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.05981v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.05981",
+  "source_sha256": "cb2491b2791ddd66c5549092dc0441992fd4378e58fa1bd8a249d48ef87a0387",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel conditional contrast-agnostic deformable image registration framework",
+    "research_question": "A novel conditional contrast-agnostic deformable image registration framework",
+    "motivation": "to improve the trustworthiness and reliability of AC-CAR",
+    "research_gap": "A novel conditional contrast-agnostic deformable image registration framework",
+    "key_insight": "A adaptive conditional contrast-agnostic deformable image registration framework",
+    "contributions": "A novel conditional contrast-agnostic deformable image registration framework"
+  }
+}

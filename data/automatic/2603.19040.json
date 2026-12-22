@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2603.19040",
+  "doi": "10.1109/icassp55912.2026.11463544",
+  "title": "When Differential Privacy Meets Wireless Federated Learning: An Improved Analysis for Privacy and Convergence",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "556661a3103a0117123fb123",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2603.19040v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.19040v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.19040",
+  "source_sha256": "61b45128c6ef9930d30f9500ff2f67ed04ae8de0274a45fec5ec1fb5b322cf69",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Privacy and convergence for DPWFL",
+    "research_question": "Privacy and convergence for DPWFL",
+    "motivation": "to provide empirical evidence for privacy loss",
+    "novelty": "Privacy and convergence for DPWFL",
+    "conclusion": "Privacy and convergence for DPWFL",
+    "key_insight": "Differentially private wireless federated learning",
+    "contributions": "A comprehensive analysis of privacy and convergence for DPWFL"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.14051",
+  "doi": null,
+  "title": "Decentralized Federated Learning With Energy Harvesting Devices",
+  "year": 2026,
+  "venue": "IEEE Transactions on Wireless Communications",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "48e2306dc75c71e02e612f81",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2602.14051v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.14051v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.14051",
+  "source_sha256": "61a58b1d32694059979c8f92488160e87a9a7a495a307c7709bc675da40e8867",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "methodology": "A fully decentralized policy iteration algorithm"
+  }
+}

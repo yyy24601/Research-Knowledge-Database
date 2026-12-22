@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.08189",
+  "doi": null,
+  "title": "ForgetMark: Stealthy Fingerprint Embedding via Targeted Unlearning in Language Models",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "4d63adeab5c0c5d3e3286e66",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2601.08189v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.08189v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.08189",
+  "source_sha256": "84ea714f0afbb676aac9db6787773dabd586f16a242cc289cad2b1f2c233daef",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "textscForgetMark is a stealthy fingerprinting framework that encodes provenance via targeted unlearning."
+  }
+}
