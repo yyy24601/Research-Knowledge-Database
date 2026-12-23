@@ -34,8 +34,8 @@
     },
     "crossref": {
       "failures": 0,
-      "next_allowed": 1798062052.4293234,
-      "last_result": "ok"
+      "next_allowed": 1798062397.056288,
+      "last_result": "404"
     },
     "openalex": {
       "failures": 0,
@@ -43,5 +43,5 @@
       "last_result": "ok"
     }
   },
-  "elapsed_seconds": 41.4
+  "elapsed_seconds": 40.9
 }
