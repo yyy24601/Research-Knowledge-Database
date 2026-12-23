@@ -15131,7 +15131,7 @@ Distinct cards: 15581; focus-topic candidates: 10618; intersection candidates: 6
 | Task-State-Free Class-Incremental Learning via Structured Core Evolution | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2612.22287v1) |
 | Robustifying Neural Policies for Planetary Landing through Population-Based Adversarial Reinforcement Learning | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2612.22440v1) |
 | Spotlight-WAM: Interaction Grounding for Few-Shot Robot Manipulation | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2612.22905v1) |
-| Where Does Forgetting Live in Actor-Critic? Component-Wise Diagnosis and Targeted Protection in Continual Reinforcement Learning | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2612.22921v1) |
+| Where Does Forgetting Live in Actor-Critic? Component-Wise Diagnosis and Targeted Protection in Continual Reinforcement Learning | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2612.22921v2) |
 | CEDA: Cross-Exit Disentanglement and Prototype Anchoring for Unsupervised Cross-Domain Euphemism Detection | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2612.24561v1) |
 | SCProtoNet: Spatial and Channel Reconstruction Prototype Network for Real Time instance Segmentation | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2612.24633v1) |
 | PPOC-LL: Prototype Learning-based Progressive Offset Correction for Landmark Localization in Medical Images | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2612.25765v1) |
