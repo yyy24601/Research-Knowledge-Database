@@ -1,6 +1,6 @@
 {
   "arxiv_id": "2604.06958",
-  "doi": null,
+  "doi": "10.1109/radarconf2663773.2026.11675368",
   "title": "ELC: Evidential Lifelong Classifier for Uncertainty Aware Radar Pulse Classification",
   "year": 2026,
   "venue": "IEEE Radar Conference (RadarConf'26)",
@@ -10,8 +10,8 @@
     "CLRD",
     "uncertainty"
   ],
-  "paper_id": "96e7183c1b019e91a06a73c3",
-  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "paper_id": "2043cf00f0f6356938ca2b96",
+  "source_catalog_revision": "8f298e89cebce9a88bb36ea4efea76add513ffbe",
   "source_url": "https://arxiv.org/abs/2604.06958v1",
   "locator": "Abstract",
   "scope": "abstract",
