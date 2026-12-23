@@ -2,7 +2,7 @@
 
 Machine candidates are not reviewed. Missing fields are unknown.
 
-Distinct cards: 15581; focus-topic candidates: 10618; intersection candidates: 638; minimum screening fields: 1656.
+Distinct cards: 15582; focus-topic candidates: 10619; intersection candidates: 638; minimum screening fields: 1656.
 
 [Detailed progress and field coverage](data/progress.json)
 
@@ -15167,6 +15167,7 @@ Distinct cards: 15581; focus-topic candidates: 10618; intersection candidates: 6
 | Weight Averaging: A Simple Yet Effective Method to Overcome Catastrophic Forgetting in Automatic Speech Recognition | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://www.semanticscholar.org/paper/1d8eea2fc219561712af1a2bfe0e7d68844f77de) |
 | ParaWash: Parallel Multi-Buffer Washing Optimization for Multi-Port Fully Programmable Valve Array Biochips | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://doi.org/10.1145/3874840) |
 | Understanding Textual Capability Degradation in Speech LLMS via Parameter Importance Analysis | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://openalex.org/W7155042684) |
+| ArMA: Mitigating Catastrophic Forgetting using Attention-Regularized Model Averaging in Continual Fine-tuning Large Language Models | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://www.semanticscholar.org/paper/3635f982858098ce0aa94e15a6135d9c56dcf731) |
 | Kidney involvement in catastrophic antiphospholipid syndrome: the importance of phenotyping and its implications for clinical management | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://doi.org/10.1093/ckj/sfag412) |
 | Data and code reproducibility package for Few-shot retinal disease diagnosis from OCTA projections: foundation-model embeddings versus hand-crafted features | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://openalex.org/W7226983226) |
 | Generalized few-shot working-condition recognition of sucker-rod pumps from dynamometer cards via dual-representation reconstruction | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://doi.org/10.1088/1361-6501/aecfa1) |

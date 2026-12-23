@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tai.2025.3630623",
+  "title": "ArMA: Mitigating Catastrophic Forgetting using Attention-Regularized Model Averaging in Continual Fine-tuning Large Language Models",
+  "year": 2026,
+  "venue": "IEEE Transactions on Artificial Intelligence",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model",
+    "regularization"
+  ],
+  "paper_id": "03fdaca6a94242b91d043865",
+  "source_catalog_revision": "8f298e89cebce9a88bb36ea4efea76add513ffbe",
+  "source_url": "https://www.semanticscholar.org/paper/3635f982858098ce0aa94e15a6135d9c56dcf731",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/3635f982858098ce0aa94e15a6135d9c56dcf731",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "3635f982858098ce0aa94e15a6135d9c56dcf731",
+  "source_sha256": "524dc6b5d38374705a4cb200cc010641cb47607cb387e2d18d387feeecb315fe",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Attention regularization is a novel approach to model averaging in the CF of large language models.",
+    "motivation": "Attention regularization to balance the general capabilities of LLMs",
+    "key_insight": "Attention-regularized model averaging"
+  }
+}
