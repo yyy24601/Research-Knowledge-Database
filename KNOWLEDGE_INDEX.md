@@ -2,7 +2,7 @@
 
 Machine candidates are not reviewed. Missing fields are unknown.
 
-Distinct cards: 15566; focus-topic candidates: 10603; intersection candidates: 637; minimum screening fields: 1655.
+Distinct cards: 15567; focus-topic candidates: 10604; intersection candidates: 637; minimum screening fields: 1655.
 
 [Detailed progress and field coverage](data/progress.json)
 
@@ -5746,6 +5746,7 @@ Distinct cards: 15566; focus-topic candidates: 10603; intersection candidates: 6
 | Machine Learning Applications in Medical Prognostics: A Comprehensive Review | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://arxiv.org/abs/2408.02344v1) |
 | A Few-Shot Approach for Relation Extraction Domain Adaptation using Large Language Models | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://arxiv.org/abs/2408.02377v1) |
 | Beyond Orthography: Automatic Recovery of Short Vowels and Dialectal Sounds in Arabic | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://arxiv.org/abs/2408.02430v1) |
+| BioMamba: Domain-Adaptive Biomedical Language Models | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2408.02600v3) |
 | Distribution-Level Memory Recall for Continual Learning: Preserving Knowledge and Avoiding Confusion | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2408.02695v1) |
 | Multistain Pretraining for Slide Representation Learning in Pathology | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2408.02859v1) |
 | The Need for a Big World Simulator: A Scientific Challenge for Continual Learning | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://arxiv.org/abs/2408.02930v1) |

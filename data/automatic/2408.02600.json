@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2408.02600",
+  "doi": "10.34133/hds.0454",
+  "title": "BioMamba: Domain-Adaptive Biomedical Language Models",
+  "year": 2026,
+  "venue": "Health Data Science",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "6ffdf77c7db1f5dace803991",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2408.02600v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.02600v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.02600",
+  "source_sha256": "306ba84554f176dbb89fd559e2f072184f54e233833da222618b8f6ce6c7e8d8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "BioMamba is a family of biomedical Mamba2 models that improves biomedical literature and clinical text while preserving general-language-modeling fluency.",
+    "motivation": "BioMamba is a family of biomedical Mamba2 models",
+    "novelty": "BioMamba combines domain-adaptive pretraining with open-weight checkpoints to improve biomedical language models.",
+    "key_findings": "BioMamba combines domain-adaptive pretraining with open-weight checkpoints to improve biomedical language models."
+  }
+}
