@@ -18,6 +18,7 @@
   "source_revision": "8f298e89cebce9a88bb36ea4efea76add513ffbe",
   "counts": {
     "crossref_requests": 20,
+    "crossref_http_404": 3,
     "returned": 0
   },
   "provider_state": {
@@ -33,8 +34,8 @@
     },
     "crossref": {
       "failures": 0,
-      "next_allowed": 1798063920.943832,
-      "last_result": "ok"
+      "next_allowed": 1798064265.6909611,
+      "last_result": "404"
     },
     "openalex": {
       "failures": 0,
@@ -42,5 +43,5 @@
       "last_result": "ok"
     }
   },
-  "elapsed_seconds": 41.7
+  "elapsed_seconds": 41.1
 }
