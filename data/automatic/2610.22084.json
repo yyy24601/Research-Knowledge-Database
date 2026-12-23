@@ -1,6 +1,6 @@
 {
   "arxiv_id": "2610.22084",
-  "doi": null,
+  "doi": "10.5220/0015198100004979",
   "title": "Learning Changes the World and Then What Was Learned has Changed: Training and Deploying Neural Networks in the Control Loop",
   "year": 2026,
   "venue": "Proceedings of the 23rd International Conference on Informatics in Control, Automation and Robotics",
@@ -9,8 +9,8 @@
   "topics": [
     "CLRD"
   ],
-  "paper_id": "7048ec19d192db28b347a808",
-  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "paper_id": "77164c66fd1b29fba72fb08a",
+  "source_catalog_revision": "8f298e89cebce9a88bb36ea4efea76add513ffbe",
   "source_url": "https://arxiv.org/abs/2610.22084v1",
   "locator": "Abstract",
   "scope": "abstract",

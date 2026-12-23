@@ -12924,7 +12924,7 @@ Distinct cards: 15581; focus-topic candidates: 10618; intersection candidates: 6
 | $E^3$-Agent: An Executable and Evolving Agent for Resource Management of Edge Generative Inference | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://arxiv.org/abs/2605.27428v1) |
 | Tackling Multimodal Learning Challenges with Mixture-of-Expert: A Survey | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2605.27431v2) |
 | Energy-Structured Low-Rank Adaptation for Continual Learning | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/2605.27482v2) |
-| The Future of Facts: Tracing the Factual Generation-Verification Gap | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2605.27564v1) |
+| The Future of Facts: Tracing the Factual Generation-Verification Gap | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2605.27564v2) |
 | Gradient Transformer: Learning to Generate Updates for LLMs | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2605.27591v1) |
 | NUCLEUS-MoE: Unified Model of Pool Boiling for Liquid Cooling | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2605.27722v1) |
 | PEAM: Parametric Embodied Agent Memory through Contrastive Internalization of Experience in Minecraft | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://arxiv.org/abs/2605.27762v2) |
