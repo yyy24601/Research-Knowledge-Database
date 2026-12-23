@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2612.34186",
+  "doi": null,
+  "title": "FedDAP+: Reliability-Aware Domain-Specific Prototype Learning for Federated Learning",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "federated-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "1040eed2c5e12321492df760",
+  "source_catalog_revision": "8f298e89cebce9a88bb36ea4efea76add513ffbe",
+  "source_url": "https://arxiv.org/abs/2612.34186v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.34186v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.34186",
+  "source_sha256": "f4eb3dd092bc9da8f4126074fb7f08224ee0c98911cdb93c0a010a30ab8705b9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel framework for federated learning that combines domain-specific prototypes with a classifier calibration that corrects the biases of local classifiers and aligns decision boundaries across clients.",
+    "research_question": "We propose FedDAP+, which consists of two complementary components.",
+    "motivation": "to improve model performance",
+    "novelty": "We propose FedDAP+, which consists of two complementary components.",
+    "conclusion": "We propose FedDAP+, which consists of two complementary components.",
+    "key_findings": "We propose FedDAP+, which consists of two complementary components."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1093/ajrccm/aamag162.1479",
+  "title": "B52-39 When Treating Pulmonary Embolism Turns Catastrophic: A Case of Cardiac Tamponade Following Implantable Cardioverter-Defibrillator Placement Triggered by Anticoagulation for Pulmonary Embolism",
+  "year": 2026,
+  "venue": "American Journal of Respiratory and Critical Care Medicine",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "97f5718f837d1195a6a24873",
+  "source_catalog_revision": "8f298e89cebce9a88bb36ea4efea76add513ffbe",
+  "source_url": "https://doi.org/10.1093/ajrccm/aamag162.1479",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1093/ajrccm/aamag162.1479",
+  "source_provider": "crossref",
+  "source_identifier": "10.1093/ajrccm/aamag162.1479",
+  "source_sha256": "c39b03587abfb817ab5c886ddb06144e5de515ea94a42747bd041d56723b0700",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Hemorrhagic cardiac tamponade after Enoxaparin therapy for pulmonary embolism in a patient with implantable cardioverter-defibrillator placement.",
+    "novelty": "Enoxaparin therapy for pulmonary embolism",
+    "key_insight": "Enoxaparin therapy for pulmonary embolism",
+    "key_findings": "Hemorrhagic cardiac tamponade complicated by pulmonary embolism following Enoxaparin therapy"
+  }
+}

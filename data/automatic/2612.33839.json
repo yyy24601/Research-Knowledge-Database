@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2612.33839",
+  "doi": null,
+  "title": "Barycentric Prototype Learning for Multilingual EEG Speech Decoding",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "0639388952879cd08ca981a4",
+  "source_catalog_revision": "8f298e89cebce9a88bb36ea4efea76add513ffbe",
+  "source_url": "https://arxiv.org/abs/2612.33839v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.33839v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.33839",
+  "source_sha256": "2b3c0a1252f91de6b7aee455b6ce45eada07b6c8d6bb51e6f2ce30d74268dd8d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A barycentric speech intent prototype framework",
+    "novelty": "UniSpeechEEG achieves the highest within-dataset accuracies among the compared methods",
+    "conclusion": "UniSpeechEEG achieves the highest within-dataset accuracies among the compared methods",
+    "research_gap": "A barycentric speech intent prototype framework",
+    "key_findings": "UniSpeechEEG achieves the highest within-dataset accuracies among the compared methods"
+  }
+}

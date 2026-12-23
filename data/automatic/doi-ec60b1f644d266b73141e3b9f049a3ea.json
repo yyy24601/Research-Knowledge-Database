@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1007/s10462-026-11575-w",
+  "title": "Addressing catastrophic forgetting in class-incremental learning—a survey",
+  "year": 2026,
+  "venue": "Artificial Intelligence Review",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "survey"
+  ],
+  "paper_id": "b38fbac73f913d8c3460605b",
+  "source_catalog_revision": "8f298e89cebce9a88bb36ea4efea76add513ffbe",
+  "source_url": "https://doi.org/10.1007/s10462-026-11575-w",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1007/s10462-026-11575-w",
+  "source_provider": "crossref",
+  "source_identifier": "10.1007/s10462-026-11575-w",
+  "source_sha256": "530129a5a30dda6116f5c52a59d02f7181a24e4a796bfa1d2d7ecf98916464cd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive and structured overview of the class-incremental learning landscape.",
+    "motivation": "A comprehensive and structured overview of the CIL landscape",
+    "conclusion": "A comprehensive and structured overview of the CIL landscape",
+    "key_findings": "A comprehensive and structured overview of the CIL landscape"
+  }
+}

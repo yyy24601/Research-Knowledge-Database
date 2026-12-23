@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2612.35077",
+  "doi": null,
+  "title": "CPTFNet: Category-Prototype Guided Attention and Task-Feedback Correction Network for HSI-LiDAR Classification",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "23d8ccc603d139d6614d24a8",
+  "source_catalog_revision": "8f298e89cebce9a88bb36ea4efea76add513ffbe",
+  "source_url": "https://arxiv.org/abs/2612.35077v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.35077v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.35077",
+  "source_sha256": "0075f3069d4e0abd2891cbbb33536eac9dff306e28e31d1a35389788c69ec1ce",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve cross-modal attention",
+    "conclusion": "The Category-Prototype Guided Attention and Task-Feedback Correction Network (CPTFNet) is a novel fusion method for hyperspectral image classification and Light Detection and Ranging (LiD",
+    "key_findings": "The CPTFNet is a novel fusion method for hyperspectral image classification and Light Detection and Ranging."
+  }
+}

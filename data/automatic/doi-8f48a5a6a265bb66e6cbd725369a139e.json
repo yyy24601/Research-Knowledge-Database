@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.66031/jinten.v1i3.1288",
+  "title": "Deep Learning untuk Deteksi Otomatis Penyakit Tanaman: Tinjauan Literatur Sistematis",
+  "year": 2026,
+  "venue": "JINTEN: Journal of Intelligent Systems and Digital Science",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "transfer-learning"
+  ],
+  "paper_id": "f96eba0a3cccb17e6b28442e",
+  "source_catalog_revision": "8f298e89cebce9a88bb36ea4efea76add513ffbe",
+  "source_url": "https://doi.org/10.66031/jinten.v1i3.1288",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.66031/jinten.v1i3.1288",
+  "source_provider": "crossref",
+  "source_identifier": "10.66031/jinten.v1i3.1288",
+  "source_sha256": "ce8f25e1ab88c4725d0cce397296bc991406ddd50beae5852a8db950276fce3b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Ayu tidak ada tidak ada tidak ada tidak ada tidak ada",
+    "motivation": "to provide a better understanding of the productivity and the emergence of a new product.",
+    "novelty": "yang bersaat tidak ada tidak ada tidak ada tidak ada tid",
+    "conclusion": "yang bersaat yang bersaat yang bersaat yang bersaat yang bersaat yang bersaat",
+    "contributions": "Deep learning to decode and categorize penguin tanaman, membandingkan karakteristik data & evaluasi, serta mengidentifikasi tant",
+    "key_findings": "yang bersaat tidak ada tidak ada tidak ada tidak ada tid"
+  }
+}

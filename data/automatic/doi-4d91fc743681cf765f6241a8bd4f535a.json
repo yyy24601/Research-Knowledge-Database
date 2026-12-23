@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.32347/2411-4049.2026.2.83-94",
+  "title": "Biodiversity threat index: methodology and application for Emerald network sites under catastrophic flood conditions",
+  "year": 2026,
+  "venue": "Environmental safety and natural resources",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "6e930cfd3b86604f01c1c282",
+  "source_catalog_revision": "8f298e89cebce9a88bb36ea4efea76add513ffbe",
+  "source_url": "https://doi.org/10.32347/2411-4049.2026.2.83-94",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.32347/2411-4049.2026.2.83-94",
+  "source_provider": "crossref",
+  "source_identifier": "10.32347/2411-4049.2026.2.83-94",
+  "source_sha256": "1df4813603f173990a0c03f57fa12db7847096cc651ac2c0b7d96ea521a495b3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to develop and apply the Biodiversity Threat Index",
+    "conclusion": "The index can be used to support post-disaster management, restoration prioritization",
+    "research_gap": "The index can be used to support post-disaster restoration of Emerald Network sites"
+  }
+}

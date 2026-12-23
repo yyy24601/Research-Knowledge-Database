@@ -1,6 +1,6 @@
 {
   "arxiv_id": "2605.01383",
-  "doi": null,
+  "doi": "10.1103/584w-2mxq",
   "title": "Sequential Learning and Catastrophic Forgetting in Differentiable Resistor Networks",
   "year": 2026,
   "venue": "Physical Review E",
@@ -9,8 +9,8 @@
   "topics": [
     "CLRD"
   ],
-  "paper_id": "7f2a1fa4816cf7b2e9b5471c",
-  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "paper_id": "3a4b29c6322be698023eb47a",
+  "source_catalog_revision": "8f298e89cebce9a88bb36ea4efea76add513ffbe",
   "source_url": "https://arxiv.org/abs/2605.01383v1",
   "locator": "Abstract",
   "scope": "abstract",

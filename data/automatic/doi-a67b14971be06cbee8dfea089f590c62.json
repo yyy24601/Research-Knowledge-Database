@@ -1,0 +1,29 @@
+{
+  "arxiv_id": null,
+  "doi": "10.5753/jbcs.2024.3966",
+  "title": "Catastrophic Forgetting in Deep Learning: A Comprehensive Taxonomy",
+  "year": 2024,
+  "venue": "Journal of the Brazilian Computer Society",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7adb4504a35bb181473f4eea",
+  "source_catalog_revision": "8f298e89cebce9a88bb36ea4efea76add513ffbe",
+  "source_url": "https://doi.org/10.5753/jbcs.2024.3966",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.5753/jbcs.2024.3966",
+  "source_provider": "crossref",
+  "source_identifier": "10.5753/jbcs.2024.3966",
+  "source_sha256": "d9c67bdccc3a297ff4115b2ea21a99fb16fc7a30d2c56cefb0e30146f9418329",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to explore the potential of deep learning",
+    "contributions": "a comprehensive review of recent solutions"
+  }
+}

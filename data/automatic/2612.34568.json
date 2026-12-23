@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2612.34568",
+  "doi": null,
+  "title": "PAMI-Net: Prototype Alignment and Multimodal Interaction for Cross-Subject EEG--Eye Emotion Recognition",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "distribution-alignment",
+    "prototype-learning"
+  ],
+  "paper_id": "808632f4d5b7b85525fdaf34",
+  "source_catalog_revision": "8f298e89cebce9a88bb36ea4efea76add513ffbe",
+  "source_url": "https://arxiv.org/abs/2612.34568v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.34568v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.34568",
+  "source_sha256": "abbde6f7f0c02ef88e53c4e80d31ece1f83e31899fd441869d1f0266ced1853b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach to multimodal emotion recognition using EEG-eye pairs.",
+    "research_problem": "A novel approach to multimodal emotion recognition",
+    "research_question": "A novel approach to multimodal emotion recognition",
+    "motivation": "to improve recognition performance",
+    "conclusion": "The proposed Prototype Alignment and Multimodal Interaction Network (PAMI-Net) achieves average accuracy in all nine dataset-session combinations.",
+    "research_gap": "A novel approach to multimodal emotion recognition",
+    "key_insight": "Prototype Alignment and Multimodal Interaction Network"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": null,
+  "doi": "10.21203/rs.3.rs-9681865/v1",
+  "title": "LatentShift: Mitigating Catastrophic Forgetting via Linear-Algebraic Latent-Subspace Projection",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "2729b286dbc71667c081eaed",
+  "source_catalog_revision": "8f298e89cebce9a88bb36ea4efea76add513ffbe",
+  "source_url": "https://doi.org/10.21203/rs.3.rs-9681865/v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.21203/rs.3.rs-9681865/v1",
+  "source_provider": "crossref",
+  "source_identifier": "10.21203/rs.3.rs-9681865/v1",
+  "source_sha256": "059f6101a60967d914bf4118368cef784b9238d39ef85b9b36227ce04a89d2c0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A replay-free continual learning method"
+  }
+}

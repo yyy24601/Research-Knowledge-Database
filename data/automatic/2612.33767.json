@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2612.33767",
+  "doi": null,
+  "title": "Adaptive Distillation via Online Drift Projection for Exemplar-Free Class-Incremental Learning",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "class-incremental-learning",
+    "continual-learning",
+    "model-compression",
+    "prototype-learning"
+  ],
+  "paper_id": "8bb6aaf1b4170d2377905ce9",
+  "source_catalog_revision": "8f298e89cebce9a88bb36ea4efea76add513ffbe",
+  "source_url": "https://arxiv.org/abs/2612.33767v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.33767v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.33767",
+  "source_sha256": "74e6d5647da488d376748f2be29ee421d9ca1da36d4da3619742fc39066fa2f6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A model to recognize old classes without storing their images",
+    "novelty": "A novel method for class-incremental learning",
+    "conclusion": "We propose Online Drift Projection (ODP)",
+    "key_findings": "A novel method for class-incremental learning"
+  }
+}
