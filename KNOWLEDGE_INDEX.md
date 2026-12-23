@@ -2,7 +2,7 @@
 
 Machine candidates are not reviewed. Missing fields are unknown.
 
-Distinct cards: 15526; focus-topic candidates: 10601; intersection candidates: 637; minimum screening fields: 1654.
+Distinct cards: 15528; focus-topic candidates: 10601; intersection candidates: 637; minimum screening fields: 1654.
 
 [Detailed progress and field coverage](data/progress.json)
 
@@ -11424,6 +11424,7 @@ Distinct cards: 15526; focus-topic candidates: 10601; intersection candidates: 6
 | Directional Neural Collapse Explains Few-Shot Transfer in Self-Supervised Learning | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2603.03530v1) |
 | Tucano 2 Cool: Better Open Source LLMs for Portuguese | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2603.03543v1) |
 | Transport Clustering: Solving Low-Rank Optimal Transport via Clustering | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2603.03578v1) |
+| ARMOR: Robust and Efficient CNN-Based SAR ATR through Model-Hardware Co-Design | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://doi.org/10.1145/3839367) |
 | UrbanHuRo: A Two-Layer Human-Robot Collaboration Framework for the Joint Optimization of Heterogeneous Urban Services | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2603.03701v1) |
 | Interaction-Aware Whole-Body Control for Compliant Object Transport | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://arxiv.org/abs/2603.03751v2) |
 | When and Where to Reset Matters for Long-Term Test-Time Adaptation | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://arxiv.org/abs/2603.03796v1) |
@@ -15371,6 +15372,7 @@ Distinct cards: 15526; focus-topic candidates: 10601; intersection candidates: 6
 | Geospatial investigation of natural disaster through climatic parameters over the higher Himalayan region: a case study for Dharali Uttarkashi catastrophic event (2025) | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://doi.org/10.3389/fclim.2026.1872705) |
 | Null-Calibrated Cycle Consistency of Cross-Human and Brain–AI Representation Alignment and Few-Shot Inductive Calibration | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://openalex.org/W7248797289) |
 | UCVCIM2: Unsupervised Cross-View Contribution Imbalance Modeling and Mitigation for Deep Multi-view Clustering. | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://www.semanticscholar.org/paper/69a04b121d0fac370a162c3893397e720ce83fb6) |
+| Mixture-of-experts in medical foundation models: a scoping review | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://doi.org/10.1093/jamia/ocag200) |
 | Optimizing EEG-Based Motor Imagery Decoding for Neurorehabilitation: A Deep Learning Framework with Catastrophic Forgetting Mitigation | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://doi.org/10.3390/app16147168) |
 | Semantic Diffusion Alignment for Few-Shot Classification | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://openalex.org/W7252288402) |
 | Guided Sparse Mixture-of-Experts for Multi-View Clustering in Hyperspherical Prototype Space | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://www.semanticscholar.org/paper/0a552dee472734900b86ce648cc59a77f8d7ff67) |

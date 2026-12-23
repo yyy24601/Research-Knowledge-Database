@@ -1,0 +1,34 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1093/jamia/ocag200",
+  "title": "Mixture-of-experts in medical foundation models: a scoping review",
+  "year": 2026,
+  "venue": "Journal of the American Medical Informatics Association",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "972497ee714a3eda3129382e",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://doi.org/10.1093/jamia/ocag200",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1093/jamia/ocag200",
+  "source_provider": "crossref",
+  "source_identifier": "10.1093/jamia/ocag200",
+  "source_sha256": "3e562a066cf8fe0955da6da398548a8d2fce04d19bf3e2baa96a33f9da1557e2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "Whether evaluation supports clinical translation",
+    "novelty": "The use of mixture-of-experts in medical foundation models is a promising framework for specialization in medical foundation models.",
+    "conclusion": "The use of mixture-of-experts in medical foundation models and whether evaluation supports clinical translation.",
+    "key_insight": "A promising framework for specialization in medical foundation models",
+    "contributions": "A promising framework for specialization in medical foundation models",
+    "key_findings": "The use of mixture-of-experts in medical foundation models is a promising framework for specialization in medical foundation models."
+  }
+}

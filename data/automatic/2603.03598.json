@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2603.03598",
+  "doi": "10.1145/3839367",
+  "title": "ARMOR: Robust and Efficient CNN-Based SAR ATR through Model-Hardware Co-Design",
+  "year": 2026,
+  "venue": "ACM Transactions on Reconfigurable Technology and Systems",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "98621ab68d17e073cd38c7d4",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://doi.org/10.1145/3839367",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1145/3839367",
+  "source_provider": "crossref",
+  "source_identifier": "10.1145/3839367",
+  "source_sha256": "9343785a859985768b8407a5aaa30cb21f25299084aeef6bf98fa8c7311d308d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A model-hardware co-design framework for CNN-based SAR Automatic Target Recognition",
+    "research_question": "A model-hardware co-design framework for CNN-based SAR Automatic Target Recognition",
+    "motivation": "A model-hardware co-design framework for CNN-based SAR ATR",
+    "novelty": "We propose a robustness-preserving model compression and FPGA accelerator design for CNN-based SAR ATR.",
+    "key_insight": "A model-hardware co-design framework for CNN-based SAR ATR",
+    "contributions": "A robust and efficient SAR ATR on FPGA platforms",
+    "methodology": "A model-hardware co-design framework for CNN-based SAR ATR"
+  }
+}
