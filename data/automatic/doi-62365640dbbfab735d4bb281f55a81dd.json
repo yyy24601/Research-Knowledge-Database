@@ -1,0 +1,34 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1016/j.patcog.2026.114570",
+  "title": "Boosting Multimodal Chain of Thought Reasoning by Selective Mixture of Experts",
+  "year": 2026,
+  "venue": "Pattern Recognition",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "225447afaaded0311df7a217",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://openalex.org/W7196944278",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7196944278",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7196944278",
+  "source_sha256": "a1544bae419b882fdb29a6edafa877b6cdddf1412511337cde60d65a56d39140",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Extending Language Models with a Chain of Thought",
+    "motivation": "to bridge the modality gap",
+    "research_gap": "Selected Mixture of Experts",
+    "key_insight": "SElective Mixture of Experts",
+    "contributions": "Selected Mixture of Experts",
+    "methodology": "Selected Mixture of Experts"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2601.12765",
+  "doi": null,
+  "title": "Towards Unbiased Source-Free Object Detection via Vision Foundation Models",
+  "year": 2026,
+  "venue": "Pattern Recognition",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "872c257445546be6b2c1fe3a",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2601.12765v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.12765v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.12765",
+  "source_sha256": "5e064be1c47bd50818ebe239e3e521c4871932866aac9665f426b965dd716dfd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Debiased Source-free Object Detection",
+    "research_question": "Debiased Source-free Object Detection",
+    "motivation": "To overcome source bias",
+    "novelty": "Debiased Source-free Object Detection",
+    "conclusion": "Debiased Source-free Object Detection (DSOD) outperforms state-of-the-art SFOD methods",
+    "key_insight": "Debiased Source-free Object Detection",
+    "contributions": "Debiased Source-free Object Detection",
+    "methodology": "Debiased Source-free Object Detection",
+    "key_findings": "Debiased Source-free Object Detection (DSOD) outperforms state-of-the-art SFOD methods"
+  }
+}

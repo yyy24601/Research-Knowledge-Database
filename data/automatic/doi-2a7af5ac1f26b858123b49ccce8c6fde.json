@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tnnls.2026.3757218",
+  "title": "Personalized Bayesian Federated Learning via Stein Variational Gradient Descent",
+  "year": 2026,
+  "venue": "TNNLS",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "118895a035d5363fd7134719",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://openalex.org/W7252744317",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7252744317",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7252744317",
+  "source_sha256": "ec460b6fb48b7d97679755f00ca1992eb78b238b8359b0a31484c497de7da98d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a personalized Bayesian federated learning algorithm via Stein variational gradient descent (pFedSVGD) from a Bayesian perspective.",
+    "research_problem": "PBFL algorithm via Stein variational gradient descent",
+    "research_question": "We propose a personalized Bayesian federated learning algorithm via Stein variational gradient descent (pFedSVGD) from a Bayesian perspective",
+    "motivation": "to improve the inference accuracy of personalized federated learning",
+    "conclusion": "We propose a personalized Bayesian federated learning algorithm via Stein variational gradient descent",
+    "key_insight": "A personalized Bayesian federated learning algorithm via Stein variational gradient descent",
+    "contributions": "A Bayesian federated learning algorithm",
+    "methodology": "Stein variational gradient descent",
+    "key_findings": "We propose a personalized Bayesian federated learning algorithm via Stein variational gradient descent"
+  }
+}

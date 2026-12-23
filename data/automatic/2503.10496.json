@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2503.10496",
+  "doi": "10.1613/jair.1.20433",
+  "title": "Explainable Bayesian deep learning through input-skip Latent Binary Bayesian Neural Networks",
+  "year": 2026,
+  "venue": "Journal of Artificial Intelligence Research",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "7e5595f0e9900829b53a9131",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2503.10496v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.10496v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.10496",
+  "source_sha256": "a1bddc8ba3f3e9db93a30b65167e07411b94c9bf714a30e26804ced3862c8054",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve prediction accuracy and uncertainty quantification",
+    "key_insight": "Latent binary Bayesian neural networks",
+    "contributions": "The main contribution is the introduction of active paths"
+  }
+}

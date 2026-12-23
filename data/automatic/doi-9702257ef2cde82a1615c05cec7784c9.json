@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tifs.2025.3647221",
+  "title": "Learning Subgraph-Based Normality for Interpretable Graph-Level Anomaly Detection",
+  "year": 2025,
+  "venue": "IEEE Transactions on Information Forensics and Security",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "2288fd5dc66911776ebfe58b",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://openalex.org/W7117317549",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7117317549",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7117317549",
+  "source_sha256": "12bfac2e6a79e0a01d68765db73ac2cee39d0eb069b8134b26f41dde1bd147e6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel framework for graph-level anomaly detection that captures shared patterns across normal graphs.",
+    "research_problem": "Graph-level anomaly detection",
+    "research_question": "Graph-level anomaly detection",
+    "motivation": "To address the challenges of graph-level anomaly detection"
+  }
+}

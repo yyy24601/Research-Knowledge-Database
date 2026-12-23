@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2610.16502",
+  "doi": "10.1007/s10994-026-07172-1",
+  "title": "KARAMEL: Knowledge-Aware Ranking for Multimodal Entity Linking in the Arts via Heterogeneous Graphs",
+  "year": 2026,
+  "venue": "Machine Learning",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "8747395ef4b626b5a6466dcb",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2610.16502v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.16502v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.16502",
+  "source_sha256": "a89dc3f6a900a44667a89143a521187b977a56c376b16c43d930192cde884f07",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "KARAMEL is a framework for multimodal entity linking in the cultural heritage domain."
+  }
+}

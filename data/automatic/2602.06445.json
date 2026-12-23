@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.06445",
+  "doi": null,
+  "title": "ECO: Energy-Constrained Optimization with Reinforcement Learning for Humanoid Walking",
+  "year": 2026,
+  "venue": "IEEE Transactions on Automation Science and Engineering",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "gradient-conflict",
+    "reinforcement-learning"
+  ],
+  "paper_id": "8871d17e2a08920052bf0d24",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2602.06445v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.06445v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.06445",
+  "source_sha256": "d6e5cb56e465a92f8a5cda33b9a23714adfd239ccd2c709b26c1de861e9c87a5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "ECO is a constrained RL framework that separates energy-related metrics from rewards, enabling more efficient hyperparameter tuning for improved energy efficiency.",
+    "research_problem": "energy-efficient humanoid locomotion",
+    "motivation": "energy-efficient humanoid locomotion"
+  }
+}

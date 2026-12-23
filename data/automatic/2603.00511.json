@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.00511",
+  "doi": null,
+  "title": "Multimodal Adaptive Retrieval Augmented Generation through Internal Representation Learning",
+  "year": 2026,
+  "venue": "IJCNN",
+  "ccf": "C",
+  "icore": "B",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "8095475c1e9c341c27a58239",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2603.00511v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.00511v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.00511",
+  "source_sha256": "958564a917cee268464d5c0dab7c97394a1fcbf7f45c31fa959606302bea3257",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve response performance"
+  }
+}

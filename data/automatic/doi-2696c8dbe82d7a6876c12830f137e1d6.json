@@ -1,0 +1,34 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1007/s41019-026-00375-5",
+  "title": "Speeding Up Temporal Interaction Graph Representation Learning through Graph Partitioning",
+  "year": 2026,
+  "venue": "Data Science and Engineering",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "11393b12fddfebbd67703cf6",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://openalex.org/W7241980173",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7241980173",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7241980173",
+  "source_sha256": "de62edbba526952813e323959fb56e68724087375fa37a2e1c301c3dd56feadd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel training approach for Temporal Interaction Graph Embe ding on GPUs for acceleration.",
+    "research_problem": "Temporal Interaction Graph Embe ding",
+    "motivation": "to accelerate large-scale TIGs",
+    "conclusion": "SPEED can accelerate training speeds by a factor of up to 19.29x",
+    "research_gap": "GPU-based training and acceleration",
+    "contributions": "Acceleration of large-scale TIGs"
+  }
+}

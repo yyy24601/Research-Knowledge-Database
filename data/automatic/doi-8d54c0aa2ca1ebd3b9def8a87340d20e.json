@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tip.2025.3645599",
+  "title": "Unlocking Cross-Domain Synergies for Domain Adaptive Semantic Segmentation",
+  "year": 2025,
+  "venue": "IEEE Transactions on Image Processing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "30e368c81b8b8961e8d30075",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://openalex.org/W7116838078",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7116838078",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7116838078",
+  "source_sha256": "ff7bb1d9f179571624dbe1442cf59f49dec27fa5cf68f900969ef66ed3899fb1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Unlocking Cross-Domain Synergies",
+    "motivation": "to improve the accuracy of the target domain prediction",
+    "key_insight": "Unlocking Cross-Domain Synergies",
+    "contributions": "Unlocking Cross-Domain Synergies",
+    "methodology": "Unlocking Cross-Domain Synergies"
+  }
+}
