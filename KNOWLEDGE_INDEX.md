@@ -12633,7 +12633,7 @@ Distinct cards: 15582; focus-topic candidates: 10619; intersection candidates: 6
 | Temper and Tilt Lead to SLOP: Reward Hacking Mitigation with Inference-Time Alignment | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://arxiv.org/abs/2605.13537v1) |
 | Locale-Conditioned Few-Shot Prompting Mitigates Demonstration Regurgitation in On-Device PII Substitution with Small Language Models | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2605.13538v1) |
 | Decoupled and Divergence-Conditioned Prompt for Multi-domain Dynamic Graph Foundation Models | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2605.13540v1) |
-| SpurAudio: A Benchmark for Studying Shortcut Learning in Few-Shot Audio Classification | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2605.13672v1) |
+| SpurAudio: A Benchmark for Studying Shortcut Learning in Few-Shot Audio Classification | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2605.13672v2) |
 | RoboEvolve: Co-Evolving Planner-Simulator for Robotic Manipulation with Limited Data | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2605.13775v2) |
 | Di-BiLPS: Denoising induced Bidirectional Latent-PDE-Solver under Sparse Observations | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2605.13790v1) |
 | Unlocking Patch-Level Features for CLIP-Based Class-Incremental Learning | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2605.13835v1) |
