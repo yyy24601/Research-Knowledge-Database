@@ -1,0 +1,29 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1038/s41598-026-59501-y",
+  "title": "Reducing catastrophic forgetting in CNNs for plant stress classification using continual learning",
+  "year": 2026,
+  "venue": "Scientific Reports",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "5b4a1fc383ae9789e4ad757e",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://www.semanticscholar.org/paper/12e680a466118fd19b5b9bcc53841493884e1b0f",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/12e680a466118fd19b5b9bcc53841493884e1b0f",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "12e680a466118fd19b5b9bcc53841493884e1b0f",
+  "source_sha256": "973606885de115d162eb2c33f92583afdf2610e1ec2e3a718b80edff2fc0ee46",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a lightweight continuous learning pipeline with 5.3M parameters and a 5.3M parameter weight."
+  }
+}

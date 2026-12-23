@@ -2,7 +2,7 @@
 
 Machine candidates are not reviewed. Missing fields are unknown.
 
-Distinct cards: 15564; focus-topic candidates: 10601; intersection candidates: 637; minimum screening fields: 1654.
+Distinct cards: 15566; focus-topic candidates: 10603; intersection candidates: 637; minimum screening fields: 1654.
 
 [Detailed progress and field coverage](data/progress.json)
 
@@ -15299,6 +15299,7 @@ Distinct cards: 15564; focus-topic candidates: 10601; intersection candidates: 6
 | Loci: Federated Continual Learning of Heterogeneous Tasks at Edge | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://www.semanticscholar.org/paper/f3997836d4a2b1722e728058bd7ecd2bce22dd84) |
 | Optimal Linear Crossover for Mitigating Negative Transfer in Evolutionary Multitasking | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://www.semanticscholar.org/paper/f72950d633ce1314f8725d079e4260fe79ea395d) |
 | Decoupling incremental classifier and representation learning based continual learning machinery fault diagnosis framework under long-tailed distribution | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://openalex.org/W7133843966) |
+| Assessing the potential for catastrophic failure in dynamic post-training quantization | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://www.semanticscholar.org/paper/20c89e21c86f882b911e976bc6622ff7ec2fdf54) |
 | A Systematic Literature Review of Parameter-Efficient Fine-Tuning for Large Code Models | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://doi.org/10.1145/3796522) |
 | MoE-Sched: Enabling Efficient FPGA Deployment of Mixture-of-Experts Vision Transformers via Coordinated Scheduling | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://www.semanticscholar.org/paper/d74a252ebf5182cd0f6afa1e0458b03ee1343e3a) |
 | Supervised contrastive representation learning for few-shot classification of marine species | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://www.semanticscholar.org/paper/a36d4c3dece04c121f05f62f49330a9087dbed5e) |
@@ -15515,6 +15516,7 @@ Distinct cards: 15564; focus-topic candidates: 10601; intersection candidates: 6
 | Embracing the Power of Known Class Bias in Open Set Recognition From a Reconstruction Perspective | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://www.semanticscholar.org/paper/83120a83b75a8101e0b4904cf24956ae3da93c34) |
 | What to Remember: Self-Adaptive Continual Learning for Audio Deepfake Detection | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://doi.org/10.1609/aaai.v38i17.29929) |
 | Keeping pathology AI reliable after deployment: a systematic review and benchmark of shift monitoring, test-time adaptation, continual learning and model merging | abstract | machine_candidate_unreviewed | 11 | [Abstract](https://doi.org/10.21203/rs.3.rs-11808478/v1) |
+| Reducing catastrophic forgetting in CNNs for plant stress classification using continual learning | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://www.semanticscholar.org/paper/12e680a466118fd19b5b9bcc53841493884e1b0f) |
 | Few-shot compound fault diagnosis of rolling bearings using a dual-metric graph capsule network | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://doi.org/10.1177/10775463261515046) |
 | Empirical scaling relationships and a catastrophic damage-transition threshold surface for composite laminates under repeated low-velocity impact | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://www.semanticscholar.org/paper/846d3fbad1990c3d43649769f12dbea312ddb8ba) |
 | Activating Sparse Part Concepts for 3D Class Incremental Learning | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://www.semanticscholar.org/paper/a8af19484862ac7abb61b3bd08dc50a694c00fd2) |

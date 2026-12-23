@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1117/12.3093399",
+  "title": "Assessing the potential for catastrophic failure in dynamic post-training quantization",
+  "year": 2026,
+  "venue": "Assurance and Security for AI-enabled Systems",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression"
+  ],
+  "paper_id": "5701dc8f07ec22c862644aa2",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://www.semanticscholar.org/paper/20c89e21c86f882b911e976bc6622ff7ec2fdf54",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/20c89e21c86f882b911e976bc6622ff7ec2fdf54",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "20c89e21c86f882b911e976bc6622ff7ec2fdf54",
+  "source_sha256": "15c04dba8421dc3110b813723839d17ad53589fc75d00d55d48164f4722c0e7b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The extent of potential performance reduction",
+    "motivation": "to explore the extent of potential performance reduction",
+    "methodology": "A knowledge distillation task",
+    "key_findings": "A “detrimental” network-policy pair"
+  }
+}
