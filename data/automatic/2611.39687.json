@@ -3,7 +3,7 @@
   "doi": "10.1007/978-3-032-38085-2_44",
   "title": "ROTE: Routing-Timescale Framework for Balanced Expert Allocation in MoE-Based Continual Segmentation",
   "year": 2026,
-  "venue": "arXiv",
+  "venue": "Lecture Notes in Computer Science",
   "ccf": null,
   "icore": null,
   "topics": [
@@ -13,7 +13,7 @@
     "modular"
   ],
   "paper_id": "491be3deccf6608e95e1bdcb",
-  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
   "source_url": "https://arxiv.org/abs/2611.39687v1",
   "locator": "Abstract",
   "scope": "abstract",

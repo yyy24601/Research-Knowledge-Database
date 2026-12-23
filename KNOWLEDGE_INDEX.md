@@ -14844,7 +14844,7 @@ Distinct cards: 15566; focus-topic candidates: 10603; intersection candidates: 6
 | Variance Restoration over Covariance Rank: Memory-Budgeted Analytic Continual Learning | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2611.23040v1) |
 | EviSlide-MIL: Multi-Query Pooling and Shared Prediction for Class-Incremental Whole-Slide Image Classification | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2611.23212v2) |
 | Ambient LLMs: Data-Efficient Supervised Fine-tuning via Temperature Matching | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2611.23229v1) |
-| Stability Does Not Mirror Plasticity: A Module-Level View of Declarative and Procedural Learning in Transformers | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://arxiv.org/abs/2611.23427v1) |
+| Stability Does Not Mirror Plasticity: A Module-Level View of Declarative and Procedural Learning in Transformers | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://arxiv.org/abs/2611.23427v2) |
 | GUARD: Stabilizing Recursive Self-Improvement with Regret Guidance | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2611.23476v1) |
 | DuoCL: Dual-Path Online Continual Learning | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2611.23598v1) |
 | GaussLearner: 3D Gaussian Primitives as Self-Regulating Continual Learners | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2611.23736v1) |
