@@ -2,7 +2,7 @@
 
 Machine candidates are not reviewed. Missing fields are unknown.
 
-Distinct cards: 15566; focus-topic candidates: 10603; intersection candidates: 637; minimum screening fields: 1654.
+Distinct cards: 15566; focus-topic candidates: 10603; intersection candidates: 637; minimum screening fields: 1655.
 
 [Detailed progress and field coverage](data/progress.json)
 
@@ -15457,7 +15457,7 @@ Distinct cards: 15566; focus-topic candidates: 10603; intersection candidates: 6
 | Continual Learning in Deep Neural Networks: Addressing Catastrophic Forgetting through Modern Approaches | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://www.semanticscholar.org/paper/0295c233594735459bd7a2d952aba1e28f3e0d93) |
 | Continual Federated Learning for Dynamic Data Environments | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://www.semanticscholar.org/paper/5de8e7bac8c307f3c00519e92f2f0dad470b4a4c) |
 | Evolutionary Knowledge Transfer via Graph Learning for Many-Task Heterogeneous Routing Problems | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://www.semanticscholar.org/paper/c698101ef93a8895900c20ae444bcb141332f038) |
-| Inductive Graph Few-shot Class Incremental Learning via Topology-based Class Augmentation and Prototype Calibration | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://doi.org/10.1145/3864049) |
+| Inductive Graph Few-shot Class Incremental Learning via Topology-based Class Augmentation and Prototype Calibration | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://www.semanticscholar.org/paper/75c4ff86c9a23296b87de0b141524b0f86fcf7fc) |
 | Understanding Catastrophic Forgetting: A Three-Axis Structural Analysis in Class-Incremental Learning | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://doi.org/10.5753/eniac.2026.28140) |
 | Continual Learning in Automatic Speech Recognition | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://openalex.org/W3097968133) |
 | Lightweight Automatic Modulation Classification by Combining Characteristic Function Distances and Trigonometric Reconstruction in a Generating-element Space | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://doi.org/10.26636/jtit.2026.4.2837) |
