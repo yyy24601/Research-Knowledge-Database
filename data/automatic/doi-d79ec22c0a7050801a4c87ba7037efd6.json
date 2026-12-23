@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tnnls.2026.3753246",
+  "title": "FedNDC: Neural Collapse-Based Dynamic Label Correction in Noisy Federated Learning.",
+  "year": 2026,
+  "venue": "TNNLS",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "federated-learning",
+    "representation-learning"
+  ],
+  "paper_id": "3d1743bb62b4e0eef55b76b9",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://www.semanticscholar.org/paper/38bc6b77ae22777534d472fc024fe5af284f2560",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/38bc6b77ae22777534d472fc024fe5af284f2560",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "38bc6b77ae22777534d472fc024fe5af284f2560",
+  "source_sha256": "da3f3fed49c03a93f920ffe5a4416f9415e2deba9bf61756aa824b8ab7faad8c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A two-stage federated framework for dynamic label correction.",
+    "research_problem": "federated neural collapse-based dynamic label correction",
+    "motivation": "to overcome bottlenecks in federated learning",
+    "novelty": "a two-stage federated framework",
+    "contributions": "a two-stage federated framework"
+  }
+}

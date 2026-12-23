@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1016/j.neunet.2026.109224",
+  "title": "Depth-induced bipolar neural collapse for privacy-preserving face verification",
+  "year": 2026,
+  "venue": "Neural Networks",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "2113de04328ceda75aa625d9",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://www.semanticscholar.org/paper/4fe88de5f1feb1348524cfb5f191ac460c2b5b90",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/4fe88de5f1feb1348524cfb5f191ac460c2b5b90",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "4fe88de5f1feb1348524cfb5f191ac460c2b5b90",
+  "source_sha256": "fb0218da17096664241f882438425d2b11294a742bc72c53f0f16fce44e8ab1c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A structurally distinct regime, Bipolar Neural Collapse",
+    "motivation": "A structurally distinct regime, Bipolar Neural Collapse"
+  }
+}

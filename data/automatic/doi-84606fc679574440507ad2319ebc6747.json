@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/iwcmc69287.2026.11579834",
+  "title": "When Documents Evolve: Decomposing Catastrophic Forgetting in Layout-Aware Document Models",
+  "year": 2026,
+  "venue": "International Wireless Communications and Mobile Computing (IWCMC)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "944e0e118aa0b05b4284f340",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://www.semanticscholar.org/paper/2974071b999d69c732b84176a191c8602e8f2f41",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/2974071b999d69c732b84176a191c8602e8f2f41",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "2974071b999d69c732b84176a191c8602e8f2f41",
+  "source_sha256": "89dad59ca09b2422f1f81d0b185d7694ec92fb20d3bb67581211d454eca923c8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A structured benchmark of catastrophic forgetting in visual-rich document understanding.",
+    "research_problem": "A structured benchmark of catastrophic forgetting in visual-rich document understanding",
+    "research_question": "A structured benchmark of catastrophic forgetting in visual-rich document understanding",
+    "motivation": "A structured benchmark of catastrophic forgetting in visual-rich document understanding",
+    "novelty": "A structured benchmark of catastrophic forgetting in visual-rich document understanding",
+    "conclusion": "A structured benchmark of catastrophic forgetting in visual-rich document understanding",
+    "key_insight": "A structured benchmark of catastrophic forgetting in visual-rich document understanding",
+    "contributions": "A structured benchmark of catastrophic forgetting in visual-rich document understanding",
+    "methodology": "A structured benchmark of catastrophic forgetting in visual-rich document understanding",
+    "key_findings": "A structured benchmark of catastrophic forgetting in visual-rich document understanding"
+  }
+}

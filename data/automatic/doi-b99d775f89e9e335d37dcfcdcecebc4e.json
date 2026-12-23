@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tevc.2025.3649317",
+  "title": "Evolutionary Knowledge Transfer via Graph Learning for Many-Task Heterogeneous Routing Problems",
+  "year": 2026,
+  "venue": "IEEE Transactions on Evolutionary Computation",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "4d52c9647b89e2d50e25b76d",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://www.semanticscholar.org/paper/c698101ef93a8895900c20ae444bcb141332f038",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/c698101ef93a8895900c20ae444bcb141332f038",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "c698101ef93a8895900c20ae444bcb141332f038",
+  "source_sha256": "188b0c0c80ed676f0e56695bc2d166c76fe23224eb5f4fb58bd3035f9acf5bc4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel knowledge transfer algorithm for multitasking optimization.",
+    "research_problem": "evolutionary knowledge transfer via graph learning",
+    "motivation": "to solve combinatorial optimization",
+    "key_insight": "evolutionary knowledge transfer via graph learning",
+    "contributions": "evolutionary knowledge transfer via graph learning"
+  }
+}

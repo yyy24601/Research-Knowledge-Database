@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1007/s10664-026-11016-w",
+  "title": "RE-LLM: A multitask large language model for automatic requirements engineering from app reviews",
+  "year": 2026,
+  "venue": "Empirical Software Engineering",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "8d805020e64776d180bc28bf",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://doi.org/10.1007/s10664-026-11016-w",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1007/s10664-026-11016-w",
+  "source_provider": "crossref",
+  "source_identifier": "10.1007/s10664-026-11016-w",
+  "source_sha256": "d6efff608ce35d83e97d82fd01f7b75b9578369f2090dc06511ae29b969ce057",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a compact multitask model for requirements engineering that can be deployed locally and support reproducibility, data control, and integration with local requirements-engineering pipelines.",
+    "motivation": "A compact open-weight LLM that can be used to adapt to multiple tasks",
+    "novelty": "RE-LLM achieves best overall average $$F_1$$ score (0.798) compared with GPT-4o mini",
+    "conclusion": "We propose a compact multitask model for requirements engineering that can be deployed locally and support reproducibility, data control, and integration with local requirements-engineering pipelines.",
+    "research_gap": "A compact open-weight LLM that can be deployed locally",
+    "contributions": "RE-LLM provides cross-domain performance while remaining competitive with a proprietary prompt-based LLM",
+    "key_findings": "Re-LLM achieves best overall average $$F_1$$ score (0.798) compared with GPT-4o mini"
+  }
+}

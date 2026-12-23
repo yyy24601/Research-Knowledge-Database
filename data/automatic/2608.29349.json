@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2608.29349",
+  "doi": "10.1613/jair.1.20374",
+  "title": "Information-Based Calibration of Uncertainty Quantification in Product-of-Experts Gaussian Process Models",
+  "year": 2026,
+  "venue": "Journal of Artificial Intelligence Research",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "8f0bfc39bdf599bd80a74d9f",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://doi.org/10.1613/jair.1.20374",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1613/jair.1.20374",
+  "source_provider": "crossref",
+  "source_identifier": "10.1613/jair.1.20374",
+  "source_sha256": "5ee37a04eaf1748128ea0dead1895103a536a523d235b06924b607fbde044f70",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve uncertainty estimation in product-of-experts Gaussian process models."
+  }
+}
