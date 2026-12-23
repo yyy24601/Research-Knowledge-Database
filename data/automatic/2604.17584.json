@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2604.17584",
+  "doi": null,
+  "title": "DIRCR: Dual-Inference Rule-Contrastive Reasoning for Solving RAVENs",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "962b08709a2944dee6f893f8",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2604.17584v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.17584v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.17584",
+  "source_sha256": "fe0428d6021aeca979fad58724d4a17c549aaa2e4bea6a2774cf60d8c88cdf78",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose the Dual-Inference Rule-Contrastive Reasoning (DIRCR) model.",
+    "motivation": "to improve reasoning robustness and generalization",
+    "novelty": "DIRCR significantly enhances reasoning robustness and generalization",
+    "conclusion": "DIRCR significantly enhances reasoning robustness and generalization",
+    "key_insight": "Dual-Inference Rule-Contrastive Reasoning",
+    "contributions": "DIRCR significantly enhances reasoning robustness and generalization",
+    "key_findings": "DIRCR significantly enhances reasoning robustness and generalization"
+  }
+}

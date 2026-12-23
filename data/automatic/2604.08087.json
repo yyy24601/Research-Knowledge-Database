@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2604.08087",
+  "doi": "10.1109/ijcnn69854.2026.11728993",
+  "title": "DeepForestSound: a multi-species automatic detector for passive acoustic monitoring in African tropical forests, a case study in Kibale National Park",
+  "year": 2026,
+  "venue": "IJCNN",
+  "ccf": "C",
+  "icore": "B",
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "8e6b6730b74665510a9db84f",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2604.08087v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.08087v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.08087",
+  "source_sha256": "a23da5963e79867237dec47884d558b0d0017d2e67adaf3488e489e733abd942",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A multi-species automatic detection model for passive acoustic monitoring in African tropical forests.",
+    "research_question": "A multi-species automatic detection model designed for Passive Acoustic Monitoring in African tropical forests",
+    "motivation": "to improve biodiversity monitoring and conservation in African tropical forests",
+    "conclusion": "DeepForestSound (DFS) is a multi-species automatic detection model designed for passive acoustic monitoring in African tropical forests.",
+    "research_gap": "A multi-species automatic detection model designed for Passive Acoustic Monitoring in African tropical forests"
+  }
+}

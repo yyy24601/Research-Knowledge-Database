@@ -1,0 +1,38 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tevc.2025.3640711",
+  "title": "A Clustering Individual Changes-Driven Transfer Learning and Interpolation Strategy for Dynamic Multiobjective Optimization",
+  "year": 2026,
+  "venue": "IEEE Transactions on Evolutionary Computation",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "8c8f1dd48bb100a2513cf57c",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://www.semanticscholar.org/paper/fa6257cc7921fa52a5d7003956afb1df2028955d",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/fa6257cc7921fa52a5d7003956afb1df2028955d",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "fa6257cc7921fa52a5d7003956afb1df2028955d",
+  "source_sha256": "1d667b517d82d8a2e1400d6979390ee9c699678da3efba64da21a2081f10bdb3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A clustering individual changes-driven transfer learning and interpolation strategy method for dynamic multiobjective optimization.",
+    "research_problem": "Clustering individual changes-driven transfer learning and interpolation strategy",
+    "research_question": "A clustering individual changes-driven transfer learning and interpolation strategy method",
+    "motivation": "A clustering individual changes-driven transfer learning and interpolation strategy method",
+    "novelty": "A clustering individual changes-driven transfer learning and interpolation strategy method",
+    "conclusion": "A clustering individual changes-driven transfer learning and interpolation strategy method",
+    "key_insight": "clustering individual changes-driven transfer learning and interpolation strategy",
+    "contributions": "A clustering individual changes-driven transfer learning and interpolation strategy method",
+    "methodology": "clustering individual changes-driven transfer learning and interpolation strategy method",
+    "key_findings": "A clustering individual changes-driven transfer learning and interpolation strategy method"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tevc.2025.3568748",
+  "title": "Characterizing the Feature Space Transformations Produced by Genetic Programming Using the Optimal Transport Dataset Distance",
+  "year": 2026,
+  "venue": "IEEE Transactions on Evolutionary Computation",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "91d6e9e3a2d79c970942eb91",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://www.semanticscholar.org/paper/a790e7759d778d0cbe5438b042c27d45674d2acc",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/a790e7759d778d0cbe5438b042c27d45674d2acc",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "a790e7759d778d0cbe5438b042c27d45674d2acc",
+  "source_sha256": "7f1289b35dfdb8b5d6deb48f054a1861faf051b9b14053a4c1eeca6721a57074",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "The results of the study show that the evolution of feature space transformations is correlated with other performance indicators.",
+    "research_problem": "The evolution of feature space transformations",
+    "research_question": "The impact of the evolution of the feature space transformations",
+    "motivation": "to quantify the magnitude of the evolved transformations",
+    "novelty": "The impact of the evolutions differs depending on the level of analysis chosen",
+    "conclusion": "The impact of the evolutions differs depending on the level of analysis chosen",
+    "key_insight": "The impact of the evolution of feature space transformations depends on the level of analysis chosen",
+    "contributions": "The magnitude of the evolved transformations",
+    "key_findings": "The impact of the evolutions of feature space transformations differs depending on the level of analysis chosen"
+  }
+}

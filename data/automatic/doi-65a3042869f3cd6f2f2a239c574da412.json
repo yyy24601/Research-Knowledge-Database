@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tevc.2024.3395699",
+  "title": "Niching Genetic Programming to Learn Actions for Deep Reinforcement Learning in Dynamic Flexible Scheduling",
+  "year": 2026,
+  "venue": "IEEE Transactions on Evolutionary Computation",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "719554209bfbb1c890d164b9",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://www.semanticscholar.org/paper/ac353dc230e18a9f778caedd44c6e2ae70b8c08e",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/ac353dc230e18a9f778caedd44c6e2ae70b8c08e",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "ac353dc230e18a9f778caedd44c6e2ae70b8c08e",
+  "source_sha256": "9ff8fdfeaaf7697cb87c3161800789ab715092f465f85072f13694a3f33d1278",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Niching genetic programming-assisted RL method that leverages evolutionary capabilities of GP to help RL solve the dynamic flexible job shop scheduling problem effectively.",
+    "research_problem": "RL method for dynamic flexible job shop scheduling",
+    "motivation": "to train scheduling agents for selecting manual scheduling heuristics",
+    "novelty": "The proposed method is based on the evolutionary capabilities of Niching genetic programming (GP) to help RL solve the dynamic flexible job shop scheduling problem effectively.",
+    "research_gap": "RL methods face limitations in adapting to dynamic and flexible environments",
+    "contributions": "The effectiveness of the proposed method",
+    "methodology": "Niching genetic programming (GP)-assisted RL method"
+  }
+}

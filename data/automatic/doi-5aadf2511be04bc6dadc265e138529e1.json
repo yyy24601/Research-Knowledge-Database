@@ -1,0 +1,38 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tevc.2024.3490174",
+  "title": "Optimal Linear Crossover for Mitigating Negative Transfer in Evolutionary Multitasking",
+  "year": 2026,
+  "venue": "IEEE Transactions on Evolutionary Computation",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "874c45cc6091282ae445a311",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://www.semanticscholar.org/paper/f72950d633ce1314f8725d079e4260fe79ea395d",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/f72950d633ce1314f8725d079e4260fe79ea395d",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "f72950d633ce1314f8725d079e4260fe79ea395d",
+  "source_sha256": "fcc47258da1bb53c1732ca2fa83fe56609fc37449497a15907068d23a5f8c94c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an innovative approach to mitigate negative transfer in evolutionary multitasking algorithms.",
+    "research_problem": "A novel approach to mitigate negative transfer in evolutionary multitasking algorithms",
+    "research_question": "We propose an innovative approach to mitigate negative transfer in evolutionary multitasking algorithms.",
+    "motivation": "to mitigate negative transfer in evolutionary multitasking algorithms",
+    "novelty": "We propose an innovative approach to mitigate negative transfer in evolutionary multitasking algorithms.",
+    "conclusion": "We propose an innovative approach to mitigate negative transfer in evolutionary multitasking algorithms.",
+    "key_insight": "A closed-form expression for the optimal crossover operator",
+    "contributions": "We propose an innovative approach to mitigate negative transfer in evolutionary multitasking algorithms",
+    "methodology": "A closed-form expression for the optimal crossover operator",
+    "key_findings": "We propose an innovative approach to mitigate negative transfer in evolutionary multitasking algorithms."
+  }
+}

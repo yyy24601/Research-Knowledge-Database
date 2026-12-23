@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2505.07893",
+  "doi": "10.1109/twc.2025.3623623",
+  "title": "Channel Fingerprint Construction for Massive MIMO: A Deep Conditional Generative Approach",
+  "year": 2026,
+  "venue": "IEEE Transactions on Wireless Communications",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "96cfa7ade48c2218333e1427",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2505.07893v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.07893v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.07893",
+  "source_sha256": "4b8a010390a4bdb44b3921348e1364139f8465759ccf67eb8ef718d71e61746d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A conditional generative diffusion model with strong implicit prior learning capabilities",
+    "motivation": "to provide a generative diffusion model for MIMO",
+    "key_insight": "Conditional generative diffusion model",
+    "contributions": "A conditional generative diffusion model with strong implicit prior learning capabilities",
+    "methodology": "A conditional generative diffusion model with strong implicit prior learning capabilities"
+  }
+}

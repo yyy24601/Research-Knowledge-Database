@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2608.26493",
+  "doi": null,
+  "title": "A Unified Framework for Fair and Personalized Decentralized Learning under Communication Constraints",
+  "year": 2026,
+  "venue": "IEEE Transactions on Communications",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "9781c54ed79addb05ce51539",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2608.26493v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.26493v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.26493",
+  "source_sha256": "854edf661280bc8c125dc522f7de6f5154d1c5ca67f8d260f9bad10d72978896",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A new algorithm for decentralized learning under communication constraints"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2510.25227",
+  "doi": null,
+  "title": "Aligning What You Separate: Denoised Patch Mixing for Source-Free Domain Adaptation in Medical Image Segmentation",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "9191a6de9fa2f92eaa01fb95",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2510.25227v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.25227v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.25227",
+  "source_sha256": "11ed10ac02dba4c34498b728401991dd864bc662036e36bd1c13a6bda4dbe896",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new source-free domain adapted framework for medical image segmentation under privacy constraints.",
+    "research_problem": "A new source-free domain adapted framework for medical image segmentation under privacy constraints",
+    "research_question": "A new source-free domain adapted framework for medical image segmentation under privacy constraints",
+    "motivation": "A new source-free domain adapted framework for medical image segmentation under privacy constraints",
+    "research_gap": "A new source-free domain adapted framework",
+    "key_insight": "A new source-free domain adapted framework",
+    "contributions": "A new source-free domain adapted framework",
+    "methodology": "A new source-free domain adapted framework",
+    "key_findings": "A new source-free domain adapted framework"
+  }
+}

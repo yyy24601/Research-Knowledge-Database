@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2510.00570",
+  "doi": null,
+  "title": "Adaptive Shared Experts with LoRA-Based Mixture of Experts for Multi-Task Learning",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "979a51ddff7312d843d98bc4",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2510.00570v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.00570v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.00570",
+  "source_sha256": "0f3a66d14df530c0b1eb031d841c506a7945375273afaf81485370052cf1e85b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve knowledge sharing"
+  }
+}

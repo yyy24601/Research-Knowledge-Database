@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2604.11256",
+  "doi": null,
+  "title": "Teaching the Teachers: Boosting unsupervised domain adaptation in speech recognition by ensemble update",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "91373f04053167ef8608f28d",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2604.11256v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.11256v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.11256",
+  "source_sha256": "06f1992091b93815df2cdc963a53b305eb1b780c1788a6f552801ae99c00afb0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The word error rate of the student model",
+    "motivation": "to improve the word error rate"
+  }
+}

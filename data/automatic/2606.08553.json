@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2606.08553",
+  "doi": null,
+  "title": "FusionVul: A Multimodal Feature Fusion Framework for Source Code Vulnerability Detection",
+  "year": 2026,
+  "venue": "Journal of Systems and Software",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "graph-learning",
+    "representation-learning"
+  ],
+  "paper_id": "935c2ffe7c0fddadd775d1fe",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2606.08553v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.08553v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.08553",
+  "source_sha256": "d7680b8ef7e7250bb9f4ff92d6b9e47990f9d2362d3cab233091f4e57124223d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve robustness across heterogeneous code patterns"
+  }
+}

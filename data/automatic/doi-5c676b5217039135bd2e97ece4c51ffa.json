@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tvlsi.2025.3604705",
+  "title": "MoE-Sched: Enabling Efficient FPGA Deployment of Mixture-of-Experts Vision Transformers via Coordinated Scheduling",
+  "year": 2026,
+  "venue": "IEEE Transactions on Very Large Scale Integration (VLSI) Systems",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "85b9babee85551d7d1647655",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://www.semanticscholar.org/paper/d74a252ebf5182cd0f6afa1e0458b03ee1343e3a",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/d74a252ebf5182cd0f6afa1e0458b03ee1343e3a",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "d74a252ebf5182cd0f6afa1e0458b03ee1343e3a",
+  "source_sha256": "c5624106b0d2a805149c298bf97acfa512c1418797f94a64cbd3294c049cf459",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address the inefficiencies in deploying MoE-ViTs on FPGAs",
+    "research_gap": "a scheduling-centric design philosophy",
+    "key_findings": "MoE-Sched achieves nearly 100 frames/s on M3ViT-tiny, a $3.13times $ improvement in throughput, and over 75% energy reduction compared to state-"
+  }
+}

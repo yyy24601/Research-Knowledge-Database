@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2602.02850",
+  "doi": null,
+  "title": "Self-Supervised Uncalibrated Multi-View Video Anonymization in the Operating Room",
+  "year": 2026,
+  "venue": "IEEE Transactions on Medical Imaging",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "901c34b76f7e7d607b823643",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2602.02850v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.02850v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.02850",
+  "source_sha256": "1c3afb289d6e80720825b22e9e9dd085a74d2279fdc7d0a347c6a5db4523c679",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Self-supervised multi-view video anonymization",
+    "motivation": "to improve the single-view detector",
+    "novelty": "Self-supervised multi-view video anonymization framework",
+    "research_gap": "Self-supervised multi-view video anonymization framework",
+    "key_insight": "Self-supervised multi-view video anonymization framework",
+    "contributions": "Self-supervised multi-view video anonymization",
+    "methodology": "Self-supervised multi-view video anonymization framework"
+  }
+}

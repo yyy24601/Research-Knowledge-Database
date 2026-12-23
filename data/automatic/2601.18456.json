@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2601.18456",
+  "doi": null,
+  "title": "Geneses: Unified Generative Speech Enhancement and Separation",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "95ecca78c9e5f500a0a7e522",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2601.18456v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.18456v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.18456",
+  "source_sha256": "430159ef63b704d54ef3b22630b70ba4c29f89cb81502927a9480bee64164383",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A generative framework for speech enhancement and speech separation.",
+    "motivation": "to achieve unified, high-quality speech enhancement"
+  }
+}

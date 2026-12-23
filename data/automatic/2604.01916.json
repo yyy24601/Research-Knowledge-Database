@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2604.01916",
+  "doi": null,
+  "title": "SURE: Synergistic Uncertainty-aware Reasoning for Multimodal Emotion Recognition in Conversations",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "96b9e7b6dbb31626671c9d78",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2604.01916v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.01916v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.01916",
+  "source_sha256": "27f04bb6e400b40a876ffb68cda7ee7fba29433fd17af02d21c18bde2dc5a280",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose SURE (Synergistic Uncertainty-aware REasoning) for multimodal emotion recognition in conversations.",
+    "motivation": "SURE is a framework that improves robustness and contextual modeling in multimodal emotion recognition in conversations",
+    "novelty": "SURE consistently outperforms state-of-the-art methods",
+    "conclusion": "SURE is a framework that improves robustness and contextual modeling in multimodal emotion recognition in conversations",
+    "key_findings": "SURE consistently outperforms state-of-the-art methods"
+  }
+}

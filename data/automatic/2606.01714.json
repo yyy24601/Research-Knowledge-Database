@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2606.01714",
+  "doi": "10.1109/tcomm.2026.3714303",
+  "title": "Scalable GNN-Based Power Allocation for Rate-Splitting Cell-Free Massive MIMO Systems",
+  "year": 2026,
+  "venue": "IEEE Transactions on Communications",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "93e36798d973a976f029ac2f",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2606.01714v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.01714v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.01714",
+  "source_sha256": "28f2a0e8c63429041915802aa05189f5a9e872c22db85904f402466a09878cdb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A graph neural network framework for downlink power allocation in rate-splitting CF-mMIMO systems.",
+    "research_problem": "A graph neural network framework for downlink power allocation in rate-splitting CF-mMIMO systems",
+    "research_question": "A graph neural network framework for downlink power allocation in rate-splitting CF-mMIMO systems",
+    "motivation": "A robust interference management strategy",
+    "novelty": "A graph neural network framework for downlink power allocation in rate-splitting CF-mMIMO systems",
+    "conclusion": "A graph neural network framework for downlink power allocation in rate-splitting CF-mMIMO systems",
+    "research_gap": "A graph neural network framework for downlink power allocation in rate-splitting CF-mMIMO systems",
+    "key_insight": "A graph neural network framework for downlink power allocation in rate-splitting CF-mMIMO systems",
+    "contributions": "A graph neural network framework for downlink power allocation",
+    "methodology": "A graph neural network framework for downlink power allocation",
+    "key_findings": "A graph neural network framework for downlink power allocation in rate-splitting CF-mMIMO systems"
+  }
+}

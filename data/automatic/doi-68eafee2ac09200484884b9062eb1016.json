@@ -1,0 +1,34 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1016/j.neunet.2025.108064",
+  "title": "DA-MoE: Addressing depth-sensitivity in graph-level analysis through mixture of experts",
+  "year": 2026,
+  "venue": "Neural Networks",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "7c7e6e6a2ce6c58ef77e99ea",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://www.semanticscholar.org/paper/a916fe0e0a49fbe0f8f4ea74f71af96d11f5b241",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/a916fe0e0a49fbe0f8f4ea74f71af96d11f5b241",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "a916fe0e0a49fbe0f8f4ea74f71af96d11f5b241",
+  "source_sha256": "947363faf15a3623abbab3ba32251548f5748e0e1f89e80bdb296532568998d9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "depth-sensitivity issue in graph data",
+    "research_question": "depth-sensitivity issue in graph data",
+    "motivation": "to address the depth-sensitivity issue in graph data",
+    "key_insight": "depth adaptive mixture of expert",
+    "contributions": "depth adaptive mixture of expert",
+    "key_findings": "depth adaptive mixture of expert"
+  }
+}

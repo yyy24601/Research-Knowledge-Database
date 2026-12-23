@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2612.02988",
+  "doi": null,
+  "title": "AOG-Net: Adaptive Ocean Graph Learning and Bidirectional Mamba Network for Sea Surface Temperature Forecasting",
+  "year": 2026,
+  "venue": "IEEE Transactions on Geoscience and Remote Sensing",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "8d0b649147bc6d6f07afcb36",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://arxiv.org/abs/2612.02988v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.02988v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.02988",
+  "source_sha256": "373c7c87183a1652e9c967bce9b7a7bf935a828adae2b22ba8a56acb1265a9f8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "AOG-Net is a novel Adaptive Ocean Graph Learning and Bidirectional Mamba Network for Sea Surface Temperature Forecasting.",
+    "research_problem": "Adaptive Ocean Graph Learning and Bidirectional Mamba Network",
+    "research_question": "AOG-Net for regional SST prediction",
+    "motivation": "to improve forecast accuracy",
+    "key_insight": "Adaptive Ocean Graph Learning and Bidirectional Mamba Network"
+  }
+}

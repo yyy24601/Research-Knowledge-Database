@@ -1,0 +1,36 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1080/10447318.2026.2771724",
+  "title": "Designing Inclusive AI-Powered Embodied Online Learning for Adult Learners: Integrating Universal Design for Learning and Embodied Cognition Through Learner-Generated Design",
+  "year": 2026,
+  "venue": "International Journal of Human-Computer Interaction",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "9097bf3777868889c0fd9843",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://www.semanticscholar.org/paper/5bb7347296645c141d593a85d04ddc9c3d607f5c",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/5bb7347296645c141d593a85d04ddc9c3d607f5c",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "5bb7347296645c141d593a85d04ddc9c3d607f5c",
+  "source_sha256": "67edf988a7738cb22f5b6204c929abb306c4ad88d1eaa6b8593c0651c7c41bda",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A classroom-based study of undergraduate students in Instructional Design and Technology.",
+    "research_problem": "AI can support inclusive embodied learning from adult learners’ perspectives",
+    "motivation": "to provide theoretically informed design perspectives for inclusive AI-powered embodied OL",
+    "novelty": "Integrated Universal Design for Learning and embodied learning perspectives",
+    "conclusion": "Integrated Universal Design for Learning and embodied learning perspectives",
+    "key_insight": "AI can support inclusive embodied learning from adult learners’ perspectives",
+    "contributions": "Towards inclusive AI-powered embodied learning",
+    "methodology": "Integrated Universal Design for Learning and embodied learning perspectives"
+  }
+}

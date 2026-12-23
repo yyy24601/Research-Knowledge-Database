@@ -1,0 +1,38 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tsmc.2026.3743271",
+  "title": "Source-Free Multitarget Gradient Calibration: A New Distribution Adaptation Method for Fault Diagnosis of Rotating Machinery",
+  "year": 2026,
+  "venue": "IEEE Transactions on Systems Man and Cybernetics Systems",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "65a7fc0f9e6bb533e554f43c",
+  "source_catalog_revision": "6a0923c385a8422b1d7d8ef259dc1589e8a61425",
+  "source_url": "https://www.semanticscholar.org/paper/4e00837dcef7e986fdc0951c1d038a04af33cae9",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/4e00837dcef7e986fdc0951c1d038a04af33cae9",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "4e00837dcef7e986fdc0951c1d038a04af33cae9",
+  "source_sha256": "e08ba1fdf560331db156bebb83c9360ae4072aff4e0cf5916184b0d097c6832d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel source-free multitarget gradient calibration framework for transfer diagnosis.",
+    "research_problem": "source-free multitarget gradient calibration",
+    "research_question": "A novel source-free multitarget gradient calibration framework",
+    "novelty": "A novel source-free multitarget gradient calibration framework",
+    "conclusion": "A novel source-free multitarget gradient calibration framework",
+    "research_gap": "A novel source-free multitarget gradient calibration framework",
+    "key_insight": "A novel source-free multitarget gradient calibration framework",
+    "contributions": "A novel source-free multitarget gradient calibration framework",
+    "methodology": "A novel source-free multitarget gradient calibration framework",
+    "key_findings": "A novel source-free multitarget gradient calibration framework"
+  }
+}
