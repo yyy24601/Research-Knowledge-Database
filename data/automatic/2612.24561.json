@@ -3,15 +3,17 @@
   "doi": null,
   "title": "CEDA: Cross-Exit Disentanglement and Prototype Anchoring for Unsupervised Cross-Domain Euphemism Detection",
   "year": 2026,
-  "venue": null,
+  "venue": "arXiv",
   "ccf": null,
   "icore": null,
   "topics": [
     "Mechanism",
-    "prototype-learning"
+    "RRL",
+    "prototype-learning",
+    "transfer-learning"
   ],
   "paper_id": "a4458db3a5d3c5f5075b280a",
-  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_catalog_revision": "8f298e89cebce9a88bb36ea4efea76add513ffbe",
   "source_url": "https://arxiv.org/abs/2612.24561v1",
   "locator": "Abstract",
   "scope": "abstract",
