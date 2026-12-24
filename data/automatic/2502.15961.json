@@ -1,16 +1,16 @@
 {
   "arxiv_id": "2502.15961",
-  "doi": null,
+  "doi": "10.1109/tro.2026.3672542",
   "title": "IA-TIGRIS: An Incremental and Adaptive Sampling-Based Planner for Online Informative Path Planning",
-  "year": 2025,
-  "venue": "arXiv",
-  "ccf": null,
+  "year": 2026,
+  "venue": "IEEE Transactions on Robotics",
+  "ccf": "B",
   "icore": null,
   "topics": [
     "CLRD"
   ],
-  "paper_id": "3fdf6f0cbf15425f3b7d5931",
-  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "paper_id": "149687062b9be82c3642c228",
+  "source_catalog_revision": "8f298e89cebce9a88bb36ea4efea76add513ffbe",
   "source_url": "https://arxiv.org/abs/2502.15961v3",
   "locator": "Abstract",
   "scope": "abstract",
