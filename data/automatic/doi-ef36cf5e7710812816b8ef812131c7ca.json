@@ -1,0 +1,34 @@
+{
+  "arxiv_id": null,
+  "doi": "10.52202/075280-1493",
+  "title": "CL-NeRF: Continual Learning of Neural Radiance Fields for Evolving Scene Representation",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "representation"
+  ],
+  "paper_id": "d6796e46e009ea8b9e6ac73a",
+  "source_catalog_revision": "8f298e89cebce9a88bb36ea4efea76add513ffbe",
+  "source_url": "https://openalex.org/W7133191144",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7133191144",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7133191144",
+  "source_sha256": "406d63b45953d94879f30afef0b7ec7bdb705088de0caba1bbff782dae43b394",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continual Learning of Neural Radiance Fields",
+    "research_question": "Continual Learning of NeRFs",
+    "motivation": "to improve the training efficiency of NeRFs",
+    "research_gap": "Continual Learning of NeRFs",
+    "key_findings": "Continual Learning of NeRFs"
+  }
+}

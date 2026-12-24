@@ -1,0 +1,34 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/cvpr52733.2024.02687",
+  "title": "Class Incremental Learning with Multi-Teacher Distillation",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "regularization"
+  ],
+  "paper_id": "3257c7e47fbcb5d9916328dc",
+  "source_catalog_revision": "8f298e89cebce9a88bb36ea4efea76add513ffbe",
+  "source_url": "https://openalex.org/W4402716121",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4402716121",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4402716121",
+  "source_sha256": "61fb6add6ba1024ea5391fa87c28515830a6259d3e5e279615174ae26b0dba44",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose the MTD method to find multiple diverse teachers for incremental learning.",
+    "research_problem": "MTD method to find multiple diverse teachers for incremental learning",
+    "motivation": "to improve the performance of CIL distillation strategies"
+  }
+}

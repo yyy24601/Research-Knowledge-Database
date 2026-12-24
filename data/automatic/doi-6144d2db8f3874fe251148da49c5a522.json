@@ -1,0 +1,38 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tnnls.2025.3627931",
+  "title": "Bamboo: A Novel Session-Aware Framework With Equiangular Tight Frame Prototypes for Few-Shot Class-Incremental Learning",
+  "year": 2026,
+  "venue": "TNNLS",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning",
+    "prototype",
+    "prototype-learning"
+  ],
+  "paper_id": "de4ab7eb2229a7e3a6144f16",
+  "source_catalog_revision": "8f298e89cebce9a88bb36ea4efea76add513ffbe",
+  "source_url": "https://openalex.org/W4416078254",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4416078254",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4416078254",
+  "source_sha256": "a592f9629d66e2f45345da5d7759dd4764b9f9f18a20302a992c08b463ac373c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Bamboo is a novel framework for few-shot class-incremental learning that introduces a cascading inference mechanism to explicitly infer the session identifier for each sample.",
+    "research_question": "A novel framework for few-shot class-incremental learning",
+    "motivation": "To address the challenge of class-incremental learning without prior knowledge of the session identifier",
+    "conclusion": "Bamboo is a novel framework for few-shot class-incremental learning",
+    "key_findings": "A novel framework for few-shot class-incremental learning"
+  }
+}

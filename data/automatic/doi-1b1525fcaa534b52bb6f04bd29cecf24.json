@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/cvpr54509.2026.02339",
+  "title": "CHEEM: Continual Learning by Reuse, New, Adapt and Skip – A Hierarchical Exploration-Exploitation Approach",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "381981dd87a65c489668a1b4",
+  "source_catalog_revision": "8f298e89cebce9a88bb36ea4efea76add513ffbe",
+  "source_url": "https://openalex.org/W4327668027",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4327668027",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4327668027",
+  "source_sha256": "b1d63b2f344984ca28adb59d0e1f5dd030807ffc124e182812ee4c1090e92389",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A novel exemplar-free class-incremental continual learning framework",
+    "key_findings": "A novel exemplar-free class-incremental continual learning framework that addresses the stability-plasticity dilemma"
+  }
+}

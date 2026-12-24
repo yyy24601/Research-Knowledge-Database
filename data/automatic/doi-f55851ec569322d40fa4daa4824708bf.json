@@ -7,12 +7,15 @@
   "ccf": "A",
   "icore": null,
   "topics": [
+    "Mechanism",
     "RRL",
     "few-shot-learning",
-    "self-supervised-learning"
+    "prototype-learning",
+    "self-supervised-learning",
+    "transfer-learning"
   ],
   "paper_id": "12cee6680c07f9d33d43b4ec",
-  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_catalog_revision": "8f298e89cebce9a88bb36ea4efea76add513ffbe",
   "source_url": "https://openalex.org/W7252191290",
   "locator": "Abstract",
   "scope": "abstract",

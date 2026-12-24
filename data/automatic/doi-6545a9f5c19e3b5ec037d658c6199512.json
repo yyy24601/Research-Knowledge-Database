@@ -1,0 +1,34 @@
+{
+  "arxiv_id": null,
+  "doi": "10.52202/068431-0945",
+  "title": "CGLB: Benchmark Tasks for Continual Graph Learning",
+  "year": 2022,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "910fe13ff9673408f21d411d",
+  "source_catalog_revision": "8f298e89cebce9a88bb36ea4efea76add513ffbe",
+  "source_url": "https://openalex.org/W7133245747",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7133245747",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7133245747",
+  "source_sha256": "4f81eae927f666846f2a88895aa4a0c200986fe2fcf629b4884f767456fdec08",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "Continual Graph Learning Benchmark",
+    "novelty": "Continual Graph Learning Benchmark",
+    "research_gap": "Continual Graph Learning Benchmark",
+    "key_insight": "Continual Graph Learning Benchmark",
+    "contributions": "Continual Graph Learning Benchmark",
+    "methodology": "Continual Graph Learning Benchmark",
+    "key_findings": "Continual Graph Learning Benchmark"
+  }
+}

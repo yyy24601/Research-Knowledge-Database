@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/cvpr52688.2022.01623",
+  "title": "Bring Evanescent Representations to Life in Lifelong Class Incremental Learning",
+  "year": 2022,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "representation"
+  ],
+  "paper_id": "18aaad50f96713ddca15084b",
+  "source_catalog_revision": "8f298e89cebce9a88bb36ea4efea76add513ffbe",
+  "source_url": "https://openalex.org/W4312640688",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4312640688",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4312640688",
+  "source_sha256": "c5e6251426cf1a09e4c568445fa0dde704601739e5a0d3ea17afa9cb61ee2e07",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for evanescent rep-resentations and model-free learning",
+    "research_problem": "A framework to model semantic drift",
+    "motivation": "to infuse past knowledge into incremental learning",
+    "novelty": "achieving exemplar-free SotA results",
+    "key_insight": "A framework to model semantic drift",
+    "contributions": "Infuse past knowledge into incremental learning"
+  }
+}

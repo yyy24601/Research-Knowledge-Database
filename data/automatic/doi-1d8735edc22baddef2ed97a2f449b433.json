@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1038/s41598-026-82907-7",
+  "title": "Adaptive prototype and context reasoning for self-supervised few-shot medical image segmentation",
+  "year": 2026,
+  "venue": "Scientific Reports",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "b8e7f400a46ab5160a185f1d",
+  "source_catalog_revision": "8f298e89cebce9a88bb36ea4efea76add513ffbe",
+  "source_url": "https://openalex.org/W7253832192",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7253832192",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7253832192",
+  "source_sha256": "acd7f0b93d4f6242fc6c569c60c2dc105ffdbe24601c0a48eaf116afdd2808e2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel Adaptive Prototype and Context Reasoning approach for detecting intra-class local features and foreground-background differences in medical image segmentation.",
+    "conclusion": "APCR is a novel approach to Adaptive Prototype and Context Reasoning"
+  }
+}

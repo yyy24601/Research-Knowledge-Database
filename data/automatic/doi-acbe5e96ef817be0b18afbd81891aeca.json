@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tcad.2025.3610581",
+  "title": "Nonprofiled Incremental Learning-Based Side-Channel Attack on Lattice-Based KEMs: The Case Study of Kyber",
+  "year": 2026,
+  "venue": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "1f6fd3e8f80da6223027122e",
+  "source_catalog_revision": "8f298e89cebce9a88bb36ea4efea76add513ffbe",
+  "source_url": "https://openalex.org/W4414230228",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4414230228",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4414230228",
+  "source_sha256": "a9cdfd4d501410ae4565574c4c620cd048b11f2c99078b6e4ec6dd1e494d45f7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Non-profiled deep learning-based attack on lattice-based KEMs",
+    "motivation": "to achieve chosen ciphertext attack"
+  }
+}

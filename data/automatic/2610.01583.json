@@ -3,14 +3,14 @@
   "doi": null,
   "title": "Continual Reinforcement Learning with Neuroevolution",
   "year": 2026,
-  "venue": "arXiv",
-  "ccf": null,
-  "icore": null,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
   "topics": [
     "CLRD"
   ],
   "paper_id": "cfe34c3a42a035ae44b84c7e",
-  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_catalog_revision": "8f298e89cebce9a88bb36ea4efea76add513ffbe",
   "source_url": "https://arxiv.org/abs/2610.01583v2",
   "locator": "Abstract",
   "scope": "abstract",

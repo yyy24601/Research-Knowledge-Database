@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.52202/075280-2965",
+  "title": "COOM: A Game Benchmark for Continual Reinforcement Learning",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e7a3e4f06ba4881ef6154677",
+  "source_catalog_revision": "8f298e89cebce9a88bb36ea4efea76add513ffbe",
+  "source_url": "https://openalex.org/W7133239981",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7133239981",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7133239981",
+  "source_sha256": "ab0807fb7473a1351287697cd81aedc6bdd062ae24aa07305cc88e176223ffc3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "COOM is a continuous reinforcement learning benchmark for embodied perception.",
+    "motivation": "to offer the research community a valuable and cost-effective challenge",
+    "research_gap": "standardized metrics and evaluation protocols"
+  }
+}
