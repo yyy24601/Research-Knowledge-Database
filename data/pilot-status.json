@@ -5,7 +5,7 @@
     "P1": 1,
     "P2": 13,
     "P3": 33,
-    "P4": 5649,
+    "P4": 5638,
     "P5": 40706
   },
   "pending_high_rank_by_priority": {
@@ -17,16 +17,8 @@
   },
   "source_revision": "c8403bf2e9e16754b4b00faae88ab76a8fe98b99",
   "counts": {
-    "arxiv_requests": 2,
-    "arxiv_abstracts": 10,
-    "arxiv_title_conflict": 4,
-    "crossref_requests": 6,
-    "crossref_abstracts": 1,
-    "arxiv_http_429": 1,
-    "returned": 11,
-    "abstract_matched": 11,
-    "papers_extracted": 11,
-    "fields_extracted": 38
+    "crossref_requests": 1,
+    "returned": 0
   },
   "provider_state": {
     "arxiv": {
@@ -41,7 +33,7 @@
     },
     "crossref": {
       "failures": 0,
-      "next_allowed": 1798138872.7233868,
+      "next_allowed": 1798138985.6657572,
       "last_result": "ok"
     },
     "openalex": {
@@ -50,5 +42,5 @@
       "last_result": "ok"
     }
   },
-  "elapsed_seconds": 123.8
+  "elapsed_seconds": 0.2
 }
