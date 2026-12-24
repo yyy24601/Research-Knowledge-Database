@@ -1,16 +1,16 @@
 {
   "arxiv_id": "2505.21242",
-  "doi": null,
+  "doi": "10.18653/v1/2025.findings-acl.1179",
   "title": "Evaluation of LLMs in Medical Text Summarization: The Role of Vocabulary Adaptation in High OOV Settings",
   "year": 2025,
-  "venue": "arXiv",
-  "ccf": null,
-  "icore": null,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
   "topics": [
     "CLRD"
   ],
-  "paper_id": "52f20da6e55851954e8ee8d8",
-  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "paper_id": "f46bb46b9f15e2feb1ee516e",
+  "source_catalog_revision": "c8403bf2e9e16754b4b00faae88ab76a8fe98b99",
   "source_url": "https://arxiv.org/abs/2505.21242v1",
   "locator": "Abstract",
   "scope": "abstract",
