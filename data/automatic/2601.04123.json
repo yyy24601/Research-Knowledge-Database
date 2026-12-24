@@ -1,6 +1,6 @@
 {
   "arxiv_id": "2601.04123",
-  "doi": null,
+  "doi": "10.1007/s10586-026-06520-z",
   "title": "Failure-Resilient and Carbon-Efficient Deployment of Microservices over the Cloud-Edge Continuum",
   "year": 2026,
   "venue": "Cluster Computing",
@@ -9,8 +9,8 @@
   "topics": [
     "CLRD"
   ],
-  "paper_id": "f68527e1ae35953a849f1947",
-  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "paper_id": "39aa44fb6775df2d00e31dde",
+  "source_catalog_revision": "8f298e89cebce9a88bb36ea4efea76add513ffbe",
   "source_url": "https://arxiv.org/abs/2601.04123v1",
   "locator": "Abstract",
   "scope": "abstract",

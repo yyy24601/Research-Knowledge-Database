@@ -1,17 +1,17 @@
 {
   "arxiv_id": "2507.07362",
-  "doi": null,
+  "doi": "10.1016/j.compedu.2025.105527",
   "title": "FLoRA: An Advanced AI-Powered Engine to Facilitate Hybrid Human-AI Regulated Learning",
-  "year": 2025,
-  "venue": "arXiv",
+  "year": 2026,
+  "venue": "Computers &amp; Education",
   "ccf": null,
   "icore": null,
   "topics": [
     "CLRD",
     "parameter-efficient"
   ],
-  "paper_id": "4192b1c33cb1deda86bb2a1a",
-  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "paper_id": "10c8b2e25a67d255cf4c18e2",
+  "source_catalog_revision": "8f298e89cebce9a88bb36ea4efea76add513ffbe",
   "source_url": "https://arxiv.org/abs/2507.07362v3",
   "locator": "Abstract",
   "scope": "abstract",
