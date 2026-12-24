@@ -12765,7 +12765,7 @@ Distinct cards: 15609; focus-topic candidates: 10646; intersection candidates: 6
 | AI-Assisted Competency Assessment from Egocentric Video in Simulation-Based Nursing Education | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2605.20233v1) |
 | CP-MoE: Consistency-Preserving Mixture-of-Experts for Continual Learning | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2605.20247v2) |
 | Weasel: Out-of-Domain Generalization for Web Agents via Importance-Diversity Data Selection | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/2605.20291v2) |
-| Spectral Unforgetting: Post-Hoc Recovery of Damaged Capabilities Without Retraining | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2605.20296v1) |
+| Spectral Unforgetting: Post-Hoc Recovery of Damaged Capabilities Without Retraining | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://arxiv.org/abs/2605.20296v2) |
 | MedCRP-CL: Continual Medical Image Segmentation via Bayesian Nonparametric Semantic Modality Discovery | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2605.20297v2) |
 | Neural Collapse by Design: Learning Class Prototypes on the Hypersphere | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2605.20302v2) |
 | Tiny-Engram: Trigger-Indexed Concept Tables for Generative Vision | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2605.20309v1) |

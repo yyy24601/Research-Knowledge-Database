@@ -1,16 +1,16 @@
 {
   "arxiv_id": "2512.04844",
-  "doi": null,
+  "doi": "10.18653/v1/2026.acl-long.865",
   "title": "Mitigating Catastrophic Forgetting in Target Language Adaptation of LLMs via Source-Shielded Updates",
-  "year": 2025,
-  "venue": "arXiv",
-  "ccf": null,
-  "icore": null,
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
   "topics": [
     "CLRD"
   ],
-  "paper_id": "58c4ac05623dcac6f194b256",
-  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "paper_id": "3f05f78861420326ede8615c",
+  "source_catalog_revision": "c8403bf2e9e16754b4b00faae88ab76a8fe98b99",
   "source_url": "https://arxiv.org/abs/2512.04844v2",
   "locator": "Abstract",
   "scope": "abstract",
