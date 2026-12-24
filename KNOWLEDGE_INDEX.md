@@ -12706,7 +12706,7 @@ Distinct cards: 15609; focus-topic candidates: 10646; intersection candidates: 6
 | Learning Faster with Better Tokens: Parameter-Efficient Vocabulary Adaptation for Specialized Text Summarization | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2605.17379v1) |
 | A Distribution Matching Approach to Neural Piano Transcription with Optimal Transport | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://arxiv.org/abs/2605.17405v1) |
 | Rethinking Side-Channel Analysis: Automated Discovery and Analysis of Side-Channel Leakage with LLM-Assisted Agents | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2605.17406v1) |
-| Few-Shot Network Intrusion Detection Using Online Triplet Mining | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://doi.org/10.3390/app16104589) |
+| Few-Shot Network Intrusion Detection Using Online Triplet Mining | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://arxiv.org/abs/2605.17530v1) |
 | Stable Routing for Mixture-of-Experts in Class-Incremental Learning | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://arxiv.org/abs/2605.17571v1) |
 | Domain Incremental Learning for Pandemic-Resilient Chest X-Ray Analysis | abstract | machine_candidate_unreviewed | 11 | [Abstract](https://arxiv.org/abs/2605.17729v1) |
 | MoASE++: Mixture of Activation Sparsity Experts with Domain-Adaptive On-policy Distillation for Continual Test Time Adaptation | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2605.17743v1) |
@@ -14760,7 +14760,7 @@ Distinct cards: 15609; focus-topic candidates: 10646; intersection candidates: 6
 | EgoVeil: Personalized Privacy Reasoning for Egocentric Video | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2611.10578v1) |
 | Strong relaxed dynamics in stochastic control | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/2611.10590v1) |
 | STABLE: A Continual Learning Optimizer with Adaptive Drift Control | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2611.10655v2) |
-| Audit Before You Merge: Provenance, Probing, and Continual LoRA Composition | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2611.10684v2) |
+| Audit Before You Merge: Provenance, Probing, and Continual LoRA Composition | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2611.10684v3) |
 | The Surprising Effectiveness of Deleting Weights in LLM Post-Training | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/2611.10866v1) |
 | MPSi: Neural Extraction of Site-Specific Multipath Propagation Properties for Massive MIMO | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2611.10954v1) |
 | When Safety Becomes An Outlier: Understanding the Retention of LLM Safety Behaviors | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://arxiv.org/abs/2611.10971v1) |

@@ -1,17 +1,17 @@
 {
   "arxiv_id": "2512.22045",
-  "doi": null,
+  "doi": "10.1016/j.treopn.2026.04.013",
   "title": "Learning continually with representational drift",
-  "year": 2025,
-  "venue": "arXiv",
+  "year": 2026,
+  "venue": "Trends Open",
   "ccf": null,
   "icore": null,
   "topics": [
     "CLRD",
     "representation"
   ],
-  "paper_id": "90b1c25bd5d32647d1a2b8e6",
-  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "paper_id": "dd1056ea24ee15dcd5a1bf5e",
+  "source_catalog_revision": "c8403bf2e9e16754b4b00faae88ab76a8fe98b99",
   "source_url": "https://arxiv.org/abs/2512.22045v1",
   "locator": "Abstract",
   "scope": "abstract",
