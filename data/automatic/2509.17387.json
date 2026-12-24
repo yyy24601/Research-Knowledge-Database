@@ -1,16 +1,16 @@
 {
   "arxiv_id": "2509.17387",
-  "doi": null,
+  "doi": "10.1109/iros60139.2025.11246021",
   "title": "High-Precision and High-Efficiency Trajectory Tracking for Excavators Based on Closed-Loop Dynamics",
   "year": 2025,
-  "venue": "arXiv",
-  "ccf": null,
-  "icore": null,
+  "venue": "IROS",
+  "ccf": "C",
+  "icore": "A",
   "topics": [
     "CLRD"
   ],
-  "paper_id": "9c6d3ee6181e887318854c9b",
-  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "paper_id": "1c4b3ddb386df907da4ad336",
+  "source_catalog_revision": "c8403bf2e9e16754b4b00faae88ab76a8fe98b99",
   "source_url": "https://arxiv.org/abs/2509.17387v1",
   "locator": "Abstract",
   "scope": "abstract",
