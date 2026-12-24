@@ -1,16 +1,16 @@
 {
   "arxiv_id": "2503.22006",
-  "doi": null,
+  "doi": "10.18653/v1/2025.findings-emnlp.1238",
   "title": "Enhancing Domain-Specific Encoder Models with LLM-Generated Data: How to Leverage Ontologies, and How to Do Without Them",
   "year": 2025,
-  "venue": "arXiv",
-  "ccf": null,
-  "icore": null,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
   "topics": [
     "CLRD"
   ],
-  "paper_id": "b70e7690094ded0d9c1be4e9",
-  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "paper_id": "2345eb53d975c99ccf7c5fb7",
+  "source_catalog_revision": "c8403bf2e9e16754b4b00faae88ab76a8fe98b99",
   "source_url": "https://arxiv.org/abs/2503.22006v2",
   "locator": "Abstract",
   "scope": "abstract",

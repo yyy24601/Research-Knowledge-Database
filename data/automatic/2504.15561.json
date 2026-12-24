@@ -1,17 +1,17 @@
 {
   "arxiv_id": "2504.15561",
-  "doi": null,
+  "doi": "10.1109/tcds.2025.3610492",
   "title": "SPECI: Skill Prompts based Hierarchical Continual Imitation Learning for Robot Manipulation",
-  "year": 2025,
-  "venue": "arXiv",
+  "year": 2026,
+  "venue": "IEEE Transactions on Cognitive and Developmental Systems",
   "ccf": null,
   "icore": null,
   "topics": [
     "CLRD",
     "parameter-efficient"
   ],
-  "paper_id": "ba81ee6b5be2bb19fdd83039",
-  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "paper_id": "064bc5223f0183c31838f29c",
+  "source_catalog_revision": "c8403bf2e9e16754b4b00faae88ab76a8fe98b99",
   "source_url": "https://arxiv.org/abs/2504.15561v1",
   "locator": "Abstract",
   "scope": "abstract",
