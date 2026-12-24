@@ -1,17 +1,17 @@
 {
   "arxiv_id": "2512.19725",
-  "doi": null,
+  "doi": "10.1007/s11263-026-03115-4",
   "title": "Out-of-Distribution Detection for Continual Learning: Design Principles and Benchmarking",
-  "year": 2025,
-  "venue": "arXiv",
-  "ccf": null,
+  "year": 2026,
+  "venue": "International Journal of Computer Vision",
+  "ccf": "A",
   "icore": null,
   "topics": [
     "CLRD",
     "continual-learning"
   ],
-  "paper_id": "7182dc6badce370aa7798e2c",
-  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "paper_id": "9bfc13c1159ae51ebc625765",
+  "source_catalog_revision": "c8403bf2e9e16754b4b00faae88ab76a8fe98b99",
   "source_url": "https://arxiv.org/abs/2512.19725v1",
   "locator": "Abstract",
   "scope": "abstract",
