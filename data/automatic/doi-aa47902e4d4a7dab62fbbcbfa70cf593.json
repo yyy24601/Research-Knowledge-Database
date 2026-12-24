@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.65109/xxhp6031",
+  "title": "CoRaL: Continual Representation Learning for Overcoming Catastrophic Forgetting",
+  "year": 2023,
+  "venue": "International Joint Conference on Autonomous Agents and Multiagent Systems",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "b29ec87a30fffc6a042a6741",
+  "source_catalog_revision": "c8403bf2e9e16754b4b00faae88ab76a8fe98b99",
+  "source_url": "https://doi.org/10.65109/xxhp6031",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.65109/xxhp6031",
+  "source_provider": "crossref",
+  "source_identifier": "10.65109/xxhp6031",
+  "source_sha256": "f400321f515cd13106ed1ffcff6be06942bcd55e58a0c3594d8bdfe4205805f0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To address catastrophic forgetting",
+    "conclusion": "CoRaL outperforms all evaluated state-of-the-art methods"
+  }
+}

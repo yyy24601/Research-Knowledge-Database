@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.63090/eijdsml/3139.7344.0001",
+  "title": "Mitigating Catastrophic Forgetting via Sparse Replay in Deep Networks",
+  "year": 2026,
+  "venue": "Eduschool International Journal of Data Science and Machine learning (EIJDSML)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression",
+    "replay"
+  ],
+  "paper_id": "c7ef302f06aac1f96af362a8",
+  "source_catalog_revision": "c8403bf2e9e16754b4b00faae88ab76a8fe98b99",
+  "source_url": "https://doi.org/10.63090/eijdsml/3139.7344.0001",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.63090/eijdsml/3139.7344.0001",
+  "source_provider": "crossref",
+  "source_identifier": "10.63090/eijdsml/3139.7344.0001",
+  "source_sha256": "8c4551a03f6ba27c794e40df5aa5eb6ebbea2b415d7dd17b626f20c1864a13bb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "methodology": "Sparse replay buffer methods"
+  }
+}

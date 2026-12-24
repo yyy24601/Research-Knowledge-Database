@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2612.39356",
+  "doi": null,
+  "title": "Dynamical Indicators of Node Importance for Network Avalanches and Their Relation to Centrality Measures",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "780f131baca5b2f51c8b0c82",
+  "source_catalog_revision": "c8403bf2e9e16754b4b00faae88ab76a8fe98b99",
+  "source_url": "https://arxiv.org/abs/2612.39356v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.39356v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.39356",
+  "source_sha256": "6d1a956ad3f30a578adc8b20f7df16514af2862caf98e73676c5ca270eb80804",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We study dynamical indicators of the importance of different nodes in initiating dynamical processes on networks.",
+    "research_problem": "A dynamical approach to the dynamics of networks",
+    "research_question": "a dynamical system mated with two prototypical networks",
+    "key_findings": "a surprisingly varied landscape of the correlation map"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2612.39738",
+  "doi": null,
+  "title": "Design of microstructure families with targeted homogenized properties from few-shot low-rank adaptation of pretrained foundation models",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "e72d577007b710cc7044caa0",
+  "source_catalog_revision": "c8403bf2e9e16754b4b00faae88ab76a8fe98b99",
+  "source_url": "https://arxiv.org/abs/2612.39738v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.39738v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.39738",
+  "source_sha256": "be57e68e57851a850e1808c376f6b33b6c61150b3ac7e9293e37848430624c6c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Adapting a model to a new material system",
+    "motivation": "to design microstructures with prescribed effective properties",
+    "research_gap": "Adapting a model to a new material system",
+    "key_insight": "Adapting a model to a new material system",
+    "contributions": "Adapting a model to a new material system",
+    "methodology": "adapting it in two stages with low-rank adapters"
+  }
+}

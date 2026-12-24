@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2612.38277",
+  "doi": null,
+  "title": "LCRNet: Localized Covariance Representation Learning for EEG Decoding",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "covariance-estimation",
+    "prototype-learning",
+    "representation-learning"
+  ],
+  "paper_id": "d96c2423232e8724e2fbf398",
+  "source_catalog_revision": "c8403bf2e9e16754b4b00faae88ab76a8fe98b99",
+  "source_url": "https://arxiv.org/abs/2612.38277v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.38277v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.38277",
+  "source_sha256": "358549bb636ff4e702006411a916d595ca3d5c58e7803c1d80082294c296b4d5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose LCRNet, a localized covariance representation learning framework for electroencephalography decoding.",
+    "motivation": "to improve the model of EEG decoding",
+    "conclusion": "LCRNet is a localized covariance representation learning framework for electroencephalography decoding."
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2612.38087",
+  "doi": null,
+  "title": "Self-Distillation for Multi-Objective Alignment",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "gradient-conflict",
+    "transfer-learning"
+  ],
+  "paper_id": "246dd2ca365fcb078d965165",
+  "source_catalog_revision": "c8403bf2e9e16754b4b00faae88ab76a8fe98b99",
+  "source_url": "https://arxiv.org/abs/2612.38087v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.38087v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.38087",
+  "source_sha256": "b7092303c25ccb2b44a98c35cc72ebef0965c8fa9f46b4b0f99ca7127202189b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "contributions": "A self-supervised teacher distribution that better characterizes the target distribution",
+    "methodology": "A divide and conquer strategy"
+  }
+}

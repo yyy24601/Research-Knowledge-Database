@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2612.38300",
+  "doi": null,
+  "title": "HP-PLL: Hyperspherical Prototype-Based Partial-Label Learning with Geometry-Induced Concentration Supervision",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "ec7c2a5c102bd517b2998096",
+  "source_catalog_revision": "c8403bf2e9e16754b4b00faae88ab76a8fe98b99",
+  "source_url": "https://arxiv.org/abs/2612.38300v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.38300v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.38300",
+  "source_sha256": "edb7fd4a80961279f0068876a0f6588679953a6c0ee84fe0841ef85a70642a4c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A key challenge is ambiguity-aware control of posterior sharpness"
+  }
+}

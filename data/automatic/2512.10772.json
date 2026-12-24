@@ -1,16 +1,16 @@
 {
   "arxiv_id": "2512.10772",
-  "doi": null,
+  "doi": "10.18653/2026.findings-aacl.221",
   "title": "Outgrowing the Curse of Multilinguality: Scaling Strategies for Efficient Language Adaptation",
-  "year": 2025,
-  "venue": "arXiv",
-  "ccf": null,
-  "icore": null,
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
   "topics": [
     "CLRD"
   ],
-  "paper_id": "28a88f6197aae63390a87c5a",
-  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "paper_id": "89202b195995361575bb6dca",
+  "source_catalog_revision": "c8403bf2e9e16754b4b00faae88ab76a8fe98b99",
   "source_url": "https://arxiv.org/abs/2512.10772v2",
   "locator": "Abstract",
   "scope": "abstract",

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.3329/bjms.v25i2.88733",
+  "title": "Approximate Dynamic Programming for MEDEVAC Dispatch Optimizationunder Catastrophic Flood Conditions: A Case Study of the Gharb Region, Morocco",
+  "year": 2026,
+  "venue": "Bangladesh Journal of Medical Science",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "31940dd3fcef7c95c1d0c298",
+  "source_catalog_revision": "c8403bf2e9e16754b4b00faae88ab76a8fe98b99",
+  "source_url": "https://doi.org/10.3329/bjms.v25i2.88733",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.3329/bjms.v25i2.88733",
+  "source_provider": "crossref",
+  "source_identifier": "10.3329/bjms.v25i2.88733",
+  "source_sha256": "2ba1ff7433834eb07128fcdde30db304539f7954cba7bce69749463d6464b487",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel adaptive optimization model for emergency response in the Gharb region.",
+    "motivation": "to improve disaster response",
+    "key_findings": "a dynamic optimization model designed to solve this puzzle in real time"
+  }
+}

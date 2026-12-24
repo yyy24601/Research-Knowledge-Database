@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.3390/land15040624",
+  "title": "Temporal Matching of Unsupervised Cluster Structures for Monitoring Post-Catastrophic Floodplain Dynamics: A Case Study of Khortytsia Island",
+  "year": 2026,
+  "venue": "Land",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b1c3e5d12ee671bda3226687",
+  "source_catalog_revision": "c8403bf2e9e16754b4b00faae88ab76a8fe98b99",
+  "source_url": "https://doi.org/10.3390/land15040624",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.3390/land15040624",
+  "source_provider": "crossref",
+  "source_identifier": "10.3390/land15040624",
+  "source_sha256": "46f94b653ccdfa94448198582d70f197d87a3407b73268136f259f67f2e9c121",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A method for identifying new surface conditions",
+    "novelty": "A temporally matching unsupervised classification",
+    "conclusion": "A temporally matching unsupervised classification of spatially similar data",
+    "contributions": "A temporally matching spatiotemporal model of post-catastrophic floodplain dynamics",
+    "methodology": "A temporally matching unsupervised classifications",
+    "key_findings": "A temporally matching spatiotemporal model of post-catastrophic floodplain dynamics"
+  }
+}

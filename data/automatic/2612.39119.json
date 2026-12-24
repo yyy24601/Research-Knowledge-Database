@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2612.39119",
+  "doi": null,
+  "title": "MUDA-PAAL: Multi-Source Unsupervised Domain Adaptation with Prototype Aggregation and Adversarial Learning",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "domain-adaptation",
+    "prototype-learning"
+  ],
+  "paper_id": "fc1ae5f6171585479d4c941c",
+  "source_catalog_revision": "c8403bf2e9e16754b4b00faae88ab76a8fe98b99",
+  "source_url": "https://arxiv.org/abs/2612.39119v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.39119v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.39119",
+  "source_sha256": "2f10dbd7afa97f329265f671a8312d8ca33ba1bd355ad6f37186cb1bb273fb2c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Multi-source Unsupervised Domain Adaptation with Prototype Aggregation and Adversarial Learning",
+    "motivation": "A prototype-guided framework for multi-source unsupervised domain adaptation",
+    "key_insight": "Multi-source Unsupervised Domain Adaptation with Prototype Aggregation and Adversarial Learning",
+    "contributions": "Multi-source Unsupervised Domain Adaptation with Prototype Aggregation and Adversarial Learning"
+  }
+}

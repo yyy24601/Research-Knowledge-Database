@@ -1,0 +1,39 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1186/s44147-026-00995-8",
+  "title": "Rehearsal-based continual learning for robust ovarian cancer subtype classification under catastrophic forgetting",
+  "year": 2026,
+  "venue": "Journal of Engineering and Applied Science",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "91f501581affe40c9d500ccd",
+  "source_catalog_revision": "c8403bf2e9e16754b4b00faae88ab76a8fe98b99",
+  "source_url": "https://doi.org/10.1186/s44147-026-00995-8",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1186/s44147-026-00995-8",
+  "source_provider": "crossref",
+  "source_identifier": "10.1186/s44147-026-00995-8",
+  "source_sha256": "9bc947ed0741e32987f4a26f48f49bec77f05d17982b337ab3c7ff0799179152",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel continual deep learning framework designed to mitigate catastrophic forgetting",
+    "research_question": "A novel continual deep learning framework designed to mitigate catastrophic forgetting",
+    "motivation": "A novel continual deep learning framework designed to mitigate catastrophic forgetting",
+    "novelty": "A novel continual deep learning framework designed to mitigate catastrophic forgetting",
+    "conclusion": "A novel continual deep learning framework designed to mitigate catastrophic forgetting",
+    "research_gap": "A novel continual deep learning framework designed to mitigate catastrophic forgetting",
+    "key_insight": "A novel continual deep learning framework designed to mitigate catastrophic forgetting",
+    "contributions": "A novel continual deep learning framework designed to mitigate catastrophic forgetting",
+    "methodology": "Continuous deep learning framework",
+    "key_findings": "A novel continual deep learning framework designed to mitigate catastrophic forgetting"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2612.39192",
+  "doi": null,
+  "title": "Clarus: Semantically Grounded Targets for Masked Image Modeling",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "7cd9b8349a6b71d69bfca0d5",
+  "source_catalog_revision": "c8403bf2e9e16754b4b00faae88ab76a8fe98b99",
+  "source_url": "https://arxiv.org/abs/2612.39192v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.39192v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.39192",
+  "source_sha256": "d80a4f9bdce9f1527d6cf34e3cae9bc0a2d690688fc0740de1a97fe6d1ff06c3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Clarus is a novel masked image modeling objective that improves semantic structure in its learned prototype space.",
+    "motivation": "to address progressive loss of semantic structure in its learned prototype space",
+    "conclusion": "Clarus improves prototype learning"
+  }
+}

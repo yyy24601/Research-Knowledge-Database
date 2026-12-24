@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2612.38650",
+  "doi": null,
+  "title": "KiMamba-FS: Kinematic Keyframe Selection and Text-Guided Mamba for Few-Shot Sign Language Recognition",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "representation-learning"
+  ],
+  "paper_id": "d7f498ae7ec2f5a7c61522c8",
+  "source_catalog_revision": "c8403bf2e9e16754b4b00faae88ab76a8fe98b99",
+  "source_url": "https://arxiv.org/abs/2612.38650v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.38650v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.38650",
+  "source_sha256": "d6f5209ae89bd34f5e5233bba92b137aa7185ebfa9265cf397062e28d8e738c0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We present KiMamba-FS, a text-guided Mamba framework for Few-Shot Sign Language Recognition.",
+    "research_question": "We present KiMamba-FS, a text-guided Mamba framework for Few-Shot Sign Language Recognition",
+    "motivation": "to improve few-shot signal language recognition",
+    "conclusion": "We present KiMamba-FS, a text-guided Mamba framework for Few-Shot Sign Language Recognition."
+  }
+}
