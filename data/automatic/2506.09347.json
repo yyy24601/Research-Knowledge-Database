@@ -1,17 +1,17 @@
 {
   "arxiv_id": "2506.09347",
-  "doi": null,
+  "doi": "10.1145/3711896.3736941",
   "title": "ErrorEraser: Unlearning Data Bias for Improved Continual Learning",
   "year": 2025,
-  "venue": "arXiv",
+  "venue": "KDD",
   "ccf": null,
-  "icore": null,
+  "icore": "A*",
   "topics": [
     "CLRD",
     "continual-learning"
   ],
-  "paper_id": "a1079176848d2dd94aeec77f",
-  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "paper_id": "bd81f1abb435bc330b08d07b",
+  "source_catalog_revision": "c8403bf2e9e16754b4b00faae88ab76a8fe98b99",
   "source_url": "https://arxiv.org/abs/2506.09347v1",
   "locator": "Abstract",
   "scope": "abstract",

@@ -1,16 +1,16 @@
 {
   "arxiv_id": "2509.06301",
-  "doi": null,
+  "doi": "10.1145/3744916.3773149",
   "title": "Learning From Software Failures: A Case Study at a National Space Research Center",
-  "year": 2025,
-  "venue": "arXiv",
+  "year": 2026,
+  "venue": "Proceedings of the  IEEE/ACM 48th International Conference on Software Engineering",
   "ccf": null,
   "icore": null,
   "topics": [
     "CLRD"
   ],
-  "paper_id": "85a11a7fcc9f30a4eb976a21",
-  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "paper_id": "0528623db4f7b1f6199dedf8",
+  "source_catalog_revision": "c8403bf2e9e16754b4b00faae88ab76a8fe98b99",
   "source_url": "https://arxiv.org/abs/2509.06301v3",
   "locator": "Abstract",
   "scope": "abstract",
