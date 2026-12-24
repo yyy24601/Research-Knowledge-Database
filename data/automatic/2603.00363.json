@@ -1,6 +1,6 @@
 {
   "arxiv_id": "2603.00363",
-  "doi": null,
+  "doi": "10.1109/icc59461.2026.11587817",
   "title": "Quantifying Catastrophic Forgetting in IoT Intrusion Detection Systems",
   "year": 2026,
   "venue": "ICC  - IEEE International Conference on Communications",
@@ -9,8 +9,8 @@
   "topics": [
     "CLRD"
   ],
-  "paper_id": "ddd09b8de4dbd5a1fee8e130",
-  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "paper_id": "3db210a0001847c7fbf83fe3",
+  "source_catalog_revision": "8f298e89cebce9a88bb36ea4efea76add513ffbe",
   "source_url": "https://arxiv.org/abs/2603.00363v1",
   "locator": "Abstract",
   "scope": "abstract",

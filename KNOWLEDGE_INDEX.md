@@ -12447,7 +12447,7 @@ Distinct cards: 15592; focus-topic candidates: 10629; intersection candidates: 6
 | MP-ISMoE: Mixed-Precision Interactive Side Mixture-of-Experts for Efficient Transfer Learning | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://arxiv.org/abs/2605.04058v1) |
 | SemiConLens: Visual Analytics for 2D Semiconductor Discovery | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2605.04067v1) |
 | HERCULES: Hardware-Efficient, Robust, Continual Learning Neural Architecture Search | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2605.04103v1) |
-| Disentangled Learning Improves Implicit Neural Representations for Medical Reconstruction | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2605.04234v1) |
+| Disentangled Learning Improves Implicit Neural Representations for Medical Reconstruction | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2605.04234v2) |
 | Memory as a Markov Matrix: Sample Efficient Knowledge Expansion via Token-to-Dictionary Mapping | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2605.04308v1) |
 | DAO-enabled decentralized physical AI: A new paradigm for human-machine collaboration | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/2605.04522v1) |
 | Gray-Box Poisoning of Continuous Malware Ingestion Pipelines | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://arxiv.org/abs/2605.04698v1) |
