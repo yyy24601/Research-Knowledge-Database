@@ -1,9 +1,9 @@
 {
   "arxiv_id": "2511.02659",
-  "doi": null,
+  "doi": "10.1016/j.jcp.2026.115245",
   "title": "In Situ Training of Implicit Neural Compressors for Scientific Simulations via Sketch-Based Regularization",
-  "year": 2025,
-  "venue": "arXiv",
+  "year": 2026,
+  "venue": "Journal of Computational Physics",
   "ccf": null,
   "icore": null,
   "topics": [
@@ -11,8 +11,8 @@
     "compression",
     "regularization"
   ],
-  "paper_id": "d285ef8d45f7b15d974a3b96",
-  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "paper_id": "489df6f5f719272cf080e9bd",
+  "source_catalog_revision": "c8403bf2e9e16754b4b00faae88ab76a8fe98b99",
   "source_url": "https://arxiv.org/abs/2511.02659v4",
   "locator": "Abstract",
   "scope": "abstract",

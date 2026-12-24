@@ -1,16 +1,18 @@
 {
   "arxiv_id": "2512.21898",
-  "doi": null,
+  "doi": "10.1109/lra.2026.3664611",
   "title": "Flexible Multitask Learning with Factorized Diffusion Policy",
-  "year": 2025,
-  "venue": "arXiv",
+  "year": 2026,
+  "venue": "IEEE Robotics and Automation Letters",
   "ccf": null,
   "icore": null,
   "topics": [
-    "CLRD"
+    "CLRD",
+    "RRL",
+    "multi-task-learning"
   ],
-  "paper_id": "de11f32a54ad733fb529f11e",
-  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "paper_id": "6cd130edc216e7af2cc738fb",
+  "source_catalog_revision": "c8403bf2e9e16754b4b00faae88ab76a8fe98b99",
   "source_url": "https://arxiv.org/abs/2512.21898v2",
   "locator": "Abstract",
   "scope": "abstract",

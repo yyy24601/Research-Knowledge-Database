@@ -1,16 +1,16 @@
 {
   "arxiv_id": "2504.14556",
-  "doi": null,
+  "doi": "10.1109/jiot.2025.3615410",
   "title": "LLM-Enabled In-Context Learning for Data Collection Scheduling in UAV-assisted Sensor Networks",
   "year": 2025,
-  "venue": "arXiv",
-  "ccf": null,
+  "venue": "IEEE Internet of Things Journal",
+  "ccf": "C",
   "icore": null,
   "topics": [
     "CLRD"
   ],
-  "paper_id": "d284e92aa8dc89725c8d2873",
-  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "paper_id": "522e415f469281c98437ccb8",
+  "source_catalog_revision": "c8403bf2e9e16754b4b00faae88ab76a8fe98b99",
   "source_url": "https://arxiv.org/abs/2504.14556v2",
   "locator": "Abstract",
   "scope": "abstract",
