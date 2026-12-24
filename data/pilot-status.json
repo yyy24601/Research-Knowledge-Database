@@ -33,7 +33,7 @@
     },
     "crossref": {
       "failures": 0,
-      "next_allowed": 1798078475.2350416,
+      "next_allowed": 1798078820.832947,
       "last_result": "ok"
     },
     "openalex": {
@@ -42,5 +42,5 @@
       "last_result": "ok"
     }
   },
-  "elapsed_seconds": 41.3
+  "elapsed_seconds": 41.8
 }
