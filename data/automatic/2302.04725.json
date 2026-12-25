@@ -1,16 +1,16 @@
 {
   "arxiv_id": "2302.04725",
-  "doi": null,
+  "doi": "10.1017/s1351324923000542",
   "title": "Lightweight Transformers for Clinical Natural Language Processing",
-  "year": 2023,
-  "venue": "arXiv",
-  "ccf": null,
+  "year": 2024,
+  "venue": "Natural Language Engineering",
+  "ccf": "C",
   "icore": null,
   "topics": [
     "CLRD"
   ],
-  "paper_id": "f0331f08926bf2ec21087a5a",
-  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "paper_id": "28b7d25f99a5cfdc6ee04f19",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
   "source_url": "https://arxiv.org/abs/2302.04725v1",
   "locator": "Abstract",
   "scope": "abstract",
