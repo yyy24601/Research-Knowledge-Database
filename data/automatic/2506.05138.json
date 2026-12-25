@@ -1,16 +1,16 @@
 {
   "arxiv_id": "2506.05138",
-  "doi": null,
+  "doi": "10.1109/zinc65316.2025.11103552",
   "title": "Federated Isolation Forest for Efficient Anomaly Detection on Edge IoT Systems",
   "year": 2025,
-  "venue": "arXiv",
+  "venue": "IEEE Zooming Innovation in Consumer Technologies Conference (ZINC)",
   "ccf": null,
   "icore": null,
   "topics": [
     "CLRD"
   ],
-  "paper_id": "4ae6f2c983ca71550a0924ac",
-  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "paper_id": "00f9fb816e8237549aec88ff",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
   "source_url": "https://arxiv.org/abs/2506.05138v2",
   "locator": "Abstract",
   "scope": "abstract",
