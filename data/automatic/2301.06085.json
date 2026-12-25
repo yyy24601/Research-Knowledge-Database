@@ -1,16 +1,16 @@
 {
   "arxiv_id": "2301.06085",
-  "doi": null,
+  "doi": "10.1109/tnsm.2023.3293413",
   "title": "Learning Near-Optimal Intrusion Responses Against Dynamic Attackers",
-  "year": 2023,
-  "venue": "arXiv",
-  "ccf": null,
+  "year": 2024,
+  "venue": "IEEE Transactions on Network and Service Management",
+  "ccf": "C",
   "icore": null,
   "topics": [
     "CLRD"
   ],
-  "paper_id": "d6134856afd95a1779cdd702",
-  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "paper_id": "377aa794c78f44108f160427",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
   "source_url": "https://arxiv.org/abs/2301.06085v2",
   "locator": "Abstract",
   "scope": "abstract",

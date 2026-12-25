@@ -1,11 +1,11 @@
 {
   "arxiv_id": "2307.05707",
-  "doi": null,
+  "doi": "10.1109/wacv57701.2024.00178",
   "title": "MoP-CLIP: A Mixture of Prompt-Tuned CLIP Models for Domain Incremental Learning",
-  "year": 2023,
-  "venue": "arXiv",
+  "year": 2024,
+  "venue": "WACV",
   "ccf": null,
-  "icore": null,
+  "icore": "A",
   "topics": [
     "CLRD",
     "continual-learning",
@@ -13,8 +13,8 @@
     "foundation-model",
     "parameter-efficient"
   ],
-  "paper_id": "c6c2c9cc5b6312910d59bb4e",
-  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "paper_id": "bceba5fc6f45d34de672319d",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
   "source_url": "https://arxiv.org/abs/2307.05707v1",
   "locator": "Abstract",
   "scope": "abstract",
