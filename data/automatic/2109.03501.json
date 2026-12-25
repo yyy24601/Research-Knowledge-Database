@@ -1,16 +1,16 @@
 {
   "arxiv_id": "2109.03501",
-  "doi": null,
+  "doi": "10.1007/s10115-022-01666-9",
   "title": "How do I update my model? On the resilience of Predictive Process Monitoring models to change",
-  "year": 2021,
-  "venue": "arXiv",
-  "ccf": null,
+  "year": 2022,
+  "venue": "Knowledge and Information Systems",
+  "ccf": "B",
   "icore": null,
   "topics": [
     "CLRD"
   ],
-  "paper_id": "bc77fbb060b82f0ebea0365e",
-  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "paper_id": "5136efeb0265b4e6ad745242",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
   "source_url": "https://arxiv.org/abs/2109.03501v2",
   "locator": "Abstract",
   "scope": "abstract",
