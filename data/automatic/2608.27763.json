@@ -3,7 +3,7 @@
   "doi": null,
   "title": "Fast Weight Attention for Continual Learning",
   "year": 2026,
-  "venue": "arXiv",
+  "venue": "Anonymous Preprint Submission",
   "ccf": null,
   "icore": null,
   "topics": [
@@ -15,7 +15,7 @@
     "online-learning"
   ],
   "paper_id": "fd0db502cb939fd2ed021a24",
-  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
   "source_url": "https://arxiv.org/abs/2608.27763v1",
   "locator": "Abstract",
   "scope": "abstract",
