@@ -1,16 +1,16 @@
 {
   "arxiv_id": "2111.00289",
-  "doi": null,
+  "doi": "10.1109/tnsm.2022.3176781",
   "title": "Intrusion Prevention through Optimal Stopping",
-  "year": 2021,
-  "venue": "arXiv",
-  "ccf": null,
+  "year": 2022,
+  "venue": "IEEE Transactions on Network and Service Management",
+  "ccf": "C",
   "icore": null,
   "topics": [
     "CLRD"
   ],
-  "paper_id": "80741ff8ebaf1bbe21bc02cc",
-  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "paper_id": "4090172dcaba14a5b8a0c57c",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
   "source_url": "https://arxiv.org/abs/2111.00289v7",
   "locator": "Abstract",
   "scope": "abstract",
