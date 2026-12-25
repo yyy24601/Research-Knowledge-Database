@@ -1,16 +1,16 @@
 {
   "arxiv_id": "2511.03996",
-  "doi": null,
+  "doi": "10.1126/scirobotics.aed1152",
   "title": "Learning Vision-Driven Reactive Soccer Skills for Humanoid Robots",
-  "year": 2025,
-  "venue": "arXiv",
+  "year": 2026,
+  "venue": "Science Robotics",
   "ccf": null,
   "icore": null,
   "topics": [
     "CLRD"
   ],
-  "paper_id": "c189d2fa7d428487753e8f04",
-  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "paper_id": "ad88f590f5f2c423de67417a",
+  "source_catalog_revision": "c8403bf2e9e16754b4b00faae88ab76a8fe98b99",
   "source_url": "https://arxiv.org/abs/2511.03996v2",
   "locator": "Abstract",
   "scope": "abstract",
