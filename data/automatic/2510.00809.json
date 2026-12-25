@@ -1,16 +1,16 @@
 {
   "arxiv_id": "2510.00809",
-  "doi": null,
+  "doi": "10.1007/978-3-032-41086-3_38",
   "title": "Foundation vs. Specialized Models: Evaluating Catastrophic Forgetting in Continual Time Series Forecasting",
-  "year": 2025,
-  "venue": "arXiv",
+  "year": 2026,
+  "venue": "Lecture Notes in Computer Science",
   "ccf": null,
   "icore": null,
   "topics": [
     "CLRD"
   ],
-  "paper_id": "0f75e3443982d8ba1d7ac6d4",
-  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "paper_id": "f40cb49777398eb98877e86a",
+  "source_catalog_revision": "c8403bf2e9e16754b4b00faae88ab76a8fe98b99",
   "source_url": "https://arxiv.org/abs/2510.00809v3",
   "locator": "Abstract",
   "scope": "abstract",

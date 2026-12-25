@@ -1,17 +1,17 @@
 {
   "arxiv_id": "2403.04780",
-  "doi": null,
+  "doi": "10.1109/tpami.2025.3603062",
   "title": "Graph-oriented Instruction Tuning of Large Language Models for Generic Graph Mining",
-  "year": 2024,
-  "venue": "arXiv",
-  "ccf": null,
+  "year": 2026,
+  "venue": "TPAMI",
+  "ccf": "A",
   "icore": null,
   "topics": [
     "CLRD",
     "foundation-model"
   ],
-  "paper_id": "268b6ee56a317cf0787f3645",
-  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "paper_id": "78f69c13210aa1f51332714f",
+  "source_catalog_revision": "c8403bf2e9e16754b4b00faae88ab76a8fe98b99",
   "source_url": "https://arxiv.org/abs/2403.04780v3",
   "locator": "Abstract",
   "scope": "abstract",

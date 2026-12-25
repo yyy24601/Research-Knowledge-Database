@@ -14596,7 +14596,7 @@ Distinct cards: 15618; focus-topic candidates: 10655; intersection candidates: 6
 | Equivariant Experience Replay for Continual Learning in Imaging Inverse Problems | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2610.30460v2) |
 | Asking Less, Adapting Better: Feedback-Efficient Test-Time Adaptation for Vision-and-Language Navigation | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2610.30643v1) |
 | Zero-Shot Domain Generalization via Domain Prompt Learning | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://arxiv.org/abs/2610.30680v1) |
-| ADAPT for Science: A Multi-Agent System for Self-Evolving Scientific Optimization | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2610.30851v1) |
+| ADAPT for Science: A Multi-Agent System for Self-Evolving Scientific Optimization | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2610.30851v2) |
 | Parameter-Efficient Adaptation of Large Language Models to a Low-Resource Agglutinative Language: A Corpus, Datasets, and a Reproducible Benchmark for the Bashkir Language | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2610.31397v2) |
 | HERD: Harness-Evolving Recursive Distillation for Continual Learning | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2610.31401v1) |
 | Jev-DLC: Decision-Level Continual Learning from Typed Feedback | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://arxiv.org/abs/2610.31521v1) |
@@ -15110,7 +15110,7 @@ Distinct cards: 15618; focus-topic candidates: 10655; intersection candidates: 6
 | Data-Efficient RF Fingerprinting via Pre-Training on Ambient Over-the-Air Signals | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2612.18358v1) |
 | Forgetting in Continual Kernel Ridge Regression with a Fixed Coreset | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2612.18964v1) |
 | FaceDiP: Identity-Level Differential Privacy for Massive Scale Open-Set Face Recognition | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2612.19012v1) |
-| Beyond Compliance: Norm Internalisation in Multi-Agent Systems | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2612.19031v1) |
+| Beyond Compliance: Norm Internalisation in Multi-Agent Systems | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2612.19031v2) |
 | Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://arxiv.org/abs/2612.19200v1) |
 | Learning Lagrangians as Transferable Material Primitives for Manipulating Flexible Objects | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://arxiv.org/abs/2612.19535v1) |
 | Prototype-Guided Representation Learning for Open-Set Graph-Level Anomaly Detection | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://arxiv.org/abs/2612.19630v1) |
