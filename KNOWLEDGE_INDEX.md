@@ -12932,7 +12932,7 @@ Distinct cards: 15625; focus-topic candidates: 10662; intersection candidates: 6
 | SPAR: Support-Preserving Action Rectification | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://arxiv.org/abs/2605.27877v1) |
 | Decoupled Training with Local Reinforcement Fine-Tuning in Federated Learning | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2605.27900v1) |
 | Where LLM Annotators Fail: Label-Free Learning on Graphs with LLMs | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://arxiv.org/abs/2605.27913v2) |
-| Continual Learning in Modern Hopfield Networks with an Application to Diffusion Models | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://arxiv.org/abs/2605.27975v2) |
+| Continual Learning in Modern Hopfield Networks with an Application to Diffusion Models | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://arxiv.org/abs/2605.27975v3) |
 | PromptEmbedder: Efficient and Transferable Text Embedding via Dual-LLM Soft Prompting | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2605.28066v2) |
 | SMILE-Next: Teaching Large Language Models to Detect, Classify, and Reason about Laughter | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2605.28084v1) |
 | Long Live The Balance: Information Bottleneck Driven Tree-based Policy Optimization | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2605.28109v1) |

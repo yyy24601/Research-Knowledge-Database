@@ -1,16 +1,16 @@
 {
   "arxiv_id": "2511.17517",
-  "doi": null,
+  "doi": "10.1109/ccnc65079.2026.11366496",
   "title": "RI-PIENO -- Revised and Improved Petrol-Filling Itinerary Estimation aNd Optimization",
-  "year": 2025,
-  "venue": "arXiv",
+  "year": 2026,
+  "venue": "IEEE 23rd Consumer Communications &amp;amp; Networking Conference (CCNC)",
   "ccf": null,
   "icore": null,
   "topics": [
     "CLRD"
   ],
-  "paper_id": "a5913ea46dfc3537cf418941",
-  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "paper_id": "a24a3df45b80750fa3ce43db",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
   "source_url": "https://arxiv.org/abs/2511.17517v1",
   "locator": "Abstract",
   "scope": "abstract",
