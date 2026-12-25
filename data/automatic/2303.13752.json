@@ -1,16 +1,16 @@
 {
   "arxiv_id": "2303.13752",
-  "doi": null,
+  "doi": "10.1609/aaai.v37i12.26659",
   "title": "Leveraging Old Knowledge to Continually Learn New Classes in Medical Images",
   "year": 2023,
-  "venue": "arXiv",
-  "ccf": null,
-  "icore": null,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
   "topics": [
     "CLRD"
   ],
-  "paper_id": "a3e7d0cb62a7332ca97c114d",
-  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "paper_id": "f16d54a6b3b4f9797761e2bb",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
   "source_url": "https://arxiv.org/abs/2303.13752v1",
   "locator": "Abstract",
   "scope": "abstract",
