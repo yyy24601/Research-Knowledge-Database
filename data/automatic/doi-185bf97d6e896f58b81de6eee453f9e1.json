@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.5194/hess-30-1487-2026",
+  "title": "A lesson in preparedness: assessing the effectiveness of low-cost post-wildfire flood protection measures for the catastrophic flood in Kineta, Greece",
+  "year": 2026,
+  "venue": "Hydrology and Earth System Sciences",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4d7afc94c88d4f3add6fada7",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
+  "source_url": "https://doi.org/10.5194/hess-30-1487-2026",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.5194/hess-30-1487-2026",
+  "source_provider": "crossref",
+  "source_identifier": "10.5194/hess-30-1487-2026",
+  "source_sha256": "167609fd22b4bb61103fc359f84a19b46b914fd39b0a2400314b9efa57974158",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A simulation framework for post-wildfire flood risk management",
+    "research_problem": "Post-wildfire flood risk management",
+    "research_question": "A simulation framework for post-wildfire flood risk management",
+    "motivation": "to provide insights into the dynamics of post-wildfire flood events"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1017/s1049023x26101630",
+  "title": "Full Scale Pediatric Hospital Evacuation: Charting the Course for Interstate Emergency Preparedness in the Aftermath of a Catastrophic Earthquake: Outcomes of a Significant Event Readiness Forum (SERF)",
+  "year": 2026,
+  "venue": "Prehospital and Disaster Medicine",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0eed41d7742b12dd8ac35a75",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
+  "source_url": "https://doi.org/10.1017/s1049023x26101630",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1017/s1049023x26101630",
+  "source_provider": "crossref",
+  "source_identifier": "10.1017/s1049023x26101630",
+  "source_sha256": "7fd7d0ef00cc2086a226b9d5a4b0d2a33b2bf98dcb79710596a4596fec4f00cb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_insight": "A significant event readiness forum"
+  }
+}

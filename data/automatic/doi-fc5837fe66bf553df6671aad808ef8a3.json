@@ -1,0 +1,28 @@
+{
+  "arxiv_id": null,
+  "doi": "10.5194/egusphere-egu26-5928",
+  "title": "Synthetic Physics-Aware Storm Generation via Diffusion Models for Risk Analysis of Catastrophic Events",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "086d7c261874a28a1b0c2fbf",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
+  "source_url": "https://doi.org/10.5194/egusphere-egu26-5928",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.5194/egusphere-egu26-5928",
+  "source_provider": "crossref",
+  "source_identifier": "10.5194/egusphere-egu26-5928",
+  "source_sha256": "acdbd95b46bae34592dc3ea6ae6ef564dda87c13d0e99e7cb8c67e0bc7c4d675",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "trajectories are obtained by kNN-based computer-vision algorithms."
+  }
+}

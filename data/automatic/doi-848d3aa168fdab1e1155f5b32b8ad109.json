@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1007/s44196-026-01278-z",
+  "title": "Preventing Catastrophic Forgetting in New Tasks: Development of Artificial Intelligence Based Models for Depression Detection in Continual Learning Settings",
+  "year": 2026,
+  "venue": "International Journal of Computational Intelligence Systems",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "c5eb36b4c0ee5cb0065ef2ea",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
+  "source_url": "https://doi.org/10.1007/s44196-026-01278-z",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1007/s44196-026-01278-z",
+  "source_provider": "crossref",
+  "source_identifier": "10.1007/s44196-026-01278-z",
+  "source_sha256": "8bc0bdcb28ae3fba8a3b9866d37b02043f65172cad8681584ceb67c47099e602",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to compare the performance of deep learning models in detecting depression-related texts in social media comments",
+    "novelty": "XLNET with summarization outperforms other models and gives 63.33% accuracy",
+    "conclusion": "XLNET with summarization outperforms other models and gives 63.33% accuracy",
+    "key_insight": "XLNET, DistilBERT, and ALBERT",
+    "contributions": "XLNET, DistilBERT, and ALBERT",
+    "methodology": "XLNET, DistilBERT, and ALBERT",
+    "key_findings": "XLNET with summarization outperforms other models and gives 63.33% accuracy"
+  }
+}

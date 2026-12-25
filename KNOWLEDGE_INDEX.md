@@ -2,7 +2,7 @@
 
 Machine candidates are not reviewed. Missing fields are unknown.
 
-Distinct cards: 15619; focus-topic candidates: 10656; intersection candidates: 643; minimum screening fields: 1665.
+Distinct cards: 15625; focus-topic candidates: 10662; intersection candidates: 643; minimum screening fields: 1665.
 
 [Detailed progress and field coverage](data/progress.json)
 
@@ -15170,6 +15170,7 @@ Distinct cards: 15619; focus-topic candidates: 10656; intersection candidates: 6
 | Arbitrage in Fractal Modulated Markets When the Volatility is Stochastic | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/cs/0501054v1) |
 | Class Incremental Learning with Multi-Teacher Distillation | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://openalex.org/W4402716121) |
 | Combating Knowledge Diversity and Catastrophic Forgetting in UAV-Assisted Collaborative Vehicular Learning: A Game-Theoretic Approach | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://doi.org/10.1145/3820769) |
+| Full Scale Pediatric Hospital Evacuation: Charting the Course for Interstate Emergency Preparedness in the Aftermath of a Catastrophic Earthquake: Outcomes of a Significant Event Readiness Forum (SERF) | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://doi.org/10.1017/s1049023x26101630) |
 | Beyond Myopic Alignment: Lookahead Optimization for Online Class-Incremental Learning | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://www.semanticscholar.org/paper/cd9e2814b0541924a8068b40c31205042e4757fe) |
 | Augmented Memory Replay-based Continual Learning Approaches for Network Intrusion Detection | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://www.semanticscholar.org/paper/79fb05186e5c6fdd7694fba586489ecba0b7e409) |
 | Beyond the Static World: Continual Category Discovery under Visual Drift | abstract | machine_candidate_unreviewed | 11 | [Abstract](https://www.semanticscholar.org/paper/5ffa1daecfcbabdbf03caaabbe9526d050895c77) |
@@ -15201,6 +15202,7 @@ Distinct cards: 15619; focus-topic candidates: 10656; intersection candidates: 6
 | Federated Class-Incremental Learning via Weighted Aggregation and Distillation | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://openalex.org/W4408791696) |
 | Explainable federated class incremental learning for Encrypted Network Traffic classification | abstract | machine_candidate_unreviewed | 11 | [Abstract](https://openalex.org/W4411449385) |
 | Dual-Memory Multi-Modal Learning for Continual Spoken Keyword Spotting with Confidence Selection and Diversity Enhancement | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://www.semanticscholar.org/paper/c718a9c97bf63104aeebf33feb2dfc69a58e25c9) |
+| A lesson in preparedness: assessing the effectiveness of low-cost post-wildfire flood protection measures for the catastrophic flood in Kineta, Greece | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://doi.org/10.5194/hess-30-1487-2026) |
 | Fusion of a Pre-trained Domain-Shift Branch and a Linear Probe for Cross-Domain Few-Shot Classification with Frozen Foundation Models under Unknown Target Domains | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://doi.org/10.21203/rs.3.rs-11795552/v1) |
 | Learning Order Matters in Class-Incremental Learning for Sound Localization and Detection | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://www.semanticscholar.org/paper/b0d7d768de9acf50680ed3f7bb29c682bddaa6c9) |
 | Self-refreshing memory in artificial neural networks: learning temporal sequences without catastrophic forgetting | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://openalex.org/W2169969772) |
@@ -15405,6 +15407,7 @@ Distinct cards: 15619; focus-topic candidates: 10656; intersection candidates: 6
 | Online Continual Learning of End-to-End Speech Recognition Models | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://openalex.org/W4296070390) |
 | Spacecraft Classification Dataset | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://openalex.org/W7250204192) |
 | When Documents Evolve: Decomposing Catastrophic Forgetting in Layout-Aware Document Models | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://www.semanticscholar.org/paper/2974071b999d69c732b84176a191c8602e8f2f41) |
+| Preventing Catastrophic Forgetting in New Tasks: Development of Artificial Intelligence Based Models for Depression Detection in Continual Learning Settings | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://doi.org/10.1007/s44196-026-01278-z) |
 | Quantum-Driven Phenotypic Plasticity Via QM/MM Simulations of Proton Tunneling and Tautomeric Genomic Shifts for Caste Differentiation, Defense, and Response to Catastrophic Environmental Shifts in Apis Mellifera vs. Apis Cerana | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://doi.org/10.21203/rs.3.rs-10937955/v1) |
 | Unsupervised Lifelong Learning with Curricula | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://www.semanticscholar.org/paper/c4e60448cca0439090620c3ab264578914abde29) |
 | Exploiting Low-Level Sparsity for Efficient Large Language Model Inference on GPU with SpInfer | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://doi.org/10.1145/3833419) |
@@ -15491,6 +15494,7 @@ Distinct cards: 15619; focus-topic candidates: 10656; intersection candidates: 6
 | Risks of Hereditary Damage from Radiation: Viewed 70 Years Ago as Possibly Catastrophic but Now as Negligible, and Reasons for the Change | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://doi.org/10.18103/mra.2026.0539) |
 | pFedMxF: Personalized Federated Class-incremental Learning with Mixture of Frequency Aggregation | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://www.semanticscholar.org/paper/814b6704db591e921278158eb6cec203907c3979) |
 | Source Code for “Self-Supervised Learning for Synthetic Aperture Radar Image Classification Assisted by Semantic Information from Unpaired Optical Imagery” | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://openalex.org/W7241997118) |
+| Questioning the Design Storm Approach: Empirical Evidence for Small Basins from Emilia-Romagna’s Recent Catastrophic Floods | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://doi.org/10.5194/egusphere-egu26-1248) |
 | Ensemble and continual federated learning for classification tasks | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://doi.org/10.1007/s10994-023-06330-z) |
 | StackRanker: Leveraging LoRA-Tuned Embeddings, Contextual Features, and Generative AI for Stack Overflow Question Difficulty Estimation | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://doi.org/10.1145/3875012) |
 | Mitigating Catastrophic Forgetting in Incremental Learning Using Hybrid Approach: Interleaving Memory Replay and Parameter Regularization for Sequential Text Classification | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://doi.org/10.3390/electronics15184143) |
@@ -15572,6 +15576,7 @@ Distinct cards: 15619; focus-topic candidates: 10656; intersection candidates: 6
 | Deep Generative Replay With Denoising Diffusion Probabilistic Models for Continual Learning in Audio Classification | abstract | machine_candidate_unreviewed | 11 | [Abstract](https://www.semanticscholar.org/paper/f9d3ae8a8cd6bf4b363d4b6c244fa241e35e695e) |
 | FedINC: An Exemplar-Free Continual Federated Learning Framework with Small Labeled Data | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://www.semanticscholar.org/paper/4e37e68bd9f36aa2efa6f6eaf5b3a762087e0bba) |
 | Continual Gated Adapter for Bilingual Codec Text-to-Speech | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://www.semanticscholar.org/paper/dc50753f89bbefa95ceaebb569359536e93ea6fa) |
+| Unsupervised Machine Learning Algorithms for Seismic Detection of Catastrophic Mass Movements | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://doi.org/10.5194/egusphere-egu26-5696) |
 | Scalable and Efficient Continual Learning From Demonstration via a Hypernetwork-Generated Stable Dynamics Model | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://www.semanticscholar.org/paper/39122150e18c4bd2751416e6e55f99fd62c303a4) |
 | A Comprehensive Evaluation of Parameter-Efficient Fine-Tuning on Code Smell Detection | abstract | machine_candidate_unreviewed | 11 | [Abstract](https://doi.org/10.1145/3806390) |
 | Distribution-calibrated DCGAN for few-shot generative data augmentation with wasserstein regularization | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://doi.org/10.1177/18758967261500785) |
@@ -15618,6 +15623,7 @@ Distinct cards: 15619; focus-topic candidates: 10656; intersection candidates: 6
 | Prototype Deployment of UOT-DETR: Unbalanced Optimal Transport Transformer for Dense Small Object Detection Enabling Reliable Wood-Chip Size Estimation and Autonomous Quality Control in Industrial Manufacturing | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://doi.org/10.21872/annual2026_15962) |
 | FL-Clip: Bridging Plasticity and Stability in Pre-Trained Federated Class-Incremental Learning Models | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://www.semanticscholar.org/paper/25b1b5ce5de341e50c53f62ac43eab9ccc875610) |
 | Federated Continual Learning Based on Weakly Supervised Diffusion Models for Disease Diagnosis | abstract | machine_candidate_unreviewed | 11 | [Abstract](https://www.semanticscholar.org/paper/dd679eb6d6f4ccc2079a625621544b5c091f5e90) |
+| Synthetic Physics-Aware Storm Generation via Diffusion Models for Risk Analysis of Catastrophic Events | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://doi.org/10.5194/egusphere-egu26-5928) |
 | COOM: A Game Benchmark for Continual Reinforcement Learning | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://openalex.org/W7133239981) |
 | Stochastic resilience thresholds and early warning signals in water-energy-food systems: A safety science framework for preventing catastrophic transitions | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://openalex.org/W7134120854) |
 | Toward Optimal Mixture of Experts System for 3D Object Detection: A Game of Accuracy, Efficiency and Adaptivity | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://www.semanticscholar.org/paper/4e1b8c9bdc7a0cfd28f9e854d462cbaab1935d9f) |

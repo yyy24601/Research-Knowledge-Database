@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.5194/egusphere-egu26-5696",
+  "title": "Unsupervised Machine Learning Algorithms for Seismic Detection of Catastrophic Mass Movements",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c5402cf4d26151bdd0443734",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
+  "source_url": "https://doi.org/10.5194/egusphere-egu26-5696",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.5194/egusphere-egu26-5696",
+  "source_provider": "crossref",
+  "source_identifier": "10.5194/egusphere-egu26-5696",
+  "source_sha256": "81c5ac35e6daf3f224558d40be04c66c29987224cce5d7bf51cbb22d6bbeaeb4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Anomaly detection can be used to detect mass movement signals in continuous seismic catalogues.",
+    "research_problem": "The isolation forest algorithm",
+    "research_question": "is a novel approach to detect mass movements signals in continuous seismic catalogues",
+    "motivation": "to detect mass movement signals in continuous seismic catalogues",
+    "novelty": "The isolation forest algorithm can quantify the degree of anomaly associated with any recorded signal",
+    "conclusion": "is a novel approach to detect mass movement signals in continuous seismic catalogues"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.5194/egusphere-egu26-1248",
+  "title": "Questioning the Design Storm Approach: Empirical Evidence for Small Basins from Emilia-Romagna’s Recent Catastrophic Floods",
+  "year": 2026,
+  "venue": "EGU General Assembly",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "202d27fb6ace62ec8aa5b17e",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
+  "source_url": "https://doi.org/10.5194/egusphere-egu26-1248",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.5194/egusphere-egu26-1248",
+  "source_provider": "crossref",
+  "source_identifier": "10.5194/egusphere-egu26-1248",
+  "source_sha256": "70f01c548d67405b27589395e5f9a9fa2bb014f9a36f5e2d8937dc2f97691869",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Continuous simulation of flood discharges in Emilia-Romagna, Italy, shows strong potential for flood estimation.",
+    "research_problem": "Flood risk assessment under evolving hydro-climatic patterns",
+    "novelty": "Continuous simulation, instead, demonstrated strong potential for flood estimation",
+    "conclusion": "Continuous simulation proved strong potential for flood estimation",
+    "key_findings": "Maximum hourly areal rainfall was significant but never extreme"
+  }
+}
