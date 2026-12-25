@@ -1,16 +1,16 @@
 {
   "arxiv_id": "2103.01511",
-  "doi": null,
+  "doi": "10.1109/tpami.2022.3230414",
   "title": "Multi-label Classification via Adaptive Resonance Theory-based Clustering",
-  "year": 2021,
-  "venue": "arXiv",
-  "ccf": null,
+  "year": 2023,
+  "venue": "TPAMI",
+  "ccf": "A",
   "icore": null,
   "topics": [
     "CLRD"
   ],
-  "paper_id": "2d80bcc2c6b73d8864b1dbfb",
-  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "paper_id": "4561dfefd50f4ebd4063c70a",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
   "source_url": "https://arxiv.org/abs/2103.01511v3",
   "locator": "Abstract",
   "scope": "abstract",

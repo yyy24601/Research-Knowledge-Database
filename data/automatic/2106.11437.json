@@ -1,17 +1,17 @@
 {
   "arxiv_id": "2106.11437",
-  "doi": null,
+  "doi": "10.1109/tnnls.2021.3087104",
   "title": "Incremental Deep Neural Network Learning using Classification Confidence Thresholding",
-  "year": 2021,
-  "venue": "arXiv",
-  "ccf": null,
+  "year": 2022,
+  "venue": "TNNLS",
+  "ccf": "B",
   "icore": null,
   "topics": [
     "CLRD",
     "uncertainty"
   ],
-  "paper_id": "2f92857ddae29faf29565200",
-  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "paper_id": "6d52b941c72fb65043196764",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
   "source_url": "https://arxiv.org/abs/2106.11437v1",
   "locator": "Abstract",
   "scope": "abstract",
