@@ -1,17 +1,17 @@
 {
   "arxiv_id": "2302.11074",
-  "doi": null,
+  "doi": "10.1145/3534678.3539169",
   "title": "Preventing Catastrophic Forgetting in Continual Learning of New Natural Language Tasks",
-  "year": 2023,
-  "venue": "arXiv",
+  "year": 2022,
+  "venue": "KDD",
   "ccf": null,
-  "icore": null,
+  "icore": "A*",
   "topics": [
     "CLRD",
     "continual-learning"
   ],
-  "paper_id": "20efed09512f32f907d1766d",
-  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "paper_id": "5a703fa4d502827f36f5695f",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
   "source_url": "https://arxiv.org/abs/2302.11074v1",
   "locator": "Abstract",
   "scope": "abstract",

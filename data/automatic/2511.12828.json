@@ -1,16 +1,16 @@
 {
   "arxiv_id": "2511.12828",
-  "doi": null,
+  "doi": "10.1609/aaai.v40i30.39697",
   "title": "Catastrophic Forgetting in Kolmogorov-Arnold Networks",
-  "year": 2025,
-  "venue": "arXiv",
-  "ccf": null,
-  "icore": null,
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
   "topics": [
     "CLRD"
   ],
-  "paper_id": "79d70ea038ee0e3571fd4b60",
-  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "paper_id": "95afafc924460843501b48a7",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
   "source_url": "https://arxiv.org/abs/2511.12828v1",
   "locator": "Abstract",
   "scope": "abstract",

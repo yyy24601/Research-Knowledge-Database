@@ -1,16 +1,16 @@
 {
   "arxiv_id": "2305.12182",
-  "doi": null,
+  "doi": "10.18653/v1/2023.acl-long.61",
   "title": "Glot500: Scaling Multilingual Corpora and Language Models to 500 Languages",
   "year": 2023,
-  "venue": "arXiv",
-  "ccf": null,
-  "icore": null,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
   "topics": [
     "CLRD"
   ],
-  "paper_id": "4339a4512f0587b7188c3058",
-  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "paper_id": "cf9902d260bf09f21e9b39dc",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
   "source_url": "https://arxiv.org/abs/2305.12182v2",
   "locator": "Abstract",
   "scope": "abstract",

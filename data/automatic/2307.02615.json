@@ -1,16 +1,16 @@
 {
   "arxiv_id": "2307.02615",
-  "doi": null,
+  "doi": "10.18653/v1/2023.acl-long.863",
   "title": "Human Inspired Progressive Alignment and Comparative Learning for Grounded Word Acquisition",
   "year": 2023,
-  "venue": "arXiv",
-  "ccf": null,
-  "icore": null,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
   "topics": [
     "CLRD"
   ],
-  "paper_id": "4ead75d5729c800382f0bbd3",
-  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "paper_id": "1d3dee661bec5e0c810c656a",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
   "source_url": "https://arxiv.org/abs/2307.02615v1",
   "locator": "Abstract",
   "scope": "abstract",

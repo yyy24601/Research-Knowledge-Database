@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1609/aaai.v40i48.42255",
+  "title": "New Metrics for Disambiguating Feature Overlap and Catastrophic Forgetting in Incremental Learning Contexts (Student Abstract)",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "b15a3d3a8114a2d2c60acef5",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
+  "source_url": "https://doi.org/10.1609/aaai.v40i48.42255",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1609/aaai.v40i48.42255",
+  "source_provider": "crossref",
+  "source_identifier": "10.1609/aaai.v40i48.42255",
+  "source_sha256": "5aacdeebacfe2d88949c1461284c9541f417cb3f4a0aa0b673ae5d8c2cb0bdac",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new meta-metric that quantifies overlap between feature representations in input or latent space.",
+    "motivation": "To improve the accuracy of learning",
+    "research_gap": "Accurateness-based metrics fail to disentangle these effects"
+  }
+}

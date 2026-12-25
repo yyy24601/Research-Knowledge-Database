@@ -10,19 +10,21 @@
     "CLRD"
   ],
   "paper_id": "719529dae060fc32f53252d3",
-  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
-  "source_url": "https://www.semanticscholar.org/paper/9aa9eaf3744aa5c5eb38797098734036597a85d2",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
+  "source_url": "https://arxiv.org/abs/2011.01730v2",
   "locator": "Abstract",
   "scope": "abstract",
-  "source_version": "https://www.semanticscholar.org/paper/9aa9eaf3744aa5c5eb38797098734036597a85d2",
-  "source_provider": "semantic_scholar",
-  "source_identifier": "9aa9eaf3744aa5c5eb38797098734036597a85d2",
-  "source_sha256": "6c194813c4e01ca627635a5f30e0dc8986d7d79790ac633f1dfcab90318fb644",
+  "source_version": "https://arxiv.org/abs/2011.01730v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2011.01730",
+  "source_sha256": "92a8a0ab4cfd9d6545fcb8fc5603e89ca2821d1436ab913d97a52e8bc710097d",
   "extractor": "google/flan-t5-base",
   "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
   "status": "machine_candidate_unreviewed",
   "claim_type": "candidate_author_reported",
   "fields": {
-    "motivation": "to improve image generation"
+    "research_problem": "The generalizability of the self-supervision tasks on different GAN architectures",
+    "motivation": "to improve the image generation quality without needing the class labels",
+    "contributions": "Deshuffling of the DeshuffleGANs"
   }
 }

@@ -1,16 +1,16 @@
 {
   "arxiv_id": "2509.11078",
-  "doi": null,
+  "doi": "10.18653/2026.emnlp-main.1149",
   "title": "Patient-Zero: Scaling Synthetic Patient Agents to Real-World Distributions without Real Patient Data",
-  "year": 2025,
-  "venue": "arXiv",
-  "ccf": null,
-  "icore": null,
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
   "topics": [
     "CLRD"
   ],
-  "paper_id": "23687eb3b8e208fea0856961",
-  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "paper_id": "8ce13b34c59e268cd884b59e",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
   "source_url": "https://arxiv.org/abs/2509.11078v3",
   "locator": "Abstract",
   "scope": "abstract",

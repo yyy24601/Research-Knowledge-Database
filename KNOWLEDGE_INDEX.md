@@ -2,7 +2,7 @@
 
 Machine candidates are not reviewed. Missing fields are unknown.
 
-Distinct cards: 15618; focus-topic candidates: 10655; intersection candidates: 643; minimum screening fields: 1665.
+Distinct cards: 15619; focus-topic candidates: 10656; intersection candidates: 643; minimum screening fields: 1665.
 
 [Detailed progress and field coverage](data/progress.json)
 
@@ -103,7 +103,7 @@ Distinct cards: 15618; focus-topic candidates: 10655; intersection candidates: 6
 | What National Examinations Reforms should be made and how may technology be leveraged? | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/1512.04331v2) |
 | Accelerating the convergence of replica exchange simulations using Gibbs sampling and adaptive temperature sets | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/1512.04477v1) |
 | Continuous online sequence learning with an unsupervised neural network model | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/1512.05463v2) |
-| Expected similarity estimation for large-scale batch and streaming anomaly detection | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://www.semanticscholar.org/paper/52c2ad0f3b3d350d222b5e8027c2c77290ffec64) |
+| Expected Similarity Estimation for Large-Scale Batch and Streaming Anomaly Detection | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/1601.06602v3) |
 | Research on Information Security Enhancement Approaches and the Applications on HCI Systems | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/1602.00804v1) |
 | On the large time behaviour of the solution of an SDE driven by a Poisson Point Process | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://arxiv.org/abs/1602.01325v1) |
 | Asynchronous Methods for Deep Reinforcement Learning | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://arxiv.org/abs/1602.01783v2) |
@@ -1299,7 +1299,7 @@ Distinct cards: 15618; focus-topic candidates: 10655; intersection candidates: 6
 | Emergent Communication Pretraining for Few-Shot Machine Translation | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://arxiv.org/abs/2011.00890v1) |
 | Modular-Relatedness for Continual Learning | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2011.01272v2) |
 | Meta-Learning for Natural Language Understanding under Continual Learning Framework | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://arxiv.org/abs/2011.01452v1) |
-| Exploring DeshuffleGANs in Self-Supervised Generative Adversarial Networks | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://www.semanticscholar.org/paper/9aa9eaf3744aa5c5eb38797098734036597a85d2) |
+| Exploring DeshuffleGANs in Self-Supervised Generative Adversarial Networks | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2011.01730v2) |
 | Reinforcement Learning for Test Case Prioritization | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2011.01834v2) |
 | A Comprehensive Study of Class Incremental Learning Algorithms for Visual Tasks | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://arxiv.org/abs/2011.01844v4) |
 | Few-Shot Font Generation with Deep Metric Learning | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/2011.02206v1) |
@@ -2808,7 +2808,7 @@ Distinct cards: 15618; focus-topic candidates: 10655; intersection candidates: 6
 | Neural Attention Memory | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2302.09422v2) |
 | BBT-Fin: Comprehensive Construction of Chinese Financial Domain Pre-trained Language Model, Corpus and Benchmark | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2302.09432v2) |
 | DGP-Net: Dense Graph Prototype Network for Few-Shot SAR Target Recognition | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2302.09584v1) |
-| Emphasizing Unseen Words: New Vocabulary Acquisition for End-to-End Speech Recognition | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://www.semanticscholar.org/paper/4d77ee1bf6a97a58eaa9590c2f2d0e063c0c90e7) |
+| Emphasizing Unseen Words: New Vocabulary Acquisition for End-to-End Speech Recognition | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://arxiv.org/abs/2302.09723v2) |
 | Incremental Few-Shot Object Detection via Simple Fine-Tuning Approach | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/2302.09779v1) |
 | InOR-Net: Incremental 3D Object Recognition Network for Point Cloud Representation | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/2302.09886v1) |
 | Seasoning Model Soups for Robustness to Adversarial and Natural Distribution Shifts | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://arxiv.org/abs/2302.10164v1) |
@@ -15305,6 +15305,7 @@ Distinct cards: 15618; focus-topic candidates: 10655; intersection candidates: 6
 | Biodiversity threat index: methodology and application for Emerald network sites under catastrophic flood conditions | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://doi.org/10.32347/2411-4049.2026.2.83-94) |
 | Multi-Agent AI Framework for Threat Mitigation and Resilience in Machine Learning Systems | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://doi.org/10.1145/3780095) |
 | AI-assisted security bug report prediction | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://openalex.org/W7250242125) |
+| New Metrics for Disambiguating Feature Overlap and Catastrophic Forgetting in Incremental Learning Contexts (Student Abstract) | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://doi.org/10.1609/aaai.v40i48.42255) |
 | FCIL-MSN: A Federated Class-Incremental Learning Method for Multisatellite Networks | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://openalex.org/W4399145856) |
 | Cross-source classifier gap in medical vision-language models for chest radiography | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://doi.org/10.1093/jamia/ocag216) |
 | On the Transferability and Discriminability of Representation Learning in Unsupervised Domain Adaptation | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://www.semanticscholar.org/paper/aa1e6f21a6c4ffaf6b06a201f2d57abd1d4a5fd4) |
