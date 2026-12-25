@@ -1,0 +1,36 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/iccv51070.2023.00121",
+  "title": "Class-incremental Continual Learning for Instance Segmentation with Image-level Weak Supervision",
+  "year": 2023,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "766dfc4145a965bbce30e37c",
+  "source_catalog_revision": "c8403bf2e9e16754b4b00faae88ab76a8fe98b99",
+  "source_url": "https://openalex.org/W4390874156",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4390874156",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4390874156",
+  "source_sha256": "93be0a917f8171433805fcab966cda5caa47d786e59f142e0846e7b1611fdf07",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continuous learning for instance segmentation of images",
+    "motivation": "to balance human labor in different time steps",
+    "research_gap": "weakly-supervised continual learning for instance segmentation of images",
+    "key_insight": "Continuous learning for instance segmentation of images",
+    "contributions": "Continuous learning for instance segmentation of images",
+    "methodology": "Continuous learning for instance segmentation of images"
+  }
+}

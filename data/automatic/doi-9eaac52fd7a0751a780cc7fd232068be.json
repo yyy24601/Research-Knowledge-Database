@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1016/j.ins.2024.121368",
+  "title": "Advancing continual lifelong learning in neural information retrieval: Definition, dataset, framework, and empirical evaluation",
+  "year": 2025,
+  "venue": "Information Sciences",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "63ea9fc128cd6f287be3bd3f",
+  "source_catalog_revision": "c8403bf2e9e16754b4b00faae88ab76a8fe98b99",
+  "source_url": "https://openalex.org/W4401731145",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4401731145",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4401731145",
+  "source_sha256": "271bd3ca2a25818c10eb8c42765bcd7d2518dd6b1f13bb61cde12661113633e8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continual neural information retrieval",
+    "research_question": "A systematic task definition of continual NIR",
+    "motivation": "A systematic task definition and a multiple-topic dataset",
+    "research_gap": "A systematic task definition of continual NIR",
+    "contributions": "A comprehensive continual neural information retrieval framework"
+  }
+}

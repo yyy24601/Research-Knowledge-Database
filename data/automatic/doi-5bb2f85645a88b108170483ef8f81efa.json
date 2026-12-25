@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/cvpr52729.2023.00294",
+  "title": "CoMFormer: Continual Learning in Semantic and Panoptic Segmentation",
+  "year": 2023,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "2a1e092664f81c25fea82da9",
+  "source_catalog_revision": "c8403bf2e9e16754b4b00faae88ab76a8fe98b99",
+  "source_url": "https://openalex.org/W4386076491",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4386076491",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4386076491",
+  "source_sha256": "e4ee791e2b9438d67810860ad8ff2bba00efb976e6d6995754f162b3636cbf6c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "CoMFormer is a continuous learning model for continuous segmentation.",
+    "motivation": "to learn new classes",
+    "novelty": "CoMFormer outperforms state-of-the-art methods by forgetting less old classes but learning more effectively new classes.",
+    "conclusion": "CoMFormer outperforms state-of-the-art methods by forgetting less old classes but learning more effectively new classes.",
+    "key_findings": "CoMFormer outperforms state-of-the-art methods by forgetting less old classes but learning more effectively new classes."
+  }
+}

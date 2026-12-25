@@ -1,0 +1,29 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/iccv51701.2025.02140",
+  "title": "CoSMIC: Continual Self-Supervised Learning for Multi-Domain Medical Imaging Via Conditional Mutual Information Maximization",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "cd21bd9fafa63ce8f8f77c71",
+  "source_catalog_revision": "c8403bf2e9e16754b4b00faae88ab76a8fe98b99",
+  "source_url": "https://openalex.org/W7160127745",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7160127745",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7160127745",
+  "source_sha256": "9af332acdd8b7e26dec667ef9e6b3687fe670895a4a11c0552fc190c23e987c4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address the challenge of domain-specific medical imaging",
+    "key_insight": "Conditional mutual information maximization"
+  }
+}

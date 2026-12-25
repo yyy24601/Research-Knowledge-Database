@@ -1,0 +1,36 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tcsvt.2025.3639309",
+  "title": "Mitigating Catastrophic Forgetting in Online Continual Learning With Dual-Margin Contrastive Replay",
+  "year": 2026,
+  "venue": "IEEE Transactions on Circuits and Systems for Video Technology",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "b8b32ba92b5fea4e22c6420f",
+  "source_catalog_revision": "c8403bf2e9e16754b4b00faae88ab76a8fe98b99",
+  "source_url": "https://openalex.org/W7108218812",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7108218812",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7108218812",
+  "source_sha256": "0e62974630019ee55981f92e3f667893ec62532e25441a09a93f7b7de7025e72",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Dual-Margin Contrastive Replay",
+    "motivation": "To address the problem of catastrophic forgetting",
+    "novelty": "Dual-Margin Contrastive Replay",
+    "research_gap": "Dual-Margin Contrastive Replay",
+    "key_insight": "Dual-Margin Contrastive Replay",
+    "contributions": "Dual-Margin Contrastive Replay",
+    "methodology": "Dual-Margin Contrastive Replay"
+  }
+}

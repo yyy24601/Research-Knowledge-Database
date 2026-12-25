@@ -1,0 +1,29 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tpami.2023.3259542",
+  "title": "CoReS: Compatible Representations via Stationarity",
+  "year": 2023,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "0bf398d0823e7be63770ec57",
+  "source_catalog_revision": "c8403bf2e9e16754b4b00faae88ab76a8fe98b99",
+  "source_url": "https://openalex.org/W3213785480",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W3213785480",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W3213785480",
+  "source_sha256": "41a8f65c4b18278d5d48056879e4f5fc63beba9abc24b19e249afb90694d5938",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn new features"
+  }
+}

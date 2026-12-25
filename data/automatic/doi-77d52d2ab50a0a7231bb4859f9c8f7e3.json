@@ -1,0 +1,34 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/cvpr52729.2023.01170",
+  "title": "Cloud-Device Collaborative Adaptation to Continual Changing Environments in the Real-World",
+  "year": 2023,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "6391a105bf370e0534eedf76",
+  "source_catalog_revision": "c8403bf2e9e16754b4b00faae88ab76a8fe98b99",
+  "source_url": "https://openalex.org/W4386071603",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4386071603",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4386071603",
+  "source_sha256": "4935efb8fbebb496cbf78963bd5e3e25710eff9c2c5b31e729e63156c5804b87",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Cloud-Device Collaborative Continual Adaptation",
+    "motivation": "to enable the device model to deal with changing environments",
+    "research_gap": "limited generalization ability of the lightweight model",
+    "key_insight": "Cloud-Device Collaborative Continual Adaptation",
+    "contributions": "A new learning paradigm of Cloud-Device Collaborative Continual Adaptation",
+    "methodology": "Cloud-Device Collaborative Continual Adaptation",
+    "key_findings": "A new learning paradigm of Cloud-Device Collaborative Continual Adaptation"
+  }
+}

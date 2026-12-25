@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/icassp55912.2026.11463207",
+  "title": "Rehearsing High Confident Samples via Masked Optimal Transportation for Catastrophic Forgetting in Continual Named Entity Recognition",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "88f2ac47973854cee8a1810f",
+  "source_catalog_revision": "c8403bf2e9e16754b4b00faae88ab76a8fe98b99",
+  "source_url": "https://openalex.org/W7155062404",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7155062404",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7155062404",
+  "source_sha256": "5a071c565492b83a2bb4a806b60aa32ebced886d07faac0df0975d5c5568bec1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel method for Continual Named Entity Recognition (CNER) that addresses a specific CNER scenario that exacerbates the problem of catastrophic forgetting.",
+    "research_problem": "Continual Named Entity Recognition",
+    "research_question": "A specific CNER scenario",
+    "motivation": "To bridge the gap between knowledge distillation and memory rehearsal",
+    "conclusion": "We propose the Confident Rehearsal through Masked Optimal Transportation (CReMOT) to bridge the gap between knowledge distillation and memory rehearsal.",
+    "key_insight": "Confident Rehearsal through Masked Optimal Transportation",
+    "contributions": "Confident Rehearsal through Masked Optimal Transportation",
+    "key_findings": "A novel method for Continual Named Entity Recognition"
+  }
+}
