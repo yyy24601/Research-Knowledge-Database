@@ -3,9 +3,9 @@
   "doi": "10.1109/iccv51070.2023.00441",
   "title": "TARGET: Federated Class-Continual Learning via Exemplar-Free Distillation",
   "year": 2023,
-  "venue": null,
-  "ccf": null,
-  "icore": null,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
   "topics": [
     "CLRD",
     "continual-learning",
@@ -13,7 +13,7 @@
     "replay"
   ],
   "paper_id": "88e59dc0748d5acae810a8fa",
-  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
   "source_url": "https://arxiv.org/abs/2303.06937v3",
   "locator": "Abstract",
   "scope": "abstract",
