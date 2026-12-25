@@ -1,16 +1,16 @@
 {
   "arxiv_id": "2103.11098",
-  "doi": null,
+  "doi": "10.1109/jiot.2021.3065928",
   "title": "Most Efficient Sensor Network Protocol for a Permanent Natural Disaster Monitoring System",
   "year": 2021,
-  "venue": "arXiv",
-  "ccf": null,
+  "venue": "IEEE Internet of Things Journal",
+  "ccf": "C",
   "icore": null,
   "topics": [
     "CLRD"
   ],
-  "paper_id": "5bbb2ef533f8e4b0f1046592",
-  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "paper_id": "c56562a7044f0bd32100e851",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
   "source_url": "https://arxiv.org/abs/2103.11098v1",
   "locator": "Abstract",
   "scope": "abstract",
