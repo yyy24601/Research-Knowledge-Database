@@ -1,16 +1,16 @@
 {
   "arxiv_id": "2404.16710",
-  "doi": null,
+  "doi": "10.18653/v1/2024.acl-long.681",
   "title": "LayerSkip: Enabling Early Exit Inference and Self-Speculative Decoding",
   "year": 2024,
-  "venue": "arXiv",
-  "ccf": null,
-  "icore": null,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
   "topics": [
     "CLRD"
   ],
-  "paper_id": "b8591b076bd6858ca35d07f9",
-  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "paper_id": "4a5cc806e95c740c8fd4bc15",
+  "source_catalog_revision": "c8403bf2e9e16754b4b00faae88ab76a8fe98b99",
   "source_url": "https://arxiv.org/abs/2404.16710v4",
   "locator": "Abstract",
   "scope": "abstract",
