@@ -1,16 +1,16 @@
 {
   "arxiv_id": "2504.16222",
-  "doi": null,
+  "doi": "10.1109/lcsys.2025.3573119",
   "title": "Nash Equilibrium Learning In Large Populations With First-Order Payoff Modifications",
   "year": 2025,
-  "venue": "arXiv",
+  "venue": "IEEE Control Systems Letters",
   "ccf": null,
   "icore": null,
   "topics": [
     "CLRD"
   ],
-  "paper_id": "64b581ac5122682eaeb28bad",
-  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "paper_id": "386b9116115522efa5f1fed2",
+  "source_catalog_revision": "5d965898802ef06afb36eb8de8a081f04b2816e2",
   "source_url": "https://arxiv.org/abs/2504.16222v2",
   "locator": "Abstract",
   "scope": "abstract",

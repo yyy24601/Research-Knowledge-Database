@@ -15406,7 +15406,7 @@ Distinct cards: 15676; focus-topic candidates: 10713; intersection candidates: 6
 | Continual Semantic Segmentation Leveraging Image-level Labels and Rehearsal | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://doi.org/10.24963/ijcai.2022/177) |
 | Mitigating Catastrophic Forgetting in Fine-Tuned Large Language Models: An Experimental Study of LoRA and O-LoRA | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://doi.org/10.70088/aa3p5364) |
 | An Efficient Continual Learning Grasp Detection Method With Lightweight RGB-D Fusion and Automated Data Annotation for Kitchen Waste Sorting | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://www.semanticscholar.org/paper/2f6d533981eb078342b2335191538ac61f04f6d2) |
-| Enabling Efficient Integer-Only Few-Shot Learning on Edge Devices | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://openalex.org/W7128807544) |
+| Enabling Efficient Integer-Only Few-Shot Learning on Edge Devices | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://www.semanticscholar.org/paper/37215deddf879ee4cd57b55c2b6a73c2a50b0bce) |
 | Multi-Modal Continual Pre-Training For Audio Encoders | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://www.semanticscholar.org/paper/819a92185e50ad96efaaed0e2b52cced5a272cdf) |
 | Cloud-Device Collaborative Adaptation to Continual Changing Environments in the Real-World | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://openalex.org/W4386071603) |
 | COA-Tuning: Collaborative Adapter Tuning with Prompt Enhancement for Class-Incremental Medical Image Learning | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://doi.org/10.1145/3821635) |

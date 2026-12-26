@@ -1,9 +1,9 @@
 {
   "arxiv_id": "2503.17061",
-  "doi": null,
+  "doi": "10.1109/dac63849.2025.11132839",
   "title": "Replay4NCL: An Efficient Memory Replay-based Methodology for Neuromorphic Continual Learning in Embedded AI Systems",
   "year": 2025,
-  "venue": "arXiv",
+  "venue": "62nd ACM/IEEE Design Automation Conference (DAC)",
   "ccf": null,
   "icore": null,
   "topics": [
@@ -11,8 +11,8 @@
     "continual-learning",
     "replay"
   ],
-  "paper_id": "690dce79de9d2ff437032868",
-  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "paper_id": "373614142150233ea823d605",
+  "source_catalog_revision": "5d965898802ef06afb36eb8de8a081f04b2816e2",
   "source_url": "https://arxiv.org/abs/2503.17061v1",
   "locator": "Abstract",
   "scope": "abstract",

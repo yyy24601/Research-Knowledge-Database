@@ -1,16 +1,18 @@
 {
   "arxiv_id": "2503.01557",
-  "doi": null,
+  "doi": "10.1145/3696410.3714515",
   "title": "MoCFL: Mobile Cluster Federated Learning Framework for Highly Dynamic Network",
   "year": 2025,
-  "venue": "arXiv",
+  "venue": "Proceedings of the ACM on Web Conference",
   "ccf": null,
   "icore": null,
   "topics": [
-    "CLRD"
+    "CLRD",
+    "RRL",
+    "federated-learning"
   ],
-  "paper_id": "9ae16562915de263d86f8c36",
-  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "paper_id": "34ef5d459f4787d92ab761e2",
+  "source_catalog_revision": "5d965898802ef06afb36eb8de8a081f04b2816e2",
   "source_url": "https://arxiv.org/abs/2503.01557v1",
   "locator": "Abstract",
   "scope": "abstract",
