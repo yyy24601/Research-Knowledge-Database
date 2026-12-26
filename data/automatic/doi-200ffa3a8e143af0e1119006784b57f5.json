@@ -1,0 +1,39 @@
+{
+  "arxiv_id": null,
+  "doi": "10.3390/ijtm0004696702",
+  "title": "Deep Learning for Binary Skin Lesion Classification: Comparative Evaluation, External Validation, and a Web-Based Prototype Study",
+  "year": 2026,
+  "venue": "International Journal of Translational Medicine",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "prototype-learning",
+    "transfer-learning"
+  ],
+  "paper_id": "bde2e9b3c5ca55f18373f2e9",
+  "source_catalog_revision": "5d965898802ef06afb36eb8de8a081f04b2816e2",
+  "source_url": "https://doi.org/10.3390/ijtm0004696702",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.3390/ijtm0004696702",
+  "source_provider": "crossref",
+  "source_identifier": "10.3390/ijtm0004696702",
+  "source_sha256": "3499299f3cc46def207269427860c74a48a9178818c36f44470f84e6cb177a87",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A web-based transfer-learning model for binary dermoscopic skin lesion classification.",
+    "research_problem": "binary dermoscopic skin lesion classification",
+    "research_question": "A web-based research prototype",
+    "motivation": "A web-based research prototype for binary dermoscopic skin lesion classification",
+    "novelty": "The web-based research prototype demonstrates technical feasibility rather than clinical utility or diagnostic readiness.",
+    "conclusion": "A web-based research prototype for binary dermoscopic skin lesion classification",
+    "research_gap": "A web-based research prototype",
+    "key_insight": "Web-based transfer-learning models for binary dermoscopic skin lesion classification",
+    "contributions": "A web-based research prototype for binary dermoscopic skin lesion classification",
+    "key_findings": "The web-based transfer-learning model for binary dermoscopic skin lesion classification is a promising tool for clinical translation."
+  }
+}

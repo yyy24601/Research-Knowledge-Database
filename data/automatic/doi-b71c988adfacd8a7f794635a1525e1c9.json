@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.3390/f0004764968",
+  "title": "Near-Infrared Identification of Thermal Treatment States in Poplar and Scots Pine: Bidirectional Transfer and Few-Shot Calibration",
+  "year": 2026,
+  "venue": "Forests",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "e7e8109c0d027d512eb04bb9",
+  "source_catalog_revision": "5d965898802ef06afb36eb8de8a081f04b2816e2",
+  "source_url": "https://doi.org/10.3390/f0004764968",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.3390/f0004764968",
+  "source_provider": "crossref",
+  "source_identifier": "10.3390/f0004764968",
+  "source_sha256": "a81885bbd876f3fee978809e4a4970e08b72541b6661d172c6dac44e194630ff",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A few-shot target-domain calibration of poplar spectra improves accuracy over the supervised deep transfer learning baseline.",
+    "research_problem": "Near-infrared spectral distributions among wood species",
+    "research_question": "Spectra from poplar and Scots pine under six treatment conditions",
+    "motivation": "to improve the accuracy of near-infrared spectral classification",
+    "conclusion": "Cross-species spectral differences and potentially shared features can be partially shared across wood species.",
+    "contributions": "Transferability of thermal-state-related spectral information across wood species",
+    "methodology": "supervised deep transfer learning",
+    "key_findings": "Cross-species spectral differences and potentially shared features can be partially shared across wood species."
+  }
+}

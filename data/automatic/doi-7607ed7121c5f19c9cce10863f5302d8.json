@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.70088/aa3p5364",
+  "title": "Mitigating Catastrophic Forgetting in Fine-Tuned Large Language Models: An Experimental Study of LoRA and O-LoRA",
+  "year": 2026,
+  "venue": "Artificial Intelligence and Digital Technology",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model",
+    "parameter-efficient"
+  ],
+  "paper_id": "add6ba2ab5dd99fee8cfd946",
+  "source_catalog_revision": "5d965898802ef06afb36eb8de8a081f04b2816e2",
+  "source_url": "https://doi.org/10.70088/aa3p5364",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.70088/aa3p5364",
+  "source_provider": "crossref",
+  "source_identifier": "10.70088/aa3p5364",
+  "source_sha256": "082b3896bdefeaeeed5410021fda85f020b762ff320625571d18d3e45a04160a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to mitigate catastrophic forgetting",
+    "novelty": "A practical direction for mitigating catastrophic forgetting during continual instruction fine-tuning of large language models.",
+    "research_gap": "A practical direction for mitigating catastrophic forgetting during continual instruction fine-tuning of large language models"
+  }
+}

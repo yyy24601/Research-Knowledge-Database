@@ -3,16 +3,17 @@
   "doi": null,
   "title": "Augmentation-Induced Invariances for Contrastive Boundary-Representation CAD Learning",
   "year": 2026,
-  "venue": null,
+  "venue": "arXiv",
   "ccf": null,
   "icore": null,
   "topics": [
     "RRL",
     "domain-generalization",
-    "few-shot-learning"
+    "few-shot-learning",
+    "self-supervised-learning"
   ],
   "paper_id": "3b90e36096eda942ba42c0d1",
-  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_catalog_revision": "5d965898802ef06afb36eb8de8a081f04b2816e2",
   "source_url": "https://arxiv.org/abs/2612.28482v1",
   "locator": "Abstract",
   "scope": "abstract",
