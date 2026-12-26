@@ -1,16 +1,16 @@
 {
   "arxiv_id": "2508.04610",
-  "doi": null,
+  "doi": "10.1109/icons69015.2025.00043",
   "title": "Neuromorphic Cybersecurity with Semi-supervised Lifelong Learning",
   "year": 2025,
-  "venue": "arXiv",
+  "venue": "International Conference on Neuromorphic Systems (ICONS)",
   "ccf": null,
   "icore": null,
   "topics": [
     "CLRD"
   ],
-  "paper_id": "0ae070d40b38f9e62c750f95",
-  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "paper_id": "1451ff24a846b7eb080db185",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
   "source_url": "https://arxiv.org/abs/2508.04610v2",
   "locator": "Abstract",
   "scope": "abstract",

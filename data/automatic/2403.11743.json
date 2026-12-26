@@ -1,16 +1,18 @@
 {
   "arxiv_id": "2403.11743",
-  "doi": null,
+  "doi": "10.1007/978-3-031-85181-0_1",
   "title": "PARMESAN: Parameter-Free Memory Search and Transduction for Dense Prediction Tasks",
-  "year": 2024,
-  "venue": "arXiv",
+  "year": 2025,
+  "venue": "Lecture Notes in Computer Science",
   "ccf": null,
   "icore": null,
   "topics": [
-    "CLRD"
+    "CLRD",
+    "RRL",
+    "meta-learning"
   ],
-  "paper_id": "5d20da6a02c43aecea7919b0",
-  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "paper_id": "1487976c5aac5ffe2e849735",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
   "source_url": "https://arxiv.org/abs/2403.11743v3",
   "locator": "Abstract",
   "scope": "abstract",
