@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tcds.2025.3582970",
+  "title": "AJaP: An Adaptive Network for Hip Joint Angle Prediction in Assistive Walking With Continual Learning",
+  "year": 2026,
+  "venue": "IEEE Transactions on Cognitive and Developmental Systems",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "f591c4a4de2f3fd11751eedc",
+  "source_catalog_revision": "5d965898802ef06afb36eb8de8a081f04b2816e2",
+  "source_url": "https://www.semanticscholar.org/paper/5cf28c547d3b2b134a3d27446e6875f4fd047b7d",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/5cf28c547d3b2b134a3d27446e6875f4fd047b7d",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "5cf28c547d3b2b134a3d27446e6875f4fd047b7d",
+  "source_sha256": "b942fb09aa8aa4c953d529294b88bfe09b6d606369d299390199b5214b889280",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A joint angle predictor is developed for exoskeleton robots.",
+    "research_problem": "Joint angle prediction using motor encoders from exoskeleton robots",
+    "research_question": "Predicting lower limb joint angles during human walking",
+    "motivation": "to improve the control performance of assistive wearable robots",
+    "novelty": "The proposed joint angle predictor achieved mean absolute errors of inline-formula>tex-math notation=\"LaTeX\">$boldsymbol[$/",
+    "conclusion": "The proposed joint angle predictor achieves MAEs of inline-formula>tex-math notation=\"LaTeX\">$boldsymbol[$",
+    "contributions": "A method for predicting lower limb joint angles using only motor encoders from exoskeleton robots"
+  }
+}

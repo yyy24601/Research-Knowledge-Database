@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1117/12.3096036",
+  "title": "PetroVR Fire: a virtual reality training system for catastrophic petrochemical firefighting with enhanced collision detection",
+  "year": 2026,
+  "venue": "Seventeenth International Conference on Graphics and Image Processing (ICGIP )",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "96f77d688c6fcb03bba26833",
+  "source_catalog_revision": "5d965898802ef06afb36eb8de8a081f04b2816e2",
+  "source_url": "https://www.semanticscholar.org/paper/19198230e338d374396dc7169bc914d3ee40ee46",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/19198230e338d374396dc7169bc914d3ee40ee46",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "19198230e338d374396dc7169bc914d3ee40ee46",
+  "source_sha256": "73ce54eb22989c971e421ac70e2360255aa92255c06c6e314f81fe317fc5d4b0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A virtual reality training system that reconstructs petrochemical plants using 3ds Max and Unity for real-time interaction.",
+    "motivation": "to improve firefighters’ situational awareness and emergency decision-making",
+    "novelty": "A key innovation is the SAT-GJK algorithm",
+    "conclusion": "PetroVR Fire is a scalable, safe, and cost-effective alternative to live drills",
+    "research_gap": "High costs, safety risks, and limited realism",
+    "key_findings": "SAT-GJK improves system responsiveness and reduces latency"
+  }
+}

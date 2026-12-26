@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tai.2025.3564915",
+  "title": "Subnetwork Knowledge Injection and Transferable Parameter Updating Strategy for Continual Learning of Vision-and-Language Tasks",
+  "year": 2026,
+  "venue": "IEEE Transactions on Artificial Intelligence",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "transfer"
+  ],
+  "paper_id": "9a053c8e5fff8661aa6a1b01",
+  "source_catalog_revision": "5d965898802ef06afb36eb8de8a081f04b2816e2",
+  "source_url": "https://www.semanticscholar.org/paper/cfed7fd5022de4d1c31e1576c9cd9ae251d13351",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/cfed7fd5022de4d1c31e1576c9cd9ae251d13351",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "cfed7fd5022de4d1c31e1576c9cd9ae251d13351",
+  "source_sha256": "3134cf7273d6dfc7a6aa1f8302aa2c4a506f42bc4a19365261abae62aae139f6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A generic approach to improve model plasticity"
+  }
+}

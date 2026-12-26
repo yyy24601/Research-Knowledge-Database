@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tcpmt.2025.3614513",
+  "title": "Benchmarking Machine Learning Methods Against Finite Element and Empirical Models for Predicting Solder Joint Characteristic Life",
+  "year": 2026,
+  "venue": "IEEE Transactions on Components, Packaging and Manufacturing Technology",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ce156a96f72d0fd36ba03414",
+  "source_catalog_revision": "5d965898802ef06afb36eb8de8a081f04b2816e2",
+  "source_url": "https://www.semanticscholar.org/paper/4c80d99bf95e813ce442c8a8f1bcde64748e5a83",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/4c80d99bf95e813ce442c8a8f1bcde64748e5a83",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "4c80d99bf95e813ce442c8a8f1bcde64748e5a83",
+  "source_sha256": "452ed489aede0ffc415b53175e55a9a9c7dec9961403cd237d9aaccc69d20eee",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive dataset of 185 experimental test results provides a comprehensive baseline for machine learning methods to improve solder joint reliability predictions.",
+    "research_problem": "Accurate prediction of solder joint characteristic life",
+    "research_question": "A comprehensive dataset comprising 185 experimental test results.",
+    "motivation": "Achieving accurate prediction of solder joint characteristic life",
+    "novelty": "Achieving consistent prediction accuracy",
+    "conclusion": "Achieving consistent prediction accuracy and robustness of ML methods",
+    "research_gap": "A comprehensive dataset comprising 185 experimental test results.",
+    "key_insight": "Achieving accurate prediction of solder joint characteristic life",
+    "contributions": "Achieving consistent prediction accuracy and robustness",
+    "methodology": "A comprehensive dataset comprising 185 experimental test results."
+  }
+}

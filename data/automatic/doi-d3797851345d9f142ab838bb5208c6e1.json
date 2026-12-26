@@ -1,0 +1,29 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1016/j.ejor.2025.08.034",
+  "title": "An Efficient Hybridization of Graph Representation Learning and Metaheuristics for the Constrained Incremental Graph Drawing Problem",
+  "year": 2026,
+  "venue": "European Journal of Operational Research",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "82473c214bf097ad5385566d",
+  "source_catalog_revision": "5d965898802ef06afb36eb8de8a081f04b2816e2",
+  "source_url": "https://www.semanticscholar.org/paper/e637ae6df91ce34f25ff92a06c3817ccef7e4bdc",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/e637ae6df91ce34f25ff92a06c3817ccef7e4bdc",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "e637ae6df91ce34f25ff92a06c3817ccef7e4bdc",
+  "source_sha256": "4dd4e46f5923556d2304c90df07d6ff301a4f585f0d2cc729e9aa83f2eeaee85",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A hybridization of metaheuristics and Greedy Randomized Search Procedures (GRASP) for hierarchical graph visualization."
+  }
+}

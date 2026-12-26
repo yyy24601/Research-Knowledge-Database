@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/das69882.2026.11553353",
+  "title": "Intelligent Multi-Agent Digital Twin Architecture for Modeling and Monitoring Catastrophic Events",
+  "year": 2026,
+  "venue": "International Conference on Development and Application Systems (DAS)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "aa11af8b53f6d97ad2464d72",
+  "source_catalog_revision": "5d965898802ef06afb36eb8de8a081f04b2816e2",
+  "source_url": "https://www.semanticscholar.org/paper/0adef858d11bb89cc89b94d0ec3af46897a58c53",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/0adef858d11bb89cc89b94d0ec3af46897a58c53",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "0adef858d11bb89cc89b94d0ec3af46897a58c53",
+  "source_sha256": "5dbb7c11dd4170fc93a1115cf57091c4abf25c772d9720f13dd44a24a705a777",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for disaster-management in distributed cyber-physical environments.",
+    "motivation": "A framework for disaster-management",
+    "methodology": "A formally grounded intelligent multi-agent Digital Twin framework",
+    "key_findings": "A framework for disaster-management systems"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1016/j.jpra.2026.02.016",
+  "title": "Multistage microsurgical reconstruction after catastrophic shark attack: Vascularized ulnar nerve grafting for a large segmental sciatic nerve defect",
+  "year": 2026,
+  "venue": "JPRAS Open",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "8de89b8ac159266be319f363",
+  "source_catalog_revision": "5d965898802ef06afb36eb8de8a081f04b2816e2",
+  "source_url": "https://www.semanticscholar.org/paper/25a9cd1f4b967bde130a6d5d1231a67db388833c",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/25a9cd1f4b967bde130a6d5d1231a67db388833c",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "25a9cd1f4b967bde130a6d5d1231a67db388833c",
+  "source_sha256": "c0000309d217024b94106497cb803c1ac52739988735653285e3a6ada767fde1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A woman with life threatening polytrauma from a shark attack in New Caledonia.",
+    "conclusion": "A vascularized ulnar nerve graft for large segmental sciatic nerve reconstruction",
+    "key_insight": "vascularized ulnar nerve graft",
+    "contributions": "A vascularized ulnar nerve graft for large segmental sciatic nerve reconstruction",
+    "methodology": "vascularized ulnar nerve graft",
+    "key_findings": "A vascularized ulnar nerve graft for large segmental sciatic nerve reconstruction"
+  }
+}
