@@ -2,7 +2,7 @@
 
 Machine candidates are not reviewed. Missing fields are unknown.
 
-Distinct cards: 15638; focus-topic candidates: 10675; intersection candidates: 643; minimum screening fields: 1668.
+Distinct cards: 15644; focus-topic candidates: 10681; intersection candidates: 643; minimum screening fields: 1669.
 
 [Detailed progress and field coverage](data/progress.json)
 
@@ -7871,7 +7871,7 @@ Distinct cards: 15638; focus-topic candidates: 10675; intersection candidates: 6
 | Point-to-Region Loss for Semi-Supervised Point-Based Crowd Counting | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://arxiv.org/abs/2505.21943v1) |
 | Efficiently Enhancing General Agents With Hierarchical-categorical Memory | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2505.22006v1) |
 | MemOS: An Operating System for Memory-Augmented Generation (MAG) in Large Language Models | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2505.22101v1) |
-| LoKI: Low-damage Knowledge Implanting of Large Language Models | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://arxiv.org/abs/2505.22120v2) |
+| LoKI: Low-damage Knowledge Implanting of Large Language Models | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://arxiv.org/abs/2505.22120v3) |
 | Apax: A Flexible and Performant Framework For The Development of Machine-Learned Interatomic Potentials | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2505.22168v2) |
 | A Unified Online-Offline Framework for Co-Branding Campaign Recommendations | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://arxiv.org/abs/2505.22254v1) |
 | Versatile Cardiovascular Signal Generation with a Unified Diffusion Transformer | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2505.22306v2) |
@@ -15168,6 +15168,7 @@ Distinct cards: 15638; focus-topic candidates: 10675; intersection candidates: 6
 | Robust Feature Selection by Mutual Information Distributions | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/cs/0206006v1) |
 | Bayesian Treatment of Incomplete Discrete Data applied to Mutual Information and Feature Selection | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/cs/0306126v1) |
 | Arbitrage in Fractal Modulated Markets When the Volatility is Stochastic | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/cs/0501054v1) |
+| Quantitative assessment method for catastrophic debris flow risks in the Bailong River Basin, China | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://www.semanticscholar.org/paper/fd3774aab321f85011737fc13469d21eeb106dc2) |
 | Class Incremental Learning with Multi-Teacher Distillation | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://openalex.org/W4402716121) |
 | Combating Knowledge Diversity and Catastrophic Forgetting in UAV-Assisted Collaborative Vehicular Learning: A Game-Theoretic Approach | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://doi.org/10.1145/3820769) |
 | Full Scale Pediatric Hospital Evacuation: Charting the Course for Interstate Emergency Preparedness in the Aftermath of a Catastrophic Earthquake: Outcomes of a Significant Event Readiness Forum (SERF) | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://doi.org/10.1017/s1049023x26101630) |
@@ -15373,6 +15374,7 @@ Distinct cards: 15638; focus-topic candidates: 10675; intersection candidates: 6
 | UDA-RCL: Unsupervised Domain Adaptation for Microservice Root Cause Localization Utilizing Multimodal Data | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://www.semanticscholar.org/paper/ce2c17457a77474d43b9a8e1f653c8d3d23d80f0) |
 | DA-MoE: Addressing depth-sensitivity in graph-level analysis through mixture of experts | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://www.semanticscholar.org/paper/a916fe0e0a49fbe0f8f4ea74f71af96d11f5b241) |
 | Calibrating Prompt from History for Continual Vision-Language Retrieval and Grounding | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://openalex.org/W4403791442) |
+| NI-SSCL: A Neuroplasticity-Inspired Method for Semisupervised Continual Learning | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://www.semanticscholar.org/paper/106c2a3f15a1a76d170c284440dd1756234a8a19) |
 | From catastrophic health expenditures to the cost of unmet needs: New metrics for pharmaceutical access in vulnerable populations. | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://www.semanticscholar.org/paper/48d3e5b9c36459d8b15d05f6580ba14564d28cfc) |
 | A Human Sleep-Inspired Unsupervised Spiking Continual Learning Method for Fault Diagnosis of High-Speed Train Integrated Motor-Transmission Systems | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://openalex.org/W7241599437) |
 | ColonelAdaptAI a prototype guided perturbation learning framework for stable continual neural network adaptation | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://www.semanticscholar.org/paper/280e0c5f239c0c2946e1c87e826246c56bc9b59c) |
@@ -15431,6 +15433,7 @@ Distinct cards: 15638; focus-topic candidates: 10675; intersection candidates: 6
 | Deep Learning untuk Deteksi Otomatis Penyakit Tanaman: Tinjauan Literatur Sistematis | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://doi.org/10.66031/jinten.v1i3.1288) |
 | Who Pays for Chronic Disease Medicines? Socioeconomic Inequality in Catastrophic and Impoverishing Out-of-Pocket Spending on Medicines in Honduras, 2023–2024 | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://doi.org/10.3390/ijerph23111431) |
 | Two-Stage Textual Knowledge Distillation for End-to-End Spoken Language Understanding | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://www.semanticscholar.org/paper/1dbcea281352daf192207d5c414161ecd90c955d) |
+| Numerically Investigating the Impact of High-k Buried Field-Plate Termination on the Catastrophic Mirror Failure for GaN-Based Laser Diodes | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://www.semanticscholar.org/paper/9291cc9e7cd9fe1f5c0dbb79dd626f82d93a5b37) |
 | Adaptive Prompting for Continual Relation Extraction: A Within-Task Variance Perspective | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://doi.org/10.1609/aaai.v39i23.34616) |
 | Navigating parameter space: mitigating catastrophic forgetting in continual learning | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://doi.org/10.64336/001c.165645) |
 | CLAIM: Mitigating Catastrophic Forgetting in Continual Instruction Fine-Tuning Large Language Models | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://www.semanticscholar.org/paper/864f4f5af1e0d934623c73fd5f6a43e7a396eb2a) |
@@ -15514,6 +15517,7 @@ Distinct cards: 15638; focus-topic candidates: 10675; intersection candidates: 6
 | Evaluation code for balanced transductive few-shot classification under support label noise and out-of-distribution queries | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://openalex.org/W7234725493) |
 | Inductive Graph Few-shot Class Incremental Learning via Topology-based Class Augmentation and Prototype Calibration | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://www.semanticscholar.org/paper/75c4ff86c9a23296b87de0b141524b0f86fcf7fc) |
 | Understanding Catastrophic Forgetting: A Three-Axis Structural Analysis in Class-Incremental Learning | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://doi.org/10.5753/eniac.2026.28140) |
+| FedTA++: A Temporal-Aware Framework for Mitigating Spatial-Temporal Catastrophic Forgetting in Federated Continual Learning | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://www.semanticscholar.org/paper/9cc5cc58016e0410c89166de8ef3ff1cc243e536) |
 | Continual Learning in Automatic Speech Recognition | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://openalex.org/W3097968133) |
 | Lightweight Automatic Modulation Classification by Combining Characteristic Function Distances and Trigonometric Reconstruction in a Generating-element Space | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://doi.org/10.26636/jtit.2026.4.2837) |
 | Catastrophic Forgetting, Rehearsal and Pseudorehearsal | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://openalex.org/W2116522068) |
@@ -15629,6 +15633,7 @@ Distinct cards: 15638; focus-topic candidates: 10675; intersection candidates: 6
 | Continual Learning for Particle Accelerators | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://openalex.org/W7125696242) |
 | Rehearsing High Confident Samples via Masked Optimal Transportation for Catastrophic Forgetting in Continual Named Entity Recognition | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://openalex.org/W7155062404) |
 | Quantum-Inspired Feature Disentanglement with Adaptive Diffusion for Cross-Domain Few-Shot Hyperspectral Image Classification | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://openalex.org/W7252191290) |
+| Corrective Distillation: Mitigating Catastrophic Forgetting in LLM Fine-Tuning via External Correction of Self-Generated Errors | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://www.semanticscholar.org/paper/74b3b551d0d7b152abc279190b9ad50248ef86bd) |
 | Self-Supervised Trusted Dual Information Bottleneck for Multi-Modal Clustering | abstract | machine_candidate_unreviewed | 11 | [Abstract](https://www.semanticscholar.org/paper/76286f446469958e724e8bcf568f57e38ef80db3) |
 | Log-Euclidean covariance descriptors and class-conditioned alignment for severity-robust compound fault diagnosis | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://doi.org/10.1177/10775463261516261) |
 | Resource-Efficient Heterogenous Federated Continual Learning on Edge | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://www.semanticscholar.org/paper/ae589eb78eac3eb430a13f1e6b6a3ba6359378b1) |
@@ -15637,6 +15642,7 @@ Distinct cards: 15638; focus-topic candidates: 10675; intersection candidates: 6
 | DAVI-Adapter: Deterministic Asymmetric Variational Inference for Uncertainty-Aware Few-Shot Adaptation of Vision-Language Models | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://openalex.org/W7251884551) |
 | Federated Continual Learning Based on Weakly Supervised Diffusion Models for Disease Diagnosis | abstract | machine_candidate_unreviewed | 11 | [Abstract](https://www.semanticscholar.org/paper/dd679eb6d6f4ccc2079a625621544b5c091f5e90) |
 | Synthetic Physics-Aware Storm Generation via Diffusion Models for Risk Analysis of Catastrophic Events | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://doi.org/10.5194/egusphere-egu26-5928) |
+| GR-CLN: A Generative-Rehearsal Continual Learning Network for Trajectory Prediction | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://www.semanticscholar.org/paper/1635d0b41fe2926854df563378a5c7345138585d) |
 | COOM: A Game Benchmark for Continual Reinforcement Learning | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://openalex.org/W7133239981) |
 | Stochastic resilience thresholds and early warning signals in water-energy-food systems: A safety science framework for preventing catastrophic transitions | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://openalex.org/W7134120854) |
 | Toward Optimal Mixture of Experts System for 3D Object Detection: A Game of Accuracy, Efficiency and Adaptivity | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://www.semanticscholar.org/paper/4e1b8c9bdc7a0cfd28f9e854d462cbaab1935d9f) |

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tcds.2025.3601860",
+  "title": "NI-SSCL: A Neuroplasticity-Inspired Method for Semisupervised Continual Learning",
+  "year": 2026,
+  "venue": "IEEE Transactions on Cognitive and Developmental Systems",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "52e2e376996827a668ddad23",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
+  "source_url": "https://www.semanticscholar.org/paper/106c2a3f15a1a76d170c284440dd1756234a8a19",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/106c2a3f15a1a76d170c284440dd1756234a8a19",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "106c2a3f15a1a76d170c284440dd1756234a8a19",
+  "source_sha256": "00396237e5c9408480247b3d91596da733dba4d64e38e3274e39675542ec07a8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to alleviate catastrophic forgetting",
+    "novelty": "NI-SSCL demonstrates superior feature retention and adaptability",
+    "key_insight": "neuroplasticity-inspired method for semisupervised continual learning",
+    "contributions": "neuroplasticity-inspired method for semisupervised continual learning",
+    "methodology": "neuroplasticity-inspired method for semisupervised continual learning"
+  }
+}

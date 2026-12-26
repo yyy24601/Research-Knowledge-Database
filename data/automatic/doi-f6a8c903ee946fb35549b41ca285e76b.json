@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/gaiis69281.2026.11519134",
+  "title": "Corrective Distillation: Mitigating Catastrophic Forgetting in LLM Fine-Tuning via External Correction of Self-Generated Errors",
+  "year": 2026,
+  "venue": "International Conference on Generative Artificial Intelligence and Information Security (GAIIS)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "7f9fc6797299207e81fb265f",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
+  "source_url": "https://www.semanticscholar.org/paper/74b3b551d0d7b152abc279190b9ad50248ef86bd",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/74b3b551d0d7b152abc279190b9ad50248ef86bd",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "74b3b551d0d7b152abc279190b9ad50248ef86bd",
+  "source_sha256": "058731f556a2289a5d3adbcfc9f1cc1daa305e31d31fc000e33c43095d4af1c0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve task-specific performance",
+    "novelty": "Compared to standard fine-tuning and self-distillation, CD improves task performance while preserving the model’s general capabilities.",
+    "methodology": "a more powerful external language model"
+  }
+}

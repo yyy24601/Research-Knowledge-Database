@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/datascimi67380.2026.11523959",
+  "title": "FedTA++: A Temporal-Aware Framework for Mitigating Spatial-Temporal Catastrophic Forgetting in Federated Continual Learning",
+  "year": 2026,
+  "venue": "International Conference on Data Science, Machine Learning, and Intelligence (DataSciMI)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "4819ee24d89a25f88d78ed01",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
+  "source_url": "https://www.semanticscholar.org/paper/9cc5cc58016e0410c89166de8ef3ff1cc243e536",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/9cc5cc58016e0410c89166de8ef3ff1cc243e536",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "9cc5cc58016e0410c89166de8ef3ff1cc243e536",
+  "source_sha256": "373fc9b355c6fac3df62ed62659df8307df65898b16b2045256c85b32a291e0b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address spatial-temporal forgetting in practical continual learning applications",
+    "research_gap": "A foundational method for FCL"
+  }
+}

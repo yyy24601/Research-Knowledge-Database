@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tvt.2025.3631657",
+  "title": "GR-CLN: A Generative-Rehearsal Continual Learning Network for Trajectory Prediction",
+  "year": 2026,
+  "venue": "IEEE Transactions on Vehicular Technology",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "4a5580e5c5c0a1baa841c1ac",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
+  "source_url": "https://www.semanticscholar.org/paper/1635d0b41fe2926854df563378a5c7345138585d",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/1635d0b41fe2926854df563378a5c7345138585d",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "1635d0b41fe2926854df563378a5c7345138585d",
+  "source_sha256": "57080d95f9a93e980808167b789a83d3be1285541829788f2a2866bdd7bec46b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A hybrid encoder-decoder-based framework for trajectory prediction in rapidly varying environments",
+    "motivation": "to improve the generation quality with low computational cost",
+    "contributions": "A hybrid encoder-decoder-based framework for trajectory prediction in rapidly varying environments"
+  }
+}

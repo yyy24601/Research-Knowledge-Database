@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/jqe.2026.3665619",
+  "title": "Numerically Investigating the Impact of High-k Buried Field-Plate Termination on the Catastrophic Mirror Failure for GaN-Based Laser Diodes",
+  "year": 2026,
+  "venue": "IEEE Journal of Quantum Electronics",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "80d6923908f9f3d01edb6bd7",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
+  "source_url": "https://www.semanticscholar.org/paper/9291cc9e7cd9fe1f5c0dbb79dd626f82d93a5b37",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/9291cc9e7cd9fe1f5c0dbb79dd626f82d93a5b37",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "9291cc9e7cd9fe1f5c0dbb79dd626f82d93a5b37",
+  "source_sha256": "de718d9bc1bf926e3e9f05dd748d4e413f51e355c88d0215d8825271a3414eb6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A high-k HfO2 buried field-plate termination",
+    "research_question": "A high-k HfO2 buried field-plate termination",
+    "motivation": "A high-k HfO2 buried field-plate termination",
+    "novelty": "A high-k HfO2 buried field-plate termination",
+    "conclusion": "We propose a high-k HfO2 buried field-plate termination that suppresses facet degradation by reducing surface recombination and decreasing the facet temperature.",
+    "research_gap": "A high-k HfO2 buried field-plate termination",
+    "key_insight": "A high-k HfO2 buried field-plate termination",
+    "contributions": "A high-k HfO2 buried field-plate termination",
+    "methodology": "A high-k HfO2 buried field-plate termination",
+    "key_findings": "A high-k HfO2 buried field-plate termination"
+  }
+}

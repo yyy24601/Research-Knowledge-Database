@@ -1,0 +1,29 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1080/19475705.2026.2653716",
+  "title": "Quantitative assessment method for catastrophic debris flow risks in the Bailong River Basin, China",
+  "year": 2026,
+  "venue": "Geomatics, Natural Hazards and Risk",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5476121abf0f4a1371e7ed13",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
+  "source_url": "https://www.semanticscholar.org/paper/fd3774aab321f85011737fc13469d21eeb106dc2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/fd3774aab321f85011737fc13469d21eeb106dc2",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "fd3774aab321f85011737fc13469d21eeb106dc2",
+  "source_sha256": "5b99916a802cdae6725dc4797d19876a5b8a7ac683f523024f33233d31e98a3c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Rapid quantitative estimation of potential catastrophic debris flow risks",
+    "motivation": "Rapid quantitative assessment of potential catastrophic debris flow risks"
+  }
+}
