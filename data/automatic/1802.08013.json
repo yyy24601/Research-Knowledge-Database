@@ -1,17 +1,17 @@
 {
   "arxiv_id": "1802.08013",
-  "doi": null,
+  "doi": "10.1016/j.neunet.2018.10.005",
   "title": "Intrinsic Motivation and Mental Replay enable Efficient Online Adaptation in Stochastic Recurrent Networks",
-  "year": 2018,
-  "venue": "arXiv",
-  "ccf": null,
+  "year": 2019,
+  "venue": "Neural Networks",
+  "ccf": "B",
   "icore": null,
   "topics": [
     "CLRD",
     "replay"
   ],
-  "paper_id": "ca08c074e975e1973e222079",
-  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "paper_id": "cefaf531876c726275afb788",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
   "source_url": "https://arxiv.org/abs/1802.08013v2",
   "locator": "Abstract",
   "scope": "abstract",
