@@ -1,16 +1,16 @@
 {
   "arxiv_id": "2107.04689",
-  "doi": null,
+  "doi": "10.1109/tpami.2021.3092677",
   "title": "Lifelong Teacher-Student Network Learning",
-  "year": 2021,
-  "venue": "arXiv",
-  "ccf": null,
+  "year": 2022,
+  "venue": "TPAMI",
+  "ccf": "A",
   "icore": null,
   "topics": [
     "CLRD"
   ],
-  "paper_id": "f97f5a1a6fa0de7914ac59b0",
-  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "paper_id": "d7ad8a632e8976e47427bdc7",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
   "source_url": "https://arxiv.org/abs/2107.04689v1",
   "locator": "Abstract",
   "scope": "abstract",
