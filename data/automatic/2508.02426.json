@@ -1,6 +1,6 @@
 {
   "arxiv_id": "2508.02426",
-  "doi": null,
+  "doi": "10.1145/3774904.3792692",
   "title": "Learning to Evolve: Bayesian-Guided Continual Knowledge Graph Embedding",
   "year": 2025,
   "venue": "arXiv",
@@ -9,8 +9,8 @@
   "topics": [
     "CLRD"
   ],
-  "paper_id": "eb18a397ac886bbf6e7dd2ec",
-  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "paper_id": "33812e8f4be1f018d4f00d8f",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
   "source_url": "https://arxiv.org/abs/2508.02426v3",
   "locator": "Abstract",
   "scope": "abstract",
