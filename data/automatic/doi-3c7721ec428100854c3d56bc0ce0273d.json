@@ -1,0 +1,36 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1115/1.4069050",
+  "title": "Pitting Life Optimization for Helical Gears Based on Interfacial Lubrication and Machine Learning",
+  "year": 2026,
+  "venue": "Journal of Tribology",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4f210c4bf0bb53deb49cfa60",
+  "source_catalog_revision": "5d965898802ef06afb36eb8de8a081f04b2816e2",
+  "source_url": "https://doi.org/10.1115/1.4069050",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1115/1.4069050",
+  "source_provider": "crossref",
+  "source_identifier": "10.1115/1.4069050",
+  "source_sha256": "b4973a221fc0141af161c32d4c1182ce69961f889a4ac9a1c2ebbb52449dae30",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A mixed elastohydrodynamic lubrication model and a novel pitting life optimization framework with machine learning.",
+    "research_problem": "a novel pitting life optimization framework with machine learning",
+    "research_question": "A novel pitting life optimization framework with machine learning",
+    "motivation": "A novel pitting life optimization framework with machine learning",
+    "novelty": "A novel pitting life optimization framework with machine learning",
+    "conclusion": "A novel pitting life optimization framework with machine learning",
+    "key_insight": "A novel pitting life optimization framework with machine learning",
+    "contributions": "A novel pitting life optimization framework with machine learning",
+    "key_findings": "A novel pitting life optimization framework with machine learning"
+  }
+}

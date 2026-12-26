@@ -2,7 +2,7 @@
 
 Machine candidates are not reviewed. Missing fields are unknown.
 
-Distinct cards: 15668; focus-topic candidates: 10705; intersection candidates: 648; minimum screening fields: 1677.
+Distinct cards: 15672; focus-topic candidates: 10709; intersection candidates: 648; minimum screening fields: 1678.
 
 [Detailed progress and field coverage](data/progress.json)
 
@@ -15235,6 +15235,7 @@ Distinct cards: 15668; focus-topic candidates: 10705; intersection candidates: 6
 | Mitigating Catastrophic Forgetting in Robotic Waste Sorting: A Continual Learning Framework with Dynamic Experience Replay | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://www.semanticscholar.org/paper/87c432f8f41c26ee87fb46707b0ed4d66679e3b6) |
 | Continual Learning through Retrieval and Imagination | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://doi.org/10.1609/aaai.v36i8.20837) |
 | Class-Incremental Learning for Sound Event Localization and Detection | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://www.semanticscholar.org/paper/d87959203a1b6e2e8cf6a3db262e82da5616a745) |
+| Sleep-Mediated Replay Prevents Catastrophic Forgetting in Spiking Neural Networks Trained on Sequential Tasks | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://doi.org/10.36227/techrxiv.177220005.52986713/v1) |
 | A multi-scale convolutional Siamese network for few-shot fault diagnosis of unmanned aerial vehicle rotor | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://doi.org/10.21595/jve.2025.25101) |
 | Speeding Up Temporal Interaction Graph Representation Learning through Graph Partitioning | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://openalex.org/W7241980173) |
 | Knowledge Efficient Federated Continual Learning for Industrial Edge Systems | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://www.semanticscholar.org/paper/8aee45e3fd24986bcc9a700ad6225fa2ad109e6e) |
@@ -15284,6 +15285,7 @@ Distinct cards: 15668; focus-topic candidates: 10705; intersection candidates: 6
 | Who Suffers Most? Determinants of Catastrophic Health Expenditure in Somalia and Implications for Universal Health Coverage | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://doi.org/10.21203/rs.3.rs-10172669/v1) |
 | Exploring the potential of large language models for chemical reaction yield prediction | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://www.semanticscholar.org/paper/9d38c62abfab148eabc96f17d576ec18ee296596) |
 | Interpretable Prototype-Based Classification of Bark Symptoms of Charcoal Canker and Bleeding Canker in Cork Oak (Quercus suber L.) | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://doi.org/10.3390/f17111339) |
+| Pitting Life Optimization for Helical Gears Based on Interfacial Lubrication and Machine Learning | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://doi.org/10.1115/1.4069050) |
 | FEW-Shot Continual Learning with Weight Alignment and Positive Enhancement for Bioacoustic Event Detection | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://openalex.org/W4372266808) |
 | Disentangled Prototype-Guided Dynamic Memory Replay for Continual Learning in Acoustic Signal Classification | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://www.semanticscholar.org/paper/2e284ff39439d25451f61647660763aedcbb56c4) |
 | ESP Fault Diagnosis: Multi-Paradigm AI Benchmark on ESPset | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://openalex.org/W7252270844) |
@@ -15454,6 +15456,7 @@ Distinct cards: 15668; focus-topic candidates: 10705; intersection candidates: 6
 | Hybrid epistemic uncertainty modeling for open-world gas turbine fault diagnosis based on sine-focal evidential deep learning and scalable prototype learning | abstract | machine_candidate_unreviewed | 11 | [Abstract](https://doi.org/10.1088/1361-6501/aecd11) |
 | Personalized Federated Class-Incremental Learning through Critical Parameter Transfer | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://www.semanticscholar.org/paper/2308f6f0152a5f280ca285748d529701dbb00f3e) |
 | A Clustering-based Sample Selection Method for Improving Replay Buffer Quality in Continual Self-Supervised Learning | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://openalex.org/W4416252185) |
+| One size does not fit all: income-sensitive thresholds for catastrophic health expenditure | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://doi.org/10.1093/heapol/czag013) |
 | Overcoming Catastrophic Forgetting in Dynamic Traffic Forecasting via Subgraph Continual Spatiotemporal Learning | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://www.semanticscholar.org/paper/44de6eee4b3517b3c555508a5190eb42f94df08b) |
 | Evaluating Differential Privacy in Federated Continual Learning: A Catastrophic Forgetting-Performance Tradeoff Analysis | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://www.semanticscholar.org/paper/eb16d4fd24ace656a898173574860e409e89398a) |
 | Damage Control During Domain Adaptation for Transducer Based Automatic Speech Recognition | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://www.semanticscholar.org/paper/08e90f0e3df3fcde7d1df2faf10b3ff031da8978) |
@@ -15663,6 +15666,7 @@ Distinct cards: 15668; focus-topic candidates: 10705; intersection candidates: 6
 | Resource-Efficient Heterogenous Federated Continual Learning on Edge | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://www.semanticscholar.org/paper/ae589eb78eac3eb430a13f1e6b6a3ba6359378b1) |
 | Prototype Deployment of UOT-DETR: Unbalanced Optimal Transport Transformer for Dense Small Object Detection Enabling Reliable Wood-Chip Size Estimation and Autonomous Quality Control in Industrial Manufacturing | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://doi.org/10.21872/annual2026_15962) |
 | FL-Clip: Bridging Plasticity and Stability in Pre-Trained Federated Class-Incremental Learning Models | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://www.semanticscholar.org/paper/25b1b5ce5de341e50c53f62ac43eab9ccc875610) |
+| Retraining and control therapy: sense of control and catastrophic symptom expectations as targets of a cognitive behavioral treatment for pediatric functional seizures | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://doi.org/10.3389/fpsyt.2025.1610446) |
 | DAVI-Adapter: Deterministic Asymmetric Variational Inference for Uncertainty-Aware Few-Shot Adaptation of Vision-Language Models | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://openalex.org/W7251884551) |
 | Federated Continual Learning Based on Weakly Supervised Diffusion Models for Disease Diagnosis | abstract | machine_candidate_unreviewed | 11 | [Abstract](https://www.semanticscholar.org/paper/dd679eb6d6f4ccc2079a625621544b5c091f5e90) |
 | Synthetic Physics-Aware Storm Generation via Diffusion Models for Risk Analysis of Catastrophic Events | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://doi.org/10.5194/egusphere-egu26-5928) |

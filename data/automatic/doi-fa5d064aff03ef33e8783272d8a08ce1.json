@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.3389/fpsyt.2025.1610446",
+  "title": "Retraining and control therapy: sense of control and catastrophic symptom expectations as targets of a cognitive behavioral treatment for pediatric functional seizures",
+  "year": 2026,
+  "venue": "Frontiers in Psychiatry",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3b2e2251affd4eed19119a04",
+  "source_catalog_revision": "5d965898802ef06afb36eb8de8a081f04b2816e2",
+  "source_url": "https://doi.org/10.3389/fpsyt.2025.1610446",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.3389/fpsyt.2025.1610446",
+  "source_provider": "crossref",
+  "source_identifier": "10.3389/fpsyt.2025.1610446",
+  "source_sha256": "da5a492e596999c263d2332cd6a9c5bba1efbef3927f8869a7181b0f7d5d7763",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A randomized controlled trial of Retraining and Control Therapy (ReACT) for pediatric functional seizures.",
+    "novelty": "The method of a randomized controlled trial",
+    "key_insight": "Retraining and Control Therapy",
+    "contributions": "a structured, evidence-based approach for addressing FS in pediatric populations"
+  }
+}

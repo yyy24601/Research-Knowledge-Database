@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.36227/techrxiv.177220005.52986713/v1",
+  "title": "Sleep-Mediated Replay Prevents Catastrophic Forgetting in Spiking Neural Networks Trained on Sequential Tasks",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "31a33fc1f3a2ef1061dd9918",
+  "source_catalog_revision": "5d965898802ef06afb36eb8de8a081f04b2816e2",
+  "source_url": "https://doi.org/10.36227/techrxiv.177220005.52986713/v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.36227/techrxiv.177220005.52986713/v1",
+  "source_provider": "crossref",
+  "source_identifier": "10.36227/techrxiv.177220005.52986713/v1",
+  "source_sha256": "56d6d0e75d0b0d8fb84f41f307e4c4aa94ad67fd96809e6f63ee3303811788ee",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel neural architecture for continuous learning in spiking neural networks.",
+    "research_problem": "Sleep-like replay can be an effective approach for continual learning in spiking neural networks.",
+    "motivation": "To improve sequential task learning",
+    "novelty": "Sleep-like replay maintains task A performance while allowing effective acquisition of Task B.",
+    "conclusion": "Sleep-like replay can enable continual learning in SNNs",
+    "research_gap": "Sleep-like replay can be an effective approach for continual learning in spiking neural networks.",
+    "key_insight": "Sleep-like replay can be an effective approach for continual learning in SNNs",
+    "contributions": "Sleep-like replay can be an effective approach for continual learning in SNNs",
+    "key_findings": "Sleep-like replay can be an effective approach for continual learning in SNNs"
+  }
+}

@@ -1,16 +1,16 @@
 {
   "arxiv_id": "2508.14437",
-  "doi": null,
+  "doi": "10.1007/s00138-026-01786-0",
   "title": "FOCUS: Frequency-Optimized Conditioning of DiffUSion Models for mitigating catastrophic forgetting during Test-Time Adaptation",
-  "year": 2025,
-  "venue": "arXiv",
-  "ccf": null,
+  "year": 2026,
+  "venue": "Machine Vision and Applications",
+  "ccf": "C",
   "icore": null,
   "topics": [
     "CLRD"
   ],
-  "paper_id": "fbc99f8bbe97d2b02b0ef0a3",
-  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "paper_id": "a2016aa6345f24199a6b1fb6",
+  "source_catalog_revision": "5d965898802ef06afb36eb8de8a081f04b2816e2",
   "source_url": "https://arxiv.org/abs/2508.14437v1",
   "locator": "Abstract",
   "scope": "abstract",
