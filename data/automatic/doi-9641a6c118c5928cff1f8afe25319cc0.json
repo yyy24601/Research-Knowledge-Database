@@ -1,0 +1,38 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1007/978-3-031-72967-6_2",
+  "title": "CLOSER: Towards Better Representation Learning for Few-Shot Class-Incremental Learning",
+  "year": 2024,
+  "venue": "Lecture Notes in Computer Science",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning",
+    "representation"
+  ],
+  "paper_id": "fe6648f20a31550f1abe9281",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
+  "source_url": "https://www.semanticscholar.org/paper/7fa6f3f464f74a5b93023ae95a7b49771790ad21",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/7fa6f3f464f74a5b93023ae95a7b49771790ad21",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "7fa6f3f464f74a5b93023ae95a7b49771790ad21",
+  "source_sha256": "2d92146408443a70783de0b45bab30d9f9da9bcdf375a96812fa25f365488e02",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a simple yet seemingly counter-intuitive representation learning method that addresses the unique challenge of few-shot class-incremental learning.",
+    "research_problem": "few-shot class-incremental learning",
+    "research_question": "achieving the transferability and discriminability of the learned representation",
+    "novelty": "the closer different classes are, the better for FSCIL",
+    "contributions": "the closer different classes are, the better for FSCIL",
+    "key_findings": "promoting the spread of features"
+  }
+}

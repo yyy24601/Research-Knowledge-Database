@@ -1,0 +1,36 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/cvpr54509.2026.01011",
+  "title": "Continual Distillation of Teachers from Different Domains",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "6648d3a20eacb545182ef9ee",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
+  "source_url": "https://www.semanticscholar.org/paper/1649d46ed44b1df04babd11dfc950e0d8fb69501",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/1649d46ed44b1df04babd11dfc950e0d8fb69501",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "1649d46ed44b1df04babd11dfc950e0d8fb69501",
+  "source_sha256": "49dd60704ebc3b0f1206f1629a7f2780fbeb22ada872ac67f93b4b0d4524da29",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve cross-domain generalization",
+    "novelty": "Self External Data Distillation",
+    "conclusion": "Self External Data Distillation",
+    "research_gap": "Self External Data Distillation",
+    "key_insight": "Self External Data Distillation",
+    "contributions": "Self External Data Distillation",
+    "methodology": "Self External Data Distillation",
+    "key_findings": "Self External Data Distillation"
+  }
+}

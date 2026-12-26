@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/cvpr52688.2022.00027",
+  "title": "Continual Learning with Lifelong Vision Transformer",
+  "year": 2022,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "a4beeadf2496b4ce75278c37",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
+  "source_url": "https://www.semanticscholar.org/paper/3957d510ad5ff9ba1525126ccf8c1ffd926aa94f",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/3957d510ad5ff9ba1525126ccf8c1ffd926aa94f",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "3957d510ad5ff9ba1525126ccf8c1ffd926aa94f",
+  "source_sha256": "1e48a28c9feff02fc124318855eaa49c607e970d091bc1984c4fa4908a4dfcea",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel attention-based framework Lifelong Vision Transformer",
+    "research_question": "A novel attention-based framework Lifelong Vision Transformer",
+    "motivation": "A novel attention-based framework for continual learning",
+    "novelty": "A novel attention-based framework Lifelong Vision Transformer",
+    "research_gap": "A novel attention-based framework Lifelong Vision Transformer",
+    "key_insight": "A novel attention-based framework Lifelong Vision Transformer",
+    "contributions": "A novel attention-based framework Lifelong Vision Transformer",
+    "methodology": "A novel attention-based framework Lifelong Vision Transformer",
+    "key_findings": "A novel attention-based framework Lifelong Vision Transformer"
+  }
+}

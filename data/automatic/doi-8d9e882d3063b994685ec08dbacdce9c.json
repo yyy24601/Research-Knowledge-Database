@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.52202/085713-2555",
+  "title": "Confusion-Driven Self-Supervised Progressively Weighted Ensemble Learning for Non-Exemplar Class Incremental Learning",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "29ed7a521c1110b935f553c0",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
+  "source_url": "https://www.semanticscholar.org/paper/51b2917d394f3fe2833934b5ab3ef0842df3f14c",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/51b2917d394f3fe2833934b5ab3ef0842df3f14c",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "51b2917d394f3fe2833934b5ab3ef0842df3f14c",
+  "source_sha256": "52a0bebe5d68143c94d64b317afc2eb6cbd422d0344fdea3e2a95b7ab7ce12fa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to continuously assimilate new knowledge while retaining previously acquired knowledge"
+  }
+}

@@ -1,16 +1,16 @@
 {
   "arxiv_id": "2006.14422",
-  "doi": null,
+  "doi": "10.1109/ijcnn52387.2021.9533412",
   "title": "Lifelong Learning of Graph Neural Networks for Open-World Node Classification",
-  "year": 2020,
-  "venue": "arXiv",
-  "ccf": null,
-  "icore": null,
+  "year": 2021,
+  "venue": "IJCNN",
+  "ccf": "C",
+  "icore": "B",
   "topics": [
     "CLRD"
   ],
-  "paper_id": "df5133be0f58a0650a423bc5",
-  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "paper_id": "97e3a73acb59ddfe0f6db764",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
   "source_url": "https://arxiv.org/abs/2006.14422v4",
   "locator": "Abstract",
   "scope": "abstract",

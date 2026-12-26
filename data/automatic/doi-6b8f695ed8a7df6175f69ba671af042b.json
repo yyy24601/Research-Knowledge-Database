@@ -1,0 +1,29 @@
+{
+  "arxiv_id": null,
+  "doi": "10.52202/079017-2236",
+  "title": "Continual Learning with Global Alignment",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "0edfdee95a348f5fd560cdb7",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
+  "source_url": "https://www.semanticscholar.org/paper/9235ca78dddc9011a6f2bf8bed19d9717d9da5d3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/9235ca78dddc9011a6f2bf8bed19d9717d9da5d3",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "9235ca78dddc9011a6f2bf8bed19d9717d9da5d3",
+  "source_sha256": "a7b4eec222dcdadb40a1788a753de004c7797dbc6ec606f57e351392d4bfbc91",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn new tasks without forgetting previous tasks'knowledge"
+  }
+}

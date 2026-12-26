@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/cvpr52729.2023.01440",
+  "title": "ConStruct-VL: Data-Free Continual Structured VL Concepts Learning*",
+  "year": 2023,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "14e8cd33a808ff7b6cdce26c",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
+  "source_url": "https://www.semanticscholar.org/paper/6b3e939d93c82c269f552e7e2050524c3ad9b73b",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/6b3e939d93c82c269f552e7e2050524c3ad9b73b",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "6b3e939d93c82c269f552e7e2050524c3ad9b73b",
+  "source_sha256": "92ddad8d632361e334fe229dd69018df29f4b5f9e6a9d3082309ac9736289533",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a data-free method for Continual Data-Free Structured VL Concepts Learning (ConStruct-VL) that outperforms existing data-free methods by as much as",
+    "research_problem": "Continual Data-Free Structured VL Concepts Learning",
+    "research_question": "Continual Data-Free Structured VL Concepts Learning",
+    "motivation": "Continual Data-Free Structured VL Concepts Learning",
+    "novelty": "Continual Data-Free Structured VL Concepts Learning",
+    "research_gap": "Continual Data-Free Structured VL Concepts Learning",
+    "key_insight": "Continual Data-Free Structured VL Concepts Learning",
+    "contributions": "Continual Data-Free Structured VL Concepts Learning",
+    "methodology": "Continual Data-Free Structured VL Concepts Learning",
+    "key_findings": "Continual Data-Free Structured VL Concepts Learning"
+  }
+}

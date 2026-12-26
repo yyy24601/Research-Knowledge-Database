@@ -1,0 +1,41 @@
+{
+  "arxiv_id": null,
+  "doi": "10.52202/085713-2073",
+  "title": "Continual Gaussian Mixture Distribution Modeling for Class Incremental Semantic Segmentation",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "1b39ea5b0427f2d3dd18ffe5",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
+  "source_url": "https://www.semanticscholar.org/paper/3b98419e4021c7f85c2e7a862c95ec075a9ae88b",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/3b98419e4021c7f85c2e7a862c95ec075a9ae88b",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "3b98419e4021c7f85c2e7a862c95ec075a9ae88b",
+  "source_sha256": "206addfdaa17b9111e40d30f43f8a310ea25e7d44dd863cbdbe0c7e2084d9402",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Continual Gaussian Mixture Distribution Modeling Method",
+    "research_problem": "Modeling each class distribution relying on only a single prototype",
+    "research_question": "Continual Gaussian Mixture Distribution (CoGaMiD) modeling method",
+    "motivation": "A Continual Gaussian Mixture Distribution Modeling Method",
+    "novelty": "A Continual Gaussian Mixture Distribution (CoGaMiD) modeling method",
+    "conclusion": "Continual Gaussian Mixture Distribution (CoGaMiD) modeling method",
+    "research_gap": "Continual Gaussian Mixture Distribution (CoGaMiD) modeling method",
+    "key_insight": "Continual Gaussian Mixture Distribution",
+    "contributions": "Continual Gaussian Mixture Distribution",
+    "methodology": "Continual Gaussian Mixture Distribution (CoGaMiD) modeling method",
+    "key_findings": "A Continual Gaussian Mixture Distribution Modeling Method"
+  }
+}

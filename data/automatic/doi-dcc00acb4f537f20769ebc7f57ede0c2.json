@@ -1,0 +1,39 @@
+{
+  "arxiv_id": null,
+  "doi": "10.18653/v1/2021.emnlp-main.460",
+  "title": "Continual Few-Shot Learning for Text Classification",
+  "year": 2021,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "few-shot-learning"
+  ],
+  "paper_id": "131b147ea503183aab1e5b01",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
+  "source_url": "https://www.semanticscholar.org/paper/98fd08bbaf7e12b6d237698356ad6f99c16535f1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/98fd08bbaf7e12b6d237698356ad6f99c16535f1",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "98fd08bbaf7e12b6d237698356ad6f99c16535f1",
+  "source_sha256": "e5ef20915e9edeb02dfc5e143fc22b14b24de27285ada9935092d02dff25aef9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a continual few-shot learning task for text classification tasks.",
+    "research_problem": "Continuous few-shot learning",
+    "research_question": "A continual few-shot learning task",
+    "motivation": "to improve natural language processing",
+    "novelty": "A Continuous Few-Shot Learning Task",
+    "conclusion": "We propose a continual few-shot learning task",
+    "key_insight": "Continuous few-shot learning",
+    "contributions": "Continuous Few-Shot Learning",
+    "methodology": "Continuous few-shot learning",
+    "key_findings": "A Continuous Few-Shot Learning Task",
+    "future_work": "A continual few-shot learning task"
+  }
+}

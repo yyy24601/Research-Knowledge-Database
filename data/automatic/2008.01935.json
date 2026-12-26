@@ -1,16 +1,16 @@
 {
   "arxiv_id": "2008.01935",
-  "doi": null,
+  "doi": "10.1109/tkde.2020.3046511",
   "title": "GloDyNE: Global Topology Preserving Dynamic Network Embedding",
-  "year": 2020,
-  "venue": "arXiv",
-  "ccf": null,
+  "year": 2022,
+  "venue": "IEEE Transactions on Knowledge and Data Engineering",
+  "ccf": "A",
   "icore": null,
   "topics": [
     "CLRD"
   ],
-  "paper_id": "ecd839f6ff3b3b29d4abc902",
-  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "paper_id": "2bac49846f5e319c1d0e15a7",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
   "source_url": "https://arxiv.org/abs/2008.01935v4",
   "locator": "Abstract",
   "scope": "abstract",

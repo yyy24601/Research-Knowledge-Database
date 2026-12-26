@@ -1,0 +1,40 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1016/j.foodres.2026.121387",
+  "title": "Support-set weighted prototype few-shot learning predicts fermentation state and volatile compounds in strong-flavor baijiu Zaopei.",
+  "year": 2026,
+  "venue": "Food Research International",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "2689549cc9121f830ce01d28",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
+  "source_url": "https://www.semanticscholar.org/paper/c1649e7233268345f40349b0d181a0b4510ba0dd",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/c1649e7233268345f40349b0d181a0b4510ba0dd",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "c1649e7233268345f40349b0d181a0b4510ba0dd",
+  "source_sha256": "94b5e3fa2bdbd8f6d2c71a752a1e87d9bfff018d303ca0b323fbf121919d0384",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A support-set weighted prototypical few-shot framework for Baijiu fermentation.",
+    "research_problem": "A support-set weighted prototypical few-shot framework for Baijiu Zaopei fermentation",
+    "research_question": "A support-set weighted prototypical few-shot framework for limited-sample Baijiu fermentation data",
+    "motivation": "A support-set weighted prototypical few-shot framework for limited-sample Baijiu fermentation data",
+    "novelty": "A support-set weighted prototypical few-shot framework for limited-sample Baijiu fermentation data",
+    "conclusion": "A support-set weighted prototypical few-shot framework for limited-sample Baijiu fermentation data",
+    "research_gap": "A support-set weighted prototypical few-shot framework for limited-sample Baijiu fermentation data",
+    "key_insight": "A support-set weighted prototypical few-shot framework for Baijiu fermentation",
+    "contributions": "A support-set weighted prototypical few-shot framework for state recognition and flavor-response prediction",
+    "methodology": "A support-set weighted prototypical few-shot framework",
+    "key_findings": "A support-set weighted prototypical few-shot framework for limited-sample Baijiu fermentation data"
+  }
+}
