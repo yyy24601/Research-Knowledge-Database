@@ -1,6 +1,6 @@
 {
   "arxiv_id": "2607.09400",
-  "doi": null,
+  "doi": "10.1109/edgecom66327.2025.00026",
   "title": "On-Device Adaptive Battery Power Prediction for Electric Vehicles",
   "year": 2025,
   "venue": "IEEE 11th International Conference on Edge Computing and Scalable Cloud (EdgeCom)",
@@ -9,8 +9,8 @@
   "topics": [
     "CLRD"
   ],
-  "paper_id": "689db285ece0c4ee012a27aa",
-  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "paper_id": "1d6764ec07da1097d3eaaec8",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
   "source_url": "https://arxiv.org/abs/2607.09400v1",
   "locator": "Abstract",
   "scope": "abstract",

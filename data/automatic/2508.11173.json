@@ -1,16 +1,16 @@
 {
   "arxiv_id": "2508.11173",
-  "doi": null,
+  "doi": "10.1145/3746252.3761005",
   "title": "Exploring the Tradeoff Between Diversity and Discrimination for Continuous Category Discovery",
   "year": 2025,
-  "venue": "arXiv",
+  "venue": "Proceedings of the 34th ACM International Conference on Information and Knowledge Management",
   "ccf": null,
   "icore": null,
   "topics": [
     "CLRD"
   ],
-  "paper_id": "88d1fd559845da8a9d603998",
-  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "paper_id": "258c0ac9bbac43edd033319f",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
   "source_url": "https://arxiv.org/abs/2508.11173v1",
   "locator": "Abstract",
   "scope": "abstract",

@@ -1,17 +1,17 @@
 {
   "arxiv_id": "2504.11933",
-  "doi": null,
+  "doi": "10.1021/acs.jctc.5c01127",
   "title": "Lifelong Machine Learning Potentials for Chemical Reaction Network Explorations",
   "year": 2025,
-  "venue": "arXiv",
+  "venue": "Journal of Chemical Theory and Computation",
   "ccf": null,
   "icore": null,
   "topics": [
     "CLRD",
     "parameter-efficient"
   ],
-  "paper_id": "e9ddef751268e2e844039e50",
-  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "paper_id": "1d7ffb0cafa7986f15aa037a",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
   "source_url": "https://arxiv.org/abs/2504.11933v2",
   "locator": "Abstract",
   "scope": "abstract",
