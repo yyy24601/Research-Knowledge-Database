@@ -1,0 +1,28 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1007/s44443-026-00767-7",
+  "title": "SENet: a medical image perception framework for alleviating catastrophic forgetting",
+  "year": 2026,
+  "venue": "Journal of King Saud University Computer and Information Sciences",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "30f66e86b4fb7d411bbf5e62",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
+  "source_url": "https://openalex.org/W7154716682",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7154716682",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7154716682",
+  "source_sha256": "ca11694b8f781f81a302c4b434a5611561fc112e7d9b632044323899eab60140",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Semantic Enhancement Network (SENet) is a Mamba-based architecture with tailored continual learning strategies."
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/iccvw60793.2023.00382",
+  "title": "Confusion Mixup Regularized Multimodal Fusion Network for Continual Egocentric Activity Recognition",
+  "year": 2023,
+  "venue": "ICCV Workshop",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "2c1518446eb469f4560b708e",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
+  "source_url": "https://openalex.org/W4390190114",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4390190114",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4390190114",
+  "source_sha256": "9ea4fdd2a8b864ba7a90ee9242833a64e48284e2b1bef691616bd791fc942df0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A ternary-modality-input dynamic expansion architecture",
+    "motivation": "A method for continuous egocentric activity recognition",
+    "novelty": "A ternary-modality-input dynamic expansion architecture",
+    "research_gap": "A ternary-modality-input dynamic expansion architecture",
+    "key_insight": "A ternary-modality-input dynamic expansion architecture",
+    "contributions": "A ternary-modality-input dynamic expansion architecture",
+    "methodology": "A ternary-modality-input dynamic expansion architecture"
+  }
+}

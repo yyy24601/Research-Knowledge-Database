@@ -1,0 +1,40 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1145/3664647.3681387",
+  "title": "Calibrating Prompt from History for Continual Vision-Language Retrieval and Grounding",
+  "year": 2024,
+  "venue": "Proceedings of the 32nd ACM International Conference on Multimedia",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model",
+    "parameter-efficient",
+    "uncertainty"
+  ],
+  "paper_id": "37943ed6965f6a0f78b4fd88",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
+  "source_url": "https://openalex.org/W4403791442",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4403791442",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4403791442",
+  "source_sha256": "5d28358e8f11dd588b90d1fedc7d517081b9823c811dd1223ee42e42f93378c5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Historical Prompt Calibration for Retrieval and Grounding tasks.",
+    "research_problem": "A method for continuous learning for vision-language applications",
+    "research_question": "A method for continual learning for vision-language applications",
+    "motivation": "To enable neural networks to adapt to non-stationary data distributions",
+    "novelty": "A novel method for continuous learning for vision-language applications",
+    "research_gap": "A novel method for continuous learning for vision-language applications",
+    "key_insight": "A novel method for continuous learning for vision-language applications",
+    "contributions": "A novel method for continuous learning for vision-language applications",
+    "methodology": "A pre-trained transformer model and the prompt technique",
+    "key_findings": "A Historical Prompt Calibration for Retrieval and Grounding"
+  }
+}

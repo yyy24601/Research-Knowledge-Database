@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.5281/zenodo.24314180",
+  "title": "Evaluation code for balanced transductive few-shot classification under support label noise and out-of-distribution queries",
+  "year": 2026,
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "2d15d7eff55c4250f48f12c9",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
+  "source_url": "https://openalex.org/W7234725493",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7234725493",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7234725493",
+  "source_sha256": "58c64a7c7f9cc286e87cef5793f8cffdecb3f3aeab5184506be0bf6a19547c24",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "balanced transductive few-shot classification with multi-scale representations",
+    "motivation": "to evaluate the manuscript",
+    "novelty": "balanced transductive few-shot classification with multi-scale representations",
+    "key_insight": "balanced transductive few-shot classification with multi-scale representations"
+  }
+}

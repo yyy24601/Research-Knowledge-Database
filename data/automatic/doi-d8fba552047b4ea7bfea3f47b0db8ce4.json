@@ -1,0 +1,29 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1016/s2589-7500(20)30102-3",
+  "title": "Clinical applications of continual learning machine learning",
+  "year": 2020,
+  "venue": "The Lancet Digital Health",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "1302b4117d958d48c677869b",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
+  "source_url": "https://openalex.org/W3031989616",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W3031989616",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W3031989616",
+  "source_sha256": "68b77167dd9c01cb47ac237fc68a10e0f5d1ce1c357e48b3f4b2080fa58289f7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "potential uses for AI in medicine"
+  }
+}

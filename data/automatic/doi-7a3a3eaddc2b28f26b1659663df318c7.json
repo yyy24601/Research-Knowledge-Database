@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.5281/zenodo.24946887",
+  "title": "pretrained tabular foundation models predictions",
+  "year": 2026,
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "2dc07c74e3966e8f8dfd5063",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
+  "source_url": "https://openalex.org/W7247713342",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7247713342",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7247713342",
+  "source_sha256": "c25837494b232aff5ecaf930e40b57a39a58aa763b6912e98d0275e7a283b7e4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "The nuclear-structure observables are evaluated using a set of evaluation regimes.",
+    "motivation": "to evaluate nuclear-structure observables"
+  }
+}

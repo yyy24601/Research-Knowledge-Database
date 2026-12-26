@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1080/23322039.2026.2778931",
+  "title": "Beyond the price of sending money: redress failure, compliance burden and consumer detriment in digital remittance reviews",
+  "year": 2026,
+  "venue": "Cogent Economics & Finance",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "04a0c132c9006626537929a7",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
+  "source_url": "https://openalex.org/W7253884184",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7253884184",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7253884184",
+  "source_sha256": "97ac9454c4fc83c31fc67775868bf5bf3a578b57e4049e2d9b58d4e25d628bcf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We measure non-price frictions from app-store reviews of a digital remittance provider.",
+    "conclusion": "The results demonstrate that price-centred policy is not a panacea for non-price frictions.",
+    "contributions": "Measurement of non-price frictions",
+    "methodology": "automated monitoring based on consumer text"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.25377/sussex.35157115",
+  "title": "Research data for Few-shot learning in sparse-spiking SNNs with Eventprop",
+  "year": 2026,
+  "venue": "University of Sussex",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "f824e371d381dcfbfa40a7f4",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
+  "source_url": "https://openalex.org/W7252731538",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7252731538",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7252731538",
+  "source_sha256": "c9e7744aac60d56df0fb7a6ab6389ec2074cd6e59bc217595e44e21fa53e08a2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "The data is based on the GitHub GitHub repository.",
+    "research_problem": "Few-shot learning in sparse-spiking SNNs with Eventprop",
+    "motivation": "to train sparse-spiking convolutional neural networks for character recognition",
+    "contributions": "Few-shot learning in sparse-spiking SNNs with Eventprop"
+  }
+}

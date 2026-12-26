@@ -1,0 +1,38 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/access.2019.2904614",
+  "title": "Class-Incremental Learning Based on Feature Extraction of CNN With Optimized Softmax and One-Class Classifiers",
+  "year": 2019,
+  "venue": "IEEE Access",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "f7d52285cb9c3abd9d36fac2",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
+  "source_url": "https://openalex.org/W2921416943",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W2921416943",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W2921416943",
+  "source_sha256": "24100b2437f77e6653009adca34637a71db9228477d393e570de0fd9b4f0d0af",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A method for incremental learning",
+    "research_question": "A method for incremental learning",
+    "motivation": "A new approach to deep convolutional neural networks",
+    "research_gap": "A new method for incremental learning",
+    "key_insight": "A neural network and support vector data description",
+    "contributions": "A new approach to deep convolutional neural networks",
+    "methodology": "A convolutional neural network and support vector data description",
+    "key_findings": "A new method for incremental learning"
+  }
+}

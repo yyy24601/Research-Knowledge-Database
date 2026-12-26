@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tai.2025.3611366",
+  "title": "Interclass and Intraclass Relationships Incorporated Knowledge Distillation for Continual Learning",
+  "year": 2026,
+  "venue": "IEEE Transactions on Artificial Intelligence",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "regularization"
+  ],
+  "paper_id": "31a9dbb9dca238e7e5e66892",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
+  "source_url": "https://openalex.org/W7082639213",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7082639213",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7082639213",
+  "source_sha256": "8e9d39ba42184f8175ed005541450f0688fdb161665f0223a609b0626b82018a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel continuous learning method for retaining knowledge.",
+    "research_problem": "Continual learning with inter-class and intraclass relationships incorporated knowledge distillation",
+    "research_question": "A novel continuous learning method",
+    "motivation": "to improve continuous learning",
+    "novelty": "A novel continuous learning method",
+    "conclusion": "A novel continuous learning method",
+    "contributions": "Continuous learning with inter-class and intraclass relationships incorporated knowledge distillation",
+    "key_findings": "A novel continuous learning method"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1016/j.copsyc.2026.102535",
+  "title": "On the Search for Neurobiological Markers of Psychopathy and Criminal Behavior: Moving Beyond Regional Localization",
+  "year": 2026,
+  "venue": "Current Opinion in Psychology",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "e97d515b6ccdf68edb2295fa",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
+  "source_url": "https://openalex.org/W7252704317",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7252704317",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7252704317",
+  "source_sha256": "6a2e24c40f6b1b0fbdacb0d6a6389e877f1308a3a841ec164efbabb96fc11726",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "whether the condition has an identifiable neurobiological profile at all",
+    "motivation": "to identify robust neural correlates of psychopathy"
+  }
+}

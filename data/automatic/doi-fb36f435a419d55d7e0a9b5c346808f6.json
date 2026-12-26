@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.5281/zenodo.25154976",
+  "title": "DAVI-Adapter: Deterministic Asymmetric Variational Inference for Uncertainty-Aware Few-Shot Adaptation of Vision-Language Models",
+  "year": 2026,
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "bayesian-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "2d234b9283f9b86691cd6eff",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
+  "source_url": "https://openalex.org/W7251884551",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7251884551",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7251884551",
+  "source_sha256": "d463748219646150ed56221c7b9b26d93fc13c92d70a27fc37deeda698c6774a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "DAVI-Adapter adopts asymmetric variational design"
+  }
+}

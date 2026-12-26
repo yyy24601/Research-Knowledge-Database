@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/cscwd68734.2026.11582279",
+  "title": "A Framework for Addressing Catastrophic Forgetting and Noisy Labeling in Continual Learning",
+  "year": 2026,
+  "venue": "29th International Conference on Computer Supported Cooperative Work in Design (CSCWD)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "e1f30ec49d3b63105c8ecc4a",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
+  "source_url": "https://openalex.org/W7167478356",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7167478356",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7167478356",
+  "source_sha256": "7884b4049603fc233943f819ee98c1c9b5d74d0dbedffb5e3743c7782ed7adaf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a framework to address both the catastrophic forgetting and noisy labeling problems.",
+    "research_question": "The catastrophic forgetting problem",
+    "motivation": "to address both the catastrophic forgetting and noisy labeling problems",
+    "conclusion": "We propose a framework to address both the catastrophic forgetting and noisy labeling problems",
+    "key_insight": "A framework to address both the catastrophic forgetting and noisy labeling problems",
+    "contributions": "A framework to address both the catastrophic forgetting and noisy labeling problems",
+    "key_findings": "A framework to address both the catastrophic forgetting and noisy labeling problems"
+  }
+}
