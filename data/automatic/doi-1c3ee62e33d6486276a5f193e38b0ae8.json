@@ -12,19 +12,19 @@
     "graph-learning"
   ],
   "paper_id": "6bc0ccdd45ce499664fccbe4",
-  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
-  "source_url": "https://openalex.org/W7163667360",
+  "source_catalog_revision": "5d965898802ef06afb36eb8de8a081f04b2816e2",
+  "source_url": "https://www.semanticscholar.org/paper/b1ffeb9b635e07b7da7d31d6cb5d5c04493ebcd3",
   "locator": "Abstract",
   "scope": "abstract",
-  "source_version": "https://openalex.org/W7163667360",
-  "source_provider": "openalex",
-  "source_identifier": "https://openalex.org/W7163667360",
-  "source_sha256": "8fd891517525bc53c22a4c13100985bc2764d17a6009a659aefb5e814edcb612",
+  "source_version": "https://www.semanticscholar.org/paper/b1ffeb9b635e07b7da7d31d6cb5d5c04493ebcd3",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "b1ffeb9b635e07b7da7d31d6cb5d5c04493ebcd3",
+  "source_sha256": "b01324c0ab56073fe0fba463d7a62e01e4cdbaf3f9e3f4b5f130cc84fde1b8f9",
   "extractor": "google/flan-t5-base",
   "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
   "status": "machine_candidate_unreviewed",
   "claim_type": "candidate_author_reported",
   "fields": {
-    "motivation": "to reconceptualize traffic prediction as a multi-phase consensus learning problem"
+    "motivation": "to reconceptualize traffic prediction as a multiphase consensus learning problem"
   }
 }
