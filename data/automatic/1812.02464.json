@@ -1,17 +1,17 @@
 {
   "arxiv_id": "1812.02464",
-  "doi": null,
+  "doi": "10.1016/j.neucom.2020.11.050",
   "title": "Pseudo-Rehearsal: Achieving Deep Reinforcement Learning without Catastrophic Forgetting",
-  "year": 2018,
-  "venue": "arXiv",
-  "ccf": null,
+  "year": 2021,
+  "venue": "Neurocomputing",
+  "ccf": "C",
   "icore": null,
   "topics": [
     "CLRD",
     "replay"
   ],
-  "paper_id": "ff8a1b7fb06142b78fa4c944",
-  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "paper_id": "5c67b054f78f3d04088468c4",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
   "source_url": "https://arxiv.org/abs/1812.02464v6",
   "locator": "Abstract",
   "scope": "abstract",
