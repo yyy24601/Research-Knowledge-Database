@@ -1,16 +1,16 @@
 {
   "arxiv_id": "1907.04001",
-  "doi": null,
+  "doi": "10.1109/ijcnn.2018.8489430",
   "title": "Incremental Semantic Mapping with Unsupervised On-line Learning",
-  "year": 2019,
-  "venue": "arXiv",
-  "ccf": null,
-  "icore": null,
+  "year": 2018,
+  "venue": "IJCNN",
+  "ccf": "C",
+  "icore": "B",
   "topics": [
     "CLRD"
   ],
-  "paper_id": "282587b71f593d62b5476350",
-  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "paper_id": "6f63086a062ec3618262fa2f",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
   "source_url": "https://arxiv.org/abs/1907.04001v2",
   "locator": "Abstract",
   "scope": "abstract",

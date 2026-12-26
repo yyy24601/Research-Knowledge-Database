@@ -1,16 +1,16 @@
 {
   "arxiv_id": "2003.01033",
-  "doi": null,
+  "doi": "10.1109/tcyb.2019.2945498",
   "title": "On robot compliance. A cerebellar control approach",
-  "year": 2020,
-  "venue": "arXiv",
-  "ccf": null,
+  "year": 2021,
+  "venue": "IEEE Transactions on Cybernetics",
+  "ccf": "B",
   "icore": null,
   "topics": [
     "CLRD"
   ],
-  "paper_id": "7f6b4606847476ac51f0eafc",
-  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "paper_id": "152ecc755212cb486bdf2cae",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
   "source_url": "https://arxiv.org/abs/2003.01033v2",
   "locator": "Abstract",
   "scope": "abstract",

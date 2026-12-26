@@ -1,16 +1,16 @@
 {
   "arxiv_id": "2005.02137",
-  "doi": null,
+  "doi": "10.1109/icassp40776.2020.9054655",
   "title": "Label Propagation Adaptive Resonance Theory for Semi-supervised Continuous Learning",
   "year": 2020,
-  "venue": "arXiv",
-  "ccf": null,
+  "venue": "ICASSP",
+  "ccf": "B",
   "icore": null,
   "topics": [
     "CLRD"
   ],
-  "paper_id": "7b507b240cbf86b574a6aa19",
-  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "paper_id": "14a396833891e0c7cd9b0037",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
   "source_url": "https://arxiv.org/abs/2005.02137v1",
   "locator": "Abstract",
   "scope": "abstract",

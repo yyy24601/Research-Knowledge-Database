@@ -1,16 +1,16 @@
 {
   "arxiv_id": "1903.00122",
-  "doi": null,
+  "doi": "10.1109/icra.2019.8794287",
   "title": "Improving Grounded Natural Language Understanding through Human-Robot Dialog",
   "year": 2019,
-  "venue": "arXiv",
-  "ccf": null,
-  "icore": null,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
   "topics": [
     "CLRD"
   ],
-  "paper_id": "25fab35dd372cf2a34e80270",
-  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "paper_id": "05b6a0fe396be3b7f7e6f9bd",
+  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
   "source_url": "https://arxiv.org/abs/1903.00122v1",
   "locator": "Abstract",
   "scope": "abstract",
