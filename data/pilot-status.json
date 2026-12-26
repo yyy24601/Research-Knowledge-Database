@@ -17,14 +17,9 @@
   },
   "source_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
   "counts": {
-    "arxiv_requests": 3,
-    "arxiv_abstracts": 8,
-    "crossref_requests": 51,
-    "crossref_http_404": 6,
-    "arxiv_title_conflict": 1,
-    "returned": 8,
-    "abstract_matched": 8,
-    "no_accepted_fields": 8
+    "crossref_requests": 20,
+    "crossref_http_404": 4,
+    "returned": 0
   },
   "provider_state": {
     "arxiv": {
@@ -39,8 +34,8 @@
     },
     "crossref": {
       "failures": 0,
-      "next_allowed": 1798254667.3161142,
-      "last_result": "ok"
+      "next_allowed": 1798254902.3194008,
+      "last_result": "404"
     },
     "openalex": {
       "failures": 0,
@@ -48,5 +43,5 @@
       "last_result": "ok"
     }
   },
-  "elapsed_seconds": 207.8
+  "elapsed_seconds": 43.1
 }
