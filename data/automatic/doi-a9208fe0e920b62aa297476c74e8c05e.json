@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/cvpr52688.2022.00706",
+  "title": "Continual Test-Time Domain Adaptation",
+  "year": 2022,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "212014fa845f074af694559f",
+  "source_catalog_revision": "5d965898802ef06afb36eb8de8a081f04b2816e2",
+  "source_url": "https://www.semanticscholar.org/paper/0430dbcbfed0a737881d22340fb044028ed851a9",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/0430dbcbfed0a737881d22340fb044028ed851a9",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "0430dbcbfed0a737881d22340fb044028ed851a9",
+  "source_sha256": "c50c9729e58e3d18aa65a113b611aa8459e5eb222121304e9ff7aadf5edb921a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continuous test-time adaptation",
+    "motivation": "to overcome the problem of noise-induced pseudo-labels",
+    "research_gap": "Pseudo-labels become unreliable",
+    "contributions": "Continuous test-time adaptation",
+    "methodology": "Continuous test-time adaptation",
+    "key_findings": "Continuous test-time adaptation"
+  }
+}

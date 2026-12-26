@@ -1,0 +1,38 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1371/journal.pone.0364755",
+  "title": "PIA: Prototype interaction augmentation for few-shot object detection via class-aware attention",
+  "year": 2026,
+  "venue": "PLoS ONE",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "a5a6945e26859593da7b3b5d",
+  "source_catalog_revision": "5d965898802ef06afb36eb8de8a081f04b2816e2",
+  "source_url": "https://www.semanticscholar.org/paper/6fc6e0a426f45cd2147bebf1f3ac22651fbddfcf",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/6fc6e0a426f45cd2147bebf1f3ac22651fbddfcf",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "6fc6e0a426f45cd2147bebf1f3ac22651fbddfcf",
+  "source_sha256": "883e6ee93de075d2e1dac78b7d977d0d74e4904db6d4f00d3b5e3e23c533b9b9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a Prototype Interaction Augmentation Network (PIA) to improve few-shot object detection by modeling interactions between support and query features.",
+    "research_problem": "Prototype Interaction Augmentation Network",
+    "research_question": "We propose a Prototype Interaction Augmentation Network (PIA)",
+    "motivation": "to improve few-shot generalization",
+    "novelty": "A Prototype Interaction Augmentation Network",
+    "key_insight": "Prototype Interaction Augmentation Network",
+    "contributions": "Prototype Interaction Augmentation Network",
+    "methodology": "Prototype Interaction Augmentation Network"
+  }
+}

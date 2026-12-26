@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tmm.2023.3340551",
+  "title": "Cross-Modal Alternating Learning With Task-Aware Representations for Continual Learning",
+  "year": 2024,
+  "venue": "IEEE Transactions on Multimedia",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "representation"
+  ],
+  "paper_id": "461558b08764cb7e7c3d2aa2",
+  "source_catalog_revision": "5d965898802ef06afb36eb8de8a081f04b2816e2",
+  "source_url": "https://www.semanticscholar.org/paper/b4a45e2dcf8cff9aa15c6e49c0c736f70969ed84",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/b4a45e2dcf8cff9aa15c6e49c0c736f70969ed84",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "b4a45e2dcf8cff9aa15c6e49c0c736f70969ed84",
+  "source_sha256": "d05351e975075a83f26e400f9e37af154cac3f5f6dce26deb52f7fb3b291c775",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve continuous learning"
+  }
+}

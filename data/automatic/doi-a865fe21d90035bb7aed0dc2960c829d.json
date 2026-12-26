@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1609/aaai.v38i10.29054",
+  "title": "Continual Vision-Language Retrieval via Dynamic Knowledge Rectification",
+  "year": 2024,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "3bc5a23dce97b3a30cc910c3",
+  "source_catalog_revision": "5d965898802ef06afb36eb8de8a081f04b2816e2",
+  "source_url": "https://www.semanticscholar.org/paper/39c5c55a4683d4d6771dac038f03fa0a8dd5836e",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/39c5c55a4683d4d6771dac038f03fa0a8dd5836e",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "39c5c55a4683d4d6771dac038f03fa0a8dd5836e",
+  "source_sha256": "eff7affd465b70bacade1cbfb0a16f84bac5120fbf40f432b530c02e5470a71a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To handle catastrophic forgetting of the learned old knowledge",
+    "research_gap": "A novel framework called Dynamic Knowledge Rectification"
+  }
+}

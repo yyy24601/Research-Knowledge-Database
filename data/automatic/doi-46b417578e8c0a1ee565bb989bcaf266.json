@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tmc.2025.3618886",
+  "title": "Mitigating Catastrophic Forgetting in Personalized Federated Learning for Edge Devices Using State-Space Models",
+  "year": 2026,
+  "venue": "IEEE Transactions on Mobile Computing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "cdd5a3322c8fb18f2cf07000",
+  "source_catalog_revision": "5d965898802ef06afb36eb8de8a081f04b2816e2",
+  "source_url": "https://www.semanticscholar.org/paper/e9ee2aed3401a3c7b190f876c6668d02c3e92079",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/e9ee2aed3401a3c7b190f876c6668d02c3e92079",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "e9ee2aed3401a3c7b190f876c6668d02c3e92079",
+  "source_sha256": "4f78cc95544a4a9677d80337d67c69a08b57f1bda58cfabf7de978b40f4589a9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to mitigate catastrophic forgetting",
+    "novelty": "FedSSM improves the retention of critical knowledge throughout training rounds",
+    "conclusion": "FedSSM improves the retention of critical knowledge throughout training rounds",
+    "key_findings": "FedSSM improves the retention of critical knowledge throughout training rounds"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/cvpr52729.2023.02321",
+  "title": "DKT: Diverse Knowledge Transfer Transformer for Class Incremental Learning",
+  "year": 2023,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "transfer"
+  ],
+  "paper_id": "8a062ed4b8a04479cea64524",
+  "source_catalog_revision": "5d965898802ef06afb36eb8de8a081f04b2816e2",
+  "source_url": "https://www.semanticscholar.org/paper/f1e569d7011e87252e37de84c6d916296f5b9812",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/f1e569d7011e87252e37de84c6d916296f5b9812",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "f1e569d7011e87252e37de84c6d916296f5b9812",
+  "source_sha256": "2329d949888caf59bb432b22787481a9ffc2d0be93c583a80d5e40a642709534",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel framework for deep neural networks that addresses the stability-plasticity dilemma.",
+    "research_question": "The Diverse Knowledge Transfer Transformer",
+    "motivation": "to address the stability-plasticity dilemma",
+    "research_gap": "accuracy of old classes",
+    "key_insight": "Diverse Knowledge Transfer Transformer",
+    "contributions": "Diverse Knowledge Transfer Transformer",
+    "methodology": "Diverse Knowledge Transfer Transformer",
+    "key_findings": "The Diverse Knowledge Transfer Transformer (DKT)"
+  }
+}

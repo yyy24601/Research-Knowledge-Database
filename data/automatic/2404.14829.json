@@ -1,17 +1,17 @@
 {
   "arxiv_id": "2404.14829",
-  "doi": null,
+  "doi": "10.24963/ijcai.2024/514",
   "title": "Revisiting Neural Networks for Continual Learning: An Architectural Perspective",
   "year": 2024,
-  "venue": "arXiv",
-  "ccf": null,
-  "icore": null,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
   "topics": [
     "CLRD",
     "continual-learning"
   ],
-  "paper_id": "8b4f23fe0413747aea625b5b",
-  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "paper_id": "1dfbb570de940900f48272f0",
+  "source_catalog_revision": "5d965898802ef06afb36eb8de8a081f04b2816e2",
   "source_url": "https://arxiv.org/abs/2404.14829v3",
   "locator": "Abstract",
   "scope": "abstract",

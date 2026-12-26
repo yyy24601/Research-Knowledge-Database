@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1609/aaai.v39i21.34362",
+  "title": "Continual Unsupervised Generative Modelling via Online Optimal Transport",
+  "year": 2025,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "1ae2e88254270a9d4838e03c",
+  "source_catalog_revision": "5d965898802ef06afb36eb8de8a081f04b2816e2",
+  "source_url": "https://www.semanticscholar.org/paper/728873d024109209031e799a1489bc4da18ad210",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/728873d024109209031e799a1489bc4da18ad210",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "728873d024109209031e799a1489bc4da18ad210",
+  "source_sha256": "f39b8e69a511b750e45b2e1504916f3ca406f640b6da30db51c47008c8b303b7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a memory buffering method for preserving a diversity of samples within a compact memory capacity.",
+    "research_problem": "A novel memory expansion mechanism",
+    "research_question": "A novel memory expansion mechanism",
+    "motivation": "A novel memory expansion mechanism",
+    "novelty": "A novel memory expansion mechanism",
+    "conclusion": "A novel memory expansion mechanism is proposed.",
+    "key_insight": "A novel memory expansion mechanism",
+    "contributions": "A novel memory expansion mechanism",
+    "methodology": "A novel memory expansion mechanism",
+    "key_findings": "A novel memory expansion mechanism"
+  }
+}

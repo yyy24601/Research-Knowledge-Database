@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tpami.2025.3564188",
+  "title": "Continual Unsupervised Generative Modeling",
+  "year": 2025,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "25c3986ad6f7db9e57eec876",
+  "source_catalog_revision": "5d965898802ef06afb36eb8de8a081f04b2816e2",
+  "source_url": "https://www.semanticscholar.org/paper/8930dbeb9692fd175923eb34e95785f0f4d4e133",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/8930dbeb9692fd175923eb34e95785f0f4d4e133",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "8930dbeb9692fd175923eb34e95785f0f4d4e133",
+  "source_sha256": "38a3cd3de1334b1b1258d3a973df33d2fe00664abe4b1ce6581f5d31c1d6a04a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new theoretical framework for continuous learning of variable autoencoders.",
+    "motivation": "to improve the performance of VAEs",
+    "methodology": "A dynamic mixture expansion model"
+  }
+}

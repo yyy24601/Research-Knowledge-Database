@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/cvpr52688.2022.00904",
+  "title": "Continual Object Detection via Prototypical Task Correlation Guided Gating Mechanism",
+  "year": 2022,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "prototype",
+    "prototype-learning"
+  ],
+  "paper_id": "be3067ba0680ae6e0cdc4e1f",
+  "source_catalog_revision": "5d965898802ef06afb36eb8de8a081f04b2816e2",
+  "source_url": "https://www.semanticscholar.org/paper/6f62c3a3d25e1c628451b9d174493fd013c72018",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/6f62c3a3d25e1c628451b9d174493fd013c72018",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "6f62c3a3d25e1c628451b9d174493fd013c72018",
+  "source_sha256": "c695217a8853ba88696c68127936e0c3203a636565edcc039d580162902fe1a9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve continuous object detection",
+    "contributions": "A simple and flexible framework for continual object detection"
+  }
+}

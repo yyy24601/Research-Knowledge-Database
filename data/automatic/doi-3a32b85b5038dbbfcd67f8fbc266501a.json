@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/iccv51070.2023.00525",
+  "title": "Contrastive Continuity on Augmentation Stability Rehearsal for Continual Self-Supervised Learning",
+  "year": 2023,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "ac84eabf0ec6c7844f67e059",
+  "source_catalog_revision": "5d965898802ef06afb36eb8de8a081f04b2816e2",
+  "source_url": "https://www.semanticscholar.org/paper/470598ea0ef05d4f38f4f6548f373673a06a27c4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/470598ea0ef05d4f38f4f6548f373673a06a27c4",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "470598ea0ef05d4f38f4f6548f373673a06a27c4",
+  "source_sha256": "c121ae80cd58b6d413257094dd2868368e4a7db632f66dd77813aaedf30336cb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To address catastrophic forgetting without overfitting on the rehearsal samples",
+    "novelty": "We propose Augmentation Stability Rehearsal (ASR) and propose Contrastive Continuity on Augmentation Stability Rehearsal (C2ASR) based on ASR.",
+    "conclusion": "We propose Augmentation Stability Rehearsal (ASR) and propose Contrastive Continuity on Augmentation Stability Rehearsal (C2ASR) based on ASR.",
+    "key_findings": "C2ASR is an upper bound of the Information Bottleneck"
+  }
+}

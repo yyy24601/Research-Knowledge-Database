@@ -1,0 +1,39 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/cvpr54509.2026.03010",
+  "title": "DGS: Dual Gradient and Semantic-Shift Guided Low-Rank Adaptation for Class Incremental Learning",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "b238a572da829a00852f370c",
+  "source_catalog_revision": "5d965898802ef06afb36eb8de8a081f04b2816e2",
+  "source_url": "https://www.semanticscholar.org/paper/0ad8c340272989b52a6aee708426ea7db1a91438",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/0ad8c340272989b52a6aee708426ea7db1a91438",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "0ad8c340272989b52a6aee708426ea7db1a91438",
+  "source_sha256": "4fd7e9385d2a26d88053886d12db02780a93354c88291426a1ef2338354f2336",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Dual Gradient and Semantic-Shift Guided Low-Rank Adaptation",
+    "motivation": "to balance stability and plasticity",
+    "novelty": "Dual Gradient and Semantic-Shift Guided Low-Rank Adaptation",
+    "research_gap": "Dual Gradient and Semantic-Shift Guided Low-Rank Adaptation",
+    "key_insight": "Dual Gradient and Semantic-Shift Guided Low-Rank Adaptation",
+    "contributions": "Dual Gradient and Semantic-Shift Guided Low-Rank Adaptation",
+    "methodology": "Dual Gradient and Semantic-Shift Guided Low-Rank Adaptation",
+    "key_findings": "Dual Gradient and Semantic-Shift Guided Low-Rank Adaptation"
+  }
+}

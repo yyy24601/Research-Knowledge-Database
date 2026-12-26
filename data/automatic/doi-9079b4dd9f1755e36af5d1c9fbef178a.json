@@ -1,0 +1,36 @@
+{
+  "arxiv_id": null,
+  "doi": "10.52202/085713-1311",
+  "title": "Continual Model Merging without Data: Dual Projections for Balancing Stability and Plasticity",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "866a739e7a42c65a0f314aea",
+  "source_catalog_revision": "5d965898802ef06afb36eb8de8a081f04b2816e2",
+  "source_url": "https://www.semanticscholar.org/paper/d9ac5b38ac689a6ac0ca9051250702f1bc5ca785",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/d9ac5b38ac689a6ac0ca9051250702f1bc5ca785",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "d9ac5b38ac689a6ac0ca9051250702f1bc5ca785",
+  "source_sha256": "e908279998bc70bd50c4f2cc82a541cb99d1dedfcfb001fb4729925d796b0af0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a data-free D ual O rthogonal P rojection method for continuous model merging.",
+    "research_problem": "balancing prior knowledge and incorporating new tasks",
+    "research_question": "balancing prior knowledge (stability) and incorporating new tasks (plasticity)",
+    "motivation": "to define the stability and plasticity of continual model merging",
+    "conclusion": "We propose a data-free D ual O rthogonal P rojection method",
+    "key_insight": "A data-free D ual O rthogonal P rojection method",
+    "contributions": "We propose a data-free D ual O rthogonal P rojection method",
+    "methodology": "A data-free D ual O rthogonal P rojection method",
+    "key_findings": "We propose a data-free D ual O rthogonal P rojection method"
+  }
+}

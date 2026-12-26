@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1609/aaai.v35i15.17600",
+  "title": "Continual Learning for Named Entity Recognition",
+  "year": 2021,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "9e0805e9b37d800a8c1e32b8",
+  "source_catalog_revision": "5d965898802ef06afb36eb8de8a081f04b2816e2",
+  "source_url": "https://www.semanticscholar.org/paper/f4db6705fd899eaf54f700c0bfcea8801ab52a1b",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/f4db6705fd899eaf54f700c0bfcea8801ab52a1b",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "f4db6705fd899eaf54f700c0bfcea8801ab52a1b",
+  "source_sha256": "6bcb55dfa568e61380d1434a9c673ac9b59b77b789ad2f8ab382f4ecba4db309",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel Continual Learning approach for Named Entity Recognition",
+    "research_problem": "Named Entity Recognition (NER)",
+    "research_question": "Continual Learning for Named Entity Recognition",
+    "conclusion": "We introduce a novel Continual Learning approach for Named Entity Recognition",
+    "key_findings": "Continual Learning for Named Entity Recognition"
+  }
+}

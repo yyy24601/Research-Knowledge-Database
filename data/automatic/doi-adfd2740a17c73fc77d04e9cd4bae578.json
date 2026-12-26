@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.18653/v1/2022.acl-long.408",
+  "title": "Continual Pre-training of Language Models for Math Problem Understanding with Syntax-Aware Memory Network",
+  "year": 2022,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "fe59d69829c2ef1609db701a",
+  "source_catalog_revision": "5d965898802ef06afb36eb8de8a081f04b2816e2",
+  "source_url": "https://www.semanticscholar.org/paper/15789db234a9338e57aff9709868dcbd290727d3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/15789db234a9338e57aff9709868dcbd290727d3",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "15789db234a9338e57aff9709868dcbd290727d3",
+  "source_sha256": "c50780579561c5a68a4e95411485cfa7e31e7895ff6a5379db3d69c0b301fe9b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "COMUS is a new approach to continuously pre-train language models for improving the understanding of math problems.",
+    "motivation": "to continuously pre-train language models for improving the understanding of math problems"
+  }
+}
