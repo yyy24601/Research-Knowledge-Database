@@ -18970,8 +18970,8 @@
     "quality_retries": 0
   },
   "doi:10.1016/j.inffus.2026.105072": {
-    "time": 1798342164.6990597,
-    "retry_at": 1798343964.6990597,
+    "time": 1798344223.8393939,
+    "retry_at": 1798346023.8393939,
     "state": "source_temporarily_unavailable"
   },
   "2605.14884": {
@@ -19896,10 +19896,10 @@
     "quality_retries": 0
   },
   "2602.00166": {
-    "time": 1798342164.6990628,
+    "time": 1798344223.8393836,
     "state": "source_temporarily_unavailable",
     "quality_retries": 0,
-    "retry_at": 1798343964.6990628
+    "retry_at": 1798346023.8393838
   },
   "2605.03364": {
     "time": 1798023649.9135096,
@@ -21104,8 +21104,8 @@
     "quality_retries": 1
   },
   "doi:10.1007/978-981-92-8143-5_4": {
-    "time": 1798342164.6990428,
-    "retry_at": 1798343964.699043,
+    "time": 1798344223.8393874,
+    "retry_at": 1798346023.8393877,
     "state": "source_temporarily_unavailable"
   },
   "doi:10.25405/ncl.35040190": {
@@ -26804,8 +26804,8 @@
     "quality_retries": 1
   },
   "doi:10.1016/j.inffus.2026.104184": {
-    "time": 1798342164.6990507,
-    "retry_at": 1798343964.699051,
+    "time": 1798344223.8393776,
+    "retry_at": 1798346023.8393779,
     "state": "source_temporarily_unavailable"
   },
   "2610.15677": {
@@ -27556,8 +27556,8 @@
     "quality_retries": 1
   },
   "doi:10.1016/j.tust.2026.108019": {
-    "time": 1798342164.6990385,
-    "retry_at": 1798343964.6990385,
+    "time": 1798344223.8393803,
+    "retry_at": 1798346023.8393805,
     "state": "source_temporarily_unavailable"
   },
   "2611.09252": {
@@ -32043,8 +32043,8 @@
     "retry_at": 1798306177.93855
   },
   "doi:10.1016/j.chest.2026.07.4229": {
-    "time": 1798342164.6990411,
-    "retry_at": 1798343964.6990414,
+    "time": 1798344223.8393981,
+    "retry_at": 1798346023.8393981,
     "state": "source_temporarily_unavailable"
   },
   "doi:10.1016/j.ress.2026.112396": {
@@ -44686,8 +44686,8 @@
     "quality_retries": 0
   },
   "doi:10.1016/j.ress.2026.112370": {
-    "time": 1798342164.6990452,
-    "retry_at": 1798343964.6990452,
+    "time": 1798344223.8394065,
+    "retry_at": 1798346023.8394065,
     "state": "source_temporarily_unavailable"
   },
   "doi:10.1016/j.iswa.2026.200697": {
@@ -44703,13 +44703,13 @@
     "retry_at": 1798306177.938549
   },
   "doi:10.1007/978-3-032-38398-3_35": {
-    "time": 1798342164.6990542,
-    "retry_at": 1798343964.6990542,
+    "time": 1798344223.8394086,
+    "retry_at": 1798346023.8394086,
     "state": "source_temporarily_unavailable"
   },
   "doi:10.1016/j.asoc.2026.115538": {
-    "time": 1798342164.6990664,
-    "retry_at": 1798343964.6990666,
+    "time": 1798344223.8394024,
+    "retry_at": 1798346023.8394024,
     "state": "source_temporarily_unavailable"
   },
   "doi:10.21437/interspeech.2026-3422": {
@@ -44764,8 +44764,8 @@
     "retry_at": 1798306177.9385417
   },
   "doi:10.1016/j.rpth.2026.105287": {
-    "time": 1798342164.6990356,
-    "retry_at": 1798343964.699036,
+    "time": 1798344223.8394053,
+    "retry_at": 1798346023.8394053,
     "state": "source_temporarily_unavailable"
   },
   "2612.27307": {
@@ -44780,8 +44780,8 @@
     "retry_at": 1798306177.9385476
   },
   "doi:10.1016/j.ssci.2026.107272": {
-    "time": 1798342164.6990316,
-    "retry_at": 1798343964.699032,
+    "time": 1798344223.8394012,
+    "retry_at": 1798346023.8394012,
     "state": "source_temporarily_unavailable"
   },
   "doi:10.1109/tmech.2026.3667729": {
@@ -69011,8 +69011,8 @@
     "quality_retries": 0
   },
   "doi:10.1504/ijcc.2028.10082965": {
-    "time": 1798342164.699064,
-    "retry_at": 1798343964.699064,
+    "time": 1798344223.839373,
+    "retry_at": 1798346023.8393734,
     "state": "source_temporarily_unavailable"
   },
   "doi:10.3724/cjlcd.2026-0236": {
@@ -69046,8 +69046,8 @@
     "state": "source_temporarily_unavailable"
   },
   "doi:10.21956/verixiv.2457.r6850": {
-    "time": 1798342164.699066,
-    "retry_at": 1798343964.699066,
+    "time": 1798344223.8393996,
+    "retry_at": 1798346023.8393996,
     "state": "source_temporarily_unavailable"
   },
   "doi:10.1109/mci.2020.2998231": {
@@ -69056,8 +69056,8 @@
     "quality_retries": 0
   },
   "doi:10.1017/s0269964826100333": {
-    "time": 1798342164.6990469,
-    "retry_at": 1798343964.6990469,
+    "time": 1798344223.8393886,
+    "retry_at": 1798346023.8393886,
     "state": "source_temporarily_unavailable"
   },
   "doi:10.1007/978-3-030-30484-3_56": {
@@ -81771,8 +81771,8 @@
     "quality_retries": 0
   },
   "doi:10.1016/j.ast.2026.111866": {
-    "time": 1798342164.699053,
-    "retry_at": 1798343964.6990533,
+    "time": 1798344223.8393967,
+    "retry_at": 1798346023.8393967,
     "state": "source_temporarily_unavailable"
   },
   "doi:10.1109/iwcmc69287.2026.11579834": {
@@ -84331,8 +84331,8 @@
     "quality_retries": 0
   },
   "doi:10.55277/researchhub.65me4lbo.1": {
-    "time": 1798342164.6990697,
-    "retry_at": 1798343964.6990697,
+    "time": 1798344223.8393922,
+    "retry_at": 1798346023.8393922,
     "state": "source_temporarily_unavailable"
   },
   "doi:10.52202/075280-2965": {
@@ -84401,8 +84401,8 @@
     "quality_retries": 0
   },
   "doi:10.4337/9781035320141.00041": {
-    "time": 1798342164.6990612,
-    "retry_at": 1798343964.6990612,
+    "time": 1798344223.839404,
+    "retry_at": 1798346023.839404,
     "state": "source_temporarily_unavailable"
   },
   "doi:10.1016/s0167-8140(26)02176-6": {
@@ -84641,8 +84641,8 @@
     "state": "source_temporarily_unavailable"
   },
   "doi:10.1016/j.oceaneng.2026.124800": {
-    "time": 1798342164.6990676,
-    "retry_at": 1798343964.6990676,
+    "time": 1798344223.839395,
+    "retry_at": 1798346023.839395,
     "state": "source_temporarily_unavailable"
   },
   "doi:10.1016/j.ejor.2025.08.034": {
@@ -85021,8 +85021,8 @@
     "state": "source_temporarily_unavailable"
   },
   "doi:10.1097/01.mat.0001180748.96738.f1": {
-    "time": 1798342164.6990578,
-    "retry_at": 1798343964.6990578,
+    "time": 1798344223.839382,
+    "retry_at": 1798346023.839382,
     "state": "source_temporarily_unavailable"
   },
   "doi:10.15199/48.2026.12.4": {
@@ -85126,8 +85126,8 @@
     "quality_retries": 0
   },
   "doi:10.1007/s00270-026-04390-x": {
-    "time": 1798342164.699049,
-    "retry_at": 1798343964.699049,
+    "time": 1798344223.839385,
+    "retry_at": 1798346023.839385,
     "state": "source_temporarily_unavailable"
   },
   "doi:10.1007/978-3-319-55849-3_57": {
