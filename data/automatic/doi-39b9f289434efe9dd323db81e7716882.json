@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.4324/9781003787488-9",
+  "title": "Erosional Forms and Processes for the Catastrophic Pleistocene Missoula Floods in Eastern Washington",
+  "year": 2026,
+  "venue": "Fluvial Geomorphology",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4b7142980a1d76853529a6e1",
+  "source_catalog_revision": "5d965898802ef06afb36eb8de8a081f04b2816e2",
+  "source_url": "https://openalex.org/W7160088123",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7160088123",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7160088123",
+  "source_sha256": "bdf04c43d6c92c6767fd79e4d2485756696ff8d0e510d8bd925fe8290ad6a446",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "The Columbia Plateau region of eastern Washington was characterized by a series of scabland features.",
+    "research_question": "The hydrodynamic similarity between the loess hills and airfoils",
+    "key_insight": "The hydrodynamic similarity between the loess hills and airfoils"
+  }
+}

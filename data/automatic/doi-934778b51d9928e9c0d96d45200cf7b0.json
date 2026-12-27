@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.15199/48.2026.12.4",
+  "title": "Machine learning-based compensation of cross-sensitivity in eddy-current sensors for positioning systems in Raman spectroscopy",
+  "year": 2026,
+  "venue": "PRZEGLĄD ELEKTROTECHNICZNY",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "1033811d6380b2fa193dc99b",
+  "source_catalog_revision": "5d965898802ef06afb36eb8de8a081f04b2816e2",
+  "source_url": "https://openalex.org/W7254203256",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7254203256",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7254203256",
+  "source_sha256": "d8c6886b06e502725ff31fe4aff7a297cc042fa0151bf0946127e55f4f5d3db6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Accurate calibration of eddy-current sensors",
+    "research_question": "Accurate calibration of eddy-current sensors",
+    "motivation": "A neural-network-based approach to compensate for cross-sensitivity between neighboring targets",
+    "research_gap": "Accurate calibration of eddy-current sensors",
+    "methodology": "neural-network-based approach"
+  }
+}

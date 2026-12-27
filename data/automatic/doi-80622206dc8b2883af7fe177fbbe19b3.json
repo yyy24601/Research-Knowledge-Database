@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/lra.2022.3157369",
+  "title": "Controlling Soft Robotic Arms Using Continual Learning",
+  "year": 2022,
+  "venue": "IEEE Robotics and Automation Letters",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "b188ff2b2bec62ba8bb9df5f",
+  "source_catalog_revision": "5d965898802ef06afb36eb8de8a081f04b2816e2",
+  "source_url": "https://openalex.org/W4226256030",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4226256030",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4226256030",
+  "source_sha256": "343883ae26f1cc212249d7309ca8ca9fa4e6d0119d69bda0af626a948ea7aab1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A continuous learning method for soft robot control.",
+    "research_problem": "Continuous Learning of Soft Robots",
+    "motivation": "to improve the performance of a neural network-based controller",
+    "conclusion": "Continuous Learning for Soft Robot Control",
+    "key_findings": "Continuous weight consolidation can improve the performance of a neural network-based controller"
+  }
+}

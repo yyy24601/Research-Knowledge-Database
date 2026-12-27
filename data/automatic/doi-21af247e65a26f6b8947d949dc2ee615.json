@@ -1,0 +1,38 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/igarss52108.2023.10283121",
+  "title": "Continual Self-Supervised Learning in Earth Observation with Embedding Regularization",
+  "year": 2023,
+  "venue": "IGARSS  -  IEEE International Geoscience and Remote Sensing Symposium",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "9f9a1d161d994d526eba3ca4",
+  "source_catalog_revision": "5d965898802ef06afb36eb8de8a081f04b2816e2",
+  "source_url": "https://openalex.org/W4387828972",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4387828972",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4387828972",
+  "source_sha256": "454a90ae348f9cf29b5e0d72dabaa3e4105c486de0c07716bbbcd26d7b81f22e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel algorithm for continuous self-supervised learning in remote sensing.",
+    "research_problem": "Continual Self-Supervised Learning",
+    "research_question": "The problem of CSSL in remote sensing",
+    "motivation": "to develop a novel algorithm for continuous self-supervised learning in remote sensing",
+    "novelty": "Continual Self-Supervised Learning",
+    "research_gap": "Continual Self-Supervised Learning",
+    "key_insight": "Continual Self-Supervised Learning",
+    "contributions": "Continual Self-Supervised Learning",
+    "methodology": "Continual Self-Supervised Learning",
+    "key_findings": "Continual Self-Supervised Learning (CSSL) in remote sensing"
+  }
+}

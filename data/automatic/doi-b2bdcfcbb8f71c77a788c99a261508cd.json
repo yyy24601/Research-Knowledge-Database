@@ -1,0 +1,36 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1016/j.cegh.2026.102349",
+  "title": "Does catastrophic health spending widen the gender divide in healthcare for non-communicable diseases in India? Insights from decomposition analysis",
+  "year": 2026,
+  "venue": "Clinical Epidemiology and Global Health",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "6b15a1ee78e46b55a1ecae56",
+  "source_catalog_revision": "5d965898802ef06afb36eb8de8a081f04b2816e2",
+  "source_url": "https://openalex.org/W7140130927",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7140130927",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7140130927",
+  "source_sha256": "a52b51b011636ff23568d797e700d522f4d244bce241b672220f7a513d931e33",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "The magnitude of gender gap in total healthcare expenses among hospitalized non-communicable diseases in India remains unexplored in existing literature.",
+    "research_problem": "gender disparities in healthcare expenses among hospitalized non-communicable diseases in India",
+    "motivation": "to explore gender disparities in healthcare expenses among hospitalized NCD patients in India",
+    "novelty": "The magnitude of gender gap in total healthcare expenses",
+    "research_gap": "gender gap in total healthcare expenses",
+    "key_insight": "The magnitude of gender gap in total healthcare expenses among hospitalized NCD patients in India",
+    "contributions": "The magnitude of gender gap in total healthcare expenses among hospitalized NCD patients in India",
+    "methodology": "Descriptive statistics and cross-sectional analysis",
+    "key_findings": "The magnitude of gender gap in total healthcare expenses among hospitalized NCD patients in India remains unexplored in existing literature."
+  }
+}

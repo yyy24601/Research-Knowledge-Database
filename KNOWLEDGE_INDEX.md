@@ -2,7 +2,7 @@
 
 Machine candidates are not reviewed. Missing fields are unknown.
 
-Distinct cards: 15683; focus-topic candidates: 10720; intersection candidates: 648; minimum screening fields: 1681.
+Distinct cards: 15688; focus-topic candidates: 10725; intersection candidates: 648; minimum screening fields: 1684.
 
 [Detailed progress and field coverage](data/progress.json)
 
@@ -15231,6 +15231,7 @@ Distinct cards: 15683; focus-topic candidates: 10720; intersection candidates: 6
 | In conversation with Dr Anant Madabhushi: The ‘empathetic AI’ in healthcare | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://openalex.org/W7250720619) |
 | Weather Jiu-Jitsu: Prospects for atmospheric nudging to defuse the impact of catastrophic weather extremes | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://doi.org/10.1371/journal.pwat.0000562) |
 | Semantics-Driven Generative Replay for Few-Shot Class Incremental Learning | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://www.semanticscholar.org/paper/aaf7fc55e3ddd07c89dee19ee878c76b7f03041a) |
+| Continual Self-Supervised Learning in Earth Observation with Embedding Regularization | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://openalex.org/W4387828972) |
 | Continual Learning for Named Entity Recognition | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://www.semanticscholar.org/paper/f4db6705fd899eaf54f700c0bfcea8801ab52a1b) |
 | Federated continual learning based on weight self-optimization algorithm in non-iid | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://www.semanticscholar.org/paper/e65c5de731fb43b2221ef8d4f404989988ae935f) |
 | Mitigating Catastrophic Forgetting in Robotic Waste Sorting: A Continual Learning Framework with Dynamic Experience Replay | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://www.semanticscholar.org/paper/87c432f8f41c26ee87fb46707b0ed4d66679e3b6) |
@@ -15284,6 +15285,7 @@ Distinct cards: 15683; focus-topic candidates: 10720; intersection candidates: 6
 | FedCapD: Federated class-incremental learning via capsule distillation and diffusion replay | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://openalex.org/W7138272853) |
 | Evaluating Differential Privacy in Federated Continual Learning | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://www.semanticscholar.org/paper/7009886fbde7f608e2e12e7984cf99821fa0d5a7) |
 | Personalization of a Cross-Subject Surface Electromyography Encoder Under a Small Calibration Budget | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://doi.org/10.3390/bioengineering13121569) |
+| Erosional Forms and Processes for the Catastrophic Pleistocene Missoula Floods in Eastern Washington | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://openalex.org/W7160088123) |
 | Contrastive Continuity on Augmentation Stability Rehearsal for Continual Self-Supervised Learning | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://www.semanticscholar.org/paper/470598ea0ef05d4f38f4f6548f373673a06a27c4) |
 | Who Suffers Most? Determinants of Catastrophic Health Expenditure in Somalia and Implications for Universal Health Coverage | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://doi.org/10.21203/rs.3.rs-10172669/v1) |
 | Exploring the potential of large language models for chemical reaction yield prediction | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://www.semanticscholar.org/paper/9d38c62abfab148eabc96f17d576ec18ee296596) |
@@ -15426,6 +15428,7 @@ Distinct cards: 15683; focus-topic candidates: 10720; intersection candidates: 6
 | Mitigating Catastrophic Forgetting in Federated Class-Incremental Learning via Sensitivity-Aware Parameter Partitioning | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://www.semanticscholar.org/paper/90c076aa53a741b553f044df78bf167efe420d87) |
 | ODIN: A Resource-Aware Control Plane for Open-World Federated Learning in Smart Cities | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://www.semanticscholar.org/paper/41708d7fe40a0bf1046ba84cb2716c2733adeef6) |
 | Potential Catastrophic Health Expenditure Related to Treatment Cost for Families of Children With Orofacial Cleft in a Low-Middle-Income Country | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://doi.org/10.1177/10556656261470526) |
+| Controlling Soft Robotic Arms Using Continual Learning | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://openalex.org/W4226256030) |
 | Cross-Modal Alternating Learning With Task-Aware Representations for Continual Learning | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://www.semanticscholar.org/paper/b4a45e2dcf8cff9aa15c6e49c0c736f70969ed84) |
 | Lightweight Deep Learning Methods for Industrial Product Surface Defect Detection | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://doi.org/10.9734/jerr/2026/v28i122080) |
 | LEViT: Locally Enhanced Vision Transformer for Efficient Object Re-Identification | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://www.semanticscholar.org/paper/6c8aa4281599d4aba7419295181938f7de536af9) |
@@ -15460,6 +15463,7 @@ Distinct cards: 15683; focus-topic candidates: 10720; intersection candidates: 6
 | Intelligent Multi-Agent Digital Twin Architecture for Modeling and Monitoring Catastrophic Events | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://www.semanticscholar.org/paper/0adef858d11bb89cc89b94d0ec3af46897a58c53) |
 | Hybrid epistemic uncertainty modeling for open-world gas turbine fault diagnosis based on sine-focal evidential deep learning and scalable prototype learning | abstract | machine_candidate_unreviewed | 11 | [Abstract](https://doi.org/10.1088/1361-6501/aecd11) |
 | Personalized Federated Class-Incremental Learning through Critical Parameter Transfer | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://www.semanticscholar.org/paper/2308f6f0152a5f280ca285748d529701dbb00f3e) |
+| Machine learning-based compensation of cross-sensitivity in eddy-current sensors for positioning systems in Raman spectroscopy | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://openalex.org/W7254203256) |
 | A Clustering-based Sample Selection Method for Improving Replay Buffer Quality in Continual Self-Supervised Learning | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://openalex.org/W4416252185) |
 | One size does not fit all: income-sensitive thresholds for catastrophic health expenditure | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://doi.org/10.1093/heapol/czag013) |
 | Overcoming Catastrophic Forgetting in Dynamic Traffic Forecasting via Subgraph Continual Spatiotemporal Learning | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://www.semanticscholar.org/paper/44de6eee4b3517b3c555508a5190eb42f94df08b) |
@@ -15529,6 +15533,7 @@ Distinct cards: 15683; focus-topic candidates: 10720; intersection candidates: 6
 | Overcoming catastrophic forgetting in continuous image classification tasks with adapters | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://openalex.org/W7168145767) |
 | A Rare Ventricular Thrombus Prompting Empiric Treatment for Suspected Catastrophic Antiphospholipid Syndrome. | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://www.semanticscholar.org/paper/385908a92f76a6fb8168e33e39a96422a20efe08) |
 | Catastrophic forgetting as a dynamical phenomenon: Understanding parameter evolution under sequential task exposure | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://doi.org/10.1177/1088467x261491030) |
+| Does catastrophic health spending widen the gender divide in healthcare for non-communicable diseases in India? Insights from decomposition analysis | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://openalex.org/W7140130927) |
 | Semantic-Enhanced Fuzzy Prototypical Network for Few-Shot Fault Diagnosis of Transformer On-Load Tap Changers | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://doi.org/10.3390/app16199769) |
 | Risks of Hereditary Damage from Radiation: Viewed 70 Years Ago as Possibly Catastrophic but Now as Negligible, and Reasons for the Change | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://doi.org/10.18103/mra.2026.0539) |
 | pFedMxF: Personalized Federated Class-incremental Learning with Mixture of Frequency Aggregation | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://www.semanticscholar.org/paper/814b6704db591e921278158eb6cec203907c3979) |
