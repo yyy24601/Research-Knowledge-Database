@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.2139/ssrn.6508718",
+  "title": "Overcoming Catastrophic Forgetting in Building Energy Consumption Forecasting: A Hybrid EWC-SI Continual Learning Approach",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "fc460a9232f2a21a1d6e530d",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
+  "source_url": "https://doi.org/10.2139/ssrn.6508718",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.2139/ssrn.6508718",
+  "source_provider": "crossref",
+  "source_identifier": "10.2139/ssrn.6508718",
+  "source_sha256": "0681b19290109c6e9116ac40e36671f205a8c00ec0b4471ac7188d45f5f4392f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A hybrid continual learning framework for energy forecasting",
+    "methodology": "A hybrid continual learning framework"
+  }
+}

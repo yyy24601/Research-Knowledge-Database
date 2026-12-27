@@ -1,0 +1,38 @@
+{
+  "arxiv_id": null,
+  "doi": "10.56083/rcv6n12-137",
+  "title": "APLICAÇÃO DE META-APRENDIZADO EM INTELIGÊNCIA ARTIFICIAL PARA A OTIMIZAÇÃO DO PROCESSO DE DESCOBERTA DE FÁRMACOS",
+  "year": 2026,
+  "venue": "Revista Contemporânea",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "ec5f69b719641acabb4c82d7",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
+  "source_url": "https://doi.org/10.56083/rcv6n12-137",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.56083/rcv6n12-137",
+  "source_provider": "crossref",
+  "source_identifier": "10.56083/rcv6n12-137",
+  "source_sha256": "955250539a077da1c1a7f04b7940b5d3082b6b30d30010481e646c8900501747",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A meta-aprendizage approach is proposed, combining bibliographical review with a meta-aprendizage approach.",
+    "research_problem": "A meta-aprendizage based learning approach",
+    "research_question": "O desenvolvimento de novos medicamentos",
+    "motivation": "A meta-aprendizage aims to analyze and compare the effectiveness and the arquetural foundations of the three meta-aprendizage families: Baseadas em Métrica (Metric",
+    "novelty": "A abordagem de métodos meta-caráteres a través de bibliográfica, combinando a reviso bibliográfic",
+    "conclusion": "A meta-aprendizage aims to analise and compare the effectiveness and the arquitetural foundations of the three meta-aprendizage families: Baseadas em Métric",
+    "key_insight": "A meta-aprendizage aims to analise and compare the effectiveness and the arquetural foundations of the three meta-aprendizage families: Baseadas em Métrica",
+    "methodology": "A abordagem de métodos meta-caráteres de caráter exploratório e descritivo, combinando a reviso bibliogr",
+    "key_findings": "A meta-aprendizage aims to analyze and compare the effectiveness and the arquetural foundations of the three meta-aprendizage families: Baseadas em Métrica (Metric"
+  }
+}

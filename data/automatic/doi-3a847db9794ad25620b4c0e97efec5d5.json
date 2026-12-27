@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.20525/ijrbs.v14i10.4650",
+  "title": "Navigating catastrophic risks: A comparative study of predictive models for vehicle insurance pricing in South Africa",
+  "year": 2026,
+  "venue": "International Journal of Research in Business and Social Science (2147- 4478)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "daf10dfd9119f1a42aaf8600",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
+  "source_url": "https://doi.org/10.20525/ijrbs.v14i10.4650",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.20525/ijrbs.v14i10.4650",
+  "source_provider": "crossref",
+  "source_identifier": "10.20525/ijrbs.v14i10.4650",
+  "source_sha256": "cab6e2133686d7d7332a247a48ca869400af690fbe4daeb090217526ba5c2809",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to find the best practices for vehicle pricing in South Africa",
+    "novelty": "XGBoost is superior and GLM highly complies with the regulations",
+    "key_findings": "The best practices for vehicle pricing in South Africa"
+  }
+}

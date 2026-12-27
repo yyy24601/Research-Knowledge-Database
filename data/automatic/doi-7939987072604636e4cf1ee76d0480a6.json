@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.70777/si.v2i4.17167",
+  "title": "What AI evaluations for preventing catastrophic risk can and cannot do",
+  "year": 2026,
+  "venue": "SuperIntelligence - Robotics - Safety &amp; Alignment",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d508fa937345d9ad54490de7",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
+  "source_url": "https://doi.org/10.70777/si.v2i4.17167",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.70777/si.v2i4.17167",
+  "source_provider": "crossref",
+  "source_identifier": "10.70777/si.v2i4.17167",
+  "source_sha256": "dd153292da443ee6b66428fd53f9b1a65800533b9290025214de075741b15af3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Evaluations are valuable tools, but they cannot overcome fundamental limitations.",
+    "research_question": "What evaluations can and cannot tell us",
+    "motivation": "to improve AI safety",
+    "conclusion": "recommendations for incremental improvements to frontier AI safety",
+    "contributions": "evaluations are valuable tools"
+  }
+}

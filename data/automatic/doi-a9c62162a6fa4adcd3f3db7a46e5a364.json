@@ -1,0 +1,36 @@
+{
+  "arxiv_id": null,
+  "doi": "10.21203/rs.3.rs-12209953/v1",
+  "title": "Learning Transferable Representations for Label-Efficient Cross-Dataset Network Intrusion Detection.",
+  "year": 2026,
+  "venue": "Research Square",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "d02ee4413597c7ef162c2442",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
+  "source_url": "https://doi.org/10.21203/rs.3.rs-12209953/v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.21203/rs.3.rs-12209953/v1",
+  "source_provider": "crossref",
+  "source_identifier": "10.21203/rs.3.rs-12209953/v1",
+  "source_sha256": "00f8059b5478b0e4363b0d0c4be2310bbe577098a331488a0664e86bda0b8029",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Dilated Inception Residual Convolutional Network",
+    "research_question": "We propose the Dilated Inception Residual Convolutional Network (DIRC-Net)",
+    "motivation": "to address domain shift",
+    "conclusion": "We propose the Dilated Inception Residual Convolutional Network (DIRC-Net)",
+    "research_gap": "We propose the Dilated Inception Residual Convolutional Network (DIRC-Net)",
+    "key_insight": "Dilated Inception Residual Convolutional Network",
+    "contributions": "Dilated Inception Residual Convolutional Network",
+    "methodology": "Dilated Inception Residual Convolutional Network"
+  }
+}

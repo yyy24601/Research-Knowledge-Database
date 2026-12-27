@@ -1,0 +1,29 @@
+{
+  "arxiv_id": null,
+  "doi": "10.3390/healthcare14030302",
+  "title": "Effects of Catastrophic Coverage Expansion on Out-of-Pocket Spending for Non-Covered Services and Financial Equity: Evidence from South Korea’s National Health Insurance",
+  "year": 2026,
+  "venue": "Healthcare",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "ea298e29c9f90c7d915b70b2",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
+  "source_url": "https://doi.org/10.3390/healthcare14030302",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.3390/healthcare14030302",
+  "source_provider": "crossref",
+  "source_identifier": "10.3390/healthcare14030302",
+  "source_sha256": "6274d968dc02da8b57f33c59a10e2fd6644449df367f4d934b340b67e99ddfb0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Increased coverage for catastrophic conditions reduces patients’ exposure to and burden of non-covered OOP spending."
+  }
+}

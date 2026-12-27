@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1002/alz71973_012514",
+  "title": "Automated extraction of subjective cognitive decline from clinical notes in atrial fibrillation patients using large language models",
+  "year": 2026,
+  "venue": "Alzheimer's & Dementia",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "c83cdbac79b92450bbe5b062",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
+  "source_url": "https://doi.org/10.1002/alz71973_012514",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1002/alz71973_012514",
+  "source_provider": "crossref",
+  "source_identifier": "10.1002/alz71973_012514",
+  "source_sha256": "d1d0b4ae0c7c72d718fd5a2adcd816c6091f2f0eae43b8b875447f519b6f9133",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A natural language processing pipeline to extract subjective cognitive decline from clinical notes of atrial fibrillation patients",
+    "research_question": "A natural language processing pipeline to extract subjective cognitive decline from clinical notes of atrial fibrillation patients",
+    "key_insight": "Natural language processing pipeline to extract subjective cognitive decline from clinical notes of atrial fibrillation patients",
+    "contributions": "Natural language processing pipeline to extract SCD from clinical notes of atrial fibrillation patients",
+    "methodology": "Natural language processing pipeline to extract subjective cognitive decline from clinical notes of atrial fibrillation patients"
+  }
+}

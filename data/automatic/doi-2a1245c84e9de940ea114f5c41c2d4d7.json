@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.2139/ssrn.6552789",
+  "title": "Overcoming Catastrophic Forgetting in Continuous",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "eff39c12b25e5043409ba038",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
+  "source_url": "https://doi.org/10.2139/ssrn.6552789",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.2139/ssrn.6552789",
+  "source_provider": "crossref",
+  "source_identifier": "10.2139/ssrn.6552789",
+  "source_sha256": "1b4c72a44ff0ae3dd58e3d1428f171903c8f3c2fda1dc5e4b1742497e05b5f09",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a low-rank adaptive approach to mitigate catastrophic forgetting in continuous learning.",
+    "motivation": "to mitigate catastrophic forgetting",
+    "research_gap": "Accuracy on previously learned classes"
+  }
+}

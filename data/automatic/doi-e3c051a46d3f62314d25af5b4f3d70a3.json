@@ -1,0 +1,34 @@
+{
+  "arxiv_id": null,
+  "doi": "10.2139/ssrn.6467485",
+  "title": "Narrow Mandate, Wide Reach - Proposal for a Global AI Governance Organisation to prevent catastrophic outcomes",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "cd835b992f8fd11b092bde62",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
+  "source_url": "https://doi.org/10.2139/ssrn.6467485",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.2139/ssrn.6467485",
+  "source_provider": "crossref",
+  "source_identifier": "10.2139/ssrn.6467485",
+  "source_sha256": "6a5af344dc7e04876d62eb2c8e3abb1122685de6acfe5879730d6617e6bbcc89",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Global AI Governance Organisation",
+    "research_question": "The feasibility of a global AI governance organisation",
+    "motivation": "to foster global consensus",
+    "key_insight": "a global AI governance organisation",
+    "contributions": "a very narrow mandate focused solely on frontier risks",
+    "methodology": "ICANN-backed top-level domain",
+    "key_findings": "The Global AI Governance Organisation is a shared security risk"
+  }
+}

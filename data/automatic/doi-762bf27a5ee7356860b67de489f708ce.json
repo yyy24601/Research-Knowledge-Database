@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.3390/bdcc10120443",
+  "title": "Network Intrusion Detection Based on the BERT Pretrained Language Model",
+  "year": 2026,
+  "venue": "Big Data and Cognitive Computing",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "e4ae30e90f24f4dac36cc411",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
+  "source_url": "https://doi.org/10.3390/bdcc10120443",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.3390/bdcc10120443",
+  "source_provider": "crossref",
+  "source_identifier": "10.3390/bdcc10120443",
+  "source_sha256": "5d339a3277d6a971d27edf61a7bb54a2d5a47511cccb839d35050768b9f3c631",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A BERT-based network intrusion detection method incorporating multi-granular semantic representations and prototype memory enhancement.",
+    "motivation": "A BERT-based network intrusion detection method",
+    "contributions": "BERT-based network intrusion detection"
+  }
+}

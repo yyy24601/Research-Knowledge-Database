@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.2139/ssrn.6958341",
+  "title": "Estimating Catastrophic Total Costs among TB-Affected Households in Taiwan: Implications for the End TB Strategy in High-Income Settings",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d44252fa0560d37e48eeb4db",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
+  "source_url": "https://doi.org/10.2139/ssrn.6958341",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.2139/ssrn.6958341",
+  "source_provider": "crossref",
+  "source_identifier": "10.2139/ssrn.6958341",
+  "source_sha256": "603eb2872e4513dc61ce8fb94b32a7957b11b337e0d8ac1465d839d209dd574b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "The World Health Organization’s End TB Strategy’s zero catastrophic total cost target",
+    "motivation": "To assess the economic burden of tuberculosis in high-income households in Taiwan.",
+    "research_gap": "Zero Catastrophic Total Cost Target",
+    "methodology": "National TB Registry Survey"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1002/alz71967_008975",
+  "title": "Ai‐omics Markers for Precise Dementia Prediction and Prognosis",
+  "year": 2026,
+  "venue": "Alzheimer's & Dementia",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "f2b031864c77b19cb94df7ca",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
+  "source_url": "https://doi.org/10.1002/alz71967_008975",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1002/alz71967_008975",
+  "source_provider": "crossref",
+  "source_identifier": "10.1002/alz71967_008975",
+  "source_sha256": "23f79231cc358328c6cb1fb46b9e8b5691bf0f0822f14e1239cf265c820912c4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a crosssectional and longitudinal trajectory modelling framework to identify prognostic markers that reliably predict cognitive decline and neurodegeneration in dementia.",
+    "motivation": "to identify prognostic markers that reliably predict cognitive decline and neurodegeneration in dementia",
+    "novelty": "We propose complementary crosssectional and longitudinal trajectory modelling of multimodal data to derive precise AI-guided markers that reliably predict cognitive decline and neurodegeneration in dementia.",
+    "conclusion": "Personalized prediction of disease trajectories",
+    "key_insight": "Personalized prediction of disease trajectories",
+    "key_findings": "We propose complementary crosssectional and longitudinal trajectory modelling of multimodal data to derive precise AI-guided markers that reliably predict cognitive decline and neurodegeneration in dementia."
+  }
+}

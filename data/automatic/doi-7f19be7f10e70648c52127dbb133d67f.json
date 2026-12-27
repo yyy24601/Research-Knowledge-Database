@@ -1,0 +1,29 @@
+{
+  "arxiv_id": null,
+  "doi": "10.29180/978-615-6886-28-6_3",
+  "title": "Proposal for an International AI Governance Organisation to Prevent Catastrophic AI Outcomes",
+  "year": 2026,
+  "venue": "Szemelvények a BGE kutatásaiból",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c3faddf95105b4762cc85d3b",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
+  "source_url": "https://doi.org/10.29180/978-615-6886-28-6_3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.29180/978-615-6886-28-6_3",
+  "source_provider": "crossref",
+  "source_identifier": "10.29180/978-615-6886-28-6_3",
+  "source_sha256": "95d896a379d0fd043684e700dafac566983cb3352fd0b615ef120ca27cd2e4d7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to foster global consensus",
+    "novelty": "The European Union will be suggested as a natural leader"
+  }
+}
