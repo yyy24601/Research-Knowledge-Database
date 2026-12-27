@@ -1,0 +1,40 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1002/alz71971_013622",
+  "title": "Multimodal Prototypical Few‐shot Learning For Dementia Detection From Speech Signal",
+  "year": 2026,
+  "venue": "Alzheimer's & Dementia",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "e12b810dfa54d022718f6f20",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
+  "source_url": "https://www.semanticscholar.org/paper/44b0e08ff939e87436408612b12b67c1e658345f",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/44b0e08ff939e87436408612b12b67c1e658345f",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "44b0e08ff939e87436408612b12b67c1e658345f",
+  "source_sha256": "43bfc4c2ee3b0e41275ff1cfd68884c191108c0140cda05b9b33cbf883290a2c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Non invasive approach to capture cognitive decline in speech.",
+    "research_problem": "Multimodal Framework for DementiaDetection",
+    "research_question": "Multimodal framework for dementia detection from spontaneous speech",
+    "motivation": "Non invasive approach to capture cognitive decline",
+    "novelty": "Non invasive approach to capture cognitive decline in speech",
+    "conclusion": "Multimodal framework for dementia detection from spontaneous speech",
+    "research_gap": "A multimodal framework for dementia detection from spontaneous speech.",
+    "key_insight": "Multimodal framework for dementia detection from spontaneous speech",
+    "contributions": "Speech based analysis provides a non invasive approach to capture cognitive decline in dementia",
+    "methodology": "Multimodal framework for dementia detection from spontaneous speech",
+    "key_findings": "Non invasive approach to capture cognitive decline in speech"
+  }
+}

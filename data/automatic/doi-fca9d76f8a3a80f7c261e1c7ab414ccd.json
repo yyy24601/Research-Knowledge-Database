@@ -1,0 +1,36 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/cvpr54509.2026.02335",
+  "title": "Decouple Your Discovery and Memory in Continual Generalized Category Discovery",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f00884647cb1866eae4d2640",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
+  "source_url": "https://www.semanticscholar.org/paper/b40282e15f1cf02b5321ef7491488102ff623043",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/b40282e15f1cf02b5321ef7491488102ff623043",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "b40282e15f1cf02b5321ef7491488102ff623043",
+  "source_sha256": "f6760beac3585c34622546dc506b48a7212173786fbc3554681ecaccefbe57f7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continual Generalized Category Discovery",
+    "research_question": "Decouple Your Discovery and Memory",
+    "motivation": "To address the challenge of over-protecting old classes",
+    "novelty": "Decouple Your Discovery and Memory",
+    "conclusion": "Decouple Your Discovery and Memory (DYDM)",
+    "key_insight": "Decouple Your Discovery and Memory",
+    "contributions": "Decouple Your Discovery and Memory",
+    "methodology": "Decouple Your Discovery and Memory",
+    "key_findings": "Decouple Your Discovery and Memory"
+  }
+}

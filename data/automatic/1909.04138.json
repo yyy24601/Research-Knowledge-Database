@@ -1,16 +1,16 @@
 {
   "arxiv_id": "1909.04138",
-  "doi": null,
+  "doi": "10.1109/tpami.2021.3061945",
   "title": "Self-reinforcing Unsupervised Matching",
-  "year": 2019,
-  "venue": "arXiv",
-  "ccf": null,
+  "year": 2021,
+  "venue": "TPAMI",
+  "ccf": "A",
   "icore": null,
   "topics": [
     "CLRD"
   ],
-  "paper_id": "d85cfb69b26a4c25c90f8e77",
-  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "paper_id": "d1abecf23583d735edbaa00f",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
   "source_url": "https://arxiv.org/abs/1909.04138v1",
   "locator": "Abstract",
   "scope": "abstract",

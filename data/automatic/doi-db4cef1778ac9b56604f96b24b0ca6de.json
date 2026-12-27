@@ -1,0 +1,34 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1609/aaai.v37i6.25922",
+  "title": "Decorate the Newcomers: Visual Domain Prompt for Continual Test Time Adaptation",
+  "year": 2023,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "b21c2579211dc7fe464bf43c",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
+  "source_url": "https://doi.org/10.1609/aaai.v37i6.25922",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1609/aaai.v37i6.25922",
+  "source_provider": "crossref",
+  "source_identifier": "10.1609/aaai.v37i6.25922",
+  "source_sha256": "ccc3c5ca0ad7696b55f7630647d0d68fe71d893da536e651e5030f5a813deb8c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a method for continuous test-time adaptation of the source model to continuously changing unlabeled target domains without access to the source data.",
+    "research_problem": "Continual Test-Time Adaptation",
+    "motivation": "Motivated by the prompt learning in NLP",
+    "key_insight": "Continual Test-Time Adaptation",
+    "contributions": "Continual Test-Time Adaptation",
+    "methodology": "Continual Test-Time Adaptation"
+  }
+}

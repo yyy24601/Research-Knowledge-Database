@@ -1,0 +1,28 @@
+{
+  "arxiv_id": null,
+  "doi": "10.18653/v1/2026.acl-short.18",
+  "title": "Evolutionary Strategies at Scale lead to Catastrophic Forgetting",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7da165dfda4a02e106423ab9",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
+  "source_url": "https://www.semanticscholar.org/paper/36c392600172649e90e0cd75ecf1c2236bf0ab57",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/36c392600172649e90e0cd75ecf1c2236bf0ab57",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "36c392600172649e90e0cd75ecf1c2236bf0ab57",
+  "source_sha256": "d03502c43d74a30b936740a9517dc4ea2b2ad7168caa0a774cefe793ce0b33e7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "The etiology of a syphilis disease."
+  }
+}

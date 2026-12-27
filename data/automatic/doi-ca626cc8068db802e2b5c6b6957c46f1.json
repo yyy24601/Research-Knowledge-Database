@@ -1,0 +1,40 @@
+{
+  "arxiv_id": null,
+  "doi": "10.3390/vibration9040093",
+  "title": "Prototype-Augmented Edge-Labeling Graph Neural Network for Cross-Condition Few-Shot Bearing Fault Diagnosis",
+  "year": 2026,
+  "venue": "Vibration",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "8eb88c88d94966663e3d4770",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
+  "source_url": "https://www.semanticscholar.org/paper/67e4b4b7b3ecdd40933bfeb2f2f6ae42b1daea09",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/67e4b4b7b3ecdd40933bfeb2f2f6ae42b1daea09",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "67e4b4b7b3ecdd40933bfeb2f2f6ae42b1daea09",
+  "source_sha256": "f4e7498fc7d903e6af7de1e63ca4bf77d780b221a2ca2b945378f59ae0167fb7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A prototype-augmented edge-labeling graph neural network is proposed to address the shortcomings of existing graph neural networks.",
+    "research_problem": "A prototype-augmented edge-labeling graph neural network (PAEGNN)",
+    "research_question": "A prototype-augmented edge-labeling graph neural network (PAEGNN)",
+    "motivation": "A prototype-augmented edge-labeling graph neural network",
+    "novelty": "A prototype-augmented edge-labeling graph neural network (PAEGNN) is proposed",
+    "conclusion": "A prototype-augmented edge-labeling graph neural network (PAEGNN) is proposed.",
+    "research_gap": "Insufficient feature representation, unstable relation modeling, and unreliable query classification",
+    "key_insight": "A prototype-augmented edge-labeling graph neural network",
+    "contributions": "A prototype-augmented edge-labeling graph neural network",
+    "methodology": "A prototype-augmented edge-labeling graph neural network (PAEGNN)",
+    "key_findings": "A prototype-augmented edge-labeling graph neural network (PAEGNN) is proposed"
+  }
+}

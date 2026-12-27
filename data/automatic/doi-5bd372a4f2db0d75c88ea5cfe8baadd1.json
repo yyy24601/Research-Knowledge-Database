@@ -1,0 +1,36 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/jstars.2026.3758838",
+  "title": "Cross-Domain Few-Shot Hyperspectral Image Classification via Multiscale Feature Decoupling and Optimal Transport",
+  "year": 2026,
+  "venue": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "d4bb381d0ea18914340b783c",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
+  "source_url": "https://www.semanticscholar.org/paper/c1e58621cb772277cd16fbe4848079c836fda362",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/c1e58621cb772277cd16fbe4848079c836fda362",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "c1e58621cb772277cd16fbe4848079c836fda362",
+  "source_sha256": "342d8c9267dbe6c4d35b238bf8caeaaf6fbd04928bb5dc704dc086016873798c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for cross-domain few-shot learning for hyperspectral image classification.",
+    "research_problem": "Cross-domain few-shot learning for hyperspectral image classification",
+    "research_question": "A framework for cross-domain few-shot learning for hyperspectral image classification",
+    "motivation": "A framework for cross-domain few-shot learning for hyperspectral image classification",
+    "research_gap": "A framework for cross-domain few-shot learning for hyperspectral image classification",
+    "methodology": "Multiscale attention and scale-increment decoupling with optimal transport",
+    "key_findings": "A framework for cross-domain few-shot learning for hyperspectral image classification"
+  }
+}
