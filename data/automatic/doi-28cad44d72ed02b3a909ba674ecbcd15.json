@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1002/ccr3.71786",
+  "title": "Aortic Occlusion for Catastrophic Pelvic Hemorrhage: A 17‐Year Survival Case Report and Surgical Insights",
+  "year": 2026,
+  "venue": "Clinical Case Reports",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "677bb542b5df7f50d8f52cbf",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
+  "source_url": "https://doi.org/10.1002/ccr3.71786",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1002/ccr3.71786",
+  "source_provider": "crossref",
+  "source_identifier": "10.1002/ccr3.71786",
+  "source_sha256": "f607355e774f71b097a29dc7028a7fcd0939e080779b5e3e37ec5532c11426a6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to provide rapid proximal control",
+    "methodology": "REBOA or balloon occlusion",
+    "key_findings": "Infrarenal aortic crossclamping can provide rapid proximal control to enable definitive hemostasis"
+  }
+}

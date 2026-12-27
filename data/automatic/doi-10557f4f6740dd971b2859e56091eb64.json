@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.3390/machines14121504",
+  "title": "Chatter Type Identification in Robotic Milling Using a PGNN Guided by Cross-Domain Response Consistency",
+  "year": 2026,
+  "venue": "Machines",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "51be2a46abbd4b275d41ae76",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
+  "source_url": "https://doi.org/10.3390/machines14121504",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.3390/machines14121504",
+  "source_provider": "crossref",
+  "source_identifier": "10.3390/machines14121504",
+  "source_sha256": "29e743330a22c16f71a490b06f89bc8b761b509b302e56ded732965283abe433",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A physics-guided neural network incorporating cross-domain response consistency",
+    "contributions": "A physics-guided neural network incorporating cross-domain response consistency",
+    "methodology": "A physics-guided neural network"
+  }
+}

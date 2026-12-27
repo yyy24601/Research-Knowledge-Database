@@ -1,0 +1,29 @@
+{
+  "arxiv_id": null,
+  "doi": "10.20944/preprints202612.1708.v1",
+  "title": "PhytoFactor-HPCTR: A Taxonomy-Aware Prototype-Conditioned Task Routing Framework for Joint Plant Disease Recognition, Lesion Segmentation, and Coverage Estimation",
+  "year": 2026,
+  "venue": "Preprints.org",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "79800dfb59bf262cc54c1aa9",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
+  "source_url": "https://doi.org/10.20944/preprints202612.1708.v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.20944/preprints202612.1708.v1",
+  "source_provider": "crossref",
+  "source_identifier": "10.20944/preprints202612.1708.v1",
+  "source_sha256": "fad293c34c23141e4228e9e701d343f7f4937aa00dc89118e1d638ec9c6f4563",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_findings": "PhytoFactor-HPCTR a high accuracy and a bounded taxonomy prior"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": null,
+  "doi": "10.21203/rs.3.rs-8587470/v1",
+  "title": "Spurious Equilibrium in the Graph Model for Conflict Resolution under Catastrophic Risk",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "9966d7f4b1bb10f3c5125c25",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
+  "source_url": "https://doi.org/10.21203/rs.3.rs-8587470/v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.21203/rs.3.rs-8587470/v1",
+  "source_provider": "crossref",
+  "source_identifier": "10.21203/rs.3.rs-8587470/v1",
+  "source_sha256": "64edeed9e4b8f1311ab76a5ac89d47a12e053fdee8a8dcf6637fea9d5b8bae52",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for characterization of spurious equilibrium.",
+    "research_problem": "Graph Model for Conflict Resolution",
+    "research_question": "Graph Model for Conflict Resolution",
+    "motivation": "a conceptual framework for conflict resolution",
+    "conclusion": "Identify misleading stability conclusions",
+    "key_insight": "Graph Model for Conflict Resolution",
+    "contributions": "characterization of spurious equilibria",
+    "methodology": "Graph Model for Conflict Resolution",
+    "key_findings": "Graph Model for Conflict Resolution"
+  }
+}

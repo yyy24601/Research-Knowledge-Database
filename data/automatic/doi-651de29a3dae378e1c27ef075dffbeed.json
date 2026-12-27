@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1029/2025jb032212",
+  "title": "Cooling‐Induced Rheological Weakening Along the Nascent Plate Interface—A Mechanism for Catastrophic Subduction Initiation?",
+  "year": 2026,
+  "venue": "Journal of Geophysical Research: Solid Earth",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "aa5b748484599c4ec1fdb28b",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
+  "source_url": "https://doi.org/10.1029/2025jb032212",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1029/2025jb032212",
+  "source_provider": "crossref",
+  "source_identifier": "10.1029/2025jb032212",
+  "source_sha256": "0a2a8db464736bea9d1d50ba7e164aa23878b87c82ea8897df03b360fdc41ae7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "The results of this study demonstrate that cooling causes rheological weakening.",
+    "research_problem": "identifying causes of high temperatures and incipient cooling during the precollapse phase",
+    "motivation": "to explain slab collapse",
+    "novelty": "The colder rocks exhibited lower viscosity"
+  }
+}

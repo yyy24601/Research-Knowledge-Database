@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.2139/ssrn.6301361",
+  "title": "Pathogen-mediated Evolutionary Path-shaping and Catastrophic Mismatch a Speculative framework for Dinosaur Extinction Dynamics and Human Compensatory Adaptation",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "96421bfd86006d972a5c2067",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
+  "source_url": "https://doi.org/10.2139/ssrn.6301361",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.2139/ssrn.6301361",
+  "source_provider": "crossref",
+  "source_identifier": "10.2139/ssrn.6301361",
+  "source_sha256": "b1ff4ea1d6babd4cff3381ebc7c7ff0b7c96fe68f0dff68b1428d72922b42ee2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new perspective on pathogens and viruses.",
+    "motivation": "to provide a new perspective on pathogens and viruses",
+    "novelty": "pathogen-mediated behavioral restructuring",
+    "methodology": "pathogen-mediated evolutionary path-shaping"
+  }
+}

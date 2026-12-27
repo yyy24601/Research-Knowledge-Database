@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.3390/chips5040049",
+  "title": "Pixel-Level and Feature-Level Joint Adversarial Meta-Learning for Cross-Scene Adaptive Chip Defect Inspection",
+  "year": 2026,
+  "venue": "Chips",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "meta-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "02421633282da03304e890a5",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
+  "source_url": "https://doi.org/10.3390/chips5040049",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.3390/chips5040049",
+  "source_provider": "crossref",
+  "source_identifier": "10.3390/chips5040049",
+  "source_sha256": "a48be6b53a8dcd72e196b8c9260c60f70ddea920c957a6ef284acc833e87f656",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_insight": "Joint adversarial meta-learning framework",
+    "contributions": "Joint adversarial meta-learning framework"
+  }
+}

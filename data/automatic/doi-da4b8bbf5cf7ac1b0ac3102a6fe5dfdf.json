@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.2139/ssrn.6685658",
+  "title": "Universal Catastrophic Coverage with Health Savings Empowerment: A Structural Replacement for the ACA&amp;nbsp; &lt;div&gt; (A Market-Oriented Framework for Restoring Efficiency and Fiscal Sustainability in American Health Care) &lt;/div&gt;",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3f294930abb97fb12c68e881",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
+  "source_url": "https://doi.org/10.2139/ssrn.6685658",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.2139/ssrn.6685658",
+  "source_provider": "crossref",
+  "source_identifier": "10.2139/ssrn.6685658",
+  "source_sha256": "4b7875767e0533aa7f3a78d6a848022ad534aebb26638d29de147207adb8238c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Universal Catastrophic Coverage with Health Savings Empowerment",
+    "research_problem": "Universal Catastrophic Coverage with Health Savings Empowerment",
+    "motivation": "to replace the Affordable Care Act's subsidy-driven insurance architecture",
+    "key_insight": "Universal Catastrophic Coverage with Health Savings Empowerment",
+    "contributions": "Universal Catastrophic Coverage with Health Savings Empowerment",
+    "methodology": "Universal Catastrophic Coverage with Health Savings Empowerment"
+  }
+}

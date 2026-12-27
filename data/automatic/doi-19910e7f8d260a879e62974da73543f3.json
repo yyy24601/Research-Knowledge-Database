@@ -1,0 +1,39 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1145/3872838",
+  "title": "A Lightweight Meta-Learning and Machine Unlearning Framework for Bias Mitigation and Task Adaptation in Optical Character Recognition",
+  "year": 2026,
+  "venue": "ACM Transactions on Asian and Low-Resource Language Information Processing",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "a55992bc21a364d87a4ba4f0",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
+  "source_url": "https://doi.org/10.1145/3872838",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1145/3872838",
+  "source_provider": "crossref",
+  "source_identifier": "10.1145/3872838",
+  "source_sha256": "11ec75bd95b75b7791939911e6435ecb47316e443c13ab5c0acd3b5d1a017520",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A lightweight convolutional neural network and adaptive MUL improve the model’s adaptability, generality, and task interference.",
+    "research_problem": "A framework that combines a lightweight convolutional neural network and adaptive MUL",
+    "research_question": "A framework that combines a lightweight convolutional neural network and adaptive MUL",
+    "motivation": "A lightweight convolutional neural network and adaptive MUL",
+    "novelty": "A lightweight convolutional neural network and adaptive MUL",
+    "research_gap": "A lightweight convolutional neural network and adaptive MUL",
+    "key_insight": "A lightweight convolutional neural network and adaptive MUL",
+    "contributions": "Improves meta-learning and machine unlearning",
+    "methodology": "A lightweight convolutional neural network (LW-CNN) and adaptive MUL (AMUL)",
+    "key_findings": "We propose a lightweight convolutional neural network (LW-CNN) and adaptive MUL (AMUL) framework that improves the model’s adaptability, generality, and task interference."
+  }
+}

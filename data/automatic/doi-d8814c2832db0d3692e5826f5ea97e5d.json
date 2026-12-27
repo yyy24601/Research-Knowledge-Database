@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.5267/j.jpm.2025.9.001",
+  "title": "U–CARE–PM: A real-time gating framework for catastrophic risk in critical utility projects",
+  "year": 2026,
+  "venue": "Journal of Project Management",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "73477698132ad0ed0e350e45",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
+  "source_url": "https://doi.org/10.5267/j.jpm.2025.9.001",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.5267/j.jpm.2025.9.001",
+  "source_provider": "crossref",
+  "source_identifier": "10.5267/j.jpm.2025.9.001",
+  "source_sha256": "5d5d9e0c36f13dc92bdd7ec2b80be95a621aa2fba1031fd65ead69705bcad26d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A six-component framework for project resilience and compliance management.",
+    "research_question": "A framework for nonstop infrastructure projects",
+    "motivation": "A framework for project resilience",
+    "research_gap": "A framework for nonstop infrastructure projects",
+    "key_findings": "A multi-case study"
+  }
+}
