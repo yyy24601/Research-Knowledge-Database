@@ -1,16 +1,16 @@
 {
   "arxiv_id": "2409.06427",
-  "doi": null,
+  "doi": "10.1109/mra.2024.3415111",
   "title": "GeMuCo: Generalized Multisensory Correlational Model for Body Schema Learning",
-  "year": 2024,
-  "venue": "arXiv",
+  "year": 2025,
+  "venue": "IEEE Robotics &amp; Automation Magazine",
   "ccf": null,
   "icore": null,
   "topics": [
     "CLRD"
   ],
-  "paper_id": "3226fc217d78d77e17b6c887",
-  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "paper_id": "a57a1af4da15592747733c3b",
+  "source_catalog_revision": "147f1e473cad73fe79d388ece075e15f2368a340",
   "source_url": "https://arxiv.org/abs/2409.06427v1",
   "locator": "Abstract",
   "scope": "abstract",
