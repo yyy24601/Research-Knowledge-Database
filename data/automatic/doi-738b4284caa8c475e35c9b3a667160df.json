@@ -11,19 +11,22 @@
     "continual-learning"
   ],
   "paper_id": "101f13f19f24515fc7dec82b",
-  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
-  "source_url": "https://openalex.org/W4415707637",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
+  "source_url": "https://www.semanticscholar.org/paper/3aa9d000dc5ff7c14cdc7800273531cfcb544d4f",
   "locator": "Abstract",
   "scope": "abstract",
-  "source_version": "https://openalex.org/W4415707637",
-  "source_provider": "openalex",
-  "source_identifier": "https://openalex.org/W4415707637",
-  "source_sha256": "ea4d0e60ae176d12153afb4eaaef5692e5fa12ac730009c6dc2ea9bd3f6ed7cd",
+  "source_version": "https://www.semanticscholar.org/paper/3aa9d000dc5ff7c14cdc7800273531cfcb544d4f",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "3aa9d000dc5ff7c14cdc7800273531cfcb544d4f",
+  "source_sha256": "8506f8b056ab705f9a2acf1cab60458e95a661940ab52a4dc22aecbbcd8ba8ca",
   "extractor": "google/flan-t5-base",
   "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
   "status": "machine_candidate_unreviewed",
   "claim_type": "candidate_author_reported",
   "fields": {
-    "abstract_summary": "A multi-level fidelity simulation strategy combined with incremental learning is proposed to generate training samples for accurate surrogate models."
+    "abstract_summary": "A multi-level fidelity simulation strategy combined with incremental learning is proposed to generate training samples for accurate surrogate models.",
+    "motivation": "to generate training samples for precise surrogate modeling",
+    "novelty": "The proposed method reduces the computational cost of data preparation while maintaining model accuracy",
+    "conclusion": "The proposed method reduces the computational cost of data preparation while maintaining model accuracy."
   }
 }
