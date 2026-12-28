@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1016/j.insmatheco.2025.103200",
+  "title": "Iterated poisson processes for catastrophic risk modeling in ruin theory",
+  "year": 2026,
+  "venue": "Insurance: Mathematics and Economics",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "8a9c60962ebb72c38434558c",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
+  "source_url": "https://openalex.org/W4417520367",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4417520367",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4417520367",
+  "source_sha256": "0fb400f124ca27c308dc33995a268f6a30d15b6e7b35d5d097431f18b0dbcd02",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A stochastic process that derives the likelihood of a catastrophic event.",
+    "research_problem": "Multiple Iterated Poisson Process",
+    "research_question": "The properties of the Multiple Iterated Poisson Process (MIPP)",
+    "motivation": "A stochastic process constructed by repeatedly time-changing a Poisson process",
+    "novelty": "A stochastic process constructed by repeatedly time-changing a Poisson process",
+    "conclusion": "A stochastic process constructed by repeatedly time-changing a Poisson process",
+    "key_insight": "Multiple Iterated Poisson Process",
+    "contributions": "The properties of the Multiple Iterated Poisson Process",
+    "methodology": "A stochastic process constructed by repeatedly time-changing a Poisson process",
+    "key_findings": "A stochastic process constructed by repeatedly time-changing a Poisson process"
+  }
+}

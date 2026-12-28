@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1186/s12879-026-12700-4",
+  "title": "A catastrophic seven-year course of drug-resistant tuberculosis and lessons for multidisciplinary management: a case report",
+  "year": 2026,
+  "venue": "BMC Infectious Diseases",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "59042b6994e62b2202ab3571",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
+  "source_url": "https://openalex.org/W7125976885",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7125976885",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7125976885",
+  "source_sha256": "bf4bb7b210c9d34e16311e51cf610f622c832214c49c69ef90572cfc8ab938de",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A case report of a young man with drug-resistant tuberculosis in China.",
+    "novelty": "omitting rapid molecular testing",
+    "research_gap": "omitting rapid molecular testing"
+  }
+}

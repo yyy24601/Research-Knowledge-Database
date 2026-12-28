@@ -1,0 +1,28 @@
+{
+  "arxiv_id": null,
+  "doi": "10.48047/jocaaa.2026.35.06.27",
+  "title": "Early Warning for Catastrophic Infrastructure Collapse: Critical Slowing Down Theory for Reliability Phase Transitions",
+  "year": 2026,
+  "venue": "Journal of Computational Analysis and Applications",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "9389c0731e90c7d687a33116",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
+  "source_url": "https://openalex.org/W7221617573",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7221617573",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7221617573",
+  "source_sha256": "b3c0b585a61a69bf2d1207276cfba4fbccf18635ad5c9c5dce702e5ee01de6f5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to show that the signswere present hours before collapse"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1016/j.cogsys.2026.101447",
+  "title": "Robust incremental learning of visual concepts without catastrophic forgetting",
+  "year": 2026,
+  "venue": "Cognitive Systems Research",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "b8fe9cd90b166b1bec8c6492",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
+  "source_url": "https://openalex.org/W7125629911",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7125629911",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7125629911",
+  "source_sha256": "945c35a49b829e90ef33d1b8b98c07c493a3ad961d772d490e1ee44daa985199",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to motivate future exploration into its potential",
+    "novelty": "Using Cobweb/4V, a novel visual classification method, Cobweb/4V is a promising approach for sequential learning",
+    "key_findings": "Cobweb/4V is a promising approach for sequential learning"
+  }
+}

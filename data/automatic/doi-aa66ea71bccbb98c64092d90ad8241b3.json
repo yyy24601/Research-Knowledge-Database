@@ -1,0 +1,36 @@
+{
+  "arxiv_id": null,
+  "doi": "10.5152/janhs.2023.23303",
+  "title": "Determination of Nursing Students’ SelfLeadership and Lifelong Learning Tendencies and Affecting Factors",
+  "year": 2026,
+  "venue": "Journal of Nursology",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "aa1707e373a4b24c4f6ac376",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
+  "source_url": "https://openalex.org/W4377023017",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4377023017",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4377023017",
+  "source_sha256": "73dbe9d3ddc593d8129b85b93e4238a7afeec5808636884ca94946f45fbb70fb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A: This study aims to identify the underlying factors of the emigration of students from the emigration zone, the emigration of students and the impact of the emigration on the students.",
+    "research_problem": "Abstract: This research aims to identify the underlying factors of the emigration of students from the emigration zone, the emigration of students and the impact of the emigration on the students.",
+    "research_question": "Abstract: This research aims to identify the underlying factors of the homicide rate, the effects of homicide on the population, and the factors that influence the homicide rate.",
+    "motivation": "Abstract: This research aims to identify the underlying factors of the emigration of a minority group of students, the emigration of the emigration of the emigration of the emig",
+    "novelty": "Abstract: This research aims to identify the underlying factors of the etiquette of the etiquette of the etiquette of the etiquette of the etiquette of",
+    "conclusion": "Yöneticisi: This research aims to define the etiquette of the etiquette of the etiquette of the etiquette of the etiquette of",
+    "key_insight": "Abstract: This research aims to identify the underlying factors of the emigration of students from the emigration zone, the effects of migration and the factors that influence the emigration of students.",
+    "methodology": "Abstract: This research aims to identify the underlying factors of the emigration of students from the emigration zone, the emigration of students and the impact of the emigration on the students.",
+    "key_findings": "Abstract: This research aims to identify the underlying factors of the emigration of a minority group of students, the emigration of the emigration of the emigration of the emig"
+  }
+}

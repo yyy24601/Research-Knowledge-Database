@@ -1,0 +1,36 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1016/j.heliyon.2026.e45877",
+  "title": "Dual-FE-AD: Dual feature extractor-based anomaly detection with ConvNeXt-ViT in steel manufacturing",
+  "year": 2026,
+  "venue": "Heliyon",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "80eb87f7e9f99daec94f5e1e",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
+  "source_url": "https://openalex.org/W7254266628",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7254266628",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7254266628",
+  "source_sha256": "d8dadb3866f0b5724f1485ca1fd6b896e30780d9769000ca3ce39b6efca54cc1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "dual feature extractor-based anomaly detection is a novel approach to anomaly detection.",
+    "research_problem": "dual feature extractor-based anomaly detection",
+    "research_question": "dual feature extractor-based anomaly detection",
+    "conclusion": "dual-FE-AD is a novel approach to anomaly detection",
+    "research_gap": "ViTs are a common target for anomaly detection",
+    "contributions": "dual feature extractor-based anomaly detection",
+    "key_findings": "Dual-FE-AD improves image-level AUROC by 5.5%p and pixel-level AUROC by 4.4%p"
+  }
+}

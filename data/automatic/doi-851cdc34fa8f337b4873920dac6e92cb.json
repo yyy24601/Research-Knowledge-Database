@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1016/j.jeoa.2026.100647",
+  "title": "Paying into poverty? Out-of-pocket payments for home care and risk of catastrophic expenditures and poverty in Europe",
+  "year": 2026,
+  "venue": "The Journal of the Economics of Ageing",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ad127ebf7e94a1cad129b120",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
+  "source_url": "https://openalex.org/W7161283785",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7161283785",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7161283785",
+  "source_sha256": "e9a91f852557b6b512c632e4363812191be27774ff7940bfb6649f053ba5d060",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Headcount of catastrophic expenditures and impoverishment among home care users aged 60 and older across 14 European countries.",
+    "research_problem": "Headcount of catastrophic expenditures and impoverishment among home care users aged 60 and older across 14 European countries",
+    "motivation": "To assess the risk of financial hardship among home care users aged 60 and older.",
+    "novelty": "Headcount of catastrophic expenditures and impoverishment among home care users aged 60 and older across 14 European countries",
+    "conclusion": "Headcount of catastrophic expenditures and impoverishment among home care users aged 60 and older across 14 European countries",
+    "key_insight": "System-level characteristics mitigate the risk of financial hardship",
+    "contributions": "Headcount of catastrophic expenditures and impoverishment among home care users aged 60 and older across 14 European countries",
+    "key_findings": "Headcount of catastrophic expenditures and impoverishment among home care users aged 60 and older across 14 European countries"
+  }
+}

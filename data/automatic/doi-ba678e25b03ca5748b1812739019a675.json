@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.5281/zenodo.25567832",
+  "title": "Code, configurations and per-image predictions for \"Few-Shot Domain Adaptation for Crop Disease Recognition: Evaluating Foundation Models under Laboratory-to-Field Distribution Shift\"",
+  "year": 2026,
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "few-shot-learning"
+  ],
+  "paper_id": "bf1ddbfae5038bc8b11891f3",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
+  "source_url": "https://openalex.org/W7254190823",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7254190823",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7254190823",
+  "source_sha256": "7f20219b3920b86f7d838949c978f2312553371244768a66cd20ada7fb59e46c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to understand the results"
+  }
+}

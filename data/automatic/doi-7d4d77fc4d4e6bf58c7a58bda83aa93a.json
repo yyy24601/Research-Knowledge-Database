@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1038/s41598-026-83768-w",
+  "title": "Drift-adaptive Cobalt Strike encrypted traffic detection based on multi-space feature modeling and fusion",
+  "year": 2026,
+  "venue": "Scientific Reports",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "b6ffa04a7ae5c634c2f85898",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
+  "source_url": "https://openalex.org/W7136212842",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7136212842",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7136212842",
+  "source_sha256": "31585af0852628adb78cc0e63f809802792ccbee0e0ddedc4dc87f0d6c12d9d6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Mates, an encrypted Cobalt Strike traffic detection framework with label-free test-time adaptation.",
+    "contributions": "Mates improves the performance of static detection methods"
+  }
+}

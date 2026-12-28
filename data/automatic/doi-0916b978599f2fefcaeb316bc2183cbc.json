@@ -1,0 +1,38 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/esci68015.2026.11493159",
+  "title": "Mitigating Catastrophic Forgetting Using Elastic Weight Consolidation and Hybrid Replay Frameworks",
+  "year": 2026,
+  "venue": "International Conference on Emerging Smart Computing and Informatics (ESCI)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization",
+    "replay"
+  ],
+  "paper_id": "be2211c2dd5c45443fc839de",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
+  "source_url": "https://openalex.org/W7159870493",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7159870493",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7159870493",
+  "source_sha256": "dac9fff9085af9ada23b695a7af502ffc3ca51186b0198a6556ffbf962454a80",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A hybrid model for continuous learning that combines Elastic Weight Consolidation and a Compact Replay Buffer.",
+    "research_question": "A hybrid methodology that fuses Elastic Weight Consolidation with a Compact Replay Buffer",
+    "motivation": "To mitigate catastrophic forgetting",
+    "novelty": "A hybrid methodology that combines Elastic Weight Consolidation with a Compact Replay Buffer",
+    "conclusion": "A hybrid methodology that combines Elastic Weight Consolidation with a Compact Replay Buffer (CRB)",
+    "key_insight": "A hybrid methodology that fuses Elastic Weight Consolidation with a Compact Replay Buffer",
+    "contributions": "A hybrid methodology that combines Elastic Weight Consolidation with a Compact Replay Buffer",
+    "methodology": "A hybrid methodology that fuses Elastic Weight Consolidation with a Compact Replay Buffer",
+    "key_findings": "Empirical assessments on the Fashion-MNIST and CIFAR-10 benchmarks"
+  }
+}

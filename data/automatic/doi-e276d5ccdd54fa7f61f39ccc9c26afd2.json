@@ -1,0 +1,36 @@
+{
+  "arxiv_id": null,
+  "doi": "10.7759/cureus.101514",
+  "title": "Venoarterial Extracorporeal Membrane Oxygenation Rescue for Catastrophic Grade 3 Bone Cement Implantation Syndrome in a Patient With Aortic Valve Stenosis and Moderate Pulmonary Hypertension: A Case Report",
+  "year": 2026,
+  "venue": "Cureus",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5a19ab3bc4f51f9ce0b68686",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
+  "source_url": "https://openalex.org/W7124142188",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7124142188",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7124142188",
+  "source_sha256": "7aaa96a4a361265c20bb9401d525b77a14fe0dd85351858ca876c36f7a30833f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A case of severe bone cement implantation syndrome.",
+    "research_problem": "Bone cement implantation syndrome",
+    "research_question": "Bone cement implantation syndrome",
+    "motivation": "A case of catastrophic bone cement implantation syndrome",
+    "novelty": "A case of severe bone cement implantation syndrome",
+    "conclusion": "A case of severe bone cement implantation syndrome",
+    "key_insight": "vascular extracorporeal membrane oxygenation",
+    "contributions": "A case of severe Bone Cement implantation syndrome",
+    "key_findings": "A case of severe Bone Cement implantation syndrome"
+  }
+}

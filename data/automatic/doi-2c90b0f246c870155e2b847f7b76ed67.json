@@ -1,0 +1,29 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1016/j.pdisas.2026.100600",
+  "title": "Machine learning for estimating catastrophic health spending in disaster-affected, data-scarce settings",
+  "year": 2026,
+  "venue": "Progress in Disaster Science",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "bde264438be7c8acbe1696e3",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
+  "source_url": "https://openalex.org/W4414783981",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4414783981",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4414783981",
+  "source_sha256": "799bd5588133785e94c4e0eb2df8c471691b432f9fbeba12385813a5e2df0069",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Unobserved household health spending",
+    "motivation": "to estimate unobserved household health spending"
+  }
+}

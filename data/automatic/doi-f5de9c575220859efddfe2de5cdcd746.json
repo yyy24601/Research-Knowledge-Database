@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1007/s11150-025-09823-z",
+  "title": "A generalised framework for measuring catastrophic health expenditure using poverty indices",
+  "year": 2026,
+  "venue": "Review of Economics of the Household",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "71afc8d6b58387eab51a3949",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
+  "source_url": "https://openalex.org/W7118087490",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7118087490",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7118087490",
+  "source_sha256": "5eb0f559d35d06917eb987ddd8ba7b2369d67645fb286862dd0fcc59616bba5a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Chakravarty-type poverty index",
+    "motivation": "A theoretically robust framework that accounts for inequality among households experiencing catastrophic health expenditure",
+    "novelty": "Chakravarty-type poverty index",
+    "research_gap": "Chakravarty-type poverty index",
+    "key_insight": "Chakravarty-type poverty index",
+    "contributions": "Chakravarty-type poverty index",
+    "methodology": "Chakravarty-type poverty index",
+    "key_findings": "Chakravarty-type poverty index"
+  }
+}

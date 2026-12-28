@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.5281/zenodo.25452190",
+  "title": "ERA: A PyTorch implementation of Algorithm 1 from \"Efficient Resource Allocation for Generalized Online Label Shift\"",
+  "year": 2026,
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "6be90f065d6eb1dd454b66d6",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
+  "source_url": "https://openalex.org/W7253471853",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7253471853",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7253471853",
+  "source_sha256": "bc5426a4c1645293fa005c1e3a4e7b25617352f94c3b7448e921ce23b67a5b58",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "ERA algorithm for generalized online label shift",
+    "research_problem": "generalized online label shift"
+  }
+}

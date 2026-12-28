@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1016/j.infrared.2026.107086",
+  "title": "PEER-Net: Target-locked typed feedback for infrared small target detection",
+  "year": 2026,
+  "venue": "Infrared Physics & Technology",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "c3fe51ec833d85fc377a51d1",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
+  "source_url": "https://openalex.org/W7252625755",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7252625755",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7252625755",
+  "source_sha256": "40236be354d561a3574292c9879b2418d85e92cb6cc301f5bff25a8eca491bc3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a target-locked typed feedback network for target-specific target correction.",
+    "research_question": "We propose a target-locked typed feedback network for target-specific candidate correction.",
+    "motivation": "To address a problem of recovery–suppression coupling",
+    "conclusion": "We propose PEER-Net, a target-locked typed feedback network."
+  }
+}
