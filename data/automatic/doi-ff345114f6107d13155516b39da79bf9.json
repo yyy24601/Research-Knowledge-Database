@@ -1,0 +1,42 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/cvpr52734.2025.02844",
+  "title": "Dynamic Integration of Task-Specific Adapters for Class Incremental Learning",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "1c2cc384f7ebee7da2610af0",
+  "source_catalog_revision": "147f1e473cad73fe79d388ece075e15f2368a340",
+  "source_url": "https://www.semanticscholar.org/paper/9d104635f3d5a284c42371b7229f133ad2e24594",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/9d104635f3d5a284c42371b7229f133ad2e24594",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "9d104635f3d5a284c42371b7229f133ad2e24594",
+  "source_sha256": "8fba9cbef1ca53090ad857c5a3c72d47c08d017bdb13ecdb6399f4d6716364c5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel framework for dynamic integration of task-specific adaptive models.",
+    "research_problem": "Dynamic Integration of task-specific Adapters",
+    "research_question": "A novel framework called Dynamic Integration of task-specific Adapters",
+    "motivation": "A novel framework for dynamic integration of task-specific Adapters",
+    "novelty": "A novel framework for dynamic integration of task-specific Adapters",
+    "conclusion": "Dynamic Integration of task-specific Adapters",
+    "research_gap": "A novel framework for dynamic integration of task-specific Adapters",
+    "key_insight": "Dynamic Integration of task-specific Adapters",
+    "contributions": "Dynamic Integration of task-specific Adapters",
+    "methodology": "Dynamic Integration of task-specific Adapters",
+    "key_findings": "A novel framework for dynamic integration of task-specific adaptive models"
+  }
+}

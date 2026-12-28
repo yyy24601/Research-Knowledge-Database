@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/cvpr54509.2026.01010",
+  "title": "Dual-Estimator: Decoupling Global and Local Semantic Shift for Drift Compensation in Class-Incremental Learning",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "8023733c5168fc0dbfeabc7c",
+  "source_catalog_revision": "147f1e473cad73fe79d388ece075e15f2368a340",
+  "source_url": "https://www.semanticscholar.org/paper/f56ac75abe26443c05e86f3d31859c7c31534bc3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/f56ac75abe26443c05e86f3d31859c7c31534bc3",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "f56ac75abe26443c05e86f3d31859c7c31534bc3",
+  "source_sha256": "f60db95181ff7de2d34d0533c893ab6bd899d9d4bb3e11e29b2b0be7348c1da6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to decouple global and local semantic shifts",
+    "conclusion": "Dual-E decouples global and local semantic shifts"
+  }
+}

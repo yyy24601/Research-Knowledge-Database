@@ -1,0 +1,36 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1145/3637870",
+  "title": "Dense Text Retrieval Based on Pretrained Language Models: A Survey",
+  "year": 2024,
+  "venue": "ACM Transactions on Information Systems",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "survey"
+  ],
+  "paper_id": "5c7f9982f5b25201f9445068",
+  "source_catalog_revision": "147f1e473cad73fe79d388ece075e15f2368a340",
+  "source_url": "https://doi.org/10.1145/3637870",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1145/3637870",
+  "source_provider": "crossref",
+  "source_identifier": "10.1145/3637870",
+  "source_sha256": "0e520df3075d54a0958a49a5c107a34401591975dfc4950edb5f417fd2366d4e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A survey on dense text retrieval.",
+    "research_question": "A survey on dense text retrieval",
+    "motivation": "to provide a comprehensive, practical reference focused on the major advances on dense text retrieval",
+    "novelty": "A survey on dense text retrieval",
+    "conclusion": "This survey systematically reviews the recent advances on PLM-based dense retrieval.",
+    "key_insight": "PLM-based dense retrieval",
+    "contributions": "This survey systematically reviews the recent advances on PLM-based dense retrieval.",
+    "key_findings": "A comprehensive, practical reference focused on the major advances on dense text retrieval"
+  }
+}

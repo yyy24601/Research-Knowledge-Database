@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2506.23115",
+  "doi": null,
+  "title": "MoCa: Modality-aware Continual Pre-training Makes Better Bidirectional Multimodal Embeddings",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "0c15dddb2b95a2f9abe1c893",
+  "source_catalog_revision": "147f1e473cad73fe79d388ece075e15f2368a340",
+  "source_url": "https://arxiv.org/abs/2506.23115v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.23115v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.23115",
+  "source_sha256": "049dd1f87509a4888dd9785b7279a09807f124e26dd3a63018892685f05ea7be",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address the stated limitations"
+  }
+}

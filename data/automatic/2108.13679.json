@@ -1,16 +1,16 @@
 {
   "arxiv_id": "2108.13679",
-  "doi": null,
+  "doi": "10.1145/3477495.3531920",
   "title": "Task-Oriented Dialogue System as Natural Language Generation",
-  "year": 2021,
-  "venue": "arXiv",
-  "ccf": null,
-  "icore": null,
+  "year": 2022,
+  "venue": "SIGIR",
+  "ccf": "A",
+  "icore": "A*",
   "topics": [
     "CLRD"
   ],
-  "paper_id": "261728f1da5c35b74a9e3dea",
-  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "paper_id": "a9d9a8ea30b828c31f727066",
+  "source_catalog_revision": "147f1e473cad73fe79d388ece075e15f2368a340",
   "source_url": "https://arxiv.org/abs/2108.13679v3",
   "locator": "Abstract",
   "scope": "abstract",

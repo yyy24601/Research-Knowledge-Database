@@ -1,0 +1,28 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/cvpr54509.2026.03011",
+  "title": "Dynamic Magic: Unleashing Restricted Knowledge for Lifelong Person Re-Identification",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "68c07103b4a2d400253eaa9c",
+  "source_catalog_revision": "147f1e473cad73fe79d388ece075e15f2368a340",
+  "source_url": "https://www.semanticscholar.org/paper/4caf23968c9a7ebb7982b360dfd337e8f671d52c",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/4caf23968c9a7ebb7982b360dfd337e8f671d52c",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "4caf23968c9a7ebb7982b360dfd337e8f671d52c",
+  "source_sha256": "d6948f4013283752ecbea07a745cb29939cabec9798fad657a4b9735c7fb1f72",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to overcome the limited adaptability of existing methods"
+  }
+}

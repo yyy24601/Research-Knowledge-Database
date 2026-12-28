@@ -1,16 +1,16 @@
 {
   "arxiv_id": "1506.06112",
-  "doi": null,
+  "doi": "10.1109/tpami.2017.2707495",
   "title": "The Extreme Value Machine",
-  "year": 2015,
-  "venue": "arXiv",
-  "ccf": null,
+  "year": 2018,
+  "venue": "TPAMI",
+  "ccf": "A",
   "icore": null,
   "topics": [
     "CLRD"
   ],
-  "paper_id": "90eaeff59d0c7b889b5236e0",
-  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "paper_id": "eafd726512527d25f8cf3319",
+  "source_catalog_revision": "147f1e473cad73fe79d388ece075e15f2368a340",
   "source_url": "https://arxiv.org/abs/1506.06112v4",
   "locator": "Abstract",
   "scope": "abstract",

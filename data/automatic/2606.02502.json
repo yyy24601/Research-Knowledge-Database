@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2606.02502",
+  "doi": null,
+  "title": "CRAM: Centroid-Routing and Adaptive MoE for Multimodal Continual Instruction Tuning",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "modular",
+    "prototype",
+    "prototype-learning"
+  ],
+  "paper_id": "0eafc22511d60beb33b88f6c",
+  "source_catalog_revision": "147f1e473cad73fe79d388ece075e15f2368a340",
+  "source_url": "https://arxiv.org/abs/2606.02502v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.02502v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.02502",
+  "source_sha256": "99f45faae881b7c9561157c16272edf464c3bf2479cddd3f181b8afffa9a24ab",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose CRAM (Centroid-Routing and Adaptive MoE) to mitigate catastrophic forgetting across tasks.",
+    "motivation": "to address the problem of forgetting",
+    "novelty": "CRAM mitigates catastrophic forgetting across tasks",
+    "conclusion": "CRAM mitigates catastrophic forgetting across tasks",
+    "contributions": "CRAM mitigates catastrophic forgetting across tasks",
+    "key_findings": "CRAM mitigates catastrophic forgetting across tasks"
+  }
+}

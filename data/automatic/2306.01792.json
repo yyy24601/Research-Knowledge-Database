@@ -1,17 +1,17 @@
 {
   "arxiv_id": "2306.01792",
-  "doi": null,
+  "doi": "10.1145/3580305.3599516",
   "title": "Task Relation-aware Continual User Representation Learning",
   "year": 2023,
-  "venue": "arXiv",
+  "venue": "KDD",
   "ccf": null,
-  "icore": null,
+  "icore": "A*",
   "topics": [
     "CLRD",
     "representation"
   ],
-  "paper_id": "6c53391b33ca630a6418d7a5",
-  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "paper_id": "0579e42ba90c8d37d084fc77",
+  "source_catalog_revision": "147f1e473cad73fe79d388ece075e15f2368a340",
   "source_url": "https://arxiv.org/abs/2306.01792v3",
   "locator": "Abstract",
   "scope": "abstract",
