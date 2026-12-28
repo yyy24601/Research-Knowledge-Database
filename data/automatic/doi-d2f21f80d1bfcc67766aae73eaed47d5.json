@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1016/j.neunet.2022.10.030",
+  "title": "Efficient Perturbation Inference and Expandable Network for continual learning",
+  "year": 2023,
+  "venue": "Neural Networks",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "06d796815f7c30dd1cc98641",
+  "source_catalog_revision": "147f1e473cad73fe79d388ece075e15f2368a340",
+  "source_url": "https://www.semanticscholar.org/paper/ca70356b5407a35e7d97a6f7d75e3f8186662647",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/ca70356b5407a35e7d97a6f7d75e3f8186662647",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "ca70356b5407a35e7d97a6f7d75e3f8186662647",
+  "source_sha256": "0f698325f9ef6e6a8e201d65301604ef5a91c1c39e32f487af70591087b0b7fd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Efficient Perturbation Inference and Expandable Network",
+    "research_question": "Efficient Perturbation Inference and Expandable Network",
+    "motivation": "to improve the robustness of neural networks",
+    "novelty": "Efficient Perturbation Inference and Expandable Network",
+    "key_insight": "Efficient Perturbation Inference and Expandable Network",
+    "contributions": "Efficient Perturbation Inference and Expandable Network",
+    "key_findings": "Efficient Perturbation Inference and Expandable Network"
+  }
+}
