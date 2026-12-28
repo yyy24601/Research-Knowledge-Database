@@ -1,6 +1,6 @@
 {
   "arxiv_id": "2608.28672",
-  "doi": null,
+  "doi": "10.1145/3769102.3770611",
   "title": "FrameScope: Temporal Data Valuation for Stream Active Learning in Autonomous Vehicle Systems",
   "year": 2025,
   "venue": "Proceedings of the Tenth ACM/IEEE Symposium on Edge Computing",
@@ -9,8 +9,8 @@
   "topics": [
     "CLRD"
   ],
-  "paper_id": "d1c142abefb1b71ce17c3bba",
-  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "paper_id": "80b6553f96de9208ed4b59fb",
+  "source_catalog_revision": "147f1e473cad73fe79d388ece075e15f2368a340",
   "source_url": "https://arxiv.org/abs/2608.28672v1",
   "locator": "Abstract",
   "scope": "abstract",
