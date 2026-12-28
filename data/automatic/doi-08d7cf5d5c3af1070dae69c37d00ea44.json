@@ -1,0 +1,28 @@
+{
+  "arxiv_id": null,
+  "doi": "10.52202/075280-2338",
+  "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "73230f70e128bddd9d9d6eb5",
+  "source_catalog_revision": "147f1e473cad73fe79d388ece075e15f2368a340",
+  "source_url": "https://www.semanticscholar.org/paper/0d1c76d45afa012ded7ab741194baf142117c495",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/0d1c76d45afa012ded7ab741194baf142117c495",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "0d1c76d45afa012ded7ab741194baf142117c495",
+  "source_sha256": "ec499d517ce19a00afe8ac2e74ba7dd853cb220c7f4f9157597ee65fa3422c38",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new parameterization of the reward model in reinforcement learning that allows for the extraction of the corresponding optimal policy in closed form."
+  }
+}

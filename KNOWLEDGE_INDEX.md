@@ -2,7 +2,7 @@
 
 Machine candidates are not reviewed. Missing fields are unknown.
 
-Distinct cards: 15755; focus-topic candidates: 10792; intersection candidates: 652; minimum screening fields: 1696.
+Distinct cards: 15759; focus-topic candidates: 10796; intersection candidates: 652; minimum screening fields: 1696.
 
 [Detailed progress and field coverage](data/progress.json)
 
@@ -15190,6 +15190,7 @@ Distinct cards: 15755; focus-topic candidates: 10792; intersection candidates: 6
 | Overcoming Catastrophic Forgetting in Building Energy Consumption Forecasting: A Hybrid EWC-SI Continual Learning Approach | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://doi.org/10.2139/ssrn.6508718) |
 | Adaptive Network Intrusion Detection Systems: A Survey of Deep Learning, Continual Learning, and Emerging Threats | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://doi.org/10.21203/rs.3.rs-11763568/v1) |
 | Intelligent motor fault diagnosis under unseen operating conditions via multi-representation feature extraction and prototype-based meta-learning | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://doi.org/10.1177/10775463261516259) |
+| Direct Preference Optimization: Your Language Model is Secretly a Reward Model | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://www.semanticscholar.org/paper/0d1c76d45afa012ded7ab741194baf142117c495) |
 | Weight Averaging: A Simple Yet Effective Method to Overcome Catastrophic Forgetting in Automatic Speech Recognition | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://www.semanticscholar.org/paper/1d8eea2fc219561712af1a2bfe0e7d68844f77de) |
 | ParaWash: Parallel Multi-Buffer Washing Optimization for Multi-Port Fully Programmable Valve Array Biochips | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://doi.org/10.1145/3874840) |
 | Mitigating Catastrophic Forgetting Using Elastic Weight Consolidation and Hybrid Replay Frameworks | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://openalex.org/W7159870493) |
@@ -15401,6 +15402,7 @@ Distinct cards: 15755; focus-topic candidates: 10792; intersection candidates: 6
 | Lifelong Learning MOS Prediction for Synthetic Speech Quality Evaluation | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://www.semanticscholar.org/paper/d968f217cfc9c9906388e2f2600f39e6f560f8c1) |
 | A quality-aware diverse prototype calibration framework for few-shot remote sensing object detection | abstract | machine_candidate_unreviewed | 11 | [Abstract](https://openalex.org/W7250362858) |
 | Bamboo: A Novel Session-Aware Framework With Equiangular Tight Frame Prototypes for Few-Shot Class-Incremental Learning | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://openalex.org/W4416078254) |
+| Else-Net: Elastic Semantic Network for Continual Action Recognition from Skeleton Data | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://www.semanticscholar.org/paper/2ddd9680b4f46aa9013372b516b8fefc0d4d5f25) |
 | Boosting Multimodal Chain of Thought Reasoning by Selective Mixture of Experts | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://openalex.org/W7196944278) |
 | Flexibility and Privacy: A Multi-Head Federated Continual Learning Framework for Dynamic Edge Environments | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://www.semanticscholar.org/paper/5fa7a2c2cfd52f13ce350759225385533e9dc00c) |
 | Continual test-time dynamic speech recognition via adaptive threshold | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://www.semanticscholar.org/paper/c9ec5f29e5862909dc7a648386a6e5df39d7227f) |
@@ -15434,6 +15436,7 @@ Distinct cards: 15755; focus-topic candidates: 10792; intersection candidates: 6
 | Continual Learning with Global Alignment | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://www.semanticscholar.org/paper/9235ca78dddc9011a6f2bf8bed19d9717d9da5d3) |
 | A Human Sleep-Inspired Unsupervised Spiking Continual Learning Method for Fault Diagnosis of High-Speed Train Integrated Motor-Transmission Systems | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://openalex.org/W7241599437) |
 | ColonelAdaptAI a prototype guided perturbation learning framework for stable continual neural network adaptation | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://www.semanticscholar.org/paper/280e0c5f239c0c2946e1c87e826246c56bc9b59c) |
+| Continual Low-Rank Adaptation via Cumulative Unified Optimization | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://www.semanticscholar.org/paper/6abcd3d5017291f0b3ad5ea0ac0d59c9d089d9c9) |
 | Replay-Based Continual Learning on Sequential Digit Tasks: Buffer Size, Task Similarity, and the Effect of Interleaving | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://openalex.org/W7249846760) |
 | Iterated poisson processes for catastrophic risk modeling in ruin theory | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://openalex.org/W4417520367) |
 | Umbilical Vein Elastic Fiber Deficiency as an Emerging Risk Factor for Catastrophic Umbilical Cord Hemorrhage: A Case Report | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://www.semanticscholar.org/paper/886cd4429f780e6d74ea43e09896b1c55cb2704a) |
@@ -15612,6 +15615,7 @@ Distinct cards: 15755; focus-topic candidates: 10792; intersection candidates: 6
 | Online Continual Learning in Acoustic Scene Classification: An Empirical Study | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://doi.org/10.3390/s23156893) |
 | Addressing Catastrophic Forgetting in Continual Learning Using Multihead Approach and Latent Alignment via Energy-based Model | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://doi.org/10.1142/s2196888826500132) |
 | Neural Decoding of Imagined Speech from Scalp EEG: A Review of Deep Learning Architectures, Datasets, and Open Challenges | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://doi.org/10.3390/ai7120533) |
+| Does Continual Learning Meet Compositionality? New Benchmarks and An Evaluation Framework | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://www.semanticscholar.org/paper/35bad6a1ae3f90c900de1aa771808eee126e8e92) |
 | James Hutton and the origin of salt rocks: implications for the catastrophic v. uniformitarian controversy in the Messinian salinity crisis debate | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://doi.org/10.1144/gslspecpub2025-125) |
 | Socioeconomic inequalities in catastrophic expenditures for hypertension management in the Greater Accra Region of Ghana. | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://www.semanticscholar.org/paper/17ed8540919fef2d68ebe3c827555ecf07e95dd6) |
 | PEER-Net: Target-locked typed feedback for infrared small target detection | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://openalex.org/W7252625755) |

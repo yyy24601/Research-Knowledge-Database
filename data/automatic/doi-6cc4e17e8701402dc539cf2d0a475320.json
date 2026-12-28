@@ -1,0 +1,29 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tpami.2026.3724818",
+  "title": "Continual Low-Rank Adaptation via Cumulative Unified Optimization",
+  "year": 2026,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "47bbb9bd9a7240959bd44b9f",
+  "source_catalog_revision": "147f1e473cad73fe79d388ece075e15f2368a340",
+  "source_url": "https://www.semanticscholar.org/paper/6abcd3d5017291f0b3ad5ea0ac0d59c9d089d9c9",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/6abcd3d5017291f0b3ad5ea0ac0d59c9d089d9c9",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "6abcd3d5017291f0b3ad5ea0ac0d59c9d089d9c9",
+  "source_sha256": "6066652fee95e2359ed148922c0980117b3ad8f7c8e6de98d0f1ce0763677e06",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the performance of foundation models"
+  }
+}

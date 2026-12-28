@@ -1,0 +1,29 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/iccv48922.2021.01318",
+  "title": "Else-Net: Elastic Semantic Network for Continual Action Recognition from Skeleton Data",
+  "year": 2021,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d5cdbd6388c20964cdebaa00",
+  "source_catalog_revision": "147f1e473cad73fe79d388ece075e15f2368a340",
+  "source_url": "https://www.semanticscholar.org/paper/2ddd9680b4f46aa9013372b516b8fefc0d4d5f25",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/2ddd9680b4f46aa9013372b516b8fefc0d4d5f25",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "2ddd9680b4f46aa9013372b516b8fefc0d4d5f25",
+  "source_sha256": "950dc5e3118bab45653bfbef9e04cdb05c6463d7fe573101831481d15c65e8a8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continuous learning of action recognition",
+    "motivation": "to learn diversified human actions over time"
+  }
+}

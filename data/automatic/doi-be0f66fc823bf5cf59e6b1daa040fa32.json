@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.52202/075280-1456",
+  "title": "Does Continual Learning Meet Compositionality? New Benchmarks and An Evaluation Framework",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "ffb83b4c766bf0dda278a121",
+  "source_catalog_revision": "147f1e473cad73fe79d388ece075e15f2368a340",
+  "source_url": "https://www.semanticscholar.org/paper/35bad6a1ae3f90c900de1aa771808eee126e8e92",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/35bad6a1ae3f90c900de1aa771808eee126e8e92",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "35bad6a1ae3f90c900de1aa771808eee126e8e92",
+  "source_sha256": "04589afe6b30e722509e35efe00e00b2dac30050407d44e6eded4f77c4c93ebf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for evaluation of compositional generalization.",
+    "motivation": "to foster research on continual learning and compositionality",
+    "research_gap": "state-of-the-art benchmarks",
+    "methodology": "Compositional GQA and Compositional OBJects365",
+    "key_findings": "Compositional generalization is a useful component of continuous learning"
+  }
+}
