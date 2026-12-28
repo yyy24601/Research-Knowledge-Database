@@ -16,24 +16,30 @@
   },
   "source_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
   "counts": {
-    "crossref_requests": 20,
+    "arxiv_requests": 1,
+    "arxiv_abstracts": 8,
+    "semantic_scholar_requests": 1,
+    "semantic_scholar_http_429": 1,
+    "crossref_requests": 32,
     "crossref_http_404": 3,
-    "returned": 0
+    "returned": 8,
+    "abstract_matched": 8,
+    "no_accepted_fields": 8
   },
   "provider_state": {
     "arxiv": {
       "failures": 0,
-      "next_allowed": 1798440337.5139127,
+      "next_allowed": 1798440832.752273,
       "last_result": "ok"
     },
     "semantic_scholar": {
-      "failures": 1,
-      "next_allowed": 1798440669.115443,
+      "failures": 2,
+      "next_allowed": 1798441417.9185052,
       "last_result": "429"
     },
     "crossref": {
       "failures": 0,
-      "next_allowed": 1798440514.700047,
+      "next_allowed": 1798440901.441554,
       "last_result": "ok"
     },
     "openalex": {
@@ -42,5 +48,5 @@
       "last_result": "ok"
     }
   },
-  "elapsed_seconds": 42.1
+  "elapsed_seconds": 162.6
 }
