@@ -1,0 +1,29 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/isqed65160.2025.11014440",
+  "title": "Efficient Self-Supervised Continual Learning with Progressive Task-Correlated Layer Freezing",
+  "year": 2025,
+  "venue": "26th International Symposium on Quality Electronic Design (ISQED)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "0eb183cfdcd1e374d994d617",
+  "source_catalog_revision": "147f1e473cad73fe79d388ece075e15f2368a340",
+  "source_url": "https://www.semanticscholar.org/paper/3a070ddee5477504b64be5e0525b9c29452226c9",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/3a070ddee5477504b64be5e0525b9c29452226c9",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "3a070ddee5477504b64be5e0525b9c29452226c9",
+  "source_sha256": "bdd8ec62db55af38e318caa9c1372dfdd811ac847171f8b93dc61ab1988eda48",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve training computation efficiency and memory efficiency"
+  }
+}

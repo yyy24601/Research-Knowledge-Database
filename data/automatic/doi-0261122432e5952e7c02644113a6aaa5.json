@@ -1,0 +1,40 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/icde60146.2024.00119",
+  "title": "Effective Data Selection and Replay for Unsupervised Continual Learning",
+  "year": 2024,
+  "venue": "IEEE 40th International Conference on Data Engineering (ICDE)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "9cedb947db0e4ac31fc196a9",
+  "source_catalog_revision": "147f1e473cad73fe79d388ece075e15f2368a340",
+  "source_url": "https://www.semanticscholar.org/paper/8ddca2e0d80491202aec6c74ff49724cfa980cac",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/8ddca2e0d80491202aec6c74ff49724cfa980cac",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "8ddca2e0d80491202aec6c74ff49724cfa980cac",
+  "source_sha256": "d2d32bb8dffd931fda6e421d59167f67d6fdaf8107815adaed0fd668358b7fcc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new method for unsupervised continual learning (UCL) to improve the UCL model performance.",
+    "research_problem": "Effective Data Selection and Replay",
+    "research_question": "Using old data sets",
+    "motivation": "to improve the UCL model performance",
+    "novelty": "Effective Data Selection and Replay",
+    "conclusion": "Effective Data Selection and Replay for Unsupervised Learning",
+    "research_gap": "Lack of attention to the use of old data",
+    "key_insight": "Effective Data Selection and Replay",
+    "contributions": "Effective Data Selection and Replay",
+    "methodology": "Effective Data Selection and Replay",
+    "key_findings": "Effective Data Selection and Replay"
+  }
+}

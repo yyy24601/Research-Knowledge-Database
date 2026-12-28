@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.4324/9781315789354-58",
+  "title": "Dynamically constraining connectionist networks to produce distributed, orthogonal representations to reduce catastrophic interference",
+  "year": 2019,
+  "venue": "Proceedings of the Sixteenth Annual Conference of the Cognitive Science Society",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "897fa69fe3f389176b8e7b2a",
+  "source_catalog_revision": "147f1e473cad73fe79d388ece075e15f2368a340",
+  "source_url": "https://www.semanticscholar.org/paper/8601190fff9c593e7ac642806e59dc7c6392b8db",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/8601190fff9c593e7ac642806e59dc7c6392b8db",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "8601190fff9c593e7ac642806e59dc7c6392b8db",
+  "source_sha256": "f9cdb544d1b93b3528ff2a52ba8ccfb4ed34d2d17f827361155555c72e758f68",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A learning algorithm that dynamically solves the problem of constraining hidden-layer representations to simultaneously produce good orthogonality and distributedness.",
+    "research_question": "The use of sparse, orthogonal hidden-layer representations",
+    "motivation": "to reduce catastrophic interference",
+    "conclusion": "The use of sparse, orthogonal representations has been shown to reduce catastrophic interference."
+  }
+}

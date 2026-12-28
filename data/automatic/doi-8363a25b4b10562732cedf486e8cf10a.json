@@ -1,0 +1,29 @@
+{
+  "arxiv_id": null,
+  "doi": "10.52202/085713-0153",
+  "title": "Demystifying Language Model Forgetting with Low-rank Example Associations",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "4ed7ae7ca785e67ac3b4d770",
+  "source_catalog_revision": "147f1e473cad73fe79d388ece075e15f2368a340",
+  "source_url": "https://www.semanticscholar.org/paper/7f4cdb387cf5f0dc0172ca29bc26cf6e582560d7",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/7f4cdb387cf5f0dc0172ca29bc26cf6e582560d7",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "7f4cdb387cf5f0dc0172ca29bc26cf6e582560d7",
+  "source_sha256": "f809fc2bb1ede33b199746041882f6c5f7a79611310371eb89287d8e2d0174ce",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to identify forgotten examples"
+  }
+}

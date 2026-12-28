@@ -1,0 +1,36 @@
+{
+  "arxiv_id": null,
+  "doi": "10.52202/085713-2396",
+  "title": "Dynamic Siamese Expansion Framework for Improving Robustness in Online Continual Learning",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "modular"
+  ],
+  "paper_id": "7e6916f6831cc5f2751f2cde",
+  "source_catalog_revision": "147f1e473cad73fe79d388ece075e15f2368a340",
+  "source_url": "https://www.semanticscholar.org/paper/87ec7cfef3ff94680e39e99cf1036ac58a18f374",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/87ec7cfef3ff94680e39e99cf1036ac58a18f374",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "87ec7cfef3ff94680e39e99cf1036ac58a18f374",
+  "source_sha256": "f8720cd1af7aa05ad6bf5ef5b2c31701dc505232d27849683935f572b5dcee67",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Robustness in continual learning systems",
+    "motivation": "to improve model robustness",
+    "novelty": "Dynamic Siamese Expansion Framework",
+    "research_gap": "A novel Dynamic Siamese Expansion Framework",
+    "key_insight": "Dynamic Siamese Expansion Framework",
+    "contributions": "Robustness in continual learning systems",
+    "methodology": "Dynamic Siamese Expansion Framework"
+  }
+}

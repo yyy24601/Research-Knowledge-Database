@@ -1,0 +1,36 @@
+{
+  "arxiv_id": null,
+  "doi": "10.52202/085713-0718",
+  "title": "Dual-Space Semantic Synergy Distillation for Continual Learning of Unlabeled Streams",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "regularization"
+  ],
+  "paper_id": "0242157df0da4c8c20fd86c5",
+  "source_catalog_revision": "147f1e473cad73fe79d388ece075e15f2368a340",
+  "source_url": "https://www.semanticscholar.org/paper/c2afb1f0ef8d55362bf39c783fd64ee34884090d",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/c2afb1f0ef8d55362bf39c783fd64ee34884090d",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "c2afb1f0ef8d55362bf39c783fd64ee34884090d",
+  "source_sha256": "d4e86409b0f6213a488d8270a26dd1e86de825b0641387d8d98ff7deef5108d3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel hybrid approach to generate pseudo labels for continuous model evolution.",
+    "research_problem": "Continual learning from unlabeled data streams while effectively combating catastrophic forgetting",
+    "motivation": "to overcome the intractable challenge of continual learning from unlabeled data streams while effectively combating catastrophic forgetting",
+    "conclusion": "The proposed method achieves state-of-the-art performance",
+    "contributions": "Synergistic hybrid pseudo labels for reliable model continual evolution",
+    "methodology": "Synergistic hybrid pseudo labels",
+    "key_findings": "A novel cross-modal hybrid approach"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.70352/scrj.cr.25-0799",
+  "title": "Catastrophic Esophageal Tumor Perforation within One Week after First-Line Chemo-Immunotherapy for Advanced Esophageal Squamous Cell Carcinoma: A Case Report",
+  "year": 2026,
+  "venue": "Surgical Case Reports",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f6e25002c7818366aa3c1a36",
+  "source_catalog_revision": "147f1e473cad73fe79d388ece075e15f2368a340",
+  "source_url": "https://www.semanticscholar.org/paper/a71bc2bd3fc6593fb2f6cdfe89868be08d36c9c8",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/a71bc2bd3fc6593fb2f6cdfe89868be08d36c9c8",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "a71bc2bd3fc6593fb2f6cdfe89868be08d36c9c8",
+  "source_sha256": "40e606c154a21bde9607b0f4c7c9e1a0816feacf82c040286e51f41e2cff7885",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Early tumor necrosis during first-line chemo-immunotherapy can critically disrupt subsequent oncologic management.",
+    "motivation": "to provide early diagnosis and aggressive source control",
+    "conclusion": "Early tumor necrosis can precipitate catastrophic perforation",
+    "contributions": "Early tumor necrosis can precipitate catastrophic perforation",
+    "key_findings": "Early tumor necrosis may precipitate catastrophic perforation"
+  }
+}

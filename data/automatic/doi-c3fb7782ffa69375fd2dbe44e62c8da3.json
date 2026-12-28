@@ -1,0 +1,29 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tnse.2025.3611109",
+  "title": "Teleportation Links: Mitigating Catastrophic Forgetting in Decentralized Federated Learning",
+  "year": 2026,
+  "venue": "IEEE Transactions on Network Science and Engineering",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e763e627a283464f8adfd87b",
+  "source_catalog_revision": "147f1e473cad73fe79d388ece075e15f2368a340",
+  "source_url": "https://www.semanticscholar.org/paper/3cc118c722870bc321cd6bfec75ff0498e6886b6",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/3cc118c722870bc321cd6bfec75ff0498e6886b6",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "3cc118c722870bc321cd6bfec75ff0498e6886b6",
+  "source_sha256": "dc167e7c0843ef95d459cc7cce71078794bec95446ce6dd4631c9da5047792d6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve connectivity and speed up knowledge sharing",
+    "contributions": "We investigate how data distribution affects DFL performance"
+  }
+}

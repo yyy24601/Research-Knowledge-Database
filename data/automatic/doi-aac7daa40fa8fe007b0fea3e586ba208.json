@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1016/j.jestch.2026.102632",
+  "title": "MBDC-Net: A few-shot learning network for welding defect recognition",
+  "year": 2026,
+  "venue": "Engineering Science and Technology, an International Journal",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "ffd282303f844c3f990c88c1",
+  "source_catalog_revision": "147f1e473cad73fe79d388ece075e15f2368a340",
+  "source_url": "https://www.semanticscholar.org/paper/2aed0525af2decd6f8c746a653a34ecfe081528a",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/2aed0525af2decd6f8c746a653a34ecfe081528a",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "2aed0525af2decd6f8c746a653a34ecfe081528a",
+  "source_sha256": "8830b9c35c1ab5e619fe90158ef5d72ca9f3329ae6a9575411f77b983a90411d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A few-shot learning network for visual recognition of welding defects",
+    "conclusion": "MBDC-Net is a few-shot learning network for visual recognition of welding defects"
+  }
+}

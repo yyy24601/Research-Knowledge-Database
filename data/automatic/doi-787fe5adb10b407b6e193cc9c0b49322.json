@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1007/978-3-030-67664-3_41",
+  "title": "Continual Learning with Knowledge Transfer for Sentiment Classification",
+  "year": 2021,
+  "venue": "Lecture Notes in Computer Science",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "transfer"
+  ],
+  "paper_id": "6042a6f68ccd74da9ccccc56",
+  "source_catalog_revision": "147f1e473cad73fe79d388ece075e15f2368a340",
+  "source_url": "https://www.semanticscholar.org/paper/3556facc64e60dfc7c29807168f6b91f0f8d3731",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/3556facc64e60dfc7c29807168f6b91f0f8d3731",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "3556facc64e60dfc7c29807168f6b91f0f8d3731",
+  "source_sha256": "2206a0be45c008a5d2c7804a515055c7b5708050f27684848812b840949ebf99",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel technique called KAN can improve sentiment classification accuracy of both the new task and the old task.",
+    "research_problem": "The paper studies continual learning (CL) for sentiment classification (SC)",
+    "motivation": "to improve sentiment classification",
+    "novelty": "The effectiveness of KAN is demonstrated through extensive experiments.",
+    "conclusion": "The effectiveness of KAN is demonstrated through extensive experiments.",
+    "key_findings": "The effectiveness of KAN is demonstrated through extensive experiments"
+  }
+}

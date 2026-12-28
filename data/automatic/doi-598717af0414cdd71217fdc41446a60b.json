@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.18653/v1/2020.coling-main.318",
+  "title": "Distill and Replay for Continual Language Learning",
+  "year": 2020,
+  "venue": "Proceedings of the 28th International Conference on Computational Linguistics",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization",
+    "replay"
+  ],
+  "paper_id": "0e9f5e8fe9b5ecb83a742889",
+  "source_catalog_revision": "147f1e473cad73fe79d388ece075e15f2368a340",
+  "source_url": "https://www.semanticscholar.org/paper/822907a191cb1f416e59d3ee20bbc47d4eae095b",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/822907a191cb1f416e59d3ee20bbc47d4eae095b",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "822907a191cb1f416e59d3ee20bbc47d4eae095b",
+  "source_sha256": "bf4dc7d68479a188d562c3b1be74eb41256412d06e7915bf7ea4be4aa498c082",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A framework that continually learns natural language understanding tasks with one model"
+  }
+}

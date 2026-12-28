@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.18653/v1/2025.emnlp-main.1223",
+  "title": "Empowering Math Problem Generation and Reasoning for Large Language Model via Synthetic Data based Continual Learning Framework",
+  "year": 2025,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "foundation-model"
+  ],
+  "paper_id": "1d222b812ce47d9b1afc886f",
+  "source_catalog_revision": "147f1e473cad73fe79d388ece075e15f2368a340",
+  "source_url": "https://www.semanticscholar.org/paper/6a3a8b19c1fd7957dea275ee8bb9a216739dc2c1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/6a3a8b19c1fd7957dea275ee8bb9a216739dc2c1",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "6a3a8b19c1fd7957dea275ee8bb9a216739dc2c1",
+  "source_sha256": "d03502c43d74a30b936740a9517dc4ea2b2ad7168caa0a774cefe793ce0b33e7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "The etiology of a syphilis disease."
+  }
+}
