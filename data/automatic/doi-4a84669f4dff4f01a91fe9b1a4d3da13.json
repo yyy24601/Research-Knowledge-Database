@@ -1,0 +1,36 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/cvpr52729.2023.01933",
+  "title": "Decoupling Learning and Remembering: a Bilevel Memory Framework with Knowledge Projection for Task-Incremental Learning",
+  "year": 2023,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "task-il"
+  ],
+  "paper_id": "e87598462bb068f313d463e0",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
+  "source_url": "https://www.semanticscholar.org/paper/7a96e5aae99b18e586c6e23644705b69c4043426",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/7a96e5aae99b18e586c6e23644705b69c4043426",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "7a96e5aae99b18e586c6e23644705b69c4043426",
+  "source_sha256": "21763f6b936d840ff659b8ee8a9ee04869bb48b3b2a1e26e786e131b01ca8e43",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A bilevel memory system with knowledge projection for incremental learning.",
+    "research_problem": "Bilevel Memory system with Knowledge Projection",
+    "novelty": "Bilevel Memory system with Knowledge Projection",
+    "conclusion": "The knowledge projection process achieves state-of-the-art performance with lower memory usage11",
+    "key_insight": "Bilevel Memory system with Knowledge Projection",
+    "contributions": "Bilevel Memory system with Knowledge Projection",
+    "methodology": "Bilevel Memory system with Knowledge Projection"
+  }
+}

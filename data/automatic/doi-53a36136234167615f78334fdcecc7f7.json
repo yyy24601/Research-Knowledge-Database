@@ -1,0 +1,40 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tase.2024.3519608",
+  "title": "An Uncertainty-Aware Continual Learning Framework for Fault Diagnosis of Rotating Machinery With Homogeneous-Heterogeneous Faults",
+  "year": 2026,
+  "venue": "IEEE Transactions on Automation Science and Engineering",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "uncertainty"
+  ],
+  "paper_id": "4c89eba581642dffdd529f76",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
+  "source_url": "https://www.semanticscholar.org/paper/6fdf18d3bebbe3ee83431834b6105e69e1569f77",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/6fdf18d3bebbe3ee83431834b6105e69e1569f77",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "6fdf18d3bebbe3ee83431834b6105e69e1569f77",
+  "source_sha256": "f20258ad8176a2462febb07690128197ec1125c14c027ca2811e89a436a90613",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A continual fault diagnosis methodology for rotating machinery with homogeneous-heterogeneous faults.",
+    "research_problem": "uncertainty-aware continual learning framework",
+    "research_question": "Fault diagnosis of rotating machinery",
+    "motivation": "the machine is faulty",
+    "novelty": "uncertainty-aware continual learning framework",
+    "research_gap": "uncertainty-aware continual learning framework",
+    "key_insight": "uncertainty-aware continual learning framework",
+    "contributions": "uncertainty-aware continual learning framework",
+    "methodology": "uncertainty-aware pseudo labeling",
+    "key_findings": "uncertainty-aware pseudo labeling",
+    "future_work": "uncertainty-aware continual learning framework"
+  }
+}

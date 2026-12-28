@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/iccv51070.2023.00276",
+  "title": "Decouple Before Interact: Multi-Modal Prompt Learning for Continual Visual Question Answering",
+  "year": 2023,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "1a1e614203f204485b5c3563",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
+  "source_url": "https://www.semanticscholar.org/paper/c74c8988fde14e56dbd94829761e4ee067bacd4e",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/c74c8988fde14e56dbd94829761e4ee067bacd4e",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "c74c8988fde14e56dbd94829761e4ee067bacd4e",
+  "source_sha256": "6c2f5dcfa0e18d2422c92468cf948b6ebfeff0716d1a85f4eebfee2420a72ebb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A comprehensive formulation for Visual Question Answering",
+    "motivation": "to improve the performance of CL-VQA",
+    "contributions": "A comprehensive formulation for visual question answering"
+  }
+}

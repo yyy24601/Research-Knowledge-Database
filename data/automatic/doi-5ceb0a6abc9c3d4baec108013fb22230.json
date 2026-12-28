@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/iccv51070.2023.00518",
+  "title": "Data Augmented Flatness-aware Gradient Projection for Continual Learning",
+  "year": 2023,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "8e01009f77aefda38aaa25a8",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
+  "source_url": "https://www.semanticscholar.org/paper/4201320e09644568390d6109107f9396ce1107bf",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/4201320e09644568390d6109107f9396ce1107bf",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "4201320e09644568390d6109107f9396ce1107bf",
+  "source_sha256": "26e7e793b1549e4b08a102ae5ff02ccddbe4b01a669ac63d62867f537a21a2ef",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a Data Augmented Flatness-aware Gradient Projection method to solve the problem of catastrophic forgetting of the old tasks.",
+    "research_problem": "A method for continuous learning that alleviates catastrophic forgetting of the old tasks",
+    "motivation": "To alleviate catastrophic forgetting of the old tasks",
+    "conclusion": "We propose a Data Augmented Flatness-aware Gradient Projection method to solve the problem of catastrophic forgetting of the old tasks.",
+    "key_insight": "A Data Augmented Flatness-aware Gradient Projection Method",
+    "contributions": "We propose a Data Augmented Flatness-aware Gradient Projection method to solve the problem of catastrophic forgetting of the old tasks.",
+    "methodology": "A Data Augmented Flatness-aware Gradient Projection (DFGP) method"
+  }
+}

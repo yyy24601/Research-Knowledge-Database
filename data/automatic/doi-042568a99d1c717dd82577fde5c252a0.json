@@ -1,0 +1,38 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tase.2024.3417208",
+  "title": "Graph Continual Learning Network: An Incremental Intelligent Diagnosis Method of Machines for New Fault Detection",
+  "year": 2026,
+  "venue": "IEEE Transactions on Automation Science and Engineering",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "950233a9c885faba712ff769",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
+  "source_url": "https://www.semanticscholar.org/paper/36a55221d91f2945f888e424b92f189b557c3bc4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/36a55221d91f2945f888e424b92f189b557c3bc4",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "36a55221d91f2945f888e424b92f189b557c3bc4",
+  "source_sha256": "2458cff1d9c34a150d29c544f8dbb2be3d788e279ee129f9ed58c62c136faede",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A graph continual learning network for incremental intelligent diagnosis of new faults",
+    "research_question": "A graph continual learning network for incremental intelligent fault diagnosis of new faults",
+    "motivation": "to improve the accuracy of the existing DL-based intelligent diagnosis models",
+    "novelty": "Graph continual learning network",
+    "conclusion": "A graph continual learning network is constructed for incremental intelligent fault diagnosis of new faults.",
+    "research_gap": "A graph continual learning network for incremental intelligent fault diagnosis",
+    "key_insight": "graph continual learning network",
+    "contributions": "A graph continual learning network for incremental intelligent fault diagnosis",
+    "methodology": "graph continual learning network",
+    "key_findings": "A graph continual learning network is constructed for incremental intelligent fault diagnosis of new faults."
+  }
+}
