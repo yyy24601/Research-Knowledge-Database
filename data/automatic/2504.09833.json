@@ -1,9 +1,9 @@
 {
   "arxiv_id": "2504.09833",
-  "doi": null,
+  "doi": "10.1109/lra.2025.3608637",
   "title": "PPF: Pre-training and Preservative Fine-tuning of Humanoid Locomotion via Model-Assumption-based Regularization",
   "year": 2025,
-  "venue": "arXiv",
+  "venue": "IEEE Robotics and Automation Letters",
   "ccf": null,
   "icore": null,
   "topics": [
@@ -11,8 +11,8 @@
     "foundation-model",
     "regularization"
   ],
-  "paper_id": "8f9ddc139a0a720ff6459891",
-  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "paper_id": "ba4eb2770630e6fd2f0876ba",
+  "source_catalog_revision": "147f1e473cad73fe79d388ece075e15f2368a340",
   "source_url": "https://arxiv.org/abs/2504.09833v2",
   "locator": "Abstract",
   "scope": "abstract",
