@@ -2,7 +2,7 @@
 
 Machine candidates are not reviewed. Missing fields are unknown.
 
-Distinct cards: 15737; focus-topic candidates: 10774; intersection candidates: 651; minimum screening fields: 1694.
+Distinct cards: 15739; focus-topic candidates: 10776; intersection candidates: 651; minimum screening fields: 1694.
 
 [Detailed progress and field coverage](data/progress.json)
 
@@ -15358,6 +15358,7 @@ Distinct cards: 15737; focus-topic candidates: 10774; intersection candidates: 6
 | Bilateral Memory Consolidation for Continual Learning | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://www.semanticscholar.org/paper/52804cb3771c587620ab077478df99f0dc9d7d1e) |
 | A few-shot class-incremental fault diagnosis model for non-analytical indicator diagrams based on serialization and contrastive learning | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://doi.org/10.1088/1361-6501/aec0b8) |
 | DeGCN: Accelerating Inference for Deep Graph Convolutional Networks by Exploiting Feature Similarity | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://doi.org/10.1145/3861340) |
+| SELF-IDV: Sustainable Ensemble Learning Framework for Intrusion Detection in VANETs | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://www.semanticscholar.org/paper/77e519b618c830835debb9bf54c2543af37176f4) |
 | An Uncertainty-Aware Continual Learning Framework for Fault Diagnosis of Rotating Machinery With Homogeneous-Heterogeneous Faults | abstract | machine_candidate_unreviewed | 11 | [Abstract](https://www.semanticscholar.org/paper/6fdf18d3bebbe3ee83431834b6105e69e1569f77) |
 | Few-shot learning-based rapid classification of optical defects in substation equipment | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://doi.org/10.1117/12.3138030) |
 | A catastrophic seven-year course of drug-resistant tuberculosis and lessons for multidisciplinary management: a case report | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://openalex.org/W7125976885) |
@@ -15367,6 +15368,7 @@ Distinct cards: 15737; focus-topic candidates: 10774; intersection candidates: 6
 | M-CTRL: A Continual Representation Learning Framework with Slowly Improving Past Pre-Trained Model | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://www.semanticscholar.org/paper/8489c9e5cfe4bad9dac28c3c64aaa35d8eb9d9ea) |
 | Physics-Guided Semisupervised Prototype Learning for Few-Shot Class-Incremental SAR Target Recognition | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://www.semanticscholar.org/paper/648aa6005a8cc2d478912d85b5cafa0ab4082c45) |
 | B52-39 When Treating Pulmonary Embolism Turns Catastrophic: A Case of Cardiac Tamponade Following Implantable Cardioverter-Defibrillator Placement Triggered by Anticoagulation for Pulmonary Embolism | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://doi.org/10.1093/ajrccm/aamag162.1479) |
+| Multi-period configurational patterns for emotion polarization regulation during major catastrophic emergencies | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://www.semanticscholar.org/paper/789c3fc67d737420136760d311b89187e8b13fce) |
 | Reliability-gated prototype adaptation for gas recognition under long-term sensor drift | abstract | machine_candidate_unreviewed | 11 | [Abstract](https://doi.org/10.1117/12.3135863) |
 | Анализ достоверности новостей с применением больших языковых моделей | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://openalex.org/W7251539500) |
 | Few-shot Keyword-incremental Learning Using Compositional Information | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://www.semanticscholar.org/paper/0f583057d20485a7931a7b4d4f48ff9d8871d648) |

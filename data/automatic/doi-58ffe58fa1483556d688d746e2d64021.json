@@ -1,0 +1,36 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1080/17509653.2026.2616016",
+  "title": "Multi-period configurational patterns for emotion polarization regulation during major catastrophic emergencies",
+  "year": 2026,
+  "venue": "International Journal of Management Science and Engineering Management",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "27065ec51d55f7482bb11e1a",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
+  "source_url": "https://www.semanticscholar.org/paper/789c3fc67d737420136760d311b89187e8b13fce",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/789c3fc67d737420136760d311b89187e8b13fce",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "789c3fc67d737420136760d311b89187e8b13fce",
+  "source_sha256": "c6ed2f7b2bff3a2b507906b9b0cea2c35ab7befc76459b016a79b6bcd32816d9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A configurational perspective on regulating emotion polarization in online public opinion.",
+    "research_problem": "Regulatory emotion polarization in online public opinion",
+    "research_question": "regulating emotion polarization in online public opinion",
+    "motivation": "A configurational perspective on regulating emotion polarization in online public opinion",
+    "novelty": "A configurational perspective on regulating emotion polarization in online public opinion",
+    "conclusion": "A configurational perspective on regulating emotion polarization in online public opinion",
+    "key_insight": "a causal configuration perspective on regulating emotion polarization in online public opinion",
+    "methodology": "A causal configuration perspective on regulating emotion polarization in online public opinion",
+    "key_findings": "A configurational perspective on regulating emotion polarization in online public opinion"
+  }
+}

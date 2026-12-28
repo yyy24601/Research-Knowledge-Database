@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tnse.2026.3763202",
+  "title": "SELF-IDV: Sustainable Ensemble Learning Framework for Intrusion Detection in VANETs",
+  "year": 2026,
+  "venue": "IEEE Transactions on Network Science and Engineering",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "104672981fc6cbff8d781563",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
+  "source_url": "https://www.semanticscholar.org/paper/77e519b618c830835debb9bf54c2543af37176f4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/77e519b618c830835debb9bf54c2543af37176f4",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "77e519b618c830835debb9bf54c2543af37176f4",
+  "source_sha256": "dcfc71b718d5474bac9a115f7e81470ca38a86efa2548059c0dd1310d89beb83",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "SELF-IDV is a sustainable ensemble learning framework for VANET intrusion detection.",
+    "motivation": "SELF-IDV is a sustainable ensemble learning framework for VANET intrusion detection.",
+    "novelty": "SELF-IDV is a sustainable ensemble learning framework for VANET intrusion detection.",
+    "conclusion": "SELF-IDV is a sustainable ensemble learning framework for VANET intrusion detection."
+  }
+}
