@@ -1,17 +1,17 @@
 {
   "arxiv_id": "2010.00373",
-  "doi": null,
+  "doi": "10.1162/neco_a_01430",
   "title": "Task Agnostic Continual Learning Using Online Variational Bayes with Fixed-Point Updates",
-  "year": 2020,
-  "venue": "arXiv",
-  "ccf": null,
+  "year": 2021,
+  "venue": "Neural Computation",
+  "ccf": "B",
   "icore": null,
   "topics": [
     "CLRD",
     "continual-learning"
   ],
-  "paper_id": "d68e76b177045e3b1c653fbf",
-  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "paper_id": "ad3eb9b1db21ed65e2e752cf",
+  "source_catalog_revision": "147f1e473cad73fe79d388ece075e15f2368a340",
   "source_url": "https://arxiv.org/abs/2010.00373v2",
   "locator": "Abstract",
   "scope": "abstract",

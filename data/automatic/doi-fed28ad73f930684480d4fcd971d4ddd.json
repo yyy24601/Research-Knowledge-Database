@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.3389/fphys.2026.1974298",
+  "title": "Case Report: A catastrophic combination: fatal esophageal-pericardial fistula following concomitant ethanol and radiofrequency ablation for atrial fibrillation",
+  "year": 2026,
+  "venue": "Frontiers in Physiology",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "201e5496d373073406cdf82f",
+  "source_catalog_revision": "147f1e473cad73fe79d388ece075e15f2368a340",
+  "source_url": "https://doi.org/10.3389/fphys.2026.1974298",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.3389/fphys.2026.1974298",
+  "source_provider": "crossref",
+  "source_identifier": "10.3389/fphys.2026.1974298",
+  "source_sha256": "45908cdfaa51030e77589a631e75d6e136dec8bfed96f02d2a4b784576a43d9e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A 68-year old man with persistent AF underwent catheter ablation for atrial fibrillation. He had persistent AF and continued alcohol consumption post-discharge. He had a severe esophage",
+    "conclusion": "EPF following combined ethanol and radiofrequency ablation carries a grave prognosis",
+    "contributions": "EPF following combined ethanol and radiofrequency ablation carries a grave prognosis",
+    "key_findings": "EPF following combined ethanol and radiofrequency ablation carries a grave prognosis"
+  }
+}

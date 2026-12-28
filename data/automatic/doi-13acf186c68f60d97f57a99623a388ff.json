@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.3390/s0004744922",
+  "title": "Domain-Generalized Instance Segmentation Based on Appearance Domain Randomization and Shared-Prototype Boundary Auxiliary Supervision",
+  "year": 2026,
+  "venue": "Sensors",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-generalization",
+    "prototype-learning"
+  ],
+  "paper_id": "0c05c0d0e87942f7d7a20a89",
+  "source_catalog_revision": "147f1e473cad73fe79d388ece075e15f2368a340",
+  "source_url": "https://doi.org/10.3390/s0004744922",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.3390/s0004744922",
+  "source_provider": "crossref",
+  "source_identifier": "10.3390/s0004744922",
+  "source_sha256": "2db4c3a7b4cbb37f474ee5924534dea16a15ecd3fc06369ef283ed64f5787392",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "ADR-PBAS improves domain generalization at the input-distribution and shared-mask-representation levels.",
+    "motivation": "ADR-PBAS improves domain generalization at the input-distribution and shared-mask-representation levels.",
+    "contributions": "ADR-PBAS improves domain generalization at the input-distribution and shared-mask-representation levels"
+  }
+}

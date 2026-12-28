@@ -1,17 +1,17 @@
 {
   "arxiv_id": "2403.18343",
-  "doi": null,
+  "doi": "10.1016/j.neunet.2024.106647",
   "title": "The Artificial Neural Twin -- Process Optimization and Continual Learning in Distributed Process Chains",
   "year": 2024,
-  "venue": "arXiv",
-  "ccf": null,
+  "venue": "Neural Networks",
+  "ccf": "B",
   "icore": null,
   "topics": [
     "CLRD",
     "continual-learning"
   ],
-  "paper_id": "1a87ebef5e95ec5fd2aad1c2",
-  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "paper_id": "ef1ce9ba557f9e88158d16cc",
+  "source_catalog_revision": "147f1e473cad73fe79d388ece075e15f2368a340",
   "source_url": "https://arxiv.org/abs/2403.18343v1",
   "locator": "Abstract",
   "scope": "abstract",

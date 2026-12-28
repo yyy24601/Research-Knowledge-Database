@@ -2,7 +2,7 @@
 
 Machine candidates are not reviewed. Missing fields are unknown.
 
-Distinct cards: 15750; focus-topic candidates: 10787; intersection candidates: 652; minimum screening fields: 1696.
+Distinct cards: 15754; focus-topic candidates: 10791; intersection candidates: 652; minimum screening fields: 1696.
 
 [Detailed progress and field coverage](data/progress.json)
 
@@ -14855,6 +14855,7 @@ Distinct cards: 15750; focus-topic candidates: 10787; intersection candidates: 6
 | GUARD: Stabilizing Recursive Self-Improvement with Regret Guidance | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2611.23476v1) |
 | DuoCL: Dual-Path Online Continual Learning | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2611.23598v1) |
 | GaussLearner: 3D Gaussian Primitives as Self-Regulating Continual Learners | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2611.23736v1) |
+| Continual Tool-Space Extension Learning for Multimodal Agents | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2611.23810v2) |
 | On Demand, Not Uniformity: Adaptive Expert Orchestration for Multimodal Continual Instruction Tuning | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://arxiv.org/abs/2611.23865v1) |
 | DIVO: a direct divertor configuration plasma start-up scheme aimed at tokamak fusion reactors | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2611.23895v1) |
 | ProtoBridge-CLIP: Observation-Masked Finding Prototypes for Medical Image--Report Representation Learning | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2611.24002v1) |
@@ -15209,6 +15210,7 @@ Distinct cards: 15750; focus-topic candidates: 10787; intersection candidates: 6
 | Comparison of Methods for Temporal Correspondence of Spectral Clusters: A Case Study of Post-Catastrophic Landscape Dynamics | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://doi.org/10.3390/geographies6030070) |
 | Passive RFID Static Sitting Posture Recognition Across Deployments via Structured Relation Transfer: Dataset and Code | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://openalex.org/W7243854658) |
 | FCLLM-DT: Enpowering Federated Continual Learning With Large Language Models for Digital-Twin-Based Industrial IoT | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://www.semanticscholar.org/paper/718e693c63fdd4776e7a07ee658e9ca8209ee573) |
+| Domain-Generalized Instance Segmentation Based on Appearance Domain Randomization and Shared-Prototype Boundary Auxiliary Supervision | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://doi.org/10.3390/s0004744922) |
 | Systematic Mental Health Care for Airline Pilots: Addressing Rare but Catastrophic Safety Outcomes | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://doi.org/10.1111/appy.70028) |
 | A Framework for Addressing Catastrophic Forgetting and Noisy Labeling in Continual Learning | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://openalex.org/W7167478356) |
 | Contributions by metaplasticity to solving the Catastrophic Forgetting Problem. | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://www.semanticscholar.org/paper/73f85b1f5c9d48db1603c413a63c41587ce00016) |
@@ -15256,6 +15258,7 @@ Distinct cards: 15750; focus-topic candidates: 10787; intersection candidates: 6
 | Speeding Up Temporal Interaction Graph Representation Learning through Graph Partitioning | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://openalex.org/W7241980173) |
 | Knowledge Efficient Federated Continual Learning for Industrial Edge Systems | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://www.semanticscholar.org/paper/8aee45e3fd24986bcc9a700ad6225fa2ad109e6e) |
 | Automated extraction of subjective cognitive decline from clinical notes in atrial fibrillation patients using large language models | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://doi.org/10.1002/alz71973_012514) |
+| Serious fun: Communicating hazard warnings for global catastrophic risks | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://doi.org/10.5334/bdk.al) |
 | Developing an Indonesian Fake News Detection System Using IndoBERT and ProtoNet for Few-Shot Learning | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://openalex.org/W7225062744) |
 | Learning to Double and Split in Blackjack: A Comparison of Six Reinforcement Learning Algorithms | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://doi.org/10.3390/ai7120541) |
 | Learning domain-heterogeneous speaker recognition systems with personalized continual federated learning | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://doi.org/10.1186/s13636-023-00299-2) |
@@ -15754,6 +15757,7 @@ Distinct cards: 15750; focus-topic candidates: 10787; intersection candidates: 6
 | A Clustering Individual Changes-Driven Transfer Learning and Interpolation Strategy for Dynamic Multiobjective Optimization | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://www.semanticscholar.org/paper/fa6257cc7921fa52a5d7003956afb1df2028955d) |
 | Interpreting Low Catastrophic Health Expenditure Rates for Health-System Accountability: Lessons from Türkiye | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://doi.org/10.3390/hep1020014) |
 | Depth-induced bipolar neural collapse for privacy-preserving face verification | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://www.semanticscholar.org/paper/4fe88de5f1feb1348524cfb5f191ac460c2b5b90) |
+| Case Report: A catastrophic combination: fatal esophageal-pericardial fistula following concomitant ethanol and radiofrequency ablation for atrial fibrillation | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://doi.org/10.3389/fphys.2026.1974298) |
 | Temporal Matching of Unsupervised Cluster Structures for Monitoring Post-Catastrophic Floodplain Dynamics: A Case Study of Khortytsia Island | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://doi.org/10.3390/land15040624) |
 | Dynamic Integration of Task-Specific Adapters for Class Incremental Learning | abstract | machine_candidate_unreviewed | 11 | [Abstract](https://www.semanticscholar.org/paper/9d104635f3d5a284c42371b7229f133ad2e24594) |
 | A Review of Off-Line Mode Dataset Shifts | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://www.semanticscholar.org/paper/603f79c445d6a519d14f190d8db5b62e3689f988) |

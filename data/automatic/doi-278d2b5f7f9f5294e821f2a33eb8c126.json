@@ -1,0 +1,28 @@
+{
+  "arxiv_id": null,
+  "doi": "10.5334/bdk.al",
+  "title": "Serious fun: Communicating hazard warnings for global catastrophic risks",
+  "year": 2026,
+  "venue": "Creating Effective Warnings for All",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "6f3f7b392b313d75308964e3",
+  "source_catalog_revision": "147f1e473cad73fe79d388ece075e15f2368a340",
+  "source_url": "https://doi.org/10.5334/bdk.al",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.5334/bdk.al",
+  "source_provider": "crossref",
+  "source_identifier": "10.5334/bdk.al",
+  "source_sha256": "f84609090103cf7f4321f177905351e53a01284866ae1b2ee8aabb7a53b842a8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to communicate catastrophic risk and hazard warnings"
+  }
+}

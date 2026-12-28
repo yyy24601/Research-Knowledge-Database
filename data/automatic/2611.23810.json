@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2611.23810",
+  "doi": null,
+  "title": "Continual Tool-Space Extension Learning for Multimodal Agents",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3a7eab98b64454d02e64fd37",
+  "source_catalog_revision": "147f1e473cad73fe79d388ece075e15f2368a340",
+  "source_url": "https://arxiv.org/abs/2611.23810v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.23810v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.23810",
+  "source_sha256": "167b46aed36ece957cf8c2c7515fa878db87ce10eac15b5a4a475d2aa087c111",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A continuous tool-space extension learning framework for multimodal agents.",
+    "motivation": "to learn new tools efficiently while retaining the ability to use existing tools",
+    "contributions": "ours, continual tool-space extension learning"
+  }
+}
