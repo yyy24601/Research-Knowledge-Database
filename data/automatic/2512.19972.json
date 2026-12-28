@@ -3,7 +3,7 @@
   "doi": "10.1109/tnse.2025.3572362",
   "title": "Rethinking Knowledge Distillation in Collaborative Machine Learning: Memory, Knowledge, and Their Interactions",
   "year": 2025,
-  "venue": "Published in IEEE TNSE",
+  "venue": "IEEE Transactions on Network Science and Engineering",
   "ccf": null,
   "icore": null,
   "topics": [
@@ -14,7 +14,7 @@
     "regularization"
   ],
   "paper_id": "978f5805305f02d62b15f4eb",
-  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_catalog_revision": "147f1e473cad73fe79d388ece075e15f2368a340",
   "source_url": "https://arxiv.org/abs/2512.19972v1",
   "locator": "Abstract",
   "scope": "abstract",
