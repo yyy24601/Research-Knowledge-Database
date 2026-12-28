@@ -2,7 +2,7 @@
 
 Machine candidates are not reviewed. Missing fields are unknown.
 
-Distinct cards: 15773; focus-topic candidates: 10810; intersection candidates: 652; minimum screening fields: 1698.
+Distinct cards: 15774; focus-topic candidates: 10811; intersection candidates: 652; minimum screening fields: 1698.
 
 [Detailed progress and field coverage](data/progress.json)
 
@@ -15667,6 +15667,7 @@ Distinct cards: 15773; focus-topic candidates: 10810; intersection candidates: 6
 | When Does Prototype Calibration Help Task-Conditioned Few-Shot Point Cloud Classification? | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://doi.org/10.3390/app162311840) |
 | Keypoint-Aware Generative Adversarial Network for Human Parsing and Anomaly Detection | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://doi.org/10.21872/annual2026_15180) |
 | Maestro: Learning-Based Reuse of Activated Experts to Mitigate Long-Tail Latency under Heavy MoE Workloads in Cloud | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://doi.org/10.1145/3862593) |
+| Application of few-shot learning in intelligent precision diagnosis of tumour imaging: A scoping review. | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://www.semanticscholar.org/paper/569d73711bdfebc0274708705806937b972fb4bf) |
 | Efficient Perturbation Inference and Expandable Network for continual learning | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://www.semanticscholar.org/paper/ca70356b5407a35e7d97a6f7d75e3f8186662647) |
 | Class-Incremental Learning Based on Feature Extraction of CNN With Optimized Softmax and One-Class Classifiers | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://openalex.org/W2921416943) |
 | A comparative study of vision foundation models for few-shot classification in benthic imagery | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://doi.org/10.3389/fmars.2026.1925773) |

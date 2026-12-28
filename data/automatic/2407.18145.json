@@ -1,16 +1,16 @@
 {
   "arxiv_id": "2407.18145",
-  "doi": null,
+  "doi": "10.1109/lra.2024.3522790",
   "title": "Taxonomy-Aware Continual Semantic Segmentation in Hyperbolic Spaces for Open-World Perception",
-  "year": 2024,
-  "venue": "arXiv",
+  "year": 2025,
+  "venue": "IEEE Robotics and Automation Letters",
   "ccf": null,
   "icore": null,
   "topics": [
     "CLRD"
   ],
-  "paper_id": "d62bd23531de68741632701e",
-  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "paper_id": "ac6c95015dcddd71bc4d1e1e",
+  "source_catalog_revision": "147f1e473cad73fe79d388ece075e15f2368a340",
   "source_url": "https://arxiv.org/abs/2407.18145v2",
   "locator": "Abstract",
   "scope": "abstract",

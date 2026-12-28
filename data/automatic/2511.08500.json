@@ -1,16 +1,20 @@
 {
   "arxiv_id": "2511.08500",
-  "doi": null,
+  "doi": "10.1109/bigdata66926.2025.11402347",
   "title": "SPEAR-MM: Selective Parameter Evaluation and Restoration via Model Merging for Efficient Financial LLM Adaptation",
   "year": 2025,
   "venue": "IEEE International Conference on Big Data (BigData)",
   "ccf": null,
   "icore": null,
   "topics": [
-    "CLRD"
+    "CLRD",
+    "Mechanism",
+    "RRL",
+    "domain-adaptation",
+    "model-merging"
   ],
-  "paper_id": "e0dd89e19101b328d0c670c6",
-  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "paper_id": "af0bdf4954720a7ef98491b5",
+  "source_catalog_revision": "147f1e473cad73fe79d388ece075e15f2368a340",
   "source_url": "https://arxiv.org/abs/2511.08500v1",
   "locator": "Abstract",
   "scope": "abstract",

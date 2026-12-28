@@ -1,0 +1,34 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1016/j.ejrad.2026.113410",
+  "title": "Application of few-shot learning in intelligent precision diagnosis of tumour imaging: A scoping review.",
+  "year": 2026,
+  "venue": "European Journal of Radiology",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "1d08d66a424534234358a505",
+  "source_catalog_revision": "147f1e473cad73fe79d388ece075e15f2368a340",
+  "source_url": "https://www.semanticscholar.org/paper/569d73711bdfebc0274708705806937b972fb4bf",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/569d73711bdfebc0274708705806937b972fb4bf",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "569d73711bdfebc0274708705806937b972fb4bf",
+  "source_sha256": "d7210d8b93429698b65f41a2c932cc0fe71fc2d8422fea84a54f47cd5c99e859",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Few-shot learning to tumour imaging diagnosis",
+    "motivation": "Few-shot learning to tumour imaging diagnosis",
+    "novelty": "Few-shot learning to tumour imaging diagnosis",
+    "research_gap": "Clinical value and implementation challenges of Few-shot learning in tumour imaging diagnosis",
+    "contributions": "Few-shot learning to tumour imaging diagnosis",
+    "key_findings": "Few-shot learning in tumour imaging diagnosis"
+  }
+}
