@@ -1,0 +1,34 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1016/j.inpsyc.2025.100141",
+  "title": "Predictors of health-related quality of life in older adults over a course of twelve years - Results from a large population-based study using a machine learning approach.",
+  "year": 2026,
+  "venue": "International Psychogeriatrics",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4a96f16a0680e42b317c7af4",
+  "source_catalog_revision": "147f1e473cad73fe79d388ece075e15f2368a340",
+  "source_url": "https://www.semanticscholar.org/paper/1dde1d6cb37ae57807536961deea808902776149",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/1dde1d6cb37ae57807536961deea808902776149",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "1dde1d6cb37ae57807536961deea808902776149",
+  "source_sha256": "001eb661c3dc8b76d053bab9c5cfbe2535964610530bf2978589b62be213973c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Somatic symptom burden and bio-psycho-social health care needs are key predictors of both physical and mental HRQoL in older adults.",
+    "research_problem": "predictors of health-related quality of life in older adults",
+    "research_question": "predictors of health-related quality of life in older adults",
+    "motivation": "to improve HRQoL in older adults",
+    "key_insight": "predictors of health-related quality of life in older adults",
+    "contributions": "Health-related quality of life in older adults",
+    "methodology": "Assessment of HRQoL in older adults"
+  }
+}

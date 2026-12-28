@@ -2,7 +2,7 @@
 
 Machine candidates are not reviewed. Missing fields are unknown.
 
-Distinct cards: 15759; focus-topic candidates: 10796; intersection candidates: 652; minimum screening fields: 1696.
+Distinct cards: 15760; focus-topic candidates: 10797; intersection candidates: 652; minimum screening fields: 1696.
 
 [Detailed progress and field coverage](data/progress.json)
 
@@ -15470,6 +15470,7 @@ Distinct cards: 15759; focus-topic candidates: 10796; intersection candidates: 6
 | Drift-adaptive Cobalt Strike encrypted traffic detection based on multi-space feature modeling and fusion | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://openalex.org/W7136212842) |
 | Mitigating catastrophic forgetting in sequential one‑shot federated object detection via positive unlabelling | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://doi.org/10.1117/12.3116466) |
 | P4Q: Learning to Prompt for Quantization in Low-Bit CLIP | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://doi.org/10.1145/3822594) |
+| Predictors of health-related quality of life in older adults over a course of twelve years - Results from a large population-based study using a machine learning approach. | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://www.semanticscholar.org/paper/1dde1d6cb37ae57807536961deea808902776149) |
 | Parameter-Efficient Fine-Tuning for Low-Resource Text-to-Speech via Cross-Lingual Continual Learning | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://www.semanticscholar.org/paper/21b70eb15f8a6d4626d317ae4cb11bc08a0f3bd6) |
 | Mitigating Catastrophic Forgetting in Federated Class-Incremental Learning via Sensitivity-Aware Parameter Partitioning | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://www.semanticscholar.org/paper/90c076aa53a741b553f044df78bf167efe420d87) |
 | ODIN: A Resource-Aware Control Plane for Open-World Federated Learning in Smart Cities | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://www.semanticscholar.org/paper/41708d7fe40a0bf1046ba84cb2716c2733adeef6) |
