@@ -1,16 +1,16 @@
 {
   "arxiv_id": "2503.06122",
-  "doi": null,
+  "doi": "10.1145/3706598.3713409",
   "title": "Facilitating Daily Practice in Intangible Cultural Heritage through Virtual Reality: A Case Study of Traditional Chinese Flower Arrangement",
   "year": 2025,
-  "venue": "arXiv",
+  "venue": "Proceedings of the  CHI Conference on Human Factors in Computing Systems",
   "ccf": null,
   "icore": null,
   "topics": [
     "CLRD"
   ],
-  "paper_id": "5d2c03c204fa73115f825032",
-  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "paper_id": "6315f9b9dab6184d127edfe4",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
   "source_url": "https://arxiv.org/abs/2503.06122v2",
   "locator": "Abstract",
   "scope": "abstract",

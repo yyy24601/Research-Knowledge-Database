@@ -1,17 +1,17 @@
 {
   "arxiv_id": "2505.12029",
-  "doi": null,
+  "doi": "10.1177/02783649251336385",
   "title": "Growable and Interpretable Neural Control with Online Continual Learning for Autonomous Lifelong Locomotion Learning Machines",
   "year": 2025,
-  "venue": "arXiv",
+  "venue": "The International Journal of Robotics Research",
   "ccf": null,
   "icore": null,
   "topics": [
     "CLRD",
     "continual-learning"
   ],
-  "paper_id": "d4e5ae467b9c5943cc51e5a9",
-  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "paper_id": "6a77198fa955e94432e10358",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
   "source_url": "https://arxiv.org/abs/2505.12029v1",
   "locator": "Abstract",
   "scope": "abstract",

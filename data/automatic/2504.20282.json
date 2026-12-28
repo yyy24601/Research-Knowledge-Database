@@ -1,17 +1,19 @@
 {
   "arxiv_id": "2504.20282",
-  "doi": null,
+  "doi": "10.1109/icfec65699.2025.00012",
   "title": "FedCCL: Federated Clustered Continual Learning Framework for Privacy-focused Energy Forecasting",
   "year": 2025,
-  "venue": "arXiv",
+  "venue": "IEEE 9th International Conference on Fog and Edge Computing (ICFEC)",
   "ccf": null,
   "icore": null,
   "topics": [
     "CLRD",
-    "continual-learning"
+    "RRL",
+    "continual-learning",
+    "federated-learning"
   ],
-  "paper_id": "451a25dba9d3bbe9d8b27656",
-  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "paper_id": "6b7a0906cb84f5abdd27aa0c",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
   "source_url": "https://arxiv.org/abs/2504.20282v1",
   "locator": "Abstract",
   "scope": "abstract",

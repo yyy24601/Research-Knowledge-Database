@@ -1,16 +1,16 @@
 {
   "arxiv_id": "2510.17924",
-  "doi": null,
+  "doi": "10.46298/jdmdh.16280",
   "title": "Efficient Toxicity Detection in Gaming Chats: A Comparative Study of Embeddings, Fine-Tuned Transformers and LLMs",
   "year": 2025,
-  "venue": "arXiv",
+  "venue": "Journal of Data Mining &amp; Digital Humanities",
   "ccf": null,
   "icore": null,
   "topics": [
     "CLRD"
   ],
-  "paper_id": "77f9c2867080312c6a95c1bf",
-  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "paper_id": "6e5df6feb06f0ec08faaf6fb",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
   "source_url": "https://arxiv.org/abs/2510.17924v1",
   "locator": "Abstract",
   "scope": "abstract",
