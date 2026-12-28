@@ -1,16 +1,16 @@
 {
   "arxiv_id": "2505.22404",
-  "doi": null,
+  "doi": "10.1109/islped65674.2025.11261796",
   "title": "Efficient Precision-Scalable Hardware for Microscaling (MX) Processing in Robotics Learning",
   "year": 2025,
-  "venue": "arXiv",
+  "venue": "IEEE/ACM International Symposium on Low Power Electronics and Design (ISLPED)",
   "ccf": null,
   "icore": null,
   "topics": [
     "CLRD"
   ],
-  "paper_id": "324bdfaf8d8c08203f71eb3a",
-  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "paper_id": "71a23c6340c6681ad3012d6d",
+  "source_catalog_revision": "147f1e473cad73fe79d388ece075e15f2368a340",
   "source_url": "https://arxiv.org/abs/2505.22404v2",
   "locator": "Abstract",
   "scope": "abstract",

@@ -1,16 +1,18 @@
 {
   "arxiv_id": "2504.00707",
-  "doi": null,
+  "doi": "10.2139/ssrn.5366152",
   "title": "Interleaved Multitask Learning with Energy Modulated Learning Progress",
   "year": 2025,
   "venue": "arXiv",
   "ccf": null,
   "icore": null,
   "topics": [
-    "CLRD"
+    "CLRD",
+    "RRL",
+    "multi-task-learning"
   ],
-  "paper_id": "3d618b7656422b4b7d455718",
-  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "paper_id": "7326c2dc6ab5c6f59e91e1bf",
+  "source_catalog_revision": "147f1e473cad73fe79d388ece075e15f2368a340",
   "source_url": "https://arxiv.org/abs/2504.00707v2",
   "locator": "Abstract",
   "scope": "abstract",

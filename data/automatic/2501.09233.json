@@ -1,16 +1,16 @@
 {
   "arxiv_id": "2501.09233",
-  "doi": null,
+  "doi": "10.1145/3708359.3712114",
   "title": "Redefining Affordance via Computational Rationality",
   "year": 2025,
-  "venue": "arXiv",
+  "venue": "Proceedings of the 30th International Conference on Intelligent User Interfaces",
   "ccf": null,
   "icore": null,
   "topics": [
     "CLRD"
   ],
-  "paper_id": "ffb5b889312c479f71096212",
-  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "paper_id": "79b13fdfca07aa0c7a97a296",
+  "source_catalog_revision": "147f1e473cad73fe79d388ece075e15f2368a340",
   "source_url": "https://arxiv.org/abs/2501.09233v3",
   "locator": "Abstract",
   "scope": "abstract",
