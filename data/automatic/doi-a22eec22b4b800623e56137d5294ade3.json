@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/jbhi.2023.3289992",
+  "title": "Energy-Efficient Online Continual Learning for Time Series Classification in Nanorobot-Based Smart Health",
+  "year": 2026,
+  "venue": "IEEE Journal of Biomedical and Health Informatics",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "7714c270e35c2a12a6fd081a",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
+  "source_url": "https://www.semanticscholar.org/paper/c5f496a62d7c06d4d4e651ba2cab0149654f7672",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/c5f496a62d7c06d4d4e651ba2cab0149654f7672",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "c5f496a62d7c06d4d4e651ba2cab0149654f7672",
+  "source_sha256": "f68c3bc9c84d053ad66c24e3c5ab068f1dd17cac1cf1531c1fab8a34ba6cc9cf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Prevent Concept Drift in Online continual Learning for time series classification",
+    "research_question": "The classification algorithm should be energy-efficient",
+    "key_insight": "Prevent Concept Drift in Online continual Learning for time series classification",
+    "contributions": "Prevent Concept Drift in Online continual Learning for time series classification",
+    "methodology": "a classification algorithm with low computational complexity"
+  }
+}

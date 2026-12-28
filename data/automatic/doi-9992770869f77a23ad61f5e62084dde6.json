@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1080/09540091.2026.2779979",
+  "title": "Relook: intra-image support and inter-image context for robust open-vocabulary detection",
+  "year": 2026,
+  "venue": "Connection Science",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "8cb75986a0dc0cdae3820a37",
+  "source_catalog_revision": "7f34d564b8be2ad3552a044d5fb11d5b023a671f",
+  "source_url": "https://www.semanticscholar.org/paper/fac75f5f14ce893768579809129ca59f38fb1241",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/fac75f5f14ce893768579809129ca59f38fb1241",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "fac75f5f14ce893768579809129ca59f38fb1241",
+  "source_sha256": "6075c8dbf4bc0848310aac046884e99a31d10f8c5be63575475850c490df71db",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A training-free framework that combines two sources of visual evidence",
+    "motivation": "To improve test-time adaptation with a frozen detector",
+    "novelty": "A training-free framework that combines two sources of visual evidence",
+    "conclusion": "Relook is a training-free framework that combines two sources of visual evidence.",
+    "research_gap": "A training-free framework that combines two sources of visual evidence"
+  }
+}

@@ -2,7 +2,7 @@
 
 Machine candidates are not reviewed. Missing fields are unknown.
 
-Distinct cards: 15739; focus-topic candidates: 10776; intersection candidates: 651; minimum screening fields: 1694.
+Distinct cards: 15741; focus-topic candidates: 10778; intersection candidates: 651; minimum screening fields: 1695.
 
 [Detailed progress and field coverage](data/progress.json)
 
@@ -15513,6 +15513,7 @@ Distinct cards: 15739; focus-topic candidates: 10776; intersection candidates: 6
 | Masked Image Modeling Advanced Spatial Prototype Contrastive Learning for Limited-Source Domain Adaptation | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://openalex.org/W7252406562) |
 | Adaptive Progressive Continual Learning | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://www.semanticscholar.org/paper/32a925267447e93a03c48cb78f86359e453a3bf4) |
 | A continual learning diagnostic framework for prostate cancer based on joint modeling of MRI and clinical information | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://openalex.org/W7252423879) |
+| Relook: intra-image support and inter-image context for robust open-vocabulary detection | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://www.semanticscholar.org/paper/fac75f5f14ce893768579809129ca59f38fb1241) |
 | Attraction Diminishing and Distributing for Few-Shot Class-Incremental Learning | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://www.semanticscholar.org/paper/d90dfbd1daca00db6474329b288cd2d39aa7d075) |
 | Geospatial investigation of natural disaster through climatic parameters over the higher Himalayan region: a case study for Dharali Uttarkashi catastrophic event (2025) | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://doi.org/10.3389/fclim.2026.1872705) |
 | Null-Calibrated Cycle Consistency of Cross-Human and Brain–AI Representation Alignment and Few-Shot Inductive Calibration | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://openalex.org/W7248797289) |
@@ -15530,6 +15531,7 @@ Distinct cards: 15739; focus-topic candidates: 10776; intersection candidates: 6
 | Region-Based Optimization in Continual Learning for Audio Deepfake Detection | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://doi.org/10.1609/aaai.v39i22.34535) |
 | AI-enabled system modeling for early detection of catastrophic loss: a conceptual framework for aquaculture sustainability | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://openalex.org/W7164747493) |
 | Few-Shot Keyword-Incremental Learning with Total Calibration | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://www.semanticscholar.org/paper/998c293de5213661845f9a7c9fe55ddb8b227cfc) |
+| Energy-Efficient Online Continual Learning for Time Series Classification in Nanorobot-Based Smart Health | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://www.semanticscholar.org/paper/c5f496a62d7c06d4d4e651ba2cab0149654f7672) |
 | Semantic Covert Communication: Concealing Sensitive Image Information via Covertness-Oriented Artificial Noise | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://www.semanticscholar.org/paper/392ec2c9011c39c133ec4675b1e3417dc9534559) |
 | Mitigate Catastrophic Remembering via Continual Self-Paced Dual-Knowledge Purification for Noisy Lifelong Person Re-Identification | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://www.semanticscholar.org/paper/c69c931d30c551bc8044052148d142ff65b8e790) |
 | MonoAGP: Perspective Geometry-Guided Monocular 3D Object Detection. | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://www.semanticscholar.org/paper/17dc35c24686af41ef97d96c152733bac66f3e2c) |
