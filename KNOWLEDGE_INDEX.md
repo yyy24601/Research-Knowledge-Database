@@ -2,7 +2,7 @@
 
 Machine candidates are not reviewed. Missing fields are unknown.
 
-Distinct cards: 15754; focus-topic candidates: 10791; intersection candidates: 652; minimum screening fields: 1696.
+Distinct cards: 15755; focus-topic candidates: 10792; intersection candidates: 652; minimum screening fields: 1696.
 
 [Detailed progress and field coverage](data/progress.json)
 
@@ -9500,6 +9500,7 @@ Distinct cards: 15754; focus-topic candidates: 10791; intersection candidates: 6
 | Mind the Gap: Bridging Prior Shift in Realistic Few-Shot Crop-Type Classification | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2511.16218v1) |
 | Beyond Visual Cues: Leveraging General Semantics as Support for Few-Shot Segmentation | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://arxiv.org/abs/2511.16435v1) |
 | Green Resilience of Cyber-Physical Systems: Doctoral Dissertation | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2511.16593v1) |
+| EvoLMM: Self-Evolving Large Multimodal Models with Continuous Rewards | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2511.16672v4) |
 | RAG-Driven Data Quality Governance for Enterprise ERP Systems | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://arxiv.org/abs/2511.16700v1) |
 | ARQUSUMM: Argument-aware Quantitative Summarization of Online Conversations | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2511.16985v1) |
 | Continuous Resilience in Cyber-Physical Systems of Systems: Extending Architectural Models through Adaptive Coordination and Learning | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2511.17017v1) |
