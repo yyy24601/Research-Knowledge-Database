@@ -4,21 +4,26 @@
     "P0": 3,
     "P2": 12,
     "P3": 40,
-    "P4": 4163,
+    "P4": 4161,
     "P5": 41386
   },
   "pending_high_rank_by_priority": {
     "P0": 2,
     "P2": 5,
     "P3": 11,
-    "P4": 252,
+    "P4": 250,
     "P5": 5052
   },
   "source_revision": "147f1e473cad73fe79d388ece075e15f2368a340",
   "counts": {
+    "arxiv_requests": 2,
+    "arxiv_title_conflict": 3,
     "semantic_scholar_requests": 2,
+    "semantic_scholar_title_conflict": 2,
     "semantic_scholar_abstracts": 2,
-    "crossref_requests": 38,
+    "crossref_requests": 35,
+    "crossref_http_404": 15,
+    "semantic_scholar_http_429": 1,
     "returned": 2,
     "abstract_matched": 2,
     "papers_extracted": 2,
@@ -27,18 +32,18 @@
   "provider_state": {
     "arxiv": {
       "failures": 0,
-      "next_allowed": 1798504631.8113952,
+      "next_allowed": 1798505975.1856546,
       "last_result": "ok"
     },
     "semantic_scholar": {
-      "failures": 0,
-      "next_allowed": 1798505834.454464,
-      "last_result": "ok"
+      "failures": 1,
+      "next_allowed": 1798506260.2904086,
+      "last_result": "429"
     },
     "crossref": {
       "failures": 0,
-      "next_allowed": 1798505871.1943183,
-      "last_result": "ok"
+      "next_allowed": 1798505997.2590394,
+      "last_result": "404"
     },
     "openalex": {
       "failures": 0,
@@ -46,5 +51,5 @@
       "last_result": "ok"
     }
   },
-  "elapsed_seconds": 113.3
+  "elapsed_seconds": 105.1
 }
