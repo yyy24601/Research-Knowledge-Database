@@ -2,7 +2,7 @@
 
 Machine candidates are not reviewed. Missing fields are unknown.
 
-Distinct cards: 15774; focus-topic candidates: 10811; intersection candidates: 652; minimum screening fields: 1698.
+Distinct cards: 15775; focus-topic candidates: 10812; intersection candidates: 652; minimum screening fields: 1698.
 
 [Detailed progress and field coverage](data/progress.json)
 
@@ -15330,6 +15330,7 @@ Distinct cards: 15774; focus-topic candidates: 10811; intersection candidates: 6
 | BMU-MoCo: Bidirectional Momentum Update for Continual Video-Language Modeling | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://openalex.org/W7133239379) |
 | Cross-Domain Prototypical Contrastive Learning for Few-Shot Partial Discharge Diagnosis on Embedded Edge Platforms | abstract | machine_candidate_unreviewed | 11 | [Abstract](https://doi.org/10.3390/electronics15245885) |
 | Dual-FE-AD: Dual feature extractor-based anomaly detection with ConvNeXt-ViT in steel manufacturing | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://openalex.org/W7254266628) |
+| Owned Units at Scale: Zero-Forgetting Continual Learning with gov_mask on a 763-Billion-Parameter Mixture-of-Experts Model | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://openalex.org/W7254835111) |
 | Dynamically constraining connectionist networks to produce distributed, orthogonal representations to reduce catastrophic interference | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://www.semanticscholar.org/paper/8601190fff9c593e7ac642806e59dc7c6392b8db) |
 | Federated Class-Incremental Learning With Dynamic Feature Extractor Fusion | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://openalex.org/W4400032915) |
 | Class-Incremental Instance Segmentation via Multi-Teacher Networks | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://doi.org/10.1609/aaai.v35i2.16238) |
