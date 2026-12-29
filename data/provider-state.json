@@ -6,23 +6,23 @@
       "last_result": "ok"
     },
     "semantic_scholar": {
-      "failures": 0,
-      "next_allowed": 1798502496.8044927,
-      "last_result": "ok"
+      "failures": 1,
+      "next_allowed": 1798502946.066242,
+      "last_result": "429"
     },
     "crossref": {
       "failures": 0,
-      "next_allowed": 1798502533.0997856,
+      "next_allowed": 1798502687.9420795,
       "last_result": "ok"
     },
     "openalex": {
       "failures": 0,
-      "next_allowed": 1798502592.6922371,
+      "next_allowed": 1798502692.1051495,
       "last_result": "ok"
     }
   },
   "openalex_daily": {
     "day": "2026-12-29",
-    "requests": 38
+    "requests": 40
   }
 }
