@@ -2,7 +2,7 @@
 
 Machine candidates are not reviewed. Missing fields are unknown.
 
-Distinct cards: 15776; focus-topic candidates: 10813; intersection candidates: 652; minimum screening fields: 1698.
+Distinct cards: 15779; focus-topic candidates: 10816; intersection candidates: 653; minimum screening fields: 1699.
 
 [Detailed progress and field coverage](data/progress.json)
 
@@ -15170,6 +15170,7 @@ Distinct cards: 15776; focus-topic candidates: 10813; intersection candidates: 6
 | Clarus: Semantically Grounded Targets for Masked Image Modeling | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2612.39192v1) |
 | Dynamical Indicators of Node Importance for Network Avalanches and Their Relation to Centrality Measures | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2612.39356v1) |
 | Design of microstructure families with targeted homogenized properties from few-shot low-rank adaptation of pretrained foundation models | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://arxiv.org/abs/2612.39738v1) |
+| PTPC: Prototype-Based Test-Time Prediction Calibration for Few-Shot Object Detection | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/2612.43173v1) |
 | MBT: A Memory-Based Part of Speech Tagger-Generator | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://arxiv.org/abs/cmp-lg/9607012v1) |
 | Storage Capacity of the Tilinglike Learning Algorithm | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/cond-mat/0008162v1) |
 | openDaVE - a data visualisation and transformation framework | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/cond-mat/0210429v1) |
@@ -15426,6 +15427,7 @@ Distinct cards: 15776; focus-topic candidates: 10813; intersection candidates: 6
 | CGLB: Benchmark Tasks for Continual Graph Learning | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://openalex.org/W7133245747) |
 | Niching Genetic Programming to Learn Actions for Deep Reinforcement Learning in Dynamic Flexible Scheduling | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://www.semanticscholar.org/paper/ac353dc230e18a9f778caedd44c6e2ae70b8c08e) |
 | CATASTROPHIC COSTS OF MDR-TB FOR URBAN PEOPLE IN INDONESIA: EXPENDITURE APPROACH | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://doi.org/10.20473/jaki.v14i2.2026.211-223) |
+| Evolving Parameterized Prompt Memory for Continual Learning | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://doi.org/10.1609/aaai.v38i12.29231) |
 | Few-Shot Non-Intrusive Load Monitoring via Pre-Trained Feature Prototypical Network | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://doi.org/10.3390/en19246023) |
 | AVQACL: A Novel Benchmark for Audio-Visual Question Answering Continual Learning | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://www.semanticscholar.org/paper/5d8f87d4e81c8ac31e21ccceb5984d24e6e18e1c) |
 | Catastrophic health expenditures associated with single admission for paediatric surgery in a low-resource setting: a multicentre study | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://doi.org/10.1136/bmjgh-2025-022894) |
@@ -15728,6 +15730,7 @@ Distinct cards: 15776; focus-topic candidates: 10813; intersection candidates: 6
 | Bring Evanescent Representations to Life in Lifelong Class Incremental Learning | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://openalex.org/W4312640688) |
 | S4Net: Spectral-Spatial Simple Siamese Network for Few-Shot Oil Spill Detection using Hyperspectral Images | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://doi.org/10.62527/joiv.10.6.4740) |
 | Rethinking Backdoor Adversarial Unlearning through the Lens of Catastrophic Forgetting in Continual Learning | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://www.semanticscholar.org/paper/ae1b5e2bb12821a0d1a0cc730a79b9f15450850d) |
+| Fast Online Incremental Learning on Mixture Streaming Data | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://doi.org/10.1609/aaai.v31i1.10874) |
 | Auto Cite: A Multi-Agent Web Application for Automated Academic Literature Search and Citation Generation | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://doi.org/10.26418/icosin.2026.2) |
 | Deep convolutional prototype network with ordinal placeholders for open-set fault severity classification | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://doi.org/10.1088/1361-6501/aecd12) |
 | Prototype Learning with Concept Bottleneck Models for Interpretable Insurance Fraud Detection | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://doi.org/10.21203/rs.3.rs-11618494/v1) |

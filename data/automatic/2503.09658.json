@@ -1,16 +1,16 @@
 {
   "arxiv_id": "2503.09658",
-  "doi": null,
+  "doi": "10.1609/aies.v8i2.36659",
   "title": "Understanding Endogenous Data Drift in Adaptive Models with Recourse-Seeking Users",
   "year": 2025,
-  "venue": "arXiv",
-  "ccf": null,
-  "icore": null,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
   "topics": [
     "CLRD"
   ],
-  "paper_id": "ed54261c6463f71525fc8e2d",
-  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "paper_id": "8d44c906e7b801b8ba145667",
+  "source_catalog_revision": "5e90cd8e5a83f459ef3a995eaa0865c902b56428",
   "source_url": "https://arxiv.org/abs/2503.09658v2",
   "locator": "Abstract",
   "scope": "abstract",

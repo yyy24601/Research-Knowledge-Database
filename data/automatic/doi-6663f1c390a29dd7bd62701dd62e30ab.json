@@ -1,0 +1,39 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1609/aaai.v38i12.29231",
+  "title": "Evolving Parameterized Prompt Memory for Continual Learning",
+  "year": 2024,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "86bedec1be16f296ae05a1dd",
+  "source_catalog_revision": "5e90cd8e5a83f459ef3a995eaa0865c902b56428",
+  "source_url": "https://doi.org/10.1609/aaai.v38i12.29231",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1609/aaai.v38i12.29231",
+  "source_provider": "crossref",
+  "source_identifier": "10.1609/aaai.v38i12.29231",
+  "source_sha256": "060402b3bd717ee2bcefdb2c7b9de0e64efcd8de9dcf1d46fb7cf6d327a8d747",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Evolving Parameterized Prompt Memory",
+    "research_question": "Evolving Parameterized Prompt Memory",
+    "motivation": "Evolving Parameterized Prompt Memory",
+    "novelty": "Evolving Parameterized Prompt Memory",
+    "conclusion": "Evolving Parameterized Prompt Memory",
+    "research_gap": "Evolving Parameterized Prompt Memory",
+    "key_insight": "Evolving Parameterized Prompt Memory",
+    "contributions": "Evolving Parameterized Prompt Memory",
+    "methodology": "Evolving Parameterized Prompt Memory",
+    "key_findings": "Evolving Parameterized Prompt Memory"
+  }
+}
