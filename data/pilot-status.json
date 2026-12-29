@@ -28,12 +28,12 @@
     },
     "semantic_scholar": {
       "failures": 0,
-      "next_allowed": 1798523076.1493149,
+      "next_allowed": 1798523423.4359434,
       "last_result": "ok"
     },
     "crossref": {
       "failures": 0,
-      "next_allowed": 1798523116.5344725,
+      "next_allowed": 1798523463.5624685,
       "last_result": "ok"
     },
     "openalex": {
@@ -42,5 +42,5 @@
       "last_result": "ok"
     }
   },
-  "elapsed_seconds": 43.5
+  "elapsed_seconds": 43.3
 }
