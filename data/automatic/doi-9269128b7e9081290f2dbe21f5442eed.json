@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/cvpr52688.2022.00368",
+  "title": "Few-Shot Incremental Learning for Label-to-Image Translation",
+  "year": 2022,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "f6f16d61bb8498f60fe51edc",
+  "source_catalog_revision": "5e90cd8e5a83f459ef3a995eaa0865c902b56428",
+  "source_url": "https://www.semanticscholar.org/paper/7b28ec3377b55ffce14fac68a4603d86b894ca41",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/7b28ec3377b55ffce14fac68a4603d86b894ca41",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "7b28ec3377b55ffce14fac68a4603d86b894ca41",
+  "source_sha256": "73b2c40d3e64295963400dacd53ef0cc80a47a27ad92ab0802bb810f4f6b0a9c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A few-shot incremental learning method for label-to-image translation",
+    "motivation": "A few-shot incremental learning method for label-to-image translation",
+    "novelty": "A few-shot incremental learning method for label-to-image translation",
+    "research_gap": "A few-shot incremental learning method for label-to-image translation",
+    "key_insight": "A few-shot incremental learning method for label-to-image translation",
+    "contributions": "A few-shot incremental learning method for label-to-image translation",
+    "methodology": "A few-shot incremental learning method for label-to-image translation"
+  }
+}

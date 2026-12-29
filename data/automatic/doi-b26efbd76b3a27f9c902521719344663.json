@@ -1,0 +1,41 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/cvpr52734.2025.00923",
+  "title": "Enhancing Few-Shot Class-Incremental Learning via Training-Free Bi-Level Modality Calibration",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning",
+    "uncertainty"
+  ],
+  "paper_id": "b4132cf46b241deb495808bb",
+  "source_catalog_revision": "5e90cd8e5a83f459ef3a995eaa0865c902b56428",
+  "source_url": "https://www.semanticscholar.org/paper/199d747dbd807a4ce6f29b68b75f86428ceb8071",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/199d747dbd807a4ce6f29b68b75f86428ceb8071",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "199d747dbd807a4ce6f29b68b75f86428ceb8071",
+  "source_sha256": "3db5207d9f39a35e78a7b33d4c71b6ceda326c3f420b2127ae89853b0f78c69f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Bi-level Modality Calibration",
+    "research_question": "Bi-level Modality Calibration",
+    "motivation": "to improve prediction robustness",
+    "novelty": "Bi-level Modality Calibration",
+    "research_gap": "Bi-level Modality Calibration",
+    "key_insight": "Bi-level Modality Calibration",
+    "contributions": "Bi-level Modality Calibration",
+    "methodology": "Bi-level Modality Calibration",
+    "key_findings": "Bi-level Modality Calibration"
+  }
+}

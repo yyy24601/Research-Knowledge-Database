@@ -2,7 +2,7 @@
 
 Machine candidates are not reviewed. Missing fields are unknown.
 
-Distinct cards: 15785; focus-topic candidates: 10822; intersection candidates: 653; minimum screening fields: 1700.
+Distinct cards: 15789; focus-topic candidates: 10826; intersection candidates: 656; minimum screening fields: 1703.
 
 [Detailed progress and field coverage](data/progress.json)
 
@@ -15526,6 +15526,7 @@ Distinct cards: 15785; focus-topic candidates: 10822; intersection candidates: 6
 | CLAIM: Mitigating Catastrophic Forgetting in Continual Instruction Fine-Tuning Large Language Models | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://www.semanticscholar.org/paper/864f4f5af1e0d934623c73fd5f6a43e7a396eb2a) |
 | MCF-DILI: a multimodal contrastive few-shot framework for drug-induced liver injury risk prediction. | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://www.semanticscholar.org/paper/c58c667760baff1544b317e226281f6e3a68497b) |
 | Intelligent Multi-Agent Digital Twin Architecture for Modeling and Monitoring Catastrophic Events | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://www.semanticscholar.org/paper/0adef858d11bb89cc89b94d0ec3af46897a58c53) |
+| Few-Shot Incremental Learning for Label-to-Image Translation | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://www.semanticscholar.org/paper/7b28ec3377b55ffce14fac68a4603d86b894ca41) |
 | Hybrid epistemic uncertainty modeling for open-world gas turbine fault diagnosis based on sine-focal evidential deep learning and scalable prototype learning | abstract | machine_candidate_unreviewed | 11 | [Abstract](https://doi.org/10.1088/1361-6501/aecd11) |
 | Personalized Federated Class-Incremental Learning through Critical Parameter Transfer | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://www.semanticscholar.org/paper/2308f6f0152a5f280ca285748d529701dbb00f3e) |
 | Machine learning-based compensation of cross-sensitivity in eddy-current sensors for positioning systems in Raman spectroscopy | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://openalex.org/W7254203256) |
@@ -15573,6 +15574,7 @@ Distinct cards: 15785; focus-topic candidates: 10822; intersection candidates: 6
 | Beyond the price of sending money: redress failure, compliance burden and consumer detriment in digital remittance reviews | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://openalex.org/W7253884184) |
 | Prior‐Enhanced Multi‐Task Uncertainty‐Weighted Prototypical Network for Few‐Shot Gearbox Fault Diagnosis | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://doi.org/10.1002/qre.70571) |
 | Progressive Continual Learning for Spoken Keyword Spotting | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://openalex.org/W4221159370) |
+| FCS: Feature Calibration and Separation for Non-Exemplar Class Incremental Learning | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://www.semanticscholar.org/paper/fa54af53cd74df8d90173a65862aa266cd51e415) |
 | Catastrophic Forgetting in Deep Learning: A Comprehensive Taxonomy | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://doi.org/10.5753/jbcs.2024.3966) |
 | General Federated Class-Incremental Learning With Lightweight Generative Replay | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://openalex.org/W4401070315) |
 | Benchmarking Machine Learning Methods Against Finite Element and Empirical Models for Predicting Solder Joint Characteristic Life | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://www.semanticscholar.org/paper/4c80d99bf95e813ce442c8a8f1bcde64748e5a83) |
@@ -15591,6 +15593,7 @@ Distinct cards: 15785; focus-topic candidates: 10822; intersection candidates: 6
 | Determination of Nursing Students’ SelfLeadership and Lifelong Learning Tendencies and Affecting Factors | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://openalex.org/W4377023017) |
 | MBDC-Net: A few-shot learning network for welding defect recognition | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://www.semanticscholar.org/paper/2aed0525af2decd6f8c746a653a34ecfe081528a) |
 | Dynamic Siamese Expansion Framework for Improving Robustness in Online Continual Learning | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://www.semanticscholar.org/paper/87ec7cfef3ff94680e39e99cf1036ac58a18f374) |
+| Few-Shot Class-Incremental Learning for Named Entity Recognition | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://www.semanticscholar.org/paper/7fbd5e5cabec5a576fdbaa023809c9552bd0134a) |
 | Nonprofiled Incremental Learning-Based Side-Channel Attack on Lattice-Based KEMs: The Case Study of Kyber | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://openalex.org/W4414230228) |
 | Continual Learning for On-Device Speech Recognition Using Disentangled Conformers | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://www.semanticscholar.org/paper/4aea562594f9bfb975449dcc498779fc0b804771) |
 | Open-Set Domain Adaptation via Free Boundary Optimal Transport With Support Control | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://www.semanticscholar.org/paper/65ef49e5818da0689b78396afad5f1d7b3435f9c) |
@@ -15604,6 +15607,7 @@ Distinct cards: 15785; focus-topic candidates: 10822; intersection candidates: 6
 | Source-Free Multitarget Gradient Calibration: A New Distribution Adaptation Method for Fault Diagnosis of Rotating Machinery | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://www.semanticscholar.org/paper/4e00837dcef7e986fdc0951c1d038a04af33cae9) |
 | Hyperspectral Foundation Models for Agricultural Applications: Paradigms, Challenges, and Future Directions | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://doi.org/10.1002/aisy.70682) |
 | Overcoming catastrophic forgetting in continuous image classification tasks with adapters | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://openalex.org/W7168145767) |
+| Enhancing Few-Shot Class-Incremental Learning via Training-Free Bi-Level Modality Calibration | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://www.semanticscholar.org/paper/199d747dbd807a4ce6f29b68b75f86428ceb8071) |
 | A Rare Ventricular Thrombus Prompting Empiric Treatment for Suspected Catastrophic Antiphospholipid Syndrome. | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://www.semanticscholar.org/paper/385908a92f76a6fb8168e33e39a96422a20efe08) |
 | Catastrophic forgetting as a dynamical phenomenon: Understanding parameter evolution under sequential task exposure | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://doi.org/10.1177/1088467x261491030) |
 | Does catastrophic health spending widen the gender divide in healthcare for non-communicable diseases in India? Insights from decomposition analysis | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://openalex.org/W7140130927) |

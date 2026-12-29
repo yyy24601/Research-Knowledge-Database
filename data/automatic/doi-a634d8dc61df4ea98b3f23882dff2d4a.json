@@ -1,0 +1,41 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/cvpr52733.2024.02692",
+  "title": "FCS: Feature Calibration and Separation for Non-Exemplar Class Incremental Learning",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "replay",
+    "uncertainty"
+  ],
+  "paper_id": "4fbc6dd6341562f7369eef8f",
+  "source_catalog_revision": "5e90cd8e5a83f459ef3a995eaa0865c902b56428",
+  "source_url": "https://www.semanticscholar.org/paper/fa54af53cd74df8d90173a65862aa266cd51e415",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/fa54af53cd74df8d90173a65862aa266cd51e415",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "fa54af53cd74df8d90173a65862aa266cd51e415",
+  "source_sha256": "a123e1c152082988983eb5e82467be0ec647dd4ef84669890fe0a885f0eeb9c8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a Feature Calibration and Separation method for NECIL.",
+    "research_problem": "Feature Calibration and Separation",
+    "research_question": "Feature Calibration and Separation",
+    "motivation": "to address two critical issues",
+    "conclusion": "We propose a Feature Calibration and Separation method for NECIL",
+    "research_gap": "preserved prototypes of old classes",
+    "key_insight": "Feature Calibration and Separation",
+    "contributions": "Feature Calibration and Separation",
+    "methodology": "Feature Calibration and Separation"
+  }
+}
