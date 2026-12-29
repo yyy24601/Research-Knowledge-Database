@@ -3,7 +3,7 @@
   "doi": "10.1145/3701716.3715589",
   "title": "PCL: Prompt-based Continual Learning for User Modeling in Recommender Systems",
   "year": 2025,
-  "venue": "arXiv",
+  "venue": "Companion Proceedings of the ACM on Web Conference",
   "ccf": null,
   "icore": null,
   "topics": [
@@ -14,7 +14,7 @@
     "parameter-efficient"
   ],
   "paper_id": "e5b14cbcea73acf562bc814c",
-  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_catalog_revision": "5e90cd8e5a83f459ef3a995eaa0865c902b56428",
   "source_url": "https://arxiv.org/abs/2502.19628v1",
   "locator": "Abstract",
   "scope": "abstract",
