@@ -1,17 +1,17 @@
 {
   "arxiv_id": "2104.02206",
-  "doi": null,
+  "doi": "10.1109/tnnls.2023.3344085",
   "title": "Tuned Compositional Feature Replays for Efficient Stream Learning",
-  "year": 2021,
-  "venue": "arXiv",
-  "ccf": null,
+  "year": 2025,
+  "venue": "TNNLS",
+  "ccf": "B",
   "icore": null,
   "topics": [
     "CLRD",
     "replay"
   ],
-  "paper_id": "416de218bac47bc2b97abb93",
-  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "paper_id": "5dd9eabc30f097bbbca93d04",
+  "source_catalog_revision": "5e90cd8e5a83f459ef3a995eaa0865c902b56428",
   "source_url": "https://arxiv.org/abs/2104.02206v8",
   "locator": "Abstract",
   "scope": "abstract",

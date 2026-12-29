@@ -1,17 +1,17 @@
 {
   "arxiv_id": "2001.09822",
-  "doi": null,
+  "doi": "10.1016/j.neunet.2019.09.011",
   "title": "Uncertainty-based Modulation for Lifelong Learning",
-  "year": 2020,
-  "venue": "arXiv",
-  "ccf": null,
+  "year": 2019,
+  "venue": "Neural Networks",
+  "ccf": "B",
   "icore": null,
   "topics": [
     "CLRD",
     "uncertainty"
   ],
-  "paper_id": "34b79d6e9b48992310b5d39c",
-  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "paper_id": "59695e3e81c07c41553f3806",
+  "source_catalog_revision": "5e90cd8e5a83f459ef3a995eaa0865c902b56428",
   "source_url": "https://arxiv.org/abs/2001.09822v1",
   "locator": "Abstract",
   "scope": "abstract",

@@ -1,16 +1,16 @@
 {
   "arxiv_id": "1905.10708",
-  "doi": null,
+  "doi": "10.1109/ijcnn.2019.8851907",
   "title": "Underwater Fish Detection with Weak Multi-Domain Supervision",
   "year": 2019,
-  "venue": "arXiv",
-  "ccf": null,
-  "icore": null,
+  "venue": "IJCNN",
+  "ccf": "C",
+  "icore": "B",
   "topics": [
     "CLRD"
   ],
-  "paper_id": "40af54a425340f86c1610c19",
-  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "paper_id": "3a8f48bbf0dda76320354c61",
+  "source_catalog_revision": "5e90cd8e5a83f459ef3a995eaa0865c902b56428",
   "source_url": "https://arxiv.org/abs/1905.10708v2",
   "locator": "Abstract",
   "scope": "abstract",
