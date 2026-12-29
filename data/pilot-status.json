@@ -19,7 +19,6 @@
     "semantic_scholar_requests": 1,
     "semantic_scholar_http_429": 1,
     "crossref_requests": 20,
-    "crossref_http_404": 6,
     "returned": 0
   },
   "provider_state": {
@@ -29,13 +28,13 @@
       "last_result": "ok"
     },
     "semantic_scholar": {
-      "failures": 1,
-      "next_allowed": 1798538425.6686044,
+      "failures": 2,
+      "next_allowed": 1798539072.0692854,
       "last_result": "429"
     },
     "crossref": {
       "failures": 0,
-      "next_allowed": 1798538169.3742325,
+      "next_allowed": 1798538516.1549535,
       "last_result": "ok"
     },
     "openalex": {
@@ -44,5 +43,5 @@
       "last_result": "ok"
     }
   },
-  "elapsed_seconds": 42.0
+  "elapsed_seconds": 42.3
 }
