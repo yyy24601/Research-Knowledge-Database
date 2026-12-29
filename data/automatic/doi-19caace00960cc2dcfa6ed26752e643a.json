@@ -1,0 +1,39 @@
+{
+  "arxiv_id": null,
+  "doi": "10.22541/essoar.15015032/v1",
+  "title": "Geo-Nexus: Multimodal Domain-Adaptive Pretraining and Few-Shot Satellite Change Detection in Maharashtra",
+  "year": 2026,
+  "venue": "ESS Open Archive",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "6d633879f48c91825926edfe",
+  "source_catalog_revision": "5e90cd8e5a83f459ef3a995eaa0865c902b56428",
+  "source_url": "https://doi.org/10.22541/essoar.15015032/v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.22541/essoar.15015032/v1",
+  "source_provider": "crossref",
+  "source_identifier": "10.22541/essoar.15015032/v1",
+  "source_sha256": "a7bfb1b3af33d410a9168a68f0f00abdb08a909db10093b41156186219963a50",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Multi-sensor method for identifying binary changes in satellite images from space.",
+    "research_problem": "Multi-sensor method for identifying binary changes",
+    "research_question": "A multi-sensor method for identifying binary changes",
+    "motivation": "A multi-sensor method for identifying binary changes",
+    "novelty": "A multi-sensor method for identifying binary changes",
+    "conclusion": "We describe a multi-sensor method for identifying binary changes in satellite images",
+    "key_insight": "A multi-sensor method for identifying binary changes",
+    "contributions": "Multi-sensor method for identifying binary changes",
+    "methodology": "Multi-sensor method for identifying binary changes",
+    "key_findings": "Multi-sensor method for identifying binary changes"
+  }
+}

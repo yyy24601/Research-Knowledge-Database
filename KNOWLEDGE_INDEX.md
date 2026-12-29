@@ -2,7 +2,7 @@
 
 Machine candidates are not reviewed. Missing fields are unknown.
 
-Distinct cards: 15779; focus-topic candidates: 10816; intersection candidates: 653; minimum screening fields: 1699.
+Distinct cards: 15785; focus-topic candidates: 10822; intersection candidates: 653; minimum screening fields: 1700.
 
 [Detailed progress and field coverage](data/progress.json)
 
@@ -14999,6 +14999,7 @@ Distinct cards: 15779; focus-topic candidates: 10816; intersection candidates: 6
 | SIMB: Self-Improving Cross-Modal Distillation via a Mixture-of-Bridges without Forgetting | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2612.02025v1) |
 | ImCDN: Distributed Lifelong Learning for Cooperative 360 Video Content Delivery Networks | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2612.02135v1) |
 | Efficient Algorithms for Lifelong Representation Learning in Linear Bandits Beyond Task Diversity | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/2612.02637v1) |
+| TePIC: Text-Driven Prototypes for Image Classification | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2612.02791v1) |
 | AOG-Net: Adaptive Ocean Graph Learning and Bidirectional Mamba Network for Sea Surface Temperature Forecasting | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/2612.02988v1) |
 | SplatSlopes: A Real2Sim2Real RGB-D Test-Time Training Framework for Humanoid Locomotion on Challenging Terrain | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2612.03074v1) |
 | Mixing Expertise with Confidence: A Mixture of Experts Framework for Robust Multi-Modal Continual Learning | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2612.03084v1) |
@@ -15170,7 +15171,11 @@ Distinct cards: 15779; focus-topic candidates: 10816; intersection candidates: 6
 | Clarus: Semantically Grounded Targets for Masked Image Modeling | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2612.39192v1) |
 | Dynamical Indicators of Node Importance for Network Avalanches and Their Relation to Centrality Measures | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2612.39356v1) |
 | Design of microstructure families with targeted homogenized properties from few-shot low-rank adaptation of pretrained foundation models | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://arxiv.org/abs/2612.39738v1) |
+| Dissecting PEFT-Based Continual Learning: From Expert Training to Inference | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2612.42732v1) |
+| Few-Shot Backdoors in Radiology Report Generation | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2612.43089v1) |
 | PTPC: Prototype-Based Test-Time Prediction Calibration for Few-Shot Object Detection | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/2612.43173v1) |
+| Noise-Robust N-way K-shot Acoustic Event Classification with Multi-Condition Support Set and Shot Repetition | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2612.44666v1) |
+| Fuzzy Prototype Network for Unsupervised Discovery of Compact Prototypes for Minimal-Supervision Classification | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://arxiv.org/abs/2612.45161v1) |
 | MBT: A Memory-Based Part of Speech Tagger-Generator | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://arxiv.org/abs/cmp-lg/9607012v1) |
 | Storage Capacity of the Tilinglike Learning Algorithm | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/cond-mat/0008162v1) |
 | openDaVE - a data visualisation and transformation framework | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/cond-mat/0210429v1) |
@@ -15230,6 +15235,7 @@ Distinct cards: 15779; focus-topic candidates: 10816; intersection candidates: 6
 | Self-refreshing memory in artificial neural networks: learning temporal sequences without catastrophic forgetting | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://openalex.org/W2169969772) |
 | Hijack Vertical Federated Learning Models as One Party | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://www.semanticscholar.org/paper/52050fc14b3c3257690b3d1ee1284c91068c6d24) |
 | A Lightweight Meta-Learning and Machine Unlearning Framework for Bias Mitigation and Task Adaptation in Optical Character Recognition | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://doi.org/10.1145/3872838) |
+| Geo-Nexus: Multimodal Domain-Adaptive Pretraining and Few-Shot Satellite Change Detection in Maharashtra | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://doi.org/10.22541/essoar.15015032/v1) |
 | Tracheoinnominate fistula in patients with bovine arches: An under-reported risk factor for a catastrophic complication | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://www.semanticscholar.org/paper/a47512effa2d7986919ceefbb2744c18b45776b2) |
 | A fuzzy-enhanced broad learning framework with minority-class ensemble for ECG arrhythmia classification | abstract | machine_candidate_unreviewed | 11 | [Abstract](https://doi.org/10.1088/2057-1976/aeb67b) |
 | CHEEM: Continual Learning by Reuse, New, Adapt and Skip – A Hierarchical Exploration-Exploitation Approach | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://openalex.org/W4327668027) |

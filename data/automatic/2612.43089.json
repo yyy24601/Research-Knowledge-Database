@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2612.43089",
+  "doi": null,
+  "title": "Few-Shot Backdoors in Radiology Report Generation",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "b0452e5ced5eeaad3ecf6cef",
+  "source_catalog_revision": "5e90cd8e5a83f459ef3a995eaa0865c902b56428",
+  "source_url": "https://arxiv.org/abs/2612.43089v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.43089v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.43089",
+  "source_sha256": "40afb47441a26c424dd11878600987a2a26b425e7aecd38b3f8a009990b85809",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to test whether one can change the findings of a generated report"
+  }
+}

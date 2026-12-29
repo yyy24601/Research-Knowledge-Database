@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2612.42732",
+  "doi": null,
+  "title": "Dissecting PEFT-Based Continual Learning: From Expert Training to Inference",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "continual-learning",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "9679f05186548a63788b5f5c",
+  "source_catalog_revision": "5e90cd8e5a83f459ef3a995eaa0865c902b56428",
+  "source_url": "https://arxiv.org/abs/2612.42732v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.42732v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.42732",
+  "source_sha256": "a0466aa4f802cbef1ff30453e9f98b1c0dae8c997d035963fde3215052a9942e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "We investigate the problem of how experts are trained and how they are used to make predictions",
+    "motivation": "to evaluate the effectiveness of an inference rule",
+    "research_gap": "We investigate the difference in how experts are trained and how they are used to make predictions.",
+    "key_insight": "A common approach to class-incremental learning"
+  }
+}

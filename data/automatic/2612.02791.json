@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2612.02791",
+  "doi": null,
+  "title": "TePIC: Text-Driven Prototypes for Image Classification",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "prototype-learning",
+    "reinforcement-learning"
+  ],
+  "paper_id": "6e49ee25f37e912fdba21ccf",
+  "source_catalog_revision": "5e90cd8e5a83f459ef3a995eaa0865c902b56428",
+  "source_url": "https://arxiv.org/abs/2612.02791v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.02791v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.02791",
+  "source_sha256": "8f5106ba9cd8f013298cbf2e774207247de7b1c35101df74b88788ef4b1d68c6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "TePIC provides more informative explanations",
+    "conclusion": "TePIC provides more informative explanations",
+    "contributions": "TePIC provides more informative explanations",
+    "key_findings": "TePIC provides more informative explanations"
+  }
+}

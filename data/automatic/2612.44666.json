@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2612.44666",
+  "doi": null,
+  "title": "Noise-Robust N-way K-shot Acoustic Event Classification with Multi-Condition Support Set and Shot Repetition",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "f015c3973f54eb2da4f32677",
+  "source_catalog_revision": "5e90cd8e5a83f459ef3a995eaa0865c902b56428",
+  "source_url": "https://arxiv.org/abs/2612.44666v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.44666v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.44666",
+  "source_sha256": "cb8999bbd572326020eb293f1f5f9e5236cb05581616afc9da04d38c3ad96276",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Acoustic event classification under realistic background noise conditions"
+  }
+}
