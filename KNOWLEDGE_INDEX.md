@@ -2,7 +2,7 @@
 
 Machine candidates are not reviewed. Missing fields are unknown.
 
-Distinct cards: 15775; focus-topic candidates: 10812; intersection candidates: 652; minimum screening fields: 1698.
+Distinct cards: 15776; focus-topic candidates: 10813; intersection candidates: 652; minimum screening fields: 1698.
 
 [Detailed progress and field coverage](data/progress.json)
 
@@ -15521,7 +15521,7 @@ Distinct cards: 15775; focus-topic candidates: 10812; intersection candidates: 6
 | Hybrid epistemic uncertainty modeling for open-world gas turbine fault diagnosis based on sine-focal evidential deep learning and scalable prototype learning | abstract | machine_candidate_unreviewed | 11 | [Abstract](https://doi.org/10.1088/1361-6501/aecd11) |
 | Personalized Federated Class-Incremental Learning through Critical Parameter Transfer | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://www.semanticscholar.org/paper/2308f6f0152a5f280ca285748d529701dbb00f3e) |
 | Machine learning-based compensation of cross-sensitivity in eddy-current sensors for positioning systems in Raman spectroscopy | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://openalex.org/W7254203256) |
-| A Clustering-based Sample Selection Method for Improving Replay Buffer Quality in Continual Self-Supervised Learning | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://openalex.org/W4416252185) |
+| A Clustering-based Sample Selection Method for Improving Replay Buffer Quality in Continual Self-Supervised Learning | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://www.semanticscholar.org/paper/83c79806ef2002c59d3f0bcb69111621f8725e57) |
 | One size does not fit all: income-sensitive thresholds for catastrophic health expenditure | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://doi.org/10.1093/heapol/czag013) |
 | Overcoming Catastrophic Forgetting in Dynamic Traffic Forecasting via Subgraph Continual Spatiotemporal Learning | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://www.semanticscholar.org/paper/44de6eee4b3517b3c555508a5190eb42f94df08b) |
 | Evaluating Differential Privacy in Federated Continual Learning: A Catastrophic Forgetting-Performance Tradeoff Analysis | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://www.semanticscholar.org/paper/eb16d4fd24ace656a898173574860e409e89398a) |
@@ -15666,6 +15666,7 @@ Distinct cards: 15775; focus-topic candidates: 10812; intersection candidates: 6
 | Rehearsal-based continual learning for robust ovarian cancer subtype classification under catastrophic forgetting | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://doi.org/10.1186/s44147-026-00995-8) |
 | APLICAÇÃO DE META-APRENDIZADO EM INTELIGÊNCIA ARTIFICIAL PARA A OTIMIZAÇÃO DO PROCESSO DE DESCOBERTA DE FÁRMACOS | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://doi.org/10.56083/rcv6n12-137) |
 | When Does Prototype Calibration Help Task-Conditioned Few-Shot Point Cloud Classification? | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://doi.org/10.3390/app162311840) |
+| Continual test-time adaptation for object detection with adaptive monitoring and randomized restoration | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://www.semanticscholar.org/paper/e4fdfc95c2ca47c3a94ca54bb89c46dd39c09cc8) |
 | Keypoint-Aware Generative Adversarial Network for Human Parsing and Anomaly Detection | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://doi.org/10.21872/annual2026_15180) |
 | Maestro: Learning-Based Reuse of Activated Experts to Mitigate Long-Tail Latency under Heavy MoE Workloads in Cloud | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://doi.org/10.1145/3862593) |
 | Application of few-shot learning in intelligent precision diagnosis of tumour imaging: A scoping review. | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://www.semanticscholar.org/paper/569d73711bdfebc0274708705806937b972fb4bf) |
