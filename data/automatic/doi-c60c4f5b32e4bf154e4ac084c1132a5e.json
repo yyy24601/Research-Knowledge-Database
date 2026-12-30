@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/wacv57701.2024.00236",
+  "title": "Evolve: Enhancing Unsupervised Continual Learning with Multiple Experts",
+  "year": 2024,
+  "venue": "WACV",
+  "ccf": null,
+  "icore": "A",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "modular"
+  ],
+  "paper_id": "44da1263da80508a7b417b10",
+  "source_catalog_revision": "5e90cd8e5a83f459ef3a995eaa0865c902b56428",
+  "source_url": "https://www.semanticscholar.org/paper/e7822ed7018c79732e63b063139abdd1be4b9e2f",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/e7822ed7018c79732e63b063139abdd1be4b9e2f",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "e7822ed7018c79732e63b063139abdd1be4b9e2f",
+  "source_sha256": "1da58af442d61a7820386a2915cc186d06e10519bc2bda334f0bc6a4b08d5de9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an innovative framework for unsupervised continual learning on local clients.",
+    "motivation": "to empirically investigate existing self-supervised continual learning methods",
+    "key_findings": "We first empirically investigate existing self-supervised continual learning methods"
+  }
+}

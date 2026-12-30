@@ -2,7 +2,7 @@
 
 Machine candidates are not reviewed. Missing fields are unknown.
 
-Distinct cards: 15804; focus-topic candidates: 10841; intersection candidates: 656; minimum screening fields: 1707.
+Distinct cards: 15806; focus-topic candidates: 10843; intersection candidates: 656; minimum screening fields: 1708.
 
 [Detailed progress and field coverage](data/progress.json)
 
@@ -15332,6 +15332,7 @@ Distinct cards: 15804; focus-topic candidates: 10841; intersection candidates: 6
 | FEW-Shot Continual Learning with Weight Alignment and Positive Enhancement for Bioacoustic Event Detection | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://openalex.org/W4372266808) |
 | Disentangled Prototype-Guided Dynamic Memory Replay for Continual Learning in Acoustic Signal Classification | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://www.semanticscholar.org/paper/2e284ff39439d25451f61647660763aedcbb56c4) |
 | ESP Fault Diagnosis: Multi-Paradigm AI Benchmark on ESPset | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://openalex.org/W7252270844) |
+| Forgetting to Remember: A Scalable Incremental Learning Framework for Cross-Task Blind Image Quality Assessment | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://www.semanticscholar.org/paper/0203d109ff68d50ca1eda393cb9d367bcbd1e2b8) |
 | Few-Shot Class-Incremental Learning via Relation Knowledge Distillation | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://doi.org/10.1609/aaai.v35i2.16213) |
 | Catastrophic health expenditure for acute heart failure hospitalisation in sub-Saharan Africa | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://doi.org/10.1093/ejhf/xuag193.873) |
 | Household catastrophic health expenditure associated with HIV and Hypertension: a cross-sectional survey of patients attending public and private not-for-profit clinics in two districts in Uganda | abstract | machine_candidate_unreviewed | 11 | [Abstract](https://doi.org/10.1093/heapol/czag137) |
@@ -15665,6 +15666,7 @@ Distinct cards: 15804; focus-topic candidates: 10841; intersection candidates: 6
 | Domain Expansion for End-to-End Speech Recognition: Applications for Accent/Dialect Speech | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://www.semanticscholar.org/paper/2f97707a942d6ed5c43e2d977dc203bfdace4209) |
 | Privacy preserving synthetic respiratory sounds for class incremental learning | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://www.semanticscholar.org/paper/4ca937f0418788f2f73550790c23cf1b2faacdf5) |
 | DyGRAIN: An Incremental Learning Framework for Dynamic Graphs | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://doi.org/10.24963/ijcai.2022/438) |
+| Evolve: Enhancing Unsupervised Continual Learning with Multiple Experts | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://www.semanticscholar.org/paper/e7822ed7018c79732e63b063139abdd1be4b9e2f) |
 | CLRL-Tuning: A Novel Continual Learning Approach for Automatic Speech Recognition | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://www.semanticscholar.org/paper/b6e2b95f5026a079a22d663592376aa9b8d4ab71) |
 | FCLA-DT: Federated Continual Learning with Authentication for Distributed Digital Twin-Based Industrial IoT | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://openalex.org/W4406011829) |
 | Few-shot Class-incremental Audio Classification Using Stochastic Classifier | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://www.semanticscholar.org/paper/15f681e41ec1ea6857b678f875dbcbf2b5a37698) |

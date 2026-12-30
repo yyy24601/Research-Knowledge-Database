@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tmm.2023.3242143",
+  "title": "Forgetting to Remember: A Scalable Incremental Learning Framework for Cross-Task Blind Image Quality Assessment",
+  "year": 2023,
+  "venue": "IEEE Transactions on Multimedia",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "6af776c0ba7f2edee90b4255",
+  "source_catalog_revision": "5e90cd8e5a83f459ef3a995eaa0865c902b56428",
+  "source_url": "https://www.semanticscholar.org/paper/0203d109ff68d50ca1eda393cb9d367bcbd1e2b8",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/0203d109ff68d50ca1eda393cb9d367bcbd1e2b8",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "0203d109ff68d50ca1eda393cb9d367bcbd1e2b8",
+  "source_sha256": "7ad121eb72d976197ad1b1a67a6bec19d22c385cb7d7fd47bb8d4bb42a63543f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A scalable incremental learning framework for blind image quality assessment",
+    "research_question": "A scalable incremental learning framework",
+    "motivation": "A scalable incremental learning framework",
+    "research_gap": "A scalable incremental learning framework",
+    "key_insight": "A scalable incremental learning framework",
+    "contributions": "A scalable incremental learning framework",
+    "methodology": "A scalable incremental learning framework"
+  }
+}
