@@ -3,7 +3,7 @@
   "doi": null,
   "title": "Adaptive Distillation via Online Drift Projection for Exemplar-Free Class-Incremental Learning",
   "year": 2026,
-  "venue": null,
+  "venue": "arXiv",
   "ccf": null,
   "icore": null,
   "topics": [
@@ -14,7 +14,7 @@
     "prototype-learning"
   ],
   "paper_id": "8bb6aaf1b4170d2377905ce9",
-  "source_catalog_revision": "8f298e89cebce9a88bb36ea4efea76add513ffbe",
+  "source_catalog_revision": "5e90cd8e5a83f459ef3a995eaa0865c902b56428",
   "source_url": "https://arxiv.org/abs/2612.33767v1",
   "locator": "Abstract",
   "scope": "abstract",
