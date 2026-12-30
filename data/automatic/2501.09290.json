@@ -1,16 +1,17 @@
 {
   "arxiv_id": "2501.09290",
-  "doi": null,
+  "doi": "10.22260/isarc2025/0032",
   "title": "Interoceptive Robots for Convergent Shared Control in Collaborative Construction Work",
   "year": 2025,
-  "venue": "arXiv",
+  "venue": null,
   "ccf": null,
   "icore": null,
   "topics": [
-    "CLRD"
+    "RRL",
+    "few-shot-learning"
   ],
-  "paper_id": "7a29f94cd6e97fcf69cfc918",
-  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "paper_id": "f5643e8dd4cab59917645fb5",
+  "source_catalog_revision": "019590da990ee73cad8282e197b17b104be8ae58",
   "source_url": "https://arxiv.org/abs/2501.09290v1",
   "locator": "Abstract",
   "scope": "abstract",

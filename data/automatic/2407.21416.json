@@ -1,17 +1,17 @@
 {
   "arxiv_id": "2407.21416",
-  "doi": null,
+  "doi": "10.1109/lra.2025.3539093",
   "title": "VIPeR: Visual Incremental Place Recognition with Adaptive Mining and Continual Learning",
-  "year": 2024,
-  "venue": "arXiv",
+  "year": 2025,
+  "venue": "IEEE Robotics and Automation Letters",
   "ccf": null,
   "icore": null,
   "topics": [
     "CLRD",
     "continual-learning"
   ],
-  "paper_id": "c5c078fb22b26ef03bb4dfef",
-  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "paper_id": "380d21d558f75cf52eec0b89",
+  "source_catalog_revision": "019590da990ee73cad8282e197b17b104be8ae58",
   "source_url": "https://arxiv.org/abs/2407.21416v3",
   "locator": "Abstract",
   "scope": "abstract",

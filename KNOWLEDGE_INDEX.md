@@ -6817,7 +6817,7 @@ Distinct cards: 15822; focus-topic candidates: 10859; intersection candidates: 6
 | Modular Prompt Learning Improves Vision-Language Models | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2502.14125v1) |
 | PitVQA++: Vector Matrix-Low-Rank Adaptation for Open-Ended Visual Question Answering in Pituitary Surgery | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2502.14149v1) |
 | Accurate Forgetting for Heterogeneous Federated Continual Learning | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/2502.14205v1) |
-| Asymmetric Co-Training for Source-Free Few-Shot Domain Adaptation | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2502.14214v1) |
+| Asymmetric Co-Training for Source-Free Few-Shot Domain Adaptation | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2502.14214v2) |
 | μRL: Discovering Transient Execution Vulnerabilities Using Reinforcement Learning | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2502.14307v1) |
 | A Similarity Paradigm Through Textual Regularization Without Forgetting | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2502.14376v2) |
 | PROTOCALC, A W-band polarized calibrator for CMB Telescopes: application to Simons Observatory and CLASS | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2502.14473v2) |
@@ -9120,7 +9120,7 @@ Distinct cards: 15822; focus-topic candidates: 10859; intersection candidates: 6
 | More than A Point: Capturing Uncertainty with Adaptive Affordance Heatmaps for Spatial Grounding in Robotic Tasks | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://www.semanticscholar.org/paper/bec688797441fa64d4f0717b0f952fdf8bbcb9da) |
 | In-Context Learning Is Provably Bayesian Inference: A Generalization Theory for Meta-Learning | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://arxiv.org/abs/2510.10981v3) |
 | Connecting Giants: Synergistic Knowledge Transfer of Large Multimodal Models for Few-Shot Learning | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2510.11115v1) |
-| $How^{2}$: How to learn from procedural How-to questions | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2510.11144v2) |
+| $How^{2}$: How to learn from procedural How-to questions | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2510.11144v3) |
 | Class Prototypes based Contrastive Learning for Classifying Multi-Label and Fine-Grained Educational Videos | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2510.11204v1) |
 | FOSSIL: Harnessing Feedback on Suboptimal Samples for Data-Efficient Generalisation with Imitation Learning for Embodied Vision-and-Language Tasks | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/2510.11307v1) |
 | GenCNER: A Generative Framework for Continual Named Entity Recognition | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://arxiv.org/abs/2510.11444v1) |

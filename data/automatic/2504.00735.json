@@ -1,16 +1,16 @@
 {
   "arxiv_id": "2504.00735",
-  "doi": null,
+  "doi": "10.1002/bit.70077",
   "title": "Reinforcement learning for robust dynamic metabolic control",
   "year": 2025,
-  "venue": "arXiv",
+  "venue": "Biotechnology and Bioengineering",
   "ccf": null,
   "icore": null,
   "topics": [
     "CLRD"
   ],
-  "paper_id": "3c8714dd7aec658e3159d12d",
-  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "paper_id": "f4169bec2c43e7e8ea48dbee",
+  "source_catalog_revision": "019590da990ee73cad8282e197b17b104be8ae58",
   "source_url": "https://arxiv.org/abs/2504.00735v4",
   "locator": "Abstract",
   "scope": "abstract",
