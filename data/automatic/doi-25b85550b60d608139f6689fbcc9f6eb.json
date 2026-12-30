@@ -1,0 +1,39 @@
+{
+  "arxiv_id": null,
+  "doi": "10.3390/electronics0004749374",
+  "title": "FedDKP: Dual-Path Knowledge Decoupling with Prototype Calibration for Personalized Federated Learning",
+  "year": 2026,
+  "venue": "Electronics",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "federated-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "56b658e845ae5cc7615e4e4e",
+  "source_catalog_revision": "019590da990ee73cad8282e197b17b104be8ae58",
+  "source_url": "https://doi.org/10.3390/electronics0004749374",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.3390/electronics0004749374",
+  "source_provider": "crossref",
+  "source_identifier": "10.3390/electronics0004749374",
+  "source_sha256": "d3e51405719ffee639b1d1644a2d8963fd5855bca987f730cf535c3c66a6ee00",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Federated Dual-Path Knowledge Decoupling with Prototype Calibration (FedDKP) to learn shared and personalized representations through separate paths, and further add a decoupling loss",
+    "research_problem": "Federated Dual-Path Knowledge Decoupling with Prototype Calibration",
+    "research_question": "We propose Federated Dual-Path Knowledge Decoupling with Prototype Calibration (FedDKP)",
+    "motivation": "A novel parameter-decoupling method for Personalized Federated Learning",
+    "novelty": "A novel parameter-decoupling method for Personalized Federated Learning",
+    "conclusion": "We propose Federated Dual-Path Knowledge Decoupling with Prototype Calibration (FedDKP)",
+    "key_insight": "Federated Dual-Path Knowledge Decoupling with Prototype Calibration",
+    "contributions": "Federated Dual-Path Knowledge Decoupling with Prototype Calibration",
+    "methodology": "Federated Dual-Path Knowledge Decoupling with Prototype Calibration",
+    "key_findings": "We propose Federated Dual-Path Knowledge Decoupling with Prototype Calibration (FedDKP)"
+  }
+}

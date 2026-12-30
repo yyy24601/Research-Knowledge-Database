@@ -1,0 +1,36 @@
+{
+  "arxiv_id": null,
+  "doi": "10.58346/jowua.2026.i4.230",
+  "title": "Agentic Proactive Adaptive Task Offloading in Heterogeneous IoT-Edge-Fog Network Using Continual Learning",
+  "year": 2026,
+  "venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "continual-learning",
+    "reinforcement-learning"
+  ],
+  "paper_id": "9ae3c61a6ed388f535eba6eb",
+  "source_catalog_revision": "019590da990ee73cad8282e197b17b104be8ae58",
+  "source_url": "https://www.semanticscholar.org/paper/547946891eeddd70b7c405546440fdd1b7d29ae8",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/547946891eeddd70b7c405546440fdd1b7d29ae8",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "547946891eeddd70b7c405546440fdd1b7d29ae8",
+  "source_sha256": "59bde8f03e065a20feaccdcd37a69e97f1f5207e8a212c9059baaaf08770e875",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Adaptive task offloading in heterogeneous IoT–edge–fog networks",
+    "research_question": "A novel adaptive offloading framework",
+    "motivation": "A novel adaptive offloading framework",
+    "research_gap": "A novel adaptive offloading framework",
+    "key_insight": "Proactive, Adaptive, Drift-Resilient, and Explainable",
+    "contributions": "Proactive, Adaptive, Drift-Resilient, and Explainable",
+    "key_findings": "Proactive, Adaptive, Drift-Resilient, and Explainable"
+  }
+}

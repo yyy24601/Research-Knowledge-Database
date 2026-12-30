@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.58346/jowua.2026.i4.292",
+  "title": "A Predictive Uncertainty-Guided Continual Learning for Anticipatory Concept Drift Adaptation Under Extreme Verification Latency",
+  "year": 2026,
+  "venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "continual-learning",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "17672aa89a3519b201fd09be",
+  "source_catalog_revision": "019590da990ee73cad8282e197b17b104be8ae58",
+  "source_url": "https://www.semanticscholar.org/paper/e1500ee9eb1dab940484b041e7d72735397817bf",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/e1500ee9eb1dab940484b041e7d72735397817bf",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "e1500ee9eb1dab940484b041e7d72735397817bf",
+  "source_sha256": "08f5ff8cfb67fca6e382e20d4fb2caeb2ca1b515da9ed72eed9ac0e13aae70eb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel Predictive Uncertainty-Guided Continual Learning framework for concept drift adaptation in nonstationary streaming environments.",
+    "motivation": "to improve the performance of concept drift adaptation in nonstationary streaming environments",
+    "key_insight": "Predictive Uncertainty-Guided Continual Learning framework",
+    "contributions": "Predictive Uncertainty-Guided Continual Learning framework"
+  }
+}

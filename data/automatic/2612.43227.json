@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2612.43227",
+  "doi": null,
+  "title": "CHCL: A Cross-Modal Framework for Continual Learning Across Heterogeneous Tasks",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "continual-learning",
+    "expert-routing"
+  ],
+  "paper_id": "5d49a9f91873bdcc574eb648",
+  "source_catalog_revision": "019590da990ee73cad8282e197b17b104be8ae58",
+  "source_url": "https://arxiv.org/abs/2612.43227v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.43227v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.43227",
+  "source_sha256": "4c2a161311ccf8bb71c83dfe230df545c3a3df2b5d37f744789b188b4c999d3c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a mixture-of-experts framework for continuous learning under changing modalities and prediction interfaces.",
+    "novelty": "A mixture-of-experts framework for continuous learning under changing modalities and prediction interfaces",
+    "key_findings": "We propose a mixture-of-experts framework for continuous learning under changing modalities and prediction interfaces."
+  }
+}

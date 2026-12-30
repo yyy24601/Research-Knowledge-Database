@@ -1,17 +1,17 @@
 {
   "arxiv_id": "2403.03576",
-  "doi": null,
+  "doi": "10.1109/ijcnn60899.2024.10649991",
   "title": "Unsupervised Incremental Learning with Dual Concept Drift Detection for Identifying Anomalous Sequences",
   "year": 2024,
-  "venue": "arXiv",
-  "ccf": null,
-  "icore": null,
+  "venue": "IJCNN",
+  "ccf": "C",
+  "icore": "B",
   "topics": [
     "CLRD",
     "continual-learning"
   ],
-  "paper_id": "f02dd5052ce74c862cfbf790",
-  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "paper_id": "672c05beedb078102fd4079d",
+  "source_catalog_revision": "019590da990ee73cad8282e197b17b104be8ae58",
   "source_url": "https://arxiv.org/abs/2403.03576v3",
   "locator": "Abstract",
   "scope": "abstract",
