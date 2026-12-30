@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.24930/1681-9004-2025-25-6-1404-1415",
+  "title": "Integration of Sentinel radar and optical data for monitoring and analysis of floods on the example of the catastrophic floods of 2019 in Tulun",
+  "year": 2025,
+  "venue": "LITHOSPHERE (Russia)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e93a430897e4468d8a70ba2e",
+  "source_catalog_revision": "019590da990ee73cad8282e197b17b104be8ae58",
+  "source_url": "https://doi.org/10.24930/1681-9004-2025-25-6-1404-1415",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.24930/1681-9004-2025-25-6-1404-1415",
+  "source_provider": "crossref",
+  "source_identifier": "10.24930/1681-9004-2025-25-6-1404-1415",
+  "source_sha256": "e29ed4037bfa10b53c1a59821711f74c81e2bd9a1978046e74885cb2229ff41f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Integrated data integration for flood monitoring",
+    "conclusion": "Integrated data integration significantly improved monitoring accuracy",
+    "methodology": "Integrated data from Sentinel-1 and Sentinel-2 satellites",
+    "key_findings": "Integrated data integration significantly improved monitoring accuracy"
+  }
+}

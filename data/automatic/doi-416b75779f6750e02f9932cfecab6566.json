@@ -1,0 +1,34 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1364/ao.581845",
+  "title": "Suppressing catastrophic forgetting in deep-learning-based imaging through scattering media.",
+  "year": 2025,
+  "venue": "Applied Optics",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "6b82e25f3ee46701afbf8f68",
+  "source_catalog_revision": "019590da990ee73cad8282e197b17b104be8ae58",
+  "source_url": "https://www.semanticscholar.org/paper/eb365f358ec228435f90e62f780823fae34afead",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/eb365f358ec228435f90e62f780823fae34afead",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "eb365f358ec228435f90e62f780823fae34afead",
+  "source_sha256": "807a86b0c64738192841a927150b663b0adac2ab622002d10845b7a9dca2f6f2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a method to overcome catastrophic forgetting in deep-learning-based scattering imaging.",
+    "research_problem": "A method to suppress catastrophic forgetting in deep-learning-based scattering imaging",
+    "motivation": "To improve the accuracy of deep-learning-based scattering imaging",
+    "novelty": "A method to suppress catastrophic forgetting in deep-learning-based scattering imaging",
+    "research_gap": "A method to suppress catastrophic forgetting in deep-learning-based scattering imaging",
+    "key_insight": "A method to suppress catastrophic forgetting in deep-learning-based scattering imaging",
+    "methodology": "A method to suppress catastrophic forgetting in deep-learning-based scattering imaging"
+  }
+}

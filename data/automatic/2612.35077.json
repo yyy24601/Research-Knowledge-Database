@@ -3,7 +3,7 @@
   "doi": null,
   "title": "CPTFNet: Category-Prototype Guided Attention and Task-Feedback Correction Network for HSI-LiDAR Classification",
   "year": 2026,
-  "venue": null,
+  "venue": "arXiv",
   "ccf": null,
   "icore": null,
   "topics": [
@@ -11,7 +11,7 @@
     "prototype-learning"
   ],
   "paper_id": "23d8ccc603d139d6614d24a8",
-  "source_catalog_revision": "8f298e89cebce9a88bb36ea4efea76add513ffbe",
+  "source_catalog_revision": "019590da990ee73cad8282e197b17b104be8ae58",
   "source_url": "https://arxiv.org/abs/2612.35077v1",
   "locator": "Abstract",
   "scope": "abstract",

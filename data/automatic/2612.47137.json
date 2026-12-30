@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2612.47137",
+  "doi": "10.1109/tsusc.2026.3767491",
+  "title": "uFedProto: Unsupervised Prototype Based Federated Learning for Non-IID Load Forecasting",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "federated-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "e6d7376f0d581c39c8df3378",
+  "source_catalog_revision": "019590da990ee73cad8282e197b17b104be8ae58",
+  "source_url": "https://arxiv.org/abs/2612.47137v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.47137v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.47137",
+  "source_sha256": "83d9ab0782adf1d85e8588b9ae9aa51bb2ef4a79b815776b37886fd6896562b0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "federated supervised energy load forecasting",
+    "methodology": "federated supervised energy load forecasting"
+  }
+}

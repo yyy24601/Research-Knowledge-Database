@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1038/s41598-025-31685-9",
+  "title": "Mitigating catastrophic forgetting in lifelong learning: a hybrid architecture integrating neural ordinary differential equations with memory-augmented transformers",
+  "year": 2025,
+  "venue": "Scientific Reports",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "62eec60e2da916c13d524235",
+  "source_catalog_revision": "019590da990ee73cad8282e197b17b104be8ae58",
+  "source_url": "https://www.semanticscholar.org/paper/6a705e4fa94004967ae90924b4cc9b3d461741e8",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/6a705e4fa94004967ae90924b4cc9b3d461741e8",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "6a705e4fa94004967ae90924b4cc9b3d461741e8",
+  "source_sha256": "457b09218dee5c4557561cffcd924d793882296e4f9071255903822e132718e6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A systematic integration of neural ordinary differential equations with memory-augmented transformers to address catastrophic forgetting.",
+    "research_problem": "Catastrophic forgetting remains a critical challenge in lifelong learning",
+    "research_question": "A systematic integration of neural ordinary differential equations with memory-augmented transformers",
+    "motivation": "to address catastrophic forgetting",
+    "novelty": "A systematic integration of neural ordinary differential equations with memory-augmented transformers",
+    "conclusion": "A systematic integration of neural ordinary differential equations with memory-augmented transformers to address catastrophic forgetting",
+    "key_insight": "A systematic integration of neural ordinary differential equations with memory-augmented transformers",
+    "contributions": "A systematic integration of neural ordinary differential equations with memory-augmented transformers",
+    "methodology": "A systematic integration of neural ordinary differential equations with memory-augmented transformers",
+    "key_findings": "A systematic integration of neural ordinary differential equations with memory-augmented transformers"
+  }
+}

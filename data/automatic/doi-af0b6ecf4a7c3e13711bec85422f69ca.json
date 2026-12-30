@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.70382/ajsitr.v10i9.072",
+  "title": "A System-Based Reliability-Centered Safety Framework for Preventing Catastrophic Failures in Upstream Oil and Gas Operations",
+  "year": 2025,
+  "venue": "Journal of Science Innovation and Technology Research",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e0a8c42c04804b94bce9855d",
+  "source_catalog_revision": "019590da990ee73cad8282e197b17b104be8ae58",
+  "source_url": "https://doi.org/10.70382/ajsitr.v10i9.072",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.70382/ajsitr.v10i9.072",
+  "source_provider": "crossref",
+  "source_identifier": "10.70382/ajsitr.v10i9.072",
+  "source_sha256": "4812243cafbc8705d06b8406ea8551acad89030b0350ca8906768e27650af679",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Systems-Based Reliability-Centred Safety Framework",
+    "research_problem": "Reliability-Centred Safety (RCS) Framework",
+    "novelty": "A Systems-Based Reliability-Centred Safety Framework",
+    "conclusion": "A Systems-Based Reliability-Centred Safety Framework",
+    "research_gap": "a Framework for Systems-Based Reliability-Centred Safety",
+    "contributions": "a System-Based Reliability-Centred Safety Framework",
+    "methodology": "A Systems-Based Reliability-Centred Safety Framework",
+    "key_findings": "A Systems-Based Reliability-Centred Safety Framework"
+  }
+}

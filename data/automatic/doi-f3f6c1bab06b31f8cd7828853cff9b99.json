@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.7759/cureus.99548",
+  "title": "Surgical Procedures for Planting and Revascularization in Catastrophic Hand Injuries and Preliminary Outcome Assessment: Experience of a Regional Care Center",
+  "year": 2025,
+  "venue": "Cureus",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5b7c1b099fffde3706bb56d9",
+  "source_catalog_revision": "019590da990ee73cad8282e197b17b104be8ae58",
+  "source_url": "https://www.semanticscholar.org/paper/8f8ed1b3a5a84e0479016fc8dc9cd48b787cde13",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/8f8ed1b3a5a84e0479016fc8dc9cd48b787cde13",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "8f8ed1b3a5a84e0479016fc8dc9cd48b787cde13",
+  "source_sha256": "ab9c50f58ab76d91f07ae7bac8aadc976f62fa3d579bf96041f59aa77e50fed4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A rapid evaluation of a patient with severe upper extremity injuries.",
+    "research_problem": "A case study of patients with severe upper extremity injuries.",
+    "motivation": "to provide a rapid and effective treatment for patients with severe upper extremity injuries",
+    "novelty": "The results of this study demonstrate that multidisciplinary surgical techniques yielded encouraging results.",
+    "conclusion": "The results of the multidisciplinary surgical team yielded encouraging results.",
+    "key_insight": "Microsurgery and multidisciplinary management",
+    "contributions": "Successful restoration of vascular flow and preservation of key anatomical structures",
+    "key_findings": "Successful restoration of vascular flow and preservation of key anatomical structures"
+  }
+}

@@ -3,7 +3,7 @@
   "doi": null,
   "title": "FedDAP+: Reliability-Aware Domain-Specific Prototype Learning for Federated Learning",
   "year": 2026,
-  "venue": null,
+  "venue": "arXiv",
   "ccf": null,
   "icore": null,
   "topics": [
@@ -13,7 +13,7 @@
     "prototype-learning"
   ],
   "paper_id": "1040eed2c5e12321492df760",
-  "source_catalog_revision": "8f298e89cebce9a88bb36ea4efea76add513ffbe",
+  "source_catalog_revision": "019590da990ee73cad8282e197b17b104be8ae58",
   "source_url": "https://arxiv.org/abs/2612.34186v1",
   "locator": "Abstract",
   "scope": "abstract",

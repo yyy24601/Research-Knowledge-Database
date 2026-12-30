@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.35429/jet.2024.8.19.1.13",
+  "title": "Perception of the key competencies of lifelong learning and employability of university students and graduates from Colombia and México",
+  "year": 2025,
+  "venue": "Revista Teoría Educativa",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "befd93e56a12a3c4ef5dcad7",
+  "source_catalog_revision": "019590da990ee73cad8282e197b17b104be8ae58",
+  "source_url": "https://doi.org/10.35429/jet.2024.8.19.1.13",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.35429/jet.2024.8.19.1.13",
+  "source_provider": "crossref",
+  "source_identifier": "10.35429/jet.2024.8.19.1.13",
+  "source_sha256": "7840188e398b76edb6713a1df0460bc86acdea05035fedabbde70d983857f39b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "The implementation of strategies to strengthen key competencies for lifelong learning",
+    "novelty": "The results by country, Mexicans and Colombians",
+    "conclusion": "The results fulfilled the hypotheses raised.",
+    "contributions": "The implementation of strategies to strengthen key competencies for lifelong learning",
+    "key_findings": "The results by country, Mexicans and Colombians"
+  }
+}
