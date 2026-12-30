@@ -2,7 +2,7 @@
 
 Machine candidates are not reviewed. Missing fields are unknown.
 
-Distinct cards: 15806; focus-topic candidates: 10843; intersection candidates: 656; minimum screening fields: 1708.
+Distinct cards: 15807; focus-topic candidates: 10844; intersection candidates: 656; minimum screening fields: 1709.
 
 [Detailed progress and field coverage](data/progress.json)
 
@@ -15710,6 +15710,7 @@ Distinct cards: 15806; focus-topic candidates: 10843; intersection candidates: 6
 | Bilevel Coreset Selection in Continual Learning: A New Formulation and Algorithm | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://www.semanticscholar.org/paper/842584729a0d71b5f33bbe0fe31e2539a67bb208) |
 | Residual Adapters for Targeted Updates in RNN-Transducer Based Speech Recognition System | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://www.semanticscholar.org/paper/f81a4792c07205abdc632d0147c14a2d60b9cd7e) |
 | How do I manage catastrophic failure of liquid nitrogen storage for human cells, tissues, and cellular and tissue‐based products? | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://doi.org/10.1111/trf.70273) |
+| Forget Less, Learn More: Contrastive-Based Federated Class Incremental Learning with a Low-Dimensional Projection Layer | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://www.semanticscholar.org/paper/fda7e1105d21991e9275b03685b7ed1a84ac2c73) |
 | Few-shot fault diagnosis of hydraulic systems via relation-mahalanobis ensemble metric learning | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://doi.org/10.1088/1361-6501/aeca69) |
 | FedNDC: Neural Collapse-Based Dynamic Label Correction in Noisy Federated Learning. | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://www.semanticscholar.org/paper/38bc6b77ae22777534d472fc024fe5af284f2560) |
 | AI-Driven Development of Functional Foods for Alleviating Neurodegenerative Diseases: Machine Learning-Based Screening of Food-Derived Natural Actives | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://openalex.org/W7251559740) |
