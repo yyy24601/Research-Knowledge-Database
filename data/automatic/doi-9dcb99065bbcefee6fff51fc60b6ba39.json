@@ -1,0 +1,28 @@
+{
+  "arxiv_id": null,
+  "doi": "10.52202/079017-1619",
+  "title": "Fast TRAC: A Parameter-Free Optimizer for Lifelong Reinforcement Learning",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "51d6884bb0eab1e0fe01df7a",
+  "source_catalog_revision": "5e90cd8e5a83f459ef3a995eaa0865c902b56428",
+  "source_url": "https://openalex.org/W4415797711",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4415797711",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4415797711",
+  "source_sha256": "7da859ae73d5eb7f355d8f7a4ee8c4d330bb2efb04320e0b701f37199b532c4c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve lifelong reinforcement learning"
+  }
+}

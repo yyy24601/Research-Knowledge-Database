@@ -1,0 +1,36 @@
+{
+  "arxiv_id": null,
+  "doi": "10.18653/v1/2024.acl-long.121",
+  "title": "Enhancing Contrastive Learning with Noise-Guided Attack: Towards Continual Relation Extraction in the Wild",
+  "year": 2024,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a243902bb5f598827e44c42e",
+  "source_catalog_revision": "5e90cd8e5a83f459ef3a995eaa0865c902b56428",
+  "source_url": "https://openalex.org/W4402671966",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4402671966",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4402671966",
+  "source_sha256": "0f213968b7d74adbe8933a95851c4e13b41a004ad21a4c4bea7329a152d8f52a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Noise-guided Attack in Contrastive Learning",
+    "research_question": "Noise-guided Attack in Contrastive Learning",
+    "motivation": "Noise-guided Attack in Contrastive Learning",
+    "novelty": "Noise-guided Attack in Contrastive Learning",
+    "research_gap": "Noise-guided Attack in Contrastive Learning",
+    "key_insight": "Noise-guided Attack in Contrastive Learning",
+    "contributions": "Noise-guided Attack in Contrastive Learning",
+    "methodology": "Noise-guided Attack in Contrastive Learning",
+    "key_findings": "Noise-guided Attack in Contrastive Learning"
+  }
+}

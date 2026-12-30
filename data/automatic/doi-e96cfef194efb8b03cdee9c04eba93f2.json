@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.52202/085713-0768",
+  "title": "Federated Continual Learning via Orchestrating Multi-Scale Expertise",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "modular"
+  ],
+  "paper_id": "eb8131f93a142d453294cc1b",
+  "source_catalog_revision": "5e90cd8e5a83f459ef3a995eaa0865c902b56428",
+  "source_url": "https://openalex.org/W7196997700",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7196997700",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7196997700",
+  "source_sha256": "e92b17ce27d6e02eab04e5be047a11746a6e5d97a9c1b33fea581a5011beb6bd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve the performance of pre-trained models"
+  }
+}

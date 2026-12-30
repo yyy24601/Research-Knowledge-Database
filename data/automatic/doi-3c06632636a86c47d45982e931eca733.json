@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.52202/075280-2994",
+  "title": "Enhancing Knowledge Transfer for Task Incremental Learning with Data-free Subnetwork",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "task-il",
+    "transfer"
+  ],
+  "paper_id": "aa1c7ee0a9beba587cfbbe3d",
+  "source_catalog_revision": "5e90cd8e5a83f459ef3a995eaa0865c902b56428",
+  "source_url": "https://openalex.org/W7133183512",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7133183512",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7133183512",
+  "source_sha256": "93127747347693e5b6dfbcb99951cd00998fc8ba6ab190d364de3db8de100737",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A novel neuron-wise task incremental learning method",
+    "motivation": "To improve the elastic knowledge transfer across the tasks that sequentially arrive",
+    "novelty": "DSN enables the knowledge transfer to the earlier tasks",
+    "conclusion": "The proposed DSN in the context of task-incremental learning",
+    "contributions": "DSN enables the knowledge transfer to the earlier tasks"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": null,
+  "doi": "10.18653/v1/2025.emnlp-main.1121",
+  "title": "Data-Efficient Selection via Grammatical Complexity in Continual Pre-training of Domain-Specific LLMs",
+  "year": 2025,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "9706972cecd440e0b5fb4df8",
+  "source_catalog_revision": "5e90cd8e5a83f459ef3a995eaa0865c902b56428",
+  "source_url": "https://openalex.org/W4416035794",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4416035794",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4416035794",
+  "source_sha256": "2dde945690d6bed0f8da3d22a50361ad12de3e3c89978776a020eca716470e46",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a data selection framework for domain-specific continual pre-training of large language models.",
+    "research_problem": "CDF Sampling with Grammatical Complexity",
+    "motivation": "Aiming for “small data, big impact”",
+    "novelty": "CDF Sampling with Grammatical Complexity",
+    "conclusion": "We propose a data selection framework for domain-specific continual pre-training of large language models.",
+    "research_gap": "CDF Sampling with Grammatical Complexity",
+    "key_insight": "CDF Sampling with Grammatical Complexity",
+    "contributions": "CDF Sampling with Grammatical Complexity",
+    "methodology": "CDF Sampling with Grammatical Complexity",
+    "key_findings": "We propose a data selection framework for domain-specific continual pre-training of large language models."
+  }
+}

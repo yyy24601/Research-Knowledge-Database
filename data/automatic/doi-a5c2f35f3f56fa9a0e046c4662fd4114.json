@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.18653/v1/2024.emnlp-main.227",
+  "title": "Empowering Large Language Model for Continual Video Question Answering with Collaborative Prompting",
+  "year": 2024,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "foundation-model",
+    "parameter-efficient"
+  ],
+  "paper_id": "aaef72e3d48f4a294cb943f5",
+  "source_catalog_revision": "5e90cd8e5a83f459ef3a995eaa0865c902b56428",
+  "source_url": "https://openalex.org/W4404783518",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4404783518",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4404783518",
+  "source_sha256": "f14a806a6a414c3b06f2703f1e6e8d21fc473d2408a7ad580672608efca575df",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "Collaborative Prompting (ColPro) achieves superior performance compared to existing approaches"
+  }
+}

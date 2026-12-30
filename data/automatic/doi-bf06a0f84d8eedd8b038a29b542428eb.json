@@ -1,0 +1,29 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/iccv51701.2025.00190",
+  "title": "FG-OrIU: Towards Better Forgetting via Feature-Gradient Orthogonality for Incremental Unlearning",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0cdaba2c3c8026348f49e8c4",
+  "source_catalog_revision": "5e90cd8e5a83f459ef3a995eaa0865c902b56428",
+  "source_url": "https://openalex.org/W7160136942",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7160136942",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7160136942",
+  "source_sha256": "557636a969401a81c3fc2fce2308c41692f323bd11c38882a4f2df793a05590b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to achieve deep forgetting",
+    "conclusion": "FGOrIU (Feature-Gradient Orthogonality for Incremental Unlearning)"
+  }
+}

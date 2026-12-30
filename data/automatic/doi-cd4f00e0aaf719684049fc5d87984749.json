@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.52202/079017-2711",
+  "title": "Continual Learning in the Frequency Domain",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "94d738820d42dfd9f16d9d69",
+  "source_catalog_revision": "5e90cd8e5a83f459ef3a995eaa0865c902b56428",
+  "source_url": "https://openalex.org/W4415796718",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4415796718",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4415796718",
+  "source_sha256": "dc832c80b9f68e150f916eee618c30e936152e56a2f4261b1a3d6011bcb75611",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continual learning in the frequency domain",
+    "research_question": "Continual Learning in the Frequency Domain",
+    "motivation": "to improve the performance and efficiency of CL training on edge devices",
+    "research_gap": "Continual Learning in the Frequency Domain",
+    "key_insight": "Continual Learning in the Frequency Domain",
+    "contributions": "Continual Learning in the Frequency Domain",
+    "methodology": "Continual Learning in the Frequency Domain"
+  }
+}

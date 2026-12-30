@@ -1,0 +1,34 @@
+{
+  "arxiv_id": null,
+  "doi": "10.52202/079017-1859",
+  "title": "Forgetting, Ignorance or Myopia: Revisiting Key Challenges in Online Continual Learning",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "c9127657f7743b8b9ce7ae6e",
+  "source_catalog_revision": "5e90cd8e5a83f459ef3a995eaa0865c902b56428",
+  "source_url": "https://openalex.org/W7103749970",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7103749970",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7103749970",
+  "source_sha256": "aac09ec38774da5a82cf7e7f59856a338107ea5c6e321a5d41406faa835c5dac",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Non-sparse Classifier Evolution framework",
+    "motivation": "to achieve better classification ability",
+    "novelty": "The Non-sparse Classifier Evolution framework (NsCE)",
+    "key_insight": "Non-sparse Classifier Evolution framework",
+    "contributions": "Non-sparse Classifier Evolution framework",
+    "methodology": "Non-sparse Classifier Evolution framework"
+  }
+}
