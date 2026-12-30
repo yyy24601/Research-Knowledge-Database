@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2612.46634",
+  "doi": null,
+  "title": "Don't Care About Encoders: Encoder-Agnostic Class-Incremental Cross-Modal Retrieval",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "class-incremental-learning",
+    "continual-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "10f302201559dc9c0012150b",
+  "source_catalog_revision": "019590da990ee73cad8282e197b17b104be8ae58",
+  "source_url": "https://arxiv.org/abs/2612.46634v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.46634v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.46634",
+  "source_sha256": "3bd1983321c7c049d10071785b7154e2f18d079feaf6125df654e19e8835d37c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "textitDon't Care About Encoders",
+    "research_question": "We propose textitDon't Care About Encoders (DCAE)",
+    "motivation": "to address the challenge of class-incremental learning",
+    "novelty": "We propose textitDon't Care About Encoders (DCAE)",
+    "conclusion": "We propose textitDon't Care About Encoders (DCAE)",
+    "key_insight": "textitDon't Care About Encoders",
+    "contributions": "textitDon't Care About Encoders",
+    "key_findings": "We propose textitDon't Care About Encoders (DCAE)"
+  }
+}

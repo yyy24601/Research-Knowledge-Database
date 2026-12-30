@@ -1,0 +1,36 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1609/aaai.v39i8.32864",
+  "title": "GCD: Advancing Vision-Language Models for Incremental Object Detection via Global Alignment and Correspondence Distillation",
+  "year": 2025,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "foundation-model",
+    "regularization"
+  ],
+  "paper_id": "094e47e214bbf4b0c11c642a",
+  "source_catalog_revision": "019590da990ee73cad8282e197b17b104be8ae58",
+  "source_url": "https://doi.org/10.1609/aaai.v39i8.32864",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1609/aaai.v39i8.32864",
+  "source_provider": "crossref",
+  "source_identifier": "10.1609/aaai.v39i8.32864",
+  "source_sha256": "48f590f94ec09e442a9c46d875a7a0ae0f230cf31e271d07f38deb7de8a34ec3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "a novel method called Global alignment and Correspondence Distillation",
+    "motivation": "to improve the quality of learning",
+    "research_gap": "a natural knowledge gap",
+    "key_insight": "Global alignment and Correspondence Distillation",
+    "contributions": "Global alignment and Correspondence Distillation",
+    "methodology": "Global alignment and Correspondence Distillation",
+    "key_findings": "A novel method called Global alignment and Correspondence Distillation"
+  }
+}

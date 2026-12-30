@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1609/aaai.v35i4.16395",
+  "title": "Generalising without Forgetting for Lifelong Person Re-Identification",
+  "year": 2021,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "6a511c77ff0da3c5b8422b96",
+  "source_catalog_revision": "019590da990ee73cad8282e197b17b104be8ae58",
+  "source_url": "https://doi.org/10.1609/aaai.v35i4.16395",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1609/aaai.v35i4.16395",
+  "source_provider": "crossref",
+  "source_identifier": "10.1609/aaai.v35i4.16395",
+  "source_sha256": "ccf7657506f6d28de5b5ef035e599ccd13ef84b67197e08e3073a06d50df62dd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The lifelong person Re-ID",
+    "motivation": "to improve model generalisation without catastrophic forgetting of what is already learned",
+    "conclusion": "We formulate a new Generalising without Forgetting method for lifelong Re-ID",
+    "key_insight": "Generalising without Forgetting method",
+    "key_findings": "GwFReID is a novel generalising without Forgetting method for lifelong Re-ID"
+  }
+}

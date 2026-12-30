@@ -2,7 +2,7 @@
 
 Machine candidates are not reviewed. Missing fields are unknown.
 
-Distinct cards: 15807; focus-topic candidates: 10844; intersection candidates: 656; minimum screening fields: 1709.
+Distinct cards: 15810; focus-topic candidates: 10847; intersection candidates: 657; minimum screening fields: 1710.
 
 [Detailed progress and field coverage](data/progress.json)
 
@@ -15176,6 +15176,7 @@ Distinct cards: 15807; focus-topic candidates: 10844; intersection candidates: 6
 | PTPC: Prototype-Based Test-Time Prediction Calibration for Few-Shot Object Detection | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/2612.43173v1) |
 | Noise-Robust N-way K-shot Acoustic Event Classification with Multi-Condition Support Set and Shot Repetition | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2612.44666v1) |
 | Fuzzy Prototype Network for Unsupervised Discovery of Compact Prototypes for Minimal-Supervision Classification | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://arxiv.org/abs/2612.45161v1) |
+| Don't Care About Encoders: Encoder-Agnostic Class-Incremental Cross-Modal Retrieval | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://arxiv.org/abs/2612.46634v1) |
 | MBT: A Memory-Based Part of Speech Tagger-Generator | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://arxiv.org/abs/cmp-lg/9607012v1) |
 | Storage Capacity of the Tilinglike Learning Algorithm | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/cond-mat/0008162v1) |
 | openDaVE - a data visualisation and transformation framework | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/cond-mat/0210429v1) |
@@ -15508,6 +15509,7 @@ Distinct cards: 15807; focus-topic candidates: 10844; intersection candidates: 6
 | Demystifying Language Model Forgetting with Low-rank Example Associations | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://www.semanticscholar.org/paper/7f4cdb387cf5f0dc0172ca29bc26cf6e582560d7) |
 | Spacecraft Classification Dataset | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://openalex.org/W7250204192) |
 | When Documents Evolve: Decomposing Catastrophic Forgetting in Layout-Aware Document Models | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://www.semanticscholar.org/paper/2974071b999d69c732b84176a191c8602e8f2f41) |
+| GCD: Advancing Vision-Language Models for Incremental Object Detection via Global Alignment and Correspondence Distillation | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://doi.org/10.1609/aaai.v39i8.32864) |
 | Preventing Catastrophic Forgetting in New Tasks: Development of Artificial Intelligence Based Models for Depression Detection in Continual Learning Settings | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://doi.org/10.1007/s44196-026-01278-z) |
 | Quantum-Driven Phenotypic Plasticity Via QM/MM Simulations of Proton Tunneling and Tautomeric Genomic Shifts for Caste Differentiation, Defense, and Response to Catastrophic Environmental Shifts in Apis Mellifera vs. Apis Cerana | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://doi.org/10.21203/rs.3.rs-10937955/v1) |
 | Paying into poverty? Out-of-pocket payments for home care and risk of catastrophic expenditures and poverty in Europe | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://openalex.org/W7161283785) |
@@ -15766,6 +15768,7 @@ Distinct cards: 15807; focus-topic candidates: 10844; intersection candidates: 6
 | Addressing catastrophic forgetting in class-incremental learning—a survey | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://doi.org/10.1007/s10462-026-11575-w) |
 | Mac-net: a multi-scale attention and cosine prototype network for few-shot incremental fault diagnosis of rotating machinery | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://openalex.org/W7250135737) |
 | Born to Learn: the Inspiration, Progress, and Future of Evolved Plastic Artificial Neural Networks | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://www.semanticscholar.org/paper/ac3b0a08163a0fdd7c43f37502d02411eae0abc0) |
+| Generalising without Forgetting for Lifelong Person Re-Identification | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://doi.org/10.1609/aaai.v35i4.16395) |
 | Research data for Few-shot learning in sparse-spiking SNNs with Eventprop | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://openalex.org/W7252731538) |
 | Continual Unsupervised Generative Modelling via Online Optimal Transport | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://www.semanticscholar.org/paper/728873d024109209031e799a1489bc4da18ad210) |
 | Intelligent monitoring and early warning of crop diseases and pests based on sensing technologies and field applications: A review | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://openalex.org/W7250258700) |
