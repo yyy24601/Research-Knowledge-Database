@@ -6,13 +6,13 @@
       "last_result": "ok"
     },
     "semantic_scholar": {
-      "failures": 1,
-      "next_allowed": 1798637146.5755563,
+      "failures": 2,
+      "next_allowed": 1798637967.2247093,
       "last_result": "429"
     },
     "crossref": {
       "failures": 0,
-      "next_allowed": 1798637064.5735927,
+      "next_allowed": 1798637411.2991428,
       "last_result": "ok"
     },
     "openalex": {
