@@ -1,0 +1,38 @@
+{
+  "arxiv_id": null,
+  "doi": "10.18185/erzifbed.1828115",
+  "title": "Hybrid Prototype Fusion Network for Pneumonia Detection Using ConvNeXt-Tiny Features",
+  "year": 2026,
+  "venue": "Erzincan Üniversitesi Fen Bilimleri Enstitüsü Dergisi",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning",
+    "representation-learning"
+  ],
+  "paper_id": "865bac9c05503af3f8017b9d",
+  "source_catalog_revision": "d80e1aba86befe70b7ec67dee0e524c5f55d7568",
+  "source_url": "https://doi.org/10.18185/erzifbed.1828115",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.18185/erzifbed.1828115",
+  "source_provider": "crossref",
+  "source_identifier": "10.18185/erzifbed.1828115",
+  "source_sha256": "5d6fda67b40723025116ba3e5f78118c61478d4eac68e804a724a8d1ad51380c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel convolutional neural network for accurate pneumonia detection.",
+    "research_question": "A novel convolutional neural network for accurate pneumonia detection",
+    "motivation": "A novel model for accurate and automated pneumonia detection",
+    "novelty": "A novel convolutional neural network for accurate and automated pneumonia detection",
+    "conclusion": "A novel convolutional neural network for accurate and automated pneumonia detection",
+    "key_insight": "ConvNeXt-Tiny Hybrid Prototype Fusion Network",
+    "contributions": "Accurate and automated diagnosis using chest X-Ray (Pneumonia) images",
+    "methodology": "ConvNeXt-Tiny Hybrid Prototype Fusion Network",
+    "key_findings": "A novel convolutional neural network for accurate pneumonia detection"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1038/s41467-026-79000-y",
+  "title": "Theoretical frameworks for credit assignment via behavioral timescale synaptic plasticity",
+  "year": 2026,
+  "venue": "Nature Communications",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "b226b438a782b2794374115a",
+  "source_catalog_revision": "d80e1aba86befe70b7ec67dee0e524c5f55d7568",
+  "source_url": "https://doi.org/10.1038/s41467-026-79000-y",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1038/s41467-026-79000-y",
+  "source_provider": "crossref",
+  "source_identifier": "10.1038/s41467-026-79000-y",
+  "source_sha256": "420a418ae9f8d9eb23d9d28729b07048a9e1e0f2d94ba1904827a721a610c4c2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a generalized theoretical framework for gBTSP-like learning in feedforward and recurrent networks.",
+    "contributions": "gBTSP-like learning can be integrated into network models"
+  }
+}

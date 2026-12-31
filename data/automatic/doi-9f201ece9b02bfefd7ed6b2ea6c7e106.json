@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.54097/6v54sg23",
+  "title": "Research on Structural Optimization of Convolutional Neural Networks Inspired by Human Brain Visual Coding",
+  "year": 2026,
+  "venue": "Frontiers in Computing and Intelligent Systems",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "bb2374e1251de79fc7ff6138",
+  "source_catalog_revision": "d80e1aba86befe70b7ec67dee0e524c5f55d7568",
+  "source_url": "https://doi.org/10.54097/6v54sg23",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.54097/6v54sg23",
+  "source_provider": "crossref",
+  "source_identifier": "10.54097/6v54sg23",
+  "source_sha256": "8bfdf8d8090f106ada4f5386a72f611c996ac3f9116a8d792ed2aeea208a1a6c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A brain-inspired neural network that draws from biological visual processes.",
+    "conclusion": "BioCNN improves classification accuracy and improves generalization ability",
+    "contributions": "BioCNN improves classification accuracy and improves generalization ability",
+    "key_findings": "BioCNN improves classification accuracy and generalization under noisy conditions and in few-shot learning scenarios"
+  }
+}

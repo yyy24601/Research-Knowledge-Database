@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2612.47854",
+  "doi": null,
+  "title": "Training-Free One-Shot Learning Across Domains",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "2cf7f8d20b1302bc42cec3fb",
+  "source_catalog_revision": "d80e1aba86befe70b7ec67dee0e524c5f55d7568",
+  "source_url": "https://arxiv.org/abs/2612.47854v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.47854v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.47854",
+  "source_sha256": "13136881de6a7437907e390360d5c51f066b19f9d1b3a05617aae628ae804c8e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To test a method for identifying language"
+  }
+}

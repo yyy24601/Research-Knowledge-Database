@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.2196/99972",
+  "title": "Large Language Model Scoring of Medical Student Reflection Essays: Comparative Study of Accuracy and Reproducibility Across Prompt-Model Variations",
+  "year": 2026,
+  "venue": "JMIR Formative Research",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "5758890d2cdea21209103ba0",
+  "source_catalog_revision": "d80e1aba86befe70b7ec67dee0e524c5f55d7568",
+  "source_url": "https://doi.org/10.2196/99972",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.2196/99972",
+  "source_provider": "crossref",
+  "source_identifier": "10.2196/99972",
+  "source_sha256": "49b511b4ba0e3aa7a69439786aa478823ab3467dc1b650135c4a896fd6144d16",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A large language model for scoring medical student essays is a promising tool for computer-automated scoring of narrative text.",
+    "research_question": "A large language model for scoring medical student essays",
+    "motivation": "A large language model for scoring medical student essays",
+    "novelty": "Accuracy progressively decreased as 6, 3, 1, and 3.",
+    "contributions": "Accuracy progressively decreased as 6, 3, 1, and 3"
+  }
+}

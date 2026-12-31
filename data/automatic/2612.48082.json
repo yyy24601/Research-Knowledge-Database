@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2612.48082",
+  "doi": null,
+  "title": "DAGC: Efficient Decision-Aware Graph Condensation via Target-Masked Prototype Generation",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "0cebc49ef710d16ee09c53c3",
+  "source_catalog_revision": "d80e1aba86befe70b7ec67dee0e524c5f55d7568",
+  "source_url": "https://arxiv.org/abs/2612.48082v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.48082v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.48082",
+  "source_sha256": "c20f07b976029d20a6a7d977be2d8c732dccb2bf6b29d001c0ec6ea23b83e8cf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "DAGC, a decision-aware and lightweight graph condensation framework",
+    "key_findings": "DAGC, a decision-aware and lightweight graph condensation framework"
+  }
+}
