@@ -1,0 +1,36 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1609/aaai.v34i09.7079",
+  "title": "Learning on the Job: Online Lifelong and Continual Learning",
+  "year": 2020,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "ea02c11a32931c5ba7e070f6",
+  "source_catalog_revision": "d80e1aba86befe70b7ec67dee0e524c5f55d7568",
+  "source_url": "https://doi.org/10.1609/aaai.v34i09.7079",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1609/aaai.v34i09.7079",
+  "source_provider": "crossref",
+  "source_identifier": "10.1609/aaai.v34i09.7079",
+  "source_sha256": "1a2312d7bbfba4aa0be90e2eabe494d604a439772c368be26550131beb9ab316",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "On-the-job learning",
+    "research_question": "On-the-job learning",
+    "novelty": "On-the-job learning",
+    "conclusion": "On-the-job learning is analogous to human on-the-job learning after formal training",
+    "key_insight": "On-the-job learning",
+    "contributions": "On-the-job learning",
+    "methodology": "On-the-job learning",
+    "key_findings": "On-the-job learning"
+  }
+}

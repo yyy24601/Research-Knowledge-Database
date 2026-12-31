@@ -1,0 +1,41 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1609/aaai.v38i7.28537",
+  "title": "Learning Task-Aware Language-Image Representation for Class-Incremental Object Detection",
+  "year": 2024,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "representation"
+  ],
+  "paper_id": "01a2287079e736200afd74a0",
+  "source_catalog_revision": "d80e1aba86befe70b7ec67dee0e524c5f55d7568",
+  "source_url": "https://doi.org/10.1609/aaai.v38i7.28537",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1609/aaai.v38i7.28537",
+  "source_provider": "crossref",
+  "source_identifier": "10.1609/aaai.v38i7.28537",
+  "source_sha256": "2517d2e91e48d305f883bf19112db925f9119f2223abda055ce3e014cc731b64",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A new paradigm for class-incremental object detection",
+    "research_question": "We propose task-aware language-image representation to mitigate catastrophic forgetting",
+    "motivation": "To improve the performance of class-incremental object detection",
+    "novelty": "A new paradigm for language-image-based CIOD",
+    "conclusion": "We propose task-aware language-image representation to mitigate catastrophic forgetting",
+    "research_gap": "A new paradigm for language-image-based CIOD",
+    "key_insight": "A new paradigm for class-incremental object detection",
+    "contributions": "A new paradigm for class-incremental object detection",
+    "methodology": "A new paradigm for language-image-based CIOD",
+    "key_findings": "We propose task-aware language-image representation to mitigate catastrophic forgetting"
+  }
+}

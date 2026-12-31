@@ -2,7 +2,7 @@
 
 Machine candidates are not reviewed. Missing fields are unknown.
 
-Distinct cards: 15846; focus-topic candidates: 10883; intersection candidates: 660; minimum screening fields: 1718.
+Distinct cards: 15848; focus-topic candidates: 10885; intersection candidates: 660; minimum screening fields: 1719.
 
 [Detailed progress and field coverage](data/progress.json)
 
@@ -15200,6 +15200,7 @@ Distinct cards: 15846; focus-topic candidates: 10883; intersection candidates: 6
 | PI-Fed: Continual Federated Learning With Parameter-Level Importance Aggregation | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://www.semanticscholar.org/paper/0db0af9c81a17460b169d592ce81e35fdd656daf) |
 | Overcoming Catastrophic Forgetting in Building Energy Consumption Forecasting: A Hybrid EWC-SI Continual Learning Approach | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://doi.org/10.2139/ssrn.6508718) |
 | Adaptive Network Intrusion Detection Systems: A Survey of Deep Learning, Continual Learning, and Emerging Threats | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://doi.org/10.21203/rs.3.rs-11763568/v1) |
+| Learning on the Job: Online Lifelong and Continual Learning | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://doi.org/10.1609/aaai.v34i09.7079) |
 | Perception of the key competencies of lifelong learning and employability of university students and graduates from Colombia and México | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://doi.org/10.35429/jet.2024.8.19.1.13) |
 | Intelligent motor fault diagnosis under unseen operating conditions via multi-representation feature extraction and prototype-based meta-learning | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://doi.org/10.1177/10775463261516259) |
 | Direct Preference Optimization: Your Language Model is Secretly a Reward Model | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://www.semanticscholar.org/paper/0d1c76d45afa012ded7ab741194baf142117c495) |
@@ -15507,6 +15508,7 @@ Distinct cards: 15846; focus-topic candidates: 10883; intersection candidates: 6
 | Mitigating Catastrophic Forgetting in Android Malware Classification via Incremental Knowledge Distillation and Adaptive Memory Replay | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://www.semanticscholar.org/paper/46529b9e934899fea91c5965830675e8b380d58c) |
 | pretrained tabular foundation models predictions | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://openalex.org/W7247713342) |
 | A Two-phase Prototypical Network Model for Incremental Few-shot Relation Classification | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://www.semanticscholar.org/paper/8f1540644fd56fbb6701a9d3e570a81271592263) |
+| Learning Task-Aware Language-Image Representation for Class-Incremental Object Detection | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://doi.org/10.1609/aaai.v38i7.28537) |
 | Max-Informative Unlabeled Sample Replay for Semi-Supervised Class-Incremental Learning in Audio Classification | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://www.semanticscholar.org/paper/0b1f5e31098904fe3cea460b8984928117e0dbec) |
 | Increasingly Packing Multiple Facial-Informatics Modules in A Unified Deep-Learning Model via Lifelong Learning | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://www.semanticscholar.org/paper/9adbf9fb7095f244a8548007609bc4075c73daa5) |
 | Drift-adaptive Cobalt Strike encrypted traffic detection based on multi-space feature modeling and fusion | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://openalex.org/W7136212842) |
