@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/iccv.2019.00672",
+  "title": "Incremental Learning Using Conditional Adversarial Networks",
+  "year": 2019,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "0faee12024070a10248bebd9",
+  "source_catalog_revision": "019590da990ee73cad8282e197b17b104be8ae58",
+  "source_url": "https://openalex.org/W2995139074",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W2995139074",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W2995139074",
+  "source_sha256": "cc3023b5b522ad7dda3e7216cc8f46109e723b9b5d764f2c9c21c44baa6a438b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A new incremental learning strategy based on conditional adversarial networks",
+    "key_insight": "A new incremental learning strategy based on conditional adversarial networks",
+    "methodology": "A new incremental learning strategy based on conditional adversarial networks"
+  }
+}

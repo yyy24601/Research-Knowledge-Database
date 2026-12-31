@@ -2,7 +2,7 @@
 
 Machine candidates are not reviewed. Missing fields are unknown.
 
-Distinct cards: 15822; focus-topic candidates: 10859; intersection candidates: 657; minimum screening fields: 1713.
+Distinct cards: 15826; focus-topic candidates: 10863; intersection candidates: 657; minimum screening fields: 1714.
 
 [Detailed progress and field coverage](data/progress.json)
 
@@ -15334,6 +15334,7 @@ Distinct cards: 15822; focus-topic candidates: 10859; intersection candidates: 6
 | Navigating catastrophic risks: A comparative study of predictive models for vehicle insurance pricing in South Africa | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://doi.org/10.20525/ijrbs.v14i10.4650) |
 | A Predictive Uncertainty-Guided Continual Learning for Anticipatory Concept Drift Adaptation Under Extreme Verification Latency | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://www.semanticscholar.org/paper/e1500ee9eb1dab940484b041e7d72735397817bf) |
 | Interpretable Prototype-Based Classification of Bark Symptoms of Charcoal Canker and Bleeding Canker in Cork Oak (Quercus suber L.) | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://doi.org/10.3390/f17111339) |
+| Hyper-LifelongGAN: Scalable Lifelong Learning for Image Conditioned Generation | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://openalex.org/W3177352298) |
 | Enhancing Knowledge Transfer for Task Incremental Learning with Data-free Subnetwork | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://openalex.org/W7133183512) |
 | Pitting Life Optimization for Helical Gears Based on Interfacial Lubrication and Machine Learning | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://doi.org/10.1115/1.4069050) |
 | FEW-Shot Continual Learning with Weight Alignment and Positive Enhancement for Bioacoustic Event Detection | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://openalex.org/W4372266808) |
@@ -15374,6 +15375,7 @@ Distinct cards: 15822; focus-topic candidates: 10859; intersection candidates: 6
 | Trustworthy Explainable Artificial Intelligence for Clinical Decision Support Systems: A Systematic Review of Methods, Validation, and Deployment Readiness | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://doi.org/10.3390/ai7120528) |
 | Similarity and Correlation Learning for Multitask Optimization. | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://www.semanticscholar.org/paper/7971b63a01bd69d223dd4c11a190482ea1d19115) |
 | Decoupling Learning and Remembering: a Bilevel Memory Framework with Knowledge Projection for Task-Incremental Learning | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://www.semanticscholar.org/paper/7a96e5aae99b18e586c6e23644705b69c4043426) |
+| Image De-raining via Continual Learning | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://openalex.org/W3175186117) |
 | Early Warning for Catastrophic Infrastructure Collapse: Critical Slowing Down Theory for Reliability Phase Transitions | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://openalex.org/W7221617573) |
 | DGS: Dual Gradient and Semantic-Shift Guided Low-Rank Adaptation for Class Incremental Learning | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://www.semanticscholar.org/paper/0ad8c340272989b52a6aee708426ea7db1a91438) |
 | Biodiversity threat index: methodology and application for Emerald network sites under catastrophic flood conditions | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://doi.org/10.32347/2411-4049.2026.2.83-94) |
@@ -15526,6 +15528,7 @@ Distinct cards: 15822; focus-topic candidates: 10859; intersection candidates: 6
 | Adaptive Federated Continual Learning for Heterogeneous Edge Environments: A Data-Free Distillation Approach | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://openalex.org/W4408325634) |
 | SEAL++: Addressing Catastrophic Forgetting, Scalability, and Accessibility in Self-Adapting Language Models | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://www.semanticscholar.org/paper/b12b90bfc161290b3b9dc52350662fdc35015747) |
 | The Evolution of Deep Learning in EEG-Based BCIs (From CNNs to Transformers): Systematic Review | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://doi.org/10.61710/n3qvb250) |
+| Incremental Learning Using Conditional Adversarial Networks | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://openalex.org/W2995139074) |
 | Catastrophic cost exposure for oral anticancer therapy under marketplace HDHPs. | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://doi.org/10.1200/op.2026.22.10_suppl.8) |
 | Fully Few-shot Class-incremental Audio Classification Using Expandable Dual-embedding Extractor | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://openalex.org/W4402111586) |
 | AIDE: An Automatic Data Engine for Object Detection in Autonomous Driving | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://www.semanticscholar.org/paper/7a4b015ca47cdf4582b094961119cb5652712779) |
@@ -15678,6 +15681,7 @@ Distinct cards: 15822; focus-topic candidates: 10859; intersection candidates: 6
 | Teleportation Links: Mitigating Catastrophic Forgetting in Decentralized Federated Learning | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://www.semanticscholar.org/paper/3cc118c722870bc321cd6bfec75ff0498e6886b6) |
 | Domain Expansion for End-to-End Speech Recognition: Applications for Accent/Dialect Speech | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://www.semanticscholar.org/paper/2f97707a942d6ed5c43e2d977dc203bfdace4209) |
 | Privacy preserving synthetic respiratory sounds for class incremental learning | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://www.semanticscholar.org/paper/4ca937f0418788f2f73550790c23cf1b2faacdf5) |
+| Few-Shot SAR Ship Classification With Visual Metric Learning and Scattering-Semantic Fusion | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://openalex.org/W7247695166) |
 | DyGRAIN: An Incremental Learning Framework for Dynamic Graphs | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://doi.org/10.24963/ijcai.2022/438) |
 | Evolve: Enhancing Unsupervised Continual Learning with Multiple Experts | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://www.semanticscholar.org/paper/e7822ed7018c79732e63b063139abdd1be4b9e2f) |
 | CLRL-Tuning: A Novel Continual Learning Approach for Automatic Speech Recognition | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://www.semanticscholar.org/paper/b6e2b95f5026a079a22d663592376aa9b8d4ab71) |

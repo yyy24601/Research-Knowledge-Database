@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/jstars.2026.3760989",
+  "title": "Few-Shot SAR Ship Classification With Visual Metric Learning and Scattering-Semantic Fusion",
+  "year": 2026,
+  "venue": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "832a43d5f93f89eed90af727",
+  "source_catalog_revision": "019590da990ee73cad8282e197b17b104be8ae58",
+  "source_url": "https://openalex.org/W7247695166",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7247695166",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7247695166",
+  "source_sha256": "5094b116b10edd2443d20af4e4a578c59e3879194b7a86268b983e654845eab1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Visual Metric and Scattering-Semantic Fusion Network for Few-shot Synthetic Aperture Radar Ship Classification",
+    "motivation": "A Visual Metric and Scattering-Semantic Fusion Network for Few-Shot Synthetic Aperture Radar Ship Classification",
+    "conclusion": "A Visual Metric and Scattering-Semantic Fusion Network for Few-shot Synthetic Aperture Radar Ship Classification",
+    "key_insight": "Visual Metric and Scattering-Semantic Fusion Network",
+    "methodology": "Visual Metric and Scattering-Semantic Fusion Network"
+  }
+}

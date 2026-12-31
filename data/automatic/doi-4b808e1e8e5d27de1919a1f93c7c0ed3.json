@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/cvpr46437.2021.00487",
+  "title": "Image De-raining via Continual Learning",
+  "year": 2021,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "3966ae43a3cb7668ae189fb0",
+  "source_catalog_revision": "019590da990ee73cad8282e197b17b104be8ae58",
+  "source_url": "https://openalex.org/W3175186117",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W3175186117",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W3175186117",
+  "source_sha256": "42c1edd61656c4f091aa7d7b1feed68d5b06e242924e520b415fa6ffeaad4c4c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A parameter importance guided weights modification approach for deep convolutional neural networks",
+    "research_problem": "A parameter importance guided weights modification approach",
+    "research_question": "A parameter importance guided weights modification approach",
+    "motivation": "to improve the performance of deep convolutional neural networks",
+    "conclusion": "We propose a parameter importance guided weights modification approach, named PIGWM.",
+    "research_gap": "parameter importance guided weights modification approach",
+    "key_findings": "A parameter importance guided weights modification approach"
+  }
+}
