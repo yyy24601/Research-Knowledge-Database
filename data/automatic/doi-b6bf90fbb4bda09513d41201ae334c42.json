@@ -1,0 +1,36 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/jbhi.2024.3457915",
+  "title": "Few-Shot Class-Incremental Learning for Retinal Disease Recognition",
+  "year": 2025,
+  "venue": "IEEE Journal of Biomedical and Health Informatics",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "a34f684a2df2030ad919f838",
+  "source_catalog_revision": "019590da990ee73cad8282e197b17b104be8ae58",
+  "source_url": "https://www.semanticscholar.org/paper/a8b610b6fae15cf54642f71392fc397344e6b0ea",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/a8b610b6fae15cf54642f71392fc397344e6b0ea",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "a8b610b6fae15cf54642f71392fc397344e6b0ea",
+  "source_sha256": "68e56ed18df1d7c297cf8b242cfe98a022905f448fb78792a1119575c0b9eefd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A novel framework for Few-Shot Class-Incremental Retinal Disease Recognition",
+    "novelty": "Re-FSCIL achieves State-of-the-art performance",
+    "conclusion": "Re-FSCIL achieves State-of-the-art performance, significantly surpassing existing FSCIL methods on these benchmarks",
+    "research_gap": "A novel framework for Few-Shot Class-Incremental Retinal Disease Recognition",
+    "key_findings": "Re-FSCIL achieves State-of-the-art performance, significantly surpassing existing FSCIL methods on these benchmarks"
+  }
+}

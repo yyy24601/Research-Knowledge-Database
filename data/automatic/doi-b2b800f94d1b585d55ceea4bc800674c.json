@@ -1,0 +1,40 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/cvpr52729.2023.00748",
+  "title": "GKEAL: Gaussian Kernel Embedded Analytic Learning for Few-Shot Class Incremental Task",
+  "year": 2023,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "11fe6ab4436544213e89ef9a",
+  "source_catalog_revision": "019590da990ee73cad8282e197b17b104be8ae58",
+  "source_url": "https://www.semanticscholar.org/paper/959b8ab48b4e749ef30a8d2878b5eb587776e57f",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/959b8ab48b4e749ef30a8d2878b5eb587776e57f",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "959b8ab48b4e749ef30a8d2878b5eb587776e57f",
+  "source_sha256": "c23c234a90b8e1d08d26a61d027b124b4a71f5ba681085995cf3b15311657962",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a Gaussian kernel embedded analytic learning (GKEAL) for Few-shot class incremental learning.",
+    "research_problem": "A Gaussian kernel embedded analytic learning",
+    "research_question": "We propose a Gaussian kernel embedded analytic learning (GKEAL) for Few-shot class incremental learning",
+    "novelty": "A Gaussian kernel embedded analytic learning",
+    "conclusion": "We propose a Gaussian kernel embedded analytic learning (GKEAL) for Few-shot class incremental learning.",
+    "key_insight": "A Gaussian kernel embedded analytic learning",
+    "contributions": "A Gaussian kernel embedded analytic learning",
+    "methodology": "A Gaussian kernel embedded analytic learning",
+    "key_findings": "We propose a Gaussian kernel embedded analytic learning (GKEAL) for Few-shot class incremental learning"
+  }
+}

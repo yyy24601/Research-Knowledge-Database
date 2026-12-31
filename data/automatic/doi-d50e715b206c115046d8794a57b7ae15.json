@@ -1,0 +1,36 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tmech.2024.3490733",
+  "title": "Few-Shot Class-Incremental Learning for System-Level Fault Diagnosis of Wind Turbine",
+  "year": 2025,
+  "venue": "IEEE/ASME Transactions on Mechatronics",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "394d2b85f0bab58020be4095",
+  "source_catalog_revision": "019590da990ee73cad8282e197b17b104be8ae58",
+  "source_url": "https://www.semanticscholar.org/paper/2dba9777faefc047bee2bbe5b161c859d369a605",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/2dba9777faefc047bee2bbe5b161c859d369a605",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "2dba9777faefc047bee2bbe5b161c859d369a605",
+  "source_sha256": "a4375bd8a8b0067d4205f0f81340c8c4d2ae5b6c01de81e118330bde5e48cae1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A few-shot class-incremental learning (FSCIL) method is proposed to realize WT system-level fault diagnosis.",
+    "motivation": "to realize WT system-level fault diagnosis",
+    "conclusion": "superiority and efficiency of the proposed method",
+    "key_insight": "forward-back compatible representation",
+    "methodology": "Forward-back compatible representation"
+  }
+}
