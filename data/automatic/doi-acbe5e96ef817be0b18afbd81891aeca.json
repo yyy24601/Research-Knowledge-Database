@@ -11,20 +11,28 @@
     "continual-learning"
   ],
   "paper_id": "1f6fd3e8f80da6223027122e",
-  "source_catalog_revision": "8f298e89cebce9a88bb36ea4efea76add513ffbe",
-  "source_url": "https://openalex.org/W4414230228",
+  "source_catalog_revision": "019590da990ee73cad8282e197b17b104be8ae58",
+  "source_url": "https://www.semanticscholar.org/paper/96a8bee8532bf3dc12a792c8d18d3e16c81b631e",
   "locator": "Abstract",
   "scope": "abstract",
-  "source_version": "https://openalex.org/W4414230228",
-  "source_provider": "openalex",
-  "source_identifier": "https://openalex.org/W4414230228",
-  "source_sha256": "a9cdfd4d501410ae4565574c4c620cd048b11f2c99078b6e4ec6dd1e494d45f7",
+  "source_version": "https://www.semanticscholar.org/paper/96a8bee8532bf3dc12a792c8d18d3e16c81b631e",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "96a8bee8532bf3dc12a792c8d18d3e16c81b631e",
+  "source_sha256": "50bd683c49503756dc9cebea81c305d7c2024cfaac20f9be8fb970115a035269",
   "extractor": "google/flan-t5-base",
   "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
   "status": "machine_candidate_unreviewed",
   "claim_type": "candidate_author_reported",
   "fields": {
-    "research_problem": "Non-profiled deep learning-based attack on lattice-based KEMs",
-    "motivation": "to achieve chosen ciphertext attack"
+    "abstract_summary": "We propose a ciphertext attack on lattice-based KEMs.",
+    "research_problem": "Nonprofiled Deep Learning-Based Attack on Lattice-Based KEMs",
+    "research_question": "We propose a chosen ciphertext method that is suitable for NPDLAs",
+    "motivation": "to achieve chosen ciphertext attack",
+    "conclusion": "We propose a chosen ciphertext method that is suitable for NPDLAs.",
+    "research_gap": "We propose a chosen ciphertext method that is suitable for NPDLAs",
+    "key_insight": "We propose a chosen ciphertext method that is suitable for NPDLAs",
+    "contributions": "We propose a chosen ciphertext method that is suitable for NPDLAs",
+    "methodology": "A choice ciphertext attack",
+    "key_findings": "We propose a chosen ciphertext method that is suitable for NPDLAs"
   }
 }

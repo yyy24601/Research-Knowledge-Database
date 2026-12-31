@@ -1,0 +1,36 @@
+{
+  "arxiv_id": null,
+  "doi": "10.52202/068431-1644",
+  "title": "How Well Do Unsupervised Learning Algorithms Model Human Real-time and Life-long Learning?",
+  "year": 2022,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "6599fbcecd304bbf1703c052",
+  "source_catalog_revision": "019590da990ee73cad8282e197b17b104be8ae58",
+  "source_url": "https://www.semanticscholar.org/paper/4dac091ce96bb8c945c20cf3c5902bea40e6cee4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/4dac091ce96bb8c945c20cf3c5902bea40e6cee4",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "4dac091ce96bb8c945c20cf3c5902bea40e6cee4",
+  "source_sha256": "0dba39d6dda68162e4415c17fcddd4a9ef07686bc28f16b3b5458e42b03ac8dd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Modeling these powerful learning capabilities",
+    "research_question": "Benchmarks for both real-time and life-long continual visual learning",
+    "motivation": "to the challenges of achieving human learning",
+    "novelty": "We show that the ability of neural networks to match human learning changes is substantially worse than that of newer self-supervised learning algorithms.",
+    "conclusion": "We show that the ability to match human learning abilities is largely due to the lack of context-sensitive memory.",
+    "research_gap": "None of them perfectly match human performance",
+    "key_insight": "Learning in a purely online learning curriculum",
+    "methodology": "neural networks models and human learners",
+    "key_findings": "Benchmarks for both real-time and life-long continual visual learning"
+  }
+}
