@@ -3,7 +3,7 @@
   "doi": null,
   "title": "LCRNet: Localized Covariance Representation Learning for EEG Decoding",
   "year": 2026,
-  "venue": null,
+  "venue": "arXiv",
   "ccf": null,
   "icore": null,
   "topics": [
@@ -13,7 +13,7 @@
     "representation-learning"
   ],
   "paper_id": "d96c2423232e8724e2fbf398",
-  "source_catalog_revision": "c8403bf2e9e16754b4b00faae88ab76a8fe98b99",
+  "source_catalog_revision": "d80e1aba86befe70b7ec67dee0e524c5f55d7568",
   "source_url": "https://arxiv.org/abs/2612.38277v1",
   "locator": "Abstract",
   "scope": "abstract",
