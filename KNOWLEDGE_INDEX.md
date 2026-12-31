@@ -2,7 +2,7 @@
 
 Machine candidates are not reviewed. Missing fields are unknown.
 
-Distinct cards: 15855; focus-topic candidates: 10892; intersection candidates: 660; minimum screening fields: 1719.
+Distinct cards: 15856; focus-topic candidates: 10893; intersection candidates: 660; minimum screening fields: 1719.
 
 [Detailed progress and field coverage](data/progress.json)
 
@@ -15385,6 +15385,7 @@ Distinct cards: 15855; focus-topic candidates: 10892; intersection candidates: 6
 | Decoupling Learning and Remembering: a Bilevel Memory Framework with Knowledge Projection for Task-Incremental Learning | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://www.semanticscholar.org/paper/7a96e5aae99b18e586c6e23644705b69c4043426) |
 | Image De-raining via Continual Learning | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://openalex.org/W3175186117) |
 | Early Warning for Catastrophic Infrastructure Collapse: Critical Slowing Down Theory for Reliability Phase Transitions | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://openalex.org/W7221617573) |
+| Determinants of National Health Insurance Utilization for Catastrophic Disease Management in Indonesia | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://doi.org/10.18051/jbiomedkes.2025.v8.374-384) |
 | DGS: Dual Gradient and Semantic-Shift Guided Low-Rank Adaptation for Class Incremental Learning | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://www.semanticscholar.org/paper/0ad8c340272989b52a6aee708426ea7db1a91438) |
 | Biodiversity threat index: methodology and application for Emerald network sites under catastrophic flood conditions | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://doi.org/10.32347/2411-4049.2026.2.83-94) |
 | Multi-Agent AI Framework for Threat Mitigation and Resilience in Machine Learning Systems | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://doi.org/10.1145/3780095) |
