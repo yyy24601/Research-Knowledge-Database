@@ -3,7 +3,7 @@
   "doi": null,
   "title": "Few-Shot Sign Language Recognition via Dynamic Text and Sequential Label Pairing",
   "year": 2026,
-  "venue": null,
+  "venue": "arXiv",
   "ccf": null,
   "icore": null,
   "topics": [
@@ -14,7 +14,7 @@
     "self-supervised-learning"
   ],
   "paper_id": "bb11588a89a9eb002a1b081d",
-  "source_catalog_revision": "c8403bf2e9e16754b4b00faae88ab76a8fe98b99",
+  "source_catalog_revision": "019590da990ee73cad8282e197b17b104be8ae58",
   "source_url": "https://arxiv.org/abs/2612.38530v1",
   "locator": "Abstract",
   "scope": "abstract",
