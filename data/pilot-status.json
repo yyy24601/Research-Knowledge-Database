@@ -2,23 +2,24 @@
   "requested": 80,
   "pending_identifier_by_priority": {
     "P0": 2,
-    "P2": 18,
-    "P3": 41,
-    "P4": 3795,
-    "P5": 42082
+    "P2": 20,
+    "P3": 42,
+    "P4": 3857,
+    "P5": 42296
   },
   "pending_high_rank_by_priority": {
     "P0": 1,
-    "P2": 10,
+    "P2": 11,
     "P3": 11,
-    "P4": 263,
-    "P5": 5060
+    "P4": 291,
+    "P5": 5064
   },
-  "source_revision": "019590da990ee73cad8282e197b17b104be8ae58",
+  "source_revision": "d80e1aba86befe70b7ec67dee0e524c5f55d7568",
   "counts": {
     "semantic_scholar_requests": 1,
     "semantic_scholar_http_429": 1,
     "crossref_requests": 20,
+    "crossref_http_404": 1,
     "returned": 0
   },
   "provider_state": {
@@ -28,13 +29,13 @@
       "last_result": "ok"
     },
     "semantic_scholar": {
-      "failures": 3,
-      "next_allowed": 1798731890.6121535,
+      "failures": 4,
+      "next_allowed": 1798736775.9991226,
       "last_result": "429"
     },
     "crossref": {
       "failures": 0,
-      "next_allowed": 1798730733.8856037,
+      "next_allowed": 1798734420.760288,
       "last_result": "ok"
     },
     "openalex": {
@@ -43,5 +44,5 @@
       "last_result": "ok"
     }
   },
-  "elapsed_seconds": 41.5
+  "elapsed_seconds": 42.9
 }
