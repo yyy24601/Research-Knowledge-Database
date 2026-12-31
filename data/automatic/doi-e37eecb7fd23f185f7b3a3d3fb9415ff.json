@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.18653/v1/2020.wmt-1.2",
+  "title": "Findings of the First Shared Task on Lifelong Learning Machine Translation",
+  "year": 2020,
+  "venue": "Proceedings of the Fifth Conference on Machine Translation",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7efba6d7ae3356318dd6f62a",
+  "source_catalog_revision": "019590da990ee73cad8282e197b17b104be8ae58",
+  "source_url": "https://www.semanticscholar.org/paper/0432e41c25c4f5886062445b0b2d28b546155a7d",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/0432e41c25c4f5886062445b0b2d28b546155a7d",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "0432e41c25c4f5886062445b0b2d28b546155a7d",
+  "source_sha256": "99a9a021520db37ecbfe37ac70b83524845bef84bb5379d23283d5308f7f75e6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A lifelong learning machine translation benchmark.",
+    "research_question": "A lifelong learning system",
+    "conclusion": "A lifelong learning machine translation benchmark",
+    "methodology": "A lifelong learning system"
+  }
+}

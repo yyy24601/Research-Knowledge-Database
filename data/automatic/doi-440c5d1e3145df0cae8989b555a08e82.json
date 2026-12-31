@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.14740/jmc5177",
+  "title": "Multi-Modality Imaging for Accurate Valvular Lesion Diagnosis: A Case Report of Catastrophic Outcomes From Unrecognized Severe Aortic Regurgitation",
+  "year": 2025,
+  "venue": "Journal of Medical Cases",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f7d6c397d7a294eae8e044e4",
+  "source_catalog_revision": "019590da990ee73cad8282e197b17b104be8ae58",
+  "source_url": "https://www.semanticscholar.org/paper/3b1262ee95f0d3d4bd723c1e92b41dcb89ef79c4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/3b1262ee95f0d3d4bd723c1e92b41dcb89ef79c4",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "3b1262ee95f0d3d4bd723c1e92b41dcb89ef79c4",
+  "source_sha256": "3e6bca73b90729684fbd15e9b130e468d7753b2bed17c98033946b782242227e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A case of severe aortic regurgitation.",
+    "novelty": "The patient had a severe AR",
+    "key_findings": "The severity of this patient’s AR was severe with associated severe dilated left ventricle."
+  }
+}

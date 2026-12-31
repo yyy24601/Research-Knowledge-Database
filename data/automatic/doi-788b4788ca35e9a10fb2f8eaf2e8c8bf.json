@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.52202/085713-3892",
+  "title": "Hybrid Re-matching for Continual Learning with Parameter-Efficient Tuning",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "c10e4dedc05a2bf4f821b06f",
+  "source_catalog_revision": "019590da990ee73cad8282e197b17b104be8ae58",
+  "source_url": "https://www.semanticscholar.org/paper/9e7c2483fa45ad8caf6ad883c6660a2ec077309c",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/9e7c2483fa45ad8caf6ad883c6660a2ec077309c",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "9e7c2483fa45ad8caf6ad883c6660a2ec077309c",
+  "source_sha256": "4e4ca1ad97040c1f9f4dac0e1a76ec6f61818ba63b3c0b7eed8bf2eb05353d6f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A hybrid re-matching mechanism for parameter matching.",
+    "novelty": "A hybrid re-matching mechanism",
+    "methodology": "a hybrid re-matching mechanism",
+    "key_findings": "A hybrid re-matching mechanism"
+  }
+}

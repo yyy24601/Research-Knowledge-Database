@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/cvpr52733.2024.00517",
+  "title": "ICON: Incremental CONfidence for Joint Pose and Radiance Field Optimization",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "uncertainty"
+  ],
+  "paper_id": "20b325105619d4a51e57a98e",
+  "source_catalog_revision": "019590da990ee73cad8282e197b17b104be8ae58",
+  "source_url": "https://www.semanticscholar.org/paper/79faba8fb0d5cc7e72ad3141ef4c8aee1965dd3f",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/79faba8fb0d5cc7e72ad3141ef4c8aee1965dd3f",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "79faba8fb0d5cc7e72ad3141ef4c8aee1965dd3f",
+  "source_sha256": "7ba51aacc0b79184d815920f98b1c6e389a8ceedc20862581bbf770f0933bd46",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Incremental CONfidence (ICON), an optimization procedure for Neural Radiance Fields from 2D video frames.",
+    "research_problem": "We aim at removing the requirement for pose initialization",
+    "research_question": "We aim at removing the requirement for pose initialization",
+    "motivation": "to improve Neural Radiance Fields",
+    "conclusion": "We present Incremental CONfidence (ICON), an optimization procedure for training Neural Radiance Fields from 2D video frames."
+  }
+}

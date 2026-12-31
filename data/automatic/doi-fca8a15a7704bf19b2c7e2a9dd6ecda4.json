@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/iccv51070.2023.01088",
+  "title": "Generating Instance-level Prompts for Rehearsal-free Continual Learning",
+  "year": 2023,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "parameter-efficient",
+    "replay"
+  ],
+  "paper_id": "b74b86ae6697fd259a72940c",
+  "source_catalog_revision": "019590da990ee73cad8282e197b17b104be8ae58",
+  "source_url": "https://www.semanticscholar.org/paper/8c822db0f9bb4aad268d2fed2a26c46915b4603e",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/8c822db0f9bb4aad268d2fed2a26c46915b4603e",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "8c822db0f9bb4aad268d2fed2a26c46915b4603e",
+  "source_sha256": "873eb69f142f71d8f7d4e6df4f5a2c4120e30509f2a04c0098e22ac5f1212f0c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Domain-Adaptive Prompt (DAP) is a novel method for continual learning using Vision Transformers (ViT).",
+    "motivation": "to generate a prompt in an instance-level manner at inference time"
+  }
+}

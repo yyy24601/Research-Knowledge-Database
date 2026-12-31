@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1145/3581783.3612294",
+  "title": "Handling Label Uncertainty for Camera Incremental Person Re-Identification",
+  "year": 2023,
+  "venue": "Proceedings of the 31st ACM International Conference on Multimedia",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "uncertainty"
+  ],
+  "paper_id": "ec4d0ce14bff59b8f8f99c65",
+  "source_catalog_revision": "019590da990ee73cad8282e197b17b104be8ae58",
+  "source_url": "https://www.semanticscholar.org/paper/800077b22bcb73572e34bf4c14f66f57c1ce4e05",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/800077b22bcb73572e34bf4c14f66f57c1ce4e05",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "800077b22bcb73572e34bf4c14f66f57c1ce4e05",
+  "source_sha256": "efcadd03f5db164e8a753b4452110f507a6a17e0b9198e627cd0eac0ab566062",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel framework ExtendOVA to improve existing person ReID by taking into account class overlap issue.",
+    "research_question": "A novel framework for incremental person re-identification",
+    "motivation": "To address the class overlap issue",
+    "conclusion": "We propose a novel framework ExtendOVA to address the class overlap issue."
+  }
+}

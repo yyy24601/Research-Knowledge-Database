@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.64898/2026.12.07.26369826",
+  "title": "The hidden cost of free care: catastrophic out-of-pocket expenditure for outpatient care at a public tertiary hospital in Pakistan",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ec2d5fe73b0d18796fbf3e81",
+  "source_catalog_revision": "019590da990ee73cad8282e197b17b104be8ae58",
+  "source_url": "https://www.semanticscholar.org/paper/ac439bd72ed425d470e32681bd3b8ab85ccf0cf6",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/ac439bd72ed425d470e32681bd3b8ab85ccf0cf6",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "ac439bd72ed425d470e32681bd3b8ab85ccf0cf6",
+  "source_sha256": "e8f46d76a689e6a589cdd25616668f5fd44f6d29982559cbf194c424af475e33",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "Out-of-pocket costs",
+    "key_insight": "Out-of-Position Costs",
+    "methodology": "Out-of-Position Costs"
+  }
+}

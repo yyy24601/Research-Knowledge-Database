@@ -1,0 +1,29 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1186/s12982-025-01067-7",
+  "title": "Applying a multi-scalar framework for teaching about the catastrophic public health situation in Palestine and beyond",
+  "year": 2025,
+  "venue": "Discover Public Health",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b38145192061f5133f18d391",
+  "source_catalog_revision": "019590da990ee73cad8282e197b17b104be8ae58",
+  "source_url": "https://www.semanticscholar.org/paper/134a429f4029f07945e46eb701dae97f2129b838",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/134a429f4029f07945e46eb701dae97f2129b838",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "134a429f4029f07945e46eb701dae97f2129b838",
+  "source_sha256": "6b70f966a497d55adfbc286e92c7998dcb512609c7ef2fd3d1aa853bc0056a7f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A pedagogical tool for analyzing the complex determinants of health in humanitarian crises.",
+    "research_question": "The root causes of global health in humanitarian crises"
+  }
+}

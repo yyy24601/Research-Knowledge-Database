@@ -1,0 +1,36 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/cvprw50498.2020.00136",
+  "title": "Generating Accurate Pseudo Examples for Continual Learning",
+  "year": 2020,
+  "venue": "CVPR Workshop",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "4bc21d9e919c30401fad3a3c",
+  "source_catalog_revision": "019590da990ee73cad8282e197b17b104be8ae58",
+  "source_url": "https://www.semanticscholar.org/paper/cb1ff4c2324b02bc250460397b06b48707359cf2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/cb1ff4c2324b02bc250460397b06b48707359cf2",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "cb1ff4c2324b02bc250460397b06b48707359cf2",
+  "source_sha256": "d5042a8854cdd390c8fb0144c90474dee472be00fca28eebe8ed960611250576",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a method for reconstructing pseudo examples from a Restricted Boltzmann Machine (RBM) autoencoder.",
+    "research_question": "A method for reconstructing appropriate pseudo examples from a Restricted Boltzmann Machine autoencoder",
+    "motivation": "A method for preserving prior knowledge",
+    "conclusion": "We propose a method for reconstructing appropriate pseudo examples from a Restricted Boltzmann Machine autoencoder.",
+    "research_gap": "A method for reconstructing appropriate pseudo examples from a Restricted Boltzmann Machine autoencoder",
+    "key_insight": "A method for reconstructing pseudo examples from a Restricted Boltzmann Machine autoencoder",
+    "contributions": "A method for reconstructing prior examples",
+    "methodology": "A Restricted Boltzmann Machine autoencoder"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/cvpr54509.2026.03231",
+  "title": "Geometry-driven OOD Detectors Are Class-Incremental Learners",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "4a07c77b04c4b93481bf98c8",
+  "source_catalog_revision": "019590da990ee73cad8282e197b17b104be8ae58",
+  "source_url": "https://www.semanticscholar.org/paper/c131e14cd779a089a7da65dd226a001771f03f1b",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/c131e14cd779a089a7da65dd226a001771f03f1b",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "c131e14cd779a089a7da65dd226a001771f03f1b",
+  "source_sha256": "b650cb1f2fff39447463d2cb848bb45ef715c1926c9a6330a06981d48329ab47",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "GOD is a geometrically-driven classifier that unifies IND recognition and OOD rejection in a single geometric space.",
+    "research_problem": "Class-Incremental Learning (CIL)",
+    "motivation": "GOD (Geometry-driven OOD Detectors)",
+    "novelty": "GOD (Geometry-driven OOD Detectors)",
+    "conclusion": "GOD achieves state-of-the-art results",
+    "contributions": "GOD (Geometry-driven OOD Detectors)",
+    "key_findings": "GOD (Geometry-driven OOD Detectors)"
+  }
+}

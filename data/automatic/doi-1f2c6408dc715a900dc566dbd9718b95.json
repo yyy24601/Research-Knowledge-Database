@@ -1,0 +1,29 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/cvpr52733.2024.01549",
+  "title": "GOAT-Bench: A Benchmark for Multi-Modal Lifelong Navigation",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0d5fa16baa505ba675459e2a",
+  "source_catalog_revision": "019590da990ee73cad8282e197b17b104be8ae58",
+  "source_url": "https://www.semanticscholar.org/paper/a1cfddfd2fbd16a7aa62ebbded3674036e014731",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/a1cfddfd2fbd16a7aa62ebbded3674036e014731",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "a1cfddfd2fbd16a7aa62ebbded3674036e014731",
+  "source_sha256": "4f07a738a4240b4fd938a1e66b84c6d895d2bfc509e6bc8ba5c01f767b7db20f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose GOAT-Bench, a benchmark for the universal navigation task GO to AnyThing (GOAT).",
+    "methodology": "Monolithic RL and modular methods"
+  }
+}

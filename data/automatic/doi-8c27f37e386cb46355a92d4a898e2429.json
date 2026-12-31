@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/cvpr52734.2025.01909",
+  "title": "Enhancing Online Continual Learning with Plug-and-Play State Space Model and Class-Conditional Mixture of Discretization",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "0a6c4de3f82f91931112f65e",
+  "source_catalog_revision": "019590da990ee73cad8282e197b17b104be8ae58",
+  "source_url": "https://www.semanticscholar.org/paper/39d115110f95eaa4d81bbb2f917f5f019702e86a",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/39d115110f95eaa4d81bbb2f917f5f019702e86a",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "39d115110f95eaa4d81bbb2f917f5f019702e86a",
+  "source_sha256": "c3598f214ce350e5b31edfc27b93ee5035e6d554965258376374e9300d72dbfc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "S6MOD significantly enhances model adaptability",
+    "conclusion": "S6MOD significantly enhances model adaptability",
+    "contributions": "S6MOD significantly enhances model adaptability",
+    "key_findings": "S6MOD significantly enhances model adaptability"
+  }
+}

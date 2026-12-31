@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1145/3323873.3325053",
+  "title": "Increasingly Packing Multiple Facial-Informatics Modules in A Unified Deep-Learning Model via Lifelong Learning",
+  "year": 2019,
+  "venue": "Proceedings of the  on International Conference on Multimedia Retrieval",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "64ec0c4384c41d7bfaaa69ac",
+  "source_catalog_revision": "019590da990ee73cad8282e197b17b104be8ae58",
+  "source_url": "https://www.semanticscholar.org/paper/9adbf9fb7095f244a8548007609bc4075c73daa5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/9adbf9fb7095f244a8548007609bc4075c73daa5",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "9adbf9fb7095f244a8548007609bc4075c73daa5",
+  "source_sha256": "cb01c3a4f57cd717d0523b87c9474fca25ed6d781422f27d1079e3cb48641fd5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A continuous learning approach to learn new tasks without forgetting is introduced.",
+    "research_problem": "A continual learning approach to learn new tasks without forgetting",
+    "motivation": "to integrate facial applications",
+    "key_insight": "A continual learning approach to learn new tasks without forgetting"
+  }
+}

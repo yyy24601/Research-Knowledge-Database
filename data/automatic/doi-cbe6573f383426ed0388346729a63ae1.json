@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.18653/v1/2026.acl-long.481",
+  "title": "From Experts to Bases: Orthogonal Subspace Mixture for Continual Multimodal Instruction Tuning",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "085fa679ca5cbcc85bab4410",
+  "source_catalog_revision": "019590da990ee73cad8282e197b17b104be8ae58",
+  "source_url": "https://www.semanticscholar.org/paper/9cd6ca5cd4fb013113f32f8a5bc331a1f7ab65b1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/9cd6ca5cd4fb013113f32f8a5bc331a1f7ab65b1",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "9cd6ca5cd4fb013113f32f8a5bc331a1f7ab65b1",
+  "source_sha256": "ef00de4548c2689cdf4e251e3dd1e7859ca94c2485a6ba086f0b41b4a2e0401f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose MoBLoRA, a novel framework for MCIT.",
+    "motivation": "Motivated by geometric analysis revealing subspace redundancy across sequential tasks"
+  }
+}

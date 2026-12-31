@@ -1,0 +1,41 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/cvpr52729.2023.02084",
+  "title": "Geometry and Uncertainty-Aware 3D Point Cloud Class-Incremental Semantic Segmentation",
+  "year": 2023,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "uncertainty"
+  ],
+  "paper_id": "aa707f07d51ad9eecb5fcbc8",
+  "source_catalog_revision": "019590da990ee73cad8282e197b17b104be8ae58",
+  "source_url": "https://www.semanticscholar.org/paper/099dd69a2827cdba5002b5264bb8094ae4d93d6a",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/099dd69a2827cdba5002b5264bb8094ae4d93d6a",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "099dd69a2827cdba5002b5264bb8094ae4d93d6a",
+  "source_sha256": "b6ecb06a99a09a4ad894c3181a33cde6f1350c41087d9c9d46ae0fb5eeb19796",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "3D point cloud semantic segmentation",
+    "research_question": "3D point cloud semantic segmentation",
+    "motivation": "to continuously learn new categories using previous knowledge",
+    "novelty": "Class-incremental semantic segmentation of 3D point cloud",
+    "conclusion": "We propose two strategies to address the challenge of semantic shift.",
+    "research_gap": "Class-incremental semantic segmentation of 3D point cloud",
+    "key_insight": "Class-incremental semantic segmentation of 3D point cloud",
+    "contributions": "Class-incremental semantic segmentation of 3D point cloud",
+    "methodology": "Class-incremental semantic segmentation of 3D point cloud",
+    "key_findings": "Class-incremental semantic segmentation of 3D point cloud"
+  }
+}
