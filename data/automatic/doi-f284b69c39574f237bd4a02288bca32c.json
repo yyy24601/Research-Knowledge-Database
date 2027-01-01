@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1145/3862739.3863295",
+  "title": "Chem2D-CLIP: Chemistry-Aware Vision–Language Pre-training for Zero- and Few-Shot Molecular Property Prediction",
+  "year": 2026,
+  "venue": "ACM International Conference on Multimedia in Asia (MMAsia)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "2b8be696a0b115b7897344e5",
+  "source_catalog_revision": "d80e1aba86befe70b7ec67dee0e524c5f55d7568",
+  "source_url": "https://openalex.org/W7250733848",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7250733848",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7250733848",
+  "source_sha256": "52bf0fa908f3fbdbf9231fa3f6575057dd0cd99a8b27f6ec2909138f168d72df",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A chemistry-aware vision–language framework for molecular fusion."
+  }
+}

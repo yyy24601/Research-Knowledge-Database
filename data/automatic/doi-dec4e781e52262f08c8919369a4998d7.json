@@ -1,0 +1,34 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1186/s13638-026-02713-7",
+  "title": "Modulation recognition based on hybrid mechanism prototype network in UAV swarm communication",
+  "year": 2026,
+  "venue": "Journal on Wireless Communications and Networking",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "00bebd1a86622c6cbbda9e40",
+  "source_catalog_revision": "d80e1aba86befe70b7ec67dee0e524c5f55d7568",
+  "source_url": "https://openalex.org/W4413782298",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4413782298",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4413782298",
+  "source_sha256": "bb6f72915f49fa0a8e89b51aa8cc6c48711003c23665eb10fcd04aafd07dde8c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel signal modulation recognition method based on hybrid mechanism prototype network.",
+    "research_question": "The time–frequency features of the signal",
+    "novelty": "The method is based on hybrid mechanism prototype network.",
+    "conclusion": "The method is based on hybrid mechanism prototype network.",
+    "methodology": "Hybrid mechanism prototype network"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/cvpr52733.2024.02241",
+  "title": "DYSON: Dynamic Feature Space Self-Organization for Online Task-Free Class Incremental Learning",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "0014f3e95483aa010cb5b586",
+  "source_catalog_revision": "d80e1aba86befe70b7ec67dee0e524c5f55d7568",
+  "source_url": "https://openalex.org/W4402727988",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4402727988",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4402727988",
+  "source_sha256": "7f7f21d6848fe3425ca1542e49d6a345105279b01bc5c88e5986363e0ef64653",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel compute-and-align paradigm for Online Task-Free Class Incremental Learning (OTFCIL) and propose a novel DYnamic feature space Self-OrganizatioN (DY",
+    "research_problem": "Online Task-Free Class Incremental Learning",
+    "research_question": "We propose a novel compute-and-align paradigm for the OTFCIL problem.",
+    "motivation": "to improve the efficiency and superiority of the DYSON method",
+    "conclusion": "We propose a novel compute-and-align paradigm for the OTFCIL problem.",
+    "research_gap": "A novel compute-and-align paradigm for Online Task-Free Class Incremental Learning",
+    "key_insight": "A novel compute-and-align paradigm for Online Task-Free Class Incremental Learning",
+    "contributions": "A novel compute-and-align paradigm for Online Task-Free Class Incremental Learning",
+    "key_findings": "We propose a novel compute-and-align paradigm for the OTFCIL problem."
+  }
+}

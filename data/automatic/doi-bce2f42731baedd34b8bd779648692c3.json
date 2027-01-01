@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.52202/085713-0308",
+  "title": "Investigating and Mitigating Catastrophic Forgetting in Medical Knowledge Injection through Internal Knowledge Augmentation Learning",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3ca9651803989dc8d3a098e9",
+  "source_catalog_revision": "d80e1aba86befe70b7ec67dee0e524c5f55d7568",
+  "source_url": "https://openalex.org/W7196938556",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7196938556",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7196938556",
+  "source_sha256": "0fbda9e8ee34b2278547f7f188f0d813ec3d5d66b72005b7b8157e98aabb46f8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose InternAL, a novel approach that leverages LLMs' own internal knowledge to mitigate catastrophic forgetting.",
+    "motivation": "To investigate the nature of catastrophic forgetting in large language models",
+    "conclusion": "InternAL mitigates proximity-related forgetting in large language models"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.5281/zenodo.25816838",
+  "title": "The Append-Only Token: Forgetting-Free On-Device Class-Incremental Learning on a Frozen One-Byte Edge Codebook — the Reach, the Retention Wall, and the Floors It Cannot Cross",
+  "year": 2026,
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "class-incremental-learning",
+    "continual-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "a0ade108f2c474469ec8f4ee",
+  "source_catalog_revision": "d80e1aba86befe70b7ec67dee0e524c5f55d7568",
+  "source_url": "https://openalex.org/W7255248970",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7255248970",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7255248970",
+  "source_sha256": "fa632b3578ca5228ce52b9f102b0f56f58a79f72a5f7b9f779eb688f100d4098",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn a new class",
+    "research_gap": "forgetting the classes it already knows",
+    "key_insight": "token learns a new class"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/iccv51701.2025.00362",
+  "title": "Generalization-Preserved Learning: Closing the Backdoor to Catastrophic Forgetting in Continual Deepfake Detection",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "34fc57a4cdd28cf2d58abd7c",
+  "source_catalog_revision": "d80e1aba86befe70b7ec67dee0e524c5f55d7568",
+  "source_url": "https://openalex.org/W7160011511",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7160011511",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7160011511",
+  "source_sha256": "5f7262214811de4c51f969d7461e6d24d1a429d28184534743f0df6124241870",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve forgery detection"
+  }
+}

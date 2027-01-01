@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/iccv51701.2025.00236",
+  "title": "Flexi-FSCIL: Adaptive Knowledge Retention for Breaking the Stability-Plasticity Dilemma in Few-Shot Class-Incremental Learning",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "b1e8286b686ff6ac860a366a",
+  "source_catalog_revision": "d80e1aba86befe70b7ec67dee0e524c5f55d7568",
+  "source_url": "https://openalex.org/W7160172717",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7160172717",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7160172717",
+  "source_sha256": "b3d46174d11d8dc7491ce852e80992e4ec78e027fe857b745ebf02dd3566efa7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address overfitting and catastrophic forgetting",
+    "novelty": "Flexi-FSCIL effectively balances stability and plasticity in FSCIL"
+  }
+}

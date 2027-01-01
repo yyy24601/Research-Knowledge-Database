@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.18653/v1/2025.acl-long.646",
+  "title": "Knowledge Decoupling via Orthogonal Projection for Lifelong Editing of Large Language Models",
+  "year": 2025,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "7393c0db1dc69e8cafa9d7ef",
+  "source_catalog_revision": "d80e1aba86befe70b7ec67dee0e524c5f55d7568",
+  "source_url": "https://openalex.org/W4412945343",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4412945343",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4412945343",
+  "source_sha256": "3c0bd17682fee3f9f7848c233966d7c06dd8844e754c7ab0b0d221817a792ef8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose the Knowledge Decoupling Editing (KDE) method.",
+    "research_question": "Knowledge Decoupling Editing (KDE) method",
+    "motivation": "To address knowledge coupling",
+    "novelty": "Knowledge Decoupling Editing (KDE) method",
+    "conclusion": "Knowledge Decoupling Editing (KDE) method",
+    "research_gap": "Knowledge understanding and memory capacity",
+    "key_findings": "Knowledge Decoupling Editing (KDE) method"
+  }
+}

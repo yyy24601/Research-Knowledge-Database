@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/cvpr52733.2024.02265",
+  "title": "Dual-Enhanced Coreset Selection with Class-Wise Collaboration for Online Blurry Class Incremental Learning",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "98e8eddc17659be6f5c24fbb",
+  "source_catalog_revision": "d80e1aba86befe70b7ec67dee0e524c5f55d7568",
+  "source_url": "https://openalex.org/W4402753837",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4402753837",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4402753837",
+  "source_sha256": "f2d23be7f39c2dddce24a4d068d58a0539ae3ab23d74298dc1917d589d3c4228",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "DECO is a dual-Enhanced Coreset Selection with Class-wise Collaboration that addresses data imbalances and improves learning stability and plasticity across all classes.",
+    "conclusion": "DECO improves learning stability and plasticity across all classes"
+  }
+}

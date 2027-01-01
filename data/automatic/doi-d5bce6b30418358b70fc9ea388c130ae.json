@@ -1,0 +1,40 @@
+{
+  "arxiv_id": null,
+  "doi": "10.52202/085713-5326",
+  "title": "Learn and Ensemble Bridge Adapters for Multi-domain Task Incremental Learning",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "parameter-efficient",
+    "task-il"
+  ],
+  "paper_id": "4045ff9cb6880fb82f5954e0",
+  "source_catalog_revision": "d80e1aba86befe70b7ec67dee0e524c5f55d7568",
+  "source_url": "https://openalex.org/W7197022902",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7197022902",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7197022902",
+  "source_sha256": "e3eef09241410906eb65af2806138186519264a4a26a2151d16e161b832df1b7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a Learning and Ensembling Bridge Adapters framework for multi-domain task incremental learning.",
+    "research_problem": "Learning and Ensembling Bridge Adapters",
+    "research_question": "We propose a Learning and Ensembling Bridge Adapters framework",
+    "motivation": "to improve learning across domains",
+    "novelty": "Learning and Ensembling Bridge Adapters",
+    "conclusion": "Learning and Ensembling Bridge Adapters",
+    "key_insight": "Learning and Ensembling Bridge Adapters",
+    "contributions": "Learning and Ensembling Bridge Adapters",
+    "methodology": "Learning and Ensembling Bridge Adapters",
+    "key_findings": "Learning and Ensembling Bridge Adapters"
+  }
+}

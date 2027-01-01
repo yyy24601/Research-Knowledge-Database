@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.18653/v1/2023.acl-long.703",
+  "title": "Large-scale Lifelong Learning of In-context Instructions and How to Tackle It",
+  "year": 2023,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0cba11e6c0129bbfa142ff45",
+  "source_catalog_revision": "d80e1aba86befe70b7ec67dee0e524c5f55d7568",
+  "source_url": "https://openalex.org/W4385572257",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4385572257",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4385572257",
+  "source_sha256": "9755c69e12cb1e4bdbf47355a387eb96c182e8952046388ad6370852a502c398",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a lifelong in-context instruction learning method for the first time.",
+    "research_problem": "A lifelong in-context instruction learning method",
+    "motivation": "to improve the target PLM’s generalization performance",
+    "novelty": "A lifelong in-context instruction learning method",
+    "key_insight": "A lifelong in-context instruction learning method",
+    "contributions": "A novel method to lifelong in-context instruction learning",
+    "methodology": "A lifelong in-context instruction learning method",
+    "key_findings": "A lifelong in-context instruction learning method"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/iccv51070.2023.01763",
+  "title": "Label-Efficient Online Continual Object Detection in Streaming Video",
+  "year": 2023,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d29370752ac4de59528c81b0",
+  "source_catalog_revision": "d80e1aba86befe70b7ec67dee0e524c5f55d7568",
+  "source_url": "https://openalex.org/W4390872335",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4390872335",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4390872335",
+  "source_sha256": "87347085e3335f223f184e0a8183402a831b0be22303610a1fb9dd1faa2ac86a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a plug-and-play module that can be easily inserted into and consistently improve existing continual learning algorithms for object detection in streaming video.",
+    "motivation": "to improve existing continual learning algorithms"
+  }
+}

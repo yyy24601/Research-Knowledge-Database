@@ -1,0 +1,39 @@
+{
+  "arxiv_id": null,
+  "doi": "10.52202/085713-1758",
+  "title": "Learning Expandable and Adaptable Representations for Continual Learning",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "representation"
+  ],
+  "paper_id": "1633eb483273df33801614d0",
+  "source_catalog_revision": "d80e1aba86befe70b7ec67dee0e524c5f55d7568",
+  "source_url": "https://openalex.org/W7197042254",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7197042254",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7197042254",
+  "source_sha256": "990ed53910ccf81a3b7a0ccbd3e4fb301f8857f3622b68d6a9c1a6e6d349261d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A dynamic expansion framework for learning and modifying task-specific representations.",
+    "research_problem": "Learning Expandable and Adaptable Representations",
+    "research_question": "A dynamic expansion approach to learning",
+    "motivation": "A dynamic expansion approach to improve model performance",
+    "novelty": "A dynamic expansion approach to learning",
+    "conclusion": "Learning Expandable and Adaptable Representations (LEAR)",
+    "key_insight": "Learning Expandable and Adaptable Representations",
+    "contributions": "Learning Expandable and Adaptable Representations",
+    "methodology": "Learning Expandable and Adaptable Representations",
+    "key_findings": "Learning Expandable and Adaptable Representations (LEAR)"
+  }
+}

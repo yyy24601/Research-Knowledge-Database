@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/cvpr52733.2024.01571",
+  "title": "Distribution-Aware Knowledge Prototyping for Non-Exemplar Lifelong Person Re-Identification",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "prototype",
+    "prototype-learning",
+    "replay"
+  ],
+  "paper_id": "23f711841f2838088b1ee22e",
+  "source_catalog_revision": "d80e1aba86befe70b7ec67dee0e524c5f55d7568",
+  "source_url": "https://openalex.org/W4402774432",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4402774432",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4402774432",
+  "source_sha256": "00db786604fc4d7f3a175791e004718d5c4a3e8f83769493f457519473b3ec95",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Distribution-aware Knowledge Pro-totyping (DKP) to improve the knowledge transfer capacity of LReID.",
+    "research_problem": "Distribution-aware Knowledge Pro-totyping",
+    "research_question": "The distribution-aware Knowledge Pro-totyping (DKP) method",
+    "motivation": "to improve knowledge for-getting and acquisition capacity",
+    "research_gap": "Distribution-aware Knowledge Pro-totyping",
+    "key_insight": "Distribution-aware Knowledge Pro-totyping",
+    "methodology": "Distribution-aware Knowledge Pro-totyping"
+  }
+}

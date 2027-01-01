@@ -1,0 +1,38 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/cvpr52733.2024.02268",
+  "title": "Dual-Consistency Model Inversion for Non-Exemplar Class Incremental Learning",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "53ca5a2602de2ea5a9085e72",
+  "source_catalog_revision": "d80e1aba86befe70b7ec67dee0e524c5f55d7568",
+  "source_url": "https://openalex.org/W4402753571",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4402753571",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4402753571",
+  "source_sha256": "9f2ca222c5399f6df03cf0be18f3a25cdf961e492a05f3e26f699fe281ddda7d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel method to generate better synthetic samples of old classes",
+    "research_question": "A novel method termed Dual-Consistency Model Inversion",
+    "motivation": "to continuously assimilate new knowledge without forgetting previously acquired ones",
+    "key_insight": "A novel method termed Dual-Consistency Model Inversion",
+    "contributions": "A novel method to generate better synthetic samples of old classes",
+    "methodology": "Dual-Consistency Model Inversion",
+    "key_findings": "A novel method to generate better synthetic samples of old classes"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": null,
+  "doi": "10.18653/v1/2026.acl-long.1332",
+  "title": "It’s High Time: A Survey of Temporal Question Answering",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "survey"
+  ],
+  "paper_id": "1c0d901d3981582d00f0c4f1",
+  "source_catalog_revision": "d80e1aba86befe70b7ec67dee0e524c5f55d7568",
+  "source_url": "https://openalex.org/W4417152688",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4417152688",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4417152688",
+  "source_sha256": "738636f8703f120acb643c860354b10e8e8ab265e00a31b245918462e9b8db73",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive overview of Temporal Question Answering.",
+    "research_question": "A comprehensive overview of Temporal Question Answering",
+    "motivation": "A comprehensive overview of Temporal Question Answering",
+    "novelty": "A comprehensive overview of Temporal Question Answering",
+    "conclusion": "We provide a comprehensive overview of Temporal Question Answering (TQA)",
+    "research_gap": "A comprehensive overview of Temporal Question Answering",
+    "key_insight": "A comprehensive overview of Temporal Question Answering",
+    "contributions": "A comprehensive overview of Temporal Question Answering",
+    "methodology": "A comprehensive overview of Temporal Question Answering",
+    "key_findings": "A comprehensive overview of Temporal Question Answering"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.52202/085713-5822",
+  "title": "Learning Multi-Source and Robust Representations for Continual Learning",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "representation"
+  ],
+  "paper_id": "692c447683fa184b10334200",
+  "source_catalog_revision": "d80e1aba86befe70b7ec67dee0e524c5f55d7568",
+  "source_url": "https://openalex.org/W7197026304",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7197026304",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7197026304",
+  "source_sha256": "dc05fd386f78a0d6dcc20083680da723abc0854d9a0edc954fdf4d44aa13b452",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to optimize plasticity and stability",
+    "key_insight": "Multi-Scale Interaction and Dynamic Fusion",
+    "methodology": "Multi-Scale Interaction and Dynamic Fusion"
+  }
+}

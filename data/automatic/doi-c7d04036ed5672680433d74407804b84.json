@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/cvpr54509.2026.03724",
+  "title": "Incremental Object Detection via Future-Aware Decoupled Cross-Head Distillation",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "e9e85da54a836e18a48732ef",
+  "source_catalog_revision": "d80e1aba86befe70b7ec67dee0e524c5f55d7568",
+  "source_url": "https://openalex.org/W7241919444",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7241919444",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7241919444",
+  "source_sha256": "11a790badf2abdf3c92a37513cc9dccc4f102b42517b019be840e31863530048",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "decoupled training mechanism for the model’s backbone and classification head",
+    "motivation": "to improve distillation efficiency",
+    "novelty": "The Future-aware Cross-head decoupled Distillation method",
+    "methodology": "Future-aware Cross-head decoupled Distillation",
+    "key_findings": "The Future-aware Cross-head decoupled Distillation method"
+  }
+}

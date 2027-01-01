@@ -1,0 +1,38 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/iccv51701.2025.00344",
+  "title": "Lark: Low-Rank Updates After Knowledge Localization for Few-Shot Class-Incremental Learning",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "068a67b9e62a87af39bc2f37",
+  "source_catalog_revision": "d80e1aba86befe70b7ec67dee0e524c5f55d7568",
+  "source_url": "https://openalex.org/W7160131995",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7160131995",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7160131995",
+  "source_sha256": "452f2e686e5389e612c3001ac9dcbe4ed453b51073b1561849ac6433a20d7390",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Low-Rank updates after knowledge localization",
+    "motivation": "to overcome inconsistency between the backbone and the evolving classifier",
+    "novelty": "Low-Rank updates after knowledge localization",
+    "key_insight": "Low-Rank updates after knowledge localization",
+    "contributions": "Low-Rank updates after knowledge localization",
+    "key_findings": "Low-Rank updates after knowledge localization"
+  }
+}
