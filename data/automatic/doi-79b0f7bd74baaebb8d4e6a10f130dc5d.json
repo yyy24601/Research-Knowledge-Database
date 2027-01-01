@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1145/3581783.3612207",
+  "title": "Knowledge Decomposition and Replay: A Novel Cross-modal Image-Text Retrieval Continual Learning Method",
+  "year": 2023,
+  "venue": "Proceedings of the 31st ACM International Conference on Multimedia",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "fb683930ab72971e7c2a5312",
+  "source_catalog_revision": "0d6d885ee17d8a78640789833e1f229798350547",
+  "source_url": "https://www.semanticscholar.org/paper/5e14d3b36c1700d69f6dd4e71e98c273e7dc58b4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/5e14d3b36c1700d69f6dd4e71e98c273e7dc58b4",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "5e14d3b36c1700d69f6dd4e71e98c273e7dc58b4",
+  "source_sha256": "a6c5a821f3ef96a217396660f72a4d3651e726446fdc3157867a537c64e20f9b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel continual learning method that emulates the human cognitive process of knowledge decomposition and replay.",
+    "research_problem": "Knowledge Decomposition and Replay",
+    "research_question": "A novel continual learning method, Knowledge Decomposition and Replay (KDR)",
+    "key_insight": "Knowledge Decomposition and Replay",
+    "contributions": "Knowledge Decomposition and Replay",
+    "methodology": "Knowledge Decomposition and Replay"
+  }
+}

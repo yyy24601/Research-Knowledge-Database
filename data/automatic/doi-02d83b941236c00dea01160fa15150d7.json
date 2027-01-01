@@ -10,19 +10,20 @@
     "CLRD"
   ],
   "paper_id": "0eed41d7742b12dd8ac35a75",
-  "source_catalog_revision": "ad1cba906dce7084c1d6c79e35d8aff6979af989",
-  "source_url": "https://doi.org/10.1017/s1049023x26101630",
+  "source_catalog_revision": "0d6d885ee17d8a78640789833e1f229798350547",
+  "source_url": "https://www.semanticscholar.org/paper/cf0d21c8ad81ada2059e37eb21619b723b7aa161",
   "locator": "Abstract",
   "scope": "abstract",
-  "source_version": "https://doi.org/10.1017/s1049023x26101630",
-  "source_provider": "crossref",
-  "source_identifier": "10.1017/s1049023x26101630",
-  "source_sha256": "7fd7d0ef00cc2086a226b9d5a4b0d2a33b2bf98dcb79710596a4596fec4f00cb",
+  "source_version": "https://www.semanticscholar.org/paper/cf0d21c8ad81ada2059e37eb21619b723b7aa161",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "cf0d21c8ad81ada2059e37eb21619b723b7aa161",
+  "source_sha256": "5b26b3727930e38ef28eb2cb5e2156490fd1764a614fcf962eaf7296b81a809c",
   "extractor": "google/flan-t5-base",
   "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
   "status": "machine_candidate_unreviewed",
   "claim_type": "candidate_author_reported",
   "fields": {
-    "key_insight": "A significant event readiness forum"
+    "motivation": "to foster information sharing and relationship development",
+    "key_findings": "The need for a SERF"
   }
 }

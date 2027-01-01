@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1007/978-3-319-22979-9_27",
+  "title": "Knowledge Transfer in Deep Block-Modular Neural Networks",
+  "year": 2015,
+  "venue": "Lecture Notes in Computer Science",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "modular",
+    "transfer"
+  ],
+  "paper_id": "ca35ad62ab451ca57dfcfb37",
+  "source_catalog_revision": "0d6d885ee17d8a78640789833e1f229798350547",
+  "source_url": "https://www.semanticscholar.org/paper/ed06a9685bc8e50866a7bbda49fc5033c4088276",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/ed06a9685bc8e50866a7bbda49fc5033c4088276",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "ed06a9685bc8e50866a7bbda49fc5033c4088276",
+  "source_sha256": "6a7a7aca3d3a1e865b745003e0837f383acc2dbc9a0ae9de09cdcbf834beb86d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A block-modular architecture for DNNs",
+    "research_question": "A block-modular architecture for DNNs",
+    "motivation": "A new architecture for DNNs",
+    "novelty": "A block-modular architecture for DNNs"
+  }
+}
