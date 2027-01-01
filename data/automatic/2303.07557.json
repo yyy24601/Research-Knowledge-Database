@@ -1,17 +1,17 @@
 {
   "arxiv_id": "2303.07557",
-  "doi": null,
+  "doi": "10.1109/access.2024.3377690",
   "title": "Lifelong Continual Learning for Anomaly Detection: New Challenges, Perspectives, and Insights",
-  "year": 2023,
-  "venue": "arXiv",
+  "year": 2024,
+  "venue": "IEEE Access",
   "ccf": null,
   "icore": null,
   "topics": [
     "CLRD",
     "continual-learning"
   ],
-  "paper_id": "879b6411bdb5f5620c86b837",
-  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "paper_id": "27a461e721fb0fcf3bcda401",
+  "source_catalog_revision": "0d6d885ee17d8a78640789833e1f229798350547",
   "source_url": "https://arxiv.org/abs/2303.07557v2",
   "locator": "Abstract",
   "scope": "abstract",
