@@ -1,0 +1,34 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1609/aaai.v32i1.11769",
+  "title": "Less-Forgetful Learning for Domain Expansion in Deep Neural Networks",
+  "year": 2018,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "765065f320246b90474d872d",
+  "source_catalog_revision": "0d6d885ee17d8a78640789833e1f229798350547",
+  "source_url": "https://doi.org/10.1609/aaai.v32i1.11769",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1609/aaai.v32i1.11769",
+  "source_provider": "crossref",
+  "source_identifier": "10.1609/aaai.v32i1.11769",
+  "source_sha256": "f5fa67965b74175936bbf4c1523fe1465c9c51c9e39c62090bee77783ba3d85f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a less-forgetful learning method for domain expansion.",
+    "research_problem": "A less-forgetful learning method for domain expansion",
+    "research_question": "A less-forgetful learning method for domain expansion",
+    "motivation": "to expand the domain",
+    "key_insight": "A less-forgetful learning method for domain expansion",
+    "methodology": "A less-forgetful learning method"
+  }
+}

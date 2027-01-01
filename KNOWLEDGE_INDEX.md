@@ -2,7 +2,7 @@
 
 Machine candidates are not reviewed. Missing fields are unknown.
 
-Distinct cards: 15896; focus-topic candidates: 10933; intersection candidates: 667; minimum screening fields: 1728.
+Distinct cards: 15897; focus-topic candidates: 10934; intersection candidates: 667; minimum screening fields: 1728.
 
 [Detailed progress and field coverage](data/progress.json)
 
@@ -15616,6 +15616,7 @@ Distinct cards: 15896; focus-topic candidates: 10933; intersection candidates: 6
 | UCVCIM2: Unsupervised Cross-View Contribution Imbalance Modeling and Mitigation for Deep Multi-view Clustering. | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://www.semanticscholar.org/paper/69a04b121d0fac370a162c3893397e720ce83fb6) |
 | Mixture-of-experts in medical foundation models: a scoping review | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://doi.org/10.1093/jamia/ocag200) |
 | Optimizing EEG-Based Motor Imagery Decoding for Neurorehabilitation: A Deep Learning Framework with Catastrophic Forgetting Mitigation | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://doi.org/10.3390/app16147168) |
+| Less-Forgetful Learning for Domain Expansion in Deep Neural Networks | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://doi.org/10.1609/aaai.v32i1.11769) |
 | Semantic Diffusion Alignment for Few-Shot Classification | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://openalex.org/W7252288402) |
 | Guided Sparse Mixture-of-Experts for Multi-View Clustering in Hyperspherical Prototype Space | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://www.semanticscholar.org/paper/0a552dee472734900b86ce648cc59a77f8d7ff67) |
 | Towards Sustainable Universal Deepfake Detection with Frequency-Domain Masking | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://doi.org/10.1145/3797266) |
