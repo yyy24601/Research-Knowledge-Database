@@ -2,7 +2,7 @@
 
 Machine candidates are not reviewed. Missing fields are unknown.
 
-Distinct cards: 15897; focus-topic candidates: 10934; intersection candidates: 667; minimum screening fields: 1728.
+Distinct cards: 15902; focus-topic candidates: 10939; intersection candidates: 667; minimum screening fields: 1728.
 
 [Detailed progress and field coverage](data/progress.json)
 
@@ -15183,6 +15183,8 @@ Distinct cards: 15897; focus-topic candidates: 10934; intersection candidates: 6
 | Training-Free One-Shot Learning Across Domains | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2612.47854v1) |
 | DAGC: Efficient Decision-Aware Graph Condensation via Target-Masked Prototype Generation | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2612.48082v1) |
 | Adapt Part of the Way: Class Text as a Prior for Few-Shot Self-Supervised Vision Models | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2612.48575v1) |
+| Words as Prototypes: Learning, Localizing, and Explaining Named Visual Concepts | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2612.50315v1) |
+| Few-Shot Causal Effect Estimation for New Continuous Treatments via Foundation Model Embeddings | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2612.50951v1) |
 | MBT: A Memory-Based Part of Speech Tagger-Generator | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://arxiv.org/abs/cmp-lg/9607012v1) |
 | Storage Capacity of the Tilinglike Learning Algorithm | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/cond-mat/0008162v1) |
 | openDaVE - a data visualisation and transformation framework | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/cond-mat/0210429v1) |
@@ -15220,6 +15222,7 @@ Distinct cards: 15897; focus-topic candidates: 10934; intersection candidates: 6
 | ArMA: Mitigating Catastrophic Forgetting using Attention-Regularized Model Averaging in Continual Fine-tuning Large Language Models | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://www.semanticscholar.org/paper/3635f982858098ce0aa94e15a6135d9c56dcf731) |
 | Kidney involvement in catastrophic antiphospholipid syndrome: the importance of phenotyping and its implications for clinical management | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://doi.org/10.1093/ckj/sfag412) |
 | Data and code reproducibility package for Few-shot retinal disease diagnosis from OCTA projections: foundation-model embeddings versus hand-crafted features | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://openalex.org/W7226983226) |
+| PMV-NET: Adaptive Prototype-Guided Multi-View Metric Learning for Malware Variant Identification | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://www.semanticscholar.org/paper/517bb1248b54dbc2ac768234d9f37e47c2c88f48) |
 | Generalized few-shot working-condition recognition of sucker-rod pumps from dynamometer cards via dual-representation reconstruction | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://doi.org/10.1088/1361-6501/aecfa1) |
 | A degradation consistency-constrained meta-learning framework with adaptive feature selection for few-shot RUL prediction | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://doi.org/10.1177/10775463261515186) |
 | Abstract 5234: Delayed Embolization Coil Migration to the Tricuspid Valve Apparatus with Catastrophic Iatrogenic Valve Injury During Percutaneous Retrieval: A Case Highlighting the Need for Multidisciplinary Preparedness | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://doi.org/10.1161/circ.154.suppl_1.5234) |
@@ -15316,6 +15319,7 @@ Distinct cards: 15897; focus-topic candidates: 10934; intersection candidates: 6
 | Personalized Federated Continual Learning for Task-Incremental Biometrics | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://openalex.org/W4380303531) |
 | Adversarial and Sequential Training for Cross-lingual Prosody Transfer TTS | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://www.semanticscholar.org/paper/71bdd44efc5e347c22804fb185e6d9bfc68a3cdc) |
 | Machine learning for estimating catastrophic health spending in disaster-affected, data-scarce settings | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://openalex.org/W4414783981) |
+| FCPNet: a frequency-conditioned prototype-correlation network for high-frequency SSVEP decoding with limited calibration trials | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://doi.org/10.1117/12.3143697) |
 | Continual Learning with Lifelong Vision Transformer | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://www.semanticscholar.org/paper/3957d510ad5ff9ba1525126ccf8c1ffd926aa94f) |
 | Incrementer: Transformer for Class-Incremental Semantic Segmentation with Knowledge Distillation Focusing on Old Class | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://openalex.org/W4386076193) |
 | Multistage microsurgical reconstruction after catastrophic shark attack: Vascularized ulnar nerve grafting for a large segmental sciatic nerve defect | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://www.semanticscholar.org/paper/25a9cd1f4b967bde130a6d5d1231a67db388833c) |
@@ -15813,6 +15817,7 @@ Distinct cards: 15897; focus-topic candidates: 10934; intersection candidates: 6
 | Activating Sparse Part Concepts for 3D Class Incremental Learning | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://www.semanticscholar.org/paper/a8af19484862ac7abb61b3bd08dc50a694c00fd2) |
 | Empowering Math Problem Generation and Reasoning for Large Language Model via Synthetic Data based Continual Learning Framework | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://www.semanticscholar.org/paper/6a3a8b19c1fd7957dea275ee8bb9a216739dc2c1) |
 | Few-Shot Class-Incremental Audio Classification Using Dynamically Expanded Classifier With Self-Attention Modified Prototypes | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://openalex.org/W4378194825) |
+| Evaluating Continual Learning Techniques in Edge AI for Real-Time Applications | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://doi.org/10.33425/3066-1226.1184) |
 | Modulation recognition based on hybrid mechanism prototype network in UAV swarm communication | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://openalex.org/W4413782298) |
 | Continual Object Detection via Prototypical Task Correlation Guided Gating Mechanism | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://www.semanticscholar.org/paper/6f62c3a3d25e1c628451b9d174493fd013c72018) |
 | Patch Clustering with Confidence Filtering for Compositional Zero-Shot Learning | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://www.semanticscholar.org/paper/d30c2dc8e3fddca098aee29ff9d4fbc4ffb6dd67) |

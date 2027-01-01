@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.32604/cmc.2026.086991",
+  "title": "PMV-NET: Adaptive Prototype-Guided Multi-View Metric Learning for Malware Variant Identification",
+  "year": 2027,
+  "venue": "Computers, Materials & Continua",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning",
+    "representation-learning"
+  ],
+  "paper_id": "c8ff1c0be4cc304d27701fc3",
+  "source_catalog_revision": "0d6d885ee17d8a78640789833e1f229798350547",
+  "source_url": "https://www.semanticscholar.org/paper/517bb1248b54dbc2ac768234d9f37e47c2c88f48",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/517bb1248b54dbc2ac768234d9f37e47c2c88f48",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "517bb1248b54dbc2ac768234d9f37e47c2c88f48",
+  "source_sha256": "5f1fe5462edf54b946074d646b861401600c9fb0095980d4ed20f58d2117afaa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "The resulting analysis is based on the use of a standardized representation learning algorithm.",
+    "conclusion": "The study is based on a systematic review of the literature."
+  }
+}

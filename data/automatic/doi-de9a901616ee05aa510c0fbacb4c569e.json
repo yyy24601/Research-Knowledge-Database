@@ -1,0 +1,34 @@
+{
+  "arxiv_id": null,
+  "doi": "10.33425/3066-1226.1184",
+  "title": "Evaluating Continual Learning Techniques in Edge AI for Real-Time Applications",
+  "year": 2026,
+  "venue": "Global Journal of Engineering Innovations and Interdisciplinary Research",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "continual-learning",
+    "model-compression"
+  ],
+  "paper_id": "ce877b2a4c9468fe11332f1d",
+  "source_catalog_revision": "0d6d885ee17d8a78640789833e1f229798350547",
+  "source_url": "https://doi.org/10.33425/3066-1226.1184",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.33425/3066-1226.1184",
+  "source_provider": "crossref",
+  "source_identifier": "10.33425/3066-1226.1184",
+  "source_sha256": "dd560f3b1f49c7fa6e68583fa68207c3bfff2bb616b5a10704ca9fef73d9cafa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Continuous learning is a key component of EdgeAI for real-time applications.",
+    "research_question": "The efficacy of various continual learning techniques",
+    "motivation": "to evaluate the efficacy of continual learning techniques",
+    "conclusion": "EWC and Knowledge Distillation are effective in real-time Edge AI applications",
+    "contributions": "The effectiveness of continual learning techniques"
+  }
+}

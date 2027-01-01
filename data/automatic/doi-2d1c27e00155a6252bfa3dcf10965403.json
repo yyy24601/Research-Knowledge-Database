@@ -1,0 +1,34 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1117/12.3143697",
+  "title": "FCPNet: a frequency-conditioned prototype-correlation network for high-frequency SSVEP decoding with limited calibration trials",
+  "year": 2026,
+  "venue": "International Conference on Biomedical Imaging, Signal Processing (ICBSP)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning",
+    "representation-similarity"
+  ],
+  "paper_id": "f6d692377325ed564754dd12",
+  "source_catalog_revision": "0d6d885ee17d8a78640789833e1f229798350547",
+  "source_url": "https://doi.org/10.1117/12.3143697",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1117/12.3143697",
+  "source_provider": "crossref",
+  "source_identifier": "10.1117/12.3143697",
+  "source_sha256": "a35957506eda8bd256567220dca49777e28de1918867d30f6479add14a0abe7e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A compact prototype-correlation network with frequency-conditioned spatial matching.",
+    "motivation": "A compact prototype-correlation network with frequency-conditioned spatial matching",
+    "novelty": "FCPNet is a compact prototype-correlation network with frequency-conditioned spatial matching.",
+    "conclusion": "FCPNet is a compact prototype-correlation network with frequency-conditioned spatial matching.",
+    "contributions": "Compact prototype-correlation network with frequency-conditioned spatial matching"
+  }
+}
