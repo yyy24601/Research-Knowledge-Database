@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1186/s12939-025-02681-2",
+  "title": "Risk factors for catastrophic healthcare expenditure and high economic burden for children with anorectal malformations in Southwestern Uganda",
+  "year": 2025,
+  "venue": "International Journal for Equity in Health",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "1623a99ca6ffbf7b6605db30",
+  "source_catalog_revision": "d80e1aba86befe70b7ec67dee0e524c5f55d7568",
+  "source_url": "https://www.semanticscholar.org/paper/e1d2eac24aba564bb7ad1add39ba69b8f7b0278c",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/e1d2eac24aba564bb7ad1add39ba69b8f7b0278c",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "e1d2eac24aba564bb7ad1add39ba69b8f7b0278c",
+  "source_sha256": "b595439f2c6730e550e5d1388040b45e60a965558b7f823ed8745a5e4f08dc0d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Identifying methods to provide financial protection from catastrophic health expenditures among families of children with anorectal malformations in southwestern Uganda",
+    "motivation": "To identify methods to provide financial protection from catastrophic health expenditures among families of children with ARMs in southwestern Uganda.",
+    "conclusion": "The prevalence of catastrophic health expenditures among families of children with anorectal malformations in Uganda.",
+    "key_insight": "A cost exceeding 10% of annual income",
+    "methodology": "A combined retrospective and prospective cohort study"
+  }
+}

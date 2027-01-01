@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/icdmw69685.2025.00364",
+  "title": "Mitigating Catastrophic Forgetting Using Improved Clustering-Based Episodic Memory",
+  "year": 2025,
+  "venue": "IEEE International Conference on Data Mining Workshops (ICDMW)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3563cd74d358b817c1f6f34c",
+  "source_catalog_revision": "d80e1aba86befe70b7ec67dee0e524c5f55d7568",
+  "source_url": "https://www.semanticscholar.org/paper/aa1030c733d9c115b8290de76fecc3a205aa3716",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/aa1030c733d9c115b8290de76fecc3a205aa3716",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "aa1030c733d9c115b8290de76fecc3a205aa3716",
+  "source_sha256": "401b9a7d0a3c950f773f9938ffb15b00841c4d152f5fd0c3f1bac8c63aead53c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "domain incremental learning models",
+    "research_question": "Domain incremental learning models",
+    "motivation": "to improve the performance of domain incremental learning models",
+    "novelty": "Domain incremental learning models with improved clustering-based episodic memory",
+    "contributions": "STRATA-I and STRATA-II",
+    "key_findings": "STRATA-I and STRATA-II"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tccn.2025.3583118",
+  "title": "Innovative Specific Emitter Identification With Self-Supervised and Incremental Learning",
+  "year": 2026,
+  "venue": "IEEE Transactions on Cognitive Communications and Networking",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "dd04e1cbeeb145ab85d4f3ac",
+  "source_catalog_revision": "d80e1aba86befe70b7ec67dee0e524c5f55d7568",
+  "source_url": "https://www.semanticscholar.org/paper/c4fb914dcbea7418ac7ac39902d4e3406f3d9c7c",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/c4fb914dcbea7418ac7ac39902d4e3406f3d9c7c",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "c4fb914dcbea7418ac7ac39902d4e3406f3d9c7c",
+  "source_sha256": "660ae503c83016f87311a14162091cdcd97af0a591e9701f038df91c751c1cfe",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We integrate self-supervised learning into incremental learning to improve the identification accuracy of specific emitter identification.",
+    "research_problem": "A method for specific emitter identification",
+    "research_question": "We integrate self-supervised learning into incremental learning",
+    "motivation": "to improve the security of Internet of Things devices and wireless communication networks",
+    "conclusion": "We integrate self-supervised learning into incremental learning",
+    "contributions": "A novel method for identifying specific emitter identification",
+    "key_findings": "ADS-B dataset with 100 labeled new category training samples"
+  }
+}

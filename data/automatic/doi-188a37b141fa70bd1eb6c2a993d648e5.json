@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1016/j.hpopen.2025.100143",
+  "title": "Catastrophic and impoverishing out-of-pocket payments for health care in Poland in 2013–2021",
+  "year": 2025,
+  "venue": "Health Policy OPEN",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3298d593808f56608961504d",
+  "source_catalog_revision": "d80e1aba86befe70b7ec67dee0e524c5f55d7568",
+  "source_url": "https://www.semanticscholar.org/paper/51ad314393e9f86579f2fbe5f2711e3ecdbd6b12",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/51ad314393e9f86579f2fbe5f2711e3ecdbd6b12",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "51ad314393e9f86579f2fbe5f2711e3ecdbd6b12",
+  "source_sha256": "d1c6d396bd408d724cb3ec3a8a5820965dc154b63a43ce8fd305b6da5a20a458",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Catastrophic health spending is a major driver of catastrophic spending in Poland.",
+    "novelty": "Financial protection slightly deteriorated during the COVID-19 pandemic",
+    "conclusion": "Catastrophic spending is highly concentrated among the poorest households.",
+    "key_findings": "Catastrophic spending is highly concentrated among the poorest households."
+  }
+}

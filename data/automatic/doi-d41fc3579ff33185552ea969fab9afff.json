@@ -1,0 +1,39 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tpel.2025.3563853",
+  "title": "Remaining Useful Life Prediction of Power Electronic Devices With Physics-Informed Deep Learning and Sparse Data",
+  "year": 2025,
+  "venue": "IEEE Transactions on Power Electronics",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression"
+  ],
+  "paper_id": "175c5777850796b98dca926a",
+  "source_catalog_revision": "d80e1aba86befe70b7ec67dee0e524c5f55d7568",
+  "source_url": "https://www.semanticscholar.org/paper/ce5471031ce74b1900b5149c45411c3f956f80ce",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/ce5471031ce74b1900b5149c45411c3f956f80ce",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "ce5471031ce74b1900b5149c45411c3f956f80ce",
+  "source_sha256": "fdc78c7c72ebc4a664e157684ba5c3e58900fb18f29ab03aa2f0b56b7d1c9e15",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A physics-informed deep learning method for sparse RUL prediction.",
+    "research_problem": "Accurate remaining useful life prediction of silicon carbide mosfets",
+    "research_question": "physics-informed deep learning",
+    "motivation": "Physic-informed deep learning",
+    "novelty": "A physics-informed deep learning method designed for sparse RUL prediction",
+    "conclusion": "We propose a physics-informed deep learning method designed for sparse RUL prediction",
+    "research_gap": "Physic-informed deep learning",
+    "key_insight": "physics-informed deep learning",
+    "contributions": "Physic-informed deep learning",
+    "methodology": "physics-informed deep learning",
+    "key_findings": "A physics-informed deep learning method designed for sparse RUL prediction"
+  }
+}
