@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tmm.2024.3412389",
+  "title": "InfoUCL: Learning Informative Representations for Unsupervised Continual Learning",
+  "year": 2024,
+  "venue": "IEEE Transactions on Multimedia",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "representation"
+  ],
+  "paper_id": "6e2f1959b2dbca8b4abecdba",
+  "source_catalog_revision": "d80e1aba86befe70b7ec67dee0e524c5f55d7568",
+  "source_url": "https://www.semanticscholar.org/paper/5996584e8b4956592240d06c7cf80258c6230e09",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/5996584e8b4956592240d06c7cf80258c6230e09",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "5996584e8b4956592240d06c7cf80258c6230e09",
+  "source_sha256": "25cf00cc4da41c19e105f0784dc3ed3aa54d9fa182a3e741447eef96ebbaf93b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new UCL framework called InfoUCL.",
+    "research_question": "The texture bias problem in existing UCL methods",
+    "motivation": "to address texture bias",
+    "conclusion": "We propose a new UCL framework called InfoUCL"
+  }
+}

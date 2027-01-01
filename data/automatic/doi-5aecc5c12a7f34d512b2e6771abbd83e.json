@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tcad.2025.3562947",
+  "title": "AIL-DNN: Modeling of IC Interconnect Parasitic Capacitances Based on Adaptive Incremental Learning",
+  "year": 2025,
+  "venue": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "40dc0fece6e39461b1221e73",
+  "source_catalog_revision": "d80e1aba86befe70b7ec67dee0e524c5f55d7568",
+  "source_url": "https://www.semanticscholar.org/paper/0276c1d50c4ab13c910629fbbbea09634128f7af",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/0276c1d50c4ab13c910629fbbbea09634128f7af",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "0276c1d50c4ab13c910629fbbbea09634128f7af",
+  "source_sha256": "2ad4acc17c4122edeac7f95d79463a1e9f17a21f792f7b112585d5df9b7f4a6d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A deep neural network trained using adaptive incremental learning (AIL) for the efficient extraction of parasitic capacitance.",
+    "research_problem": "A deep neural network trained using adaptive incremental learning",
+    "research_question": "A deep neural network trained using adaptive incremental learning",
+    "motivation": "to improve the efficiency of DNN training",
+    "novelty": "A deep neural network trained using adaptive incremental learning",
+    "contributions": "Improve the efficiency and accuracy of DNN training",
+    "key_findings": "A novel adaptive incremental learning strategy to build the parasitic capacitance extraction pattern model"
+  }
+}
