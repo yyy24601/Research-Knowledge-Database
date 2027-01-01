@@ -1,0 +1,29 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/cvpr54509.2026.00633",
+  "title": "Lifelong Imitation Learning with Multimodal Latent Replay and Incremental Adjustment",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "8969dbe8c5e5623e556b3fc6",
+  "source_catalog_revision": "0d6d885ee17d8a78640789833e1f229798350547",
+  "source_url": "https://www.semanticscholar.org/paper/a9b97305ff48b84e4ade98a1fa0f12164c351f16",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/a9b97305ff48b84e4ade98a1fa0f12164c351f16",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "a9b97305ff48b84e4ade98a1fa0f12164c351f16",
+  "source_sha256": "62c8360ccd4ab955041fed086acb90278fd8478f42c4b38347fd26386b6e8e71",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "a lifelong imitation learning framework"
+  }
+}

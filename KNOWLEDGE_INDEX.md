@@ -2,7 +2,7 @@
 
 Machine candidates are not reviewed. Missing fields are unknown.
 
-Distinct cards: 15905; focus-topic candidates: 10942; intersection candidates: 667; minimum screening fields: 1728.
+Distinct cards: 15906; focus-topic candidates: 10943; intersection candidates: 667; minimum screening fields: 1728.
 
 [Detailed progress and field coverage](data/progress.json)
 
@@ -15556,6 +15556,7 @@ Distinct cards: 15905; focus-topic candidates: 10942; intersection candidates: 6
 | Cross-Modal Alternating Learning With Task-Aware Representations for Continual Learning | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://www.semanticscholar.org/paper/b4a45e2dcf8cff9aa15c6e49c0c736f70969ed84) |
 | Lightweight Deep Learning Methods for Industrial Product Surface Defect Detection | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://doi.org/10.9734/jerr/2026/v28i122080) |
 | LEViT: Locally Enhanced Vision Transformer for Efficient Object Re-Identification | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://www.semanticscholar.org/paper/6c8aa4281599d4aba7419295181938f7de536af9) |
+| Lifelong Imitation Learning with Multimodal Latent Replay and Incremental Adjustment | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://www.semanticscholar.org/paper/a9b97305ff48b84e4ade98a1fa0f12164c351f16) |
 | A unified hybrid framework for ocular diagnosis: Integrating few-shot learning with PCA-refined multi-backbone neural embedding fusion and symbolic classifiers | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://doi.org/10.1371/journal.pone.0360607) |
 | Online Continual Learning of End-to-End Speech Recognition Models | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://openalex.org/W4296070390) |
 | Demystifying Language Model Forgetting with Low-rank Example Associations | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://www.semanticscholar.org/paper/7f4cdb387cf5f0dc0172ca29bc26cf6e582560d7) |
