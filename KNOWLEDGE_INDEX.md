@@ -2,7 +2,7 @@
 
 Machine candidates are not reviewed. Missing fields are unknown.
 
-Distinct cards: 15895; focus-topic candidates: 10932; intersection candidates: 667; minimum screening fields: 1728.
+Distinct cards: 15896; focus-topic candidates: 10933; intersection candidates: 667; minimum screening fields: 1728.
 
 [Detailed progress and field coverage](data/progress.json)
 
@@ -15781,6 +15781,7 @@ Distinct cards: 15895; focus-topic candidates: 10932; intersection candidates: 6
 | Remaining Useful Life Prediction of Power Electronic Devices With Physics-Informed Deep Learning and Sparse Data | abstract | machine_candidate_unreviewed | 11 | [Abstract](https://www.semanticscholar.org/paper/ce5471031ce74b1900b5149c45411c3f956f80ce) |
 | Bi-Objective Continual Learning: Learning ‘New’ While Consolidating ‘Known’ | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://doi.org/10.1609/aaai.v34i04.6060) |
 | Internet of emotional people: Towards continual affective computing cross cultures via audiovisual signals | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://www.semanticscholar.org/paper/b9aeb72415c9a0a89a6b0e109845813ac54fd5bf) |
+| Low-redundancy distillation for continual learning | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://www.semanticscholar.org/paper/541935ec89c32a37ad01357ac0734880f50700d5) |
 | Few-Shot Class-Incremental Learning for System-Level Fault Diagnosis of Wind Turbine | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://www.semanticscholar.org/paper/2dba9777faefc047bee2bbe5b161c859d369a605) |
 | Bilevel Coreset Selection in Continual Learning: A New Formulation and Algorithm | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://www.semanticscholar.org/paper/842584729a0d71b5f33bbe0fe31e2539a67bb208) |
 | Residual Adapters for Targeted Updates in RNN-Transducer Based Speech Recognition System | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://www.semanticscholar.org/paper/f81a4792c07205abdc632d0147c14a2d60b9cd7e) |

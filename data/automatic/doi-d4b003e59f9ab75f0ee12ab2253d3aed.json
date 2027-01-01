@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1016/j.patcog.2025.111712",
+  "title": "Low-redundancy distillation for continual learning",
+  "year": 2025,
+  "venue": "Pattern Recognition",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "regularization"
+  ],
+  "paper_id": "d92ba05947a3b5f4cb30b9aa",
+  "source_catalog_revision": "d80e1aba86befe70b7ec67dee0e524c5f55d7568",
+  "source_url": "https://www.semanticscholar.org/paper/541935ec89c32a37ad01357ac0734880f50700d5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/541935ec89c32a37ad01357ac0734880f50700d5",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "541935ec89c32a37ad01357ac0734880f50700d5",
+  "source_sha256": "86c7a2690ab4cfb3d394777577f3b7a7102ce6350687ac1353337359f9cc6d8a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel method that improves model performance while maintaining training efficiency.",
+    "conclusion": "We propose Low-redundancy Distillation (LoRD)"
+  }
+}
