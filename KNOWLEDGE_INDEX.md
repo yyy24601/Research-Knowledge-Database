@@ -2,7 +2,7 @@
 
 Machine candidates are not reviewed. Missing fields are unknown.
 
-Distinct cards: 15904; focus-topic candidates: 10941; intersection candidates: 667; minimum screening fields: 1728.
+Distinct cards: 15905; focus-topic candidates: 10942; intersection candidates: 667; minimum screening fields: 1728.
 
 [Detailed progress and field coverage](data/progress.json)
 
@@ -15345,6 +15345,7 @@ Distinct cards: 15904; focus-topic candidates: 10941; intersection candidates: 6
 | Subnetwork-Lossless Robust Watermarking for Hostile Theft Attacks in Deep Transfer Learning Models | abstract | machine_candidate_unreviewed | 11 | [Abstract](https://www.semanticscholar.org/paper/1abb29cbdc9e990ee832af5d16e1246dba1b8f0c) |
 | ProtoSynNet: An LLM-Enhanced Prototype Meta-Learning Framework for Few-Shot Drug Synergy Prediction in Data-Scarce Cell Lines. | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://www.semanticscholar.org/paper/5ff594e72ad8fe6352b6e1a2b90dda33d71d285a) |
 | Unified Relational Graph Learning for Molecular Representation under Property Cliffs. | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://www.semanticscholar.org/paper/839d0a54c708e72f5371b0bcd28625eb5eef5c53) |
+| Lifelong Learning for Scene Recognition in Remote Sensing Images | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://www.semanticscholar.org/paper/159ad114dae3e5cb53b19fc3a5471880006c7d95) |
 | FedCapD: Federated class-incremental learning via capsule distillation and diffusion replay | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://openalex.org/W7138272853) |
 | Evaluating Differential Privacy in Federated Continual Learning | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://www.semanticscholar.org/paper/7009886fbde7f608e2e12e7984cf99821fa0d5a7) |
 | Personalization of a Cross-Subject Surface Electromyography Encoder Under a Small Calibration Budget | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://doi.org/10.3390/bioengineering13121569) |
