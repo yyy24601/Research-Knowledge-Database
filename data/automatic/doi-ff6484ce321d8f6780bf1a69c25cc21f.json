@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.21595/jve.2026.26665",
+  "title": "Physics-guided cross-token attention prototypical network for cross-domain few-shot bearing fault diagnosis",
+  "year": 2026,
+  "venue": "Journal of Vibroengineering",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "d78566e567099f8636a789fd",
+  "source_catalog_revision": "d1c4aaaacfa9a54b0b6ffdb72a2ce9702731b261",
+  "source_url": "https://doi.org/10.21595/jve.2026.26665",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.21595/jve.2026.26665",
+  "source_provider": "crossref",
+  "source_identifier": "10.21595/jve.2026.26665",
+  "source_sha256": "bf6ca09846e855d45e2f344db24eec9d48dc2c5c95a535c0a1d5ee2ebe5ac203",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A physics-guided prototypical network for target-domain episodic few-shot bearing fault diagnosis.",
+    "research_problem": "A physics-guided cross-token attention prototypical network",
+    "research_question": "A physics-guided cross-token attention prototypical network",
+    "motivation": "A physics-guided prototypical network for target-domain episodic few-shot bearing fault diagnosis",
+    "conclusion": "Phys-ECA-PGCA is a physics-guided cross-token attention prototypical network for target-domain episodic few-shot bearing fault diagnosis",
+    "key_findings": "Phys-ECA-PGCA is a physics-guided cross-token attention prototypical network"
+  }
+}

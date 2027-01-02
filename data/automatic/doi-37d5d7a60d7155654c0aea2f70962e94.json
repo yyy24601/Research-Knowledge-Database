@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.3390/math0004699453",
+  "title": "Prototype Consistency for Partial-Support Reconstruction in Cross-Corpus Few-Shot Speech Emotion Recognition",
+  "year": 2026,
+  "venue": "Mathematics",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "7e81438262e3184e23766d37",
+  "source_catalog_revision": "d1c4aaaacfa9a54b0b6ffdb72a2ce9702731b261",
+  "source_url": "https://doi.org/10.3390/math0004699453",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.3390/math0004699453",
+  "source_provider": "crossref",
+  "source_identifier": "10.3390/math0004699453",
+  "source_sha256": "208ad4cd89a19b2fae8155bc27d9e7f445acf25019a7bf9df831e15de55c4f36",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We extend Target-Biased Supervised Adaptation and Calibration with Adaptive Prototype Resampling Consistency to improve prediction consistency.",
+    "research_problem": "Target-Biased Supervised Adaptation and Calibration with Adaptive Prototype Resampling Consistency",
+    "research_question": "We extend Target-Biased Supervised Adaptation and Calibration with Adaptive Prototype Resampling Consistency (APRC)",
+    "novelty": "Target-Biased Supervised Adaptation and Calibration with Adaptive Prototype Resampling Consistency",
+    "conclusion": "We extend Target-Biased Supervised Adaptation and Calibration with Adaptive Prototype Resampling Consistency (APRC)",
+    "methodology": "Target-Biased Supervised Adaptation and Calibration"
+  }
+}

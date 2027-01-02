@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1609/aaai.v35i9.17006",
+  "title": "Lipschitz Lifelong Reinforcement Learning",
+  "year": 2021,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "2423060a8d59a0d30e339817",
+  "source_catalog_revision": "d1c4aaaacfa9a54b0b6ffdb72a2ce9702731b261",
+  "source_url": "https://doi.org/10.1609/aaai.v35i9.17006",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1609/aaai.v35i9.17006",
+  "source_provider": "crossref",
+  "source_identifier": "10.1609/aaai.v35i9.17006",
+  "source_sha256": "6a1c9b2d3932b5250fefc79fc9f44dd6e3896c1e069bc842b3c647faf6eac918",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel metric between Markov Decision Processes",
+    "motivation": "to improve the convergence rate",
+    "key_insight": "A novel metric between Markov Decision Processes",
+    "contributions": "A novel metric between Markov Decision Processes",
+    "key_findings": "PAC-MDP algorithm with improved convergence rate"
+  }
+}

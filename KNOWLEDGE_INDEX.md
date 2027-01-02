@@ -2,7 +2,7 @@
 
 Machine candidates are not reviewed. Missing fields are unknown.
 
-Distinct cards: 15907; focus-topic candidates: 10944; intersection candidates: 667; minimum screening fields: 1728.
+Distinct cards: 15911; focus-topic candidates: 10948; intersection candidates: 669; minimum screening fields: 1728.
 
 [Detailed progress and field coverage](data/progress.json)
 
@@ -15283,7 +15283,7 @@ Distinct cards: 15907; focus-topic candidates: 10944; intersection candidates: 6
 | Weather Jiu-Jitsu: Prospects for atmospheric nudging to defuse the impact of catastrophic weather extremes | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://doi.org/10.1371/journal.pwat.0000562) |
 | Semantics-Driven Generative Replay for Few-Shot Class Incremental Learning | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://www.semanticscholar.org/paper/aaf7fc55e3ddd07c89dee19ee878c76b7f03041a) |
 | Continual Self-Supervised Learning in Earth Observation with Embedding Regularization | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://openalex.org/W4387828972) |
-| Continual Learning for Named Entity Recognition | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://www.semanticscholar.org/paper/f4db6705fd899eaf54f700c0bfcea8801ab52a1b) |
+| Continual Learning for Named Entity Recognition | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://doi.org/10.1609/aaai.v35i15.17600) |
 | Federated continual learning based on weight self-optimization algorithm in non-iid | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://www.semanticscholar.org/paper/e65c5de731fb43b2221ef8d4f404989988ae935f) |
 | Mitigating Catastrophic Forgetting in Robotic Waste Sorting: A Continual Learning Framework with Dynamic Experience Replay | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://doi.org/10.1609/aaaiss.v9i1.42908) |
 | Continual Learning through Retrieval and Imagination | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://doi.org/10.1609/aaai.v36i8.20837) |
@@ -15330,6 +15330,7 @@ Distinct cards: 15907; focus-topic candidates: 10944; intersection candidates: 6
 | RE-LLM: A multitask large language model for automatic requirements engineering from app reviews | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://doi.org/10.1007/s10664-026-11016-w) |
 | Confusion Mixup Regularized Multimodal Fusion Network for Continual Egocentric Activity Recognition | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://openalex.org/W4390190114) |
 | CERT: Continual Pre-training on Sketches for Library-oriented Code Generation | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://doi.org/10.24963/ijcai.2022/329) |
+| Lifelong Person Re-identification by Pseudo Task Knowledge Preservation | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://doi.org/10.1609/aaai.v36i1.19949) |
 | PetroVR Fire: a virtual reality training system for catastrophic petrochemical firefighting with enhanced collision detection | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://www.semanticscholar.org/paper/19198230e338d374396dc7169bc914d3ee40ee46) |
 | Can Sparse Mixture-of-Experts Modularity Mitigate Catastrophic Forgetting in Class-Incremental Learning? | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://doi.org/10.5753/eries.2026.34863) |
 | Dense Text Retrieval Based on Pretrained Language Models: A Survey | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://doi.org/10.1145/3637870) |
@@ -15345,6 +15346,7 @@ Distinct cards: 15907; focus-topic candidates: 10944; intersection candidates: 6
 | Federated continual learning for vision-based plastic classification in recycling. | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://www.semanticscholar.org/paper/6522c54c0765d8c0d572960e7a6b935b5946f8f6) |
 | Subnetwork-Lossless Robust Watermarking for Hostile Theft Attacks in Deep Transfer Learning Models | abstract | machine_candidate_unreviewed | 11 | [Abstract](https://www.semanticscholar.org/paper/1abb29cbdc9e990ee832af5d16e1246dba1b8f0c) |
 | ProtoSynNet: An LLM-Enhanced Prototype Meta-Learning Framework for Few-Shot Drug Synergy Prediction in Data-Scarce Cell Lines. | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://www.semanticscholar.org/paper/5ff594e72ad8fe6352b6e1a2b90dda33d71d285a) |
+| Prototype Consistency for Partial-Support Reconstruction in Cross-Corpus Few-Shot Speech Emotion Recognition | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://doi.org/10.3390/math0004699453) |
 | Unified Relational Graph Learning for Molecular Representation under Property Cliffs. | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://www.semanticscholar.org/paper/839d0a54c708e72f5371b0bcd28625eb5eef5c53) |
 | Lifelong Learning for Scene Recognition in Remote Sensing Images | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://www.semanticscholar.org/paper/159ad114dae3e5cb53b19fc3a5471880006c7d95) |
 | FedCapD: Federated class-incremental learning via capsule distillation and diffusion replay | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://openalex.org/W7138272853) |
@@ -15383,7 +15385,7 @@ Distinct cards: 15907; focus-topic candidates: 10944; intersection candidates: 6
 | A Continual Learning Framework for Uncertainty-Aware Interactive Image Segmentation | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://doi.org/10.1609/aaai.v35i7.16752) |
 | Determining wildfire inventory sufficiency for susceptibility modeling: A few-shot learning framework with environmental stratification in western Iran | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://www.semanticscholar.org/paper/b050c3ab52fb05125fa6b471538c09b186034bb2) |
 | Multi-Modality Imaging for Accurate Valvular Lesion Diagnosis: A Case Report of Catastrophic Outcomes From Unrecognized Severe Aortic Regurgitation | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://www.semanticscholar.org/paper/3b1262ee95f0d3d4bd723c1e92b41dcb89ef79c4) |
-| PIA: Prototype interaction augmentation for few-shot object detection via class-aware attention | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://www.semanticscholar.org/paper/6fc6e0a426f45cd2147bebf1f3ac22651fbddfcf) |
+| PIA: Prototype interaction augmentation for few-shot object detection via class-aware attention | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://doi.org/10.1371/journal.pone.0364755) |
 | Induction heads: a mechanistic explanation of in-context learning | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://openalex.org/W7250713863) |
 | Incremental Object Learning From Contiguous Views | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://www.semanticscholar.org/paper/ee70c574dc06f0e17b1eaef1c9326d8533517f4c) |
 | GSPA-3D: Geometric-Semantic Prototype Augmentation for 3D FSCIL | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://www.semanticscholar.org/paper/53c714c0d22faa67aacd429e57f6707333595a83) |
@@ -15605,6 +15607,7 @@ Distinct cards: 15907; focus-topic candidates: 10944; intersection candidates: 6
 | One size does not fit all: income-sensitive thresholds for catastrophic health expenditure | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://doi.org/10.1093/heapol/czag013) |
 | Overcoming Catastrophic Forgetting in Dynamic Traffic Forecasting via Subgraph Continual Spatiotemporal Learning | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://www.semanticscholar.org/paper/44de6eee4b3517b3c555508a5190eb42f94df08b) |
 | Evaluating Differential Privacy in Federated Continual Learning: A Catastrophic Forgetting-Performance Tradeoff Analysis | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://www.semanticscholar.org/paper/eb16d4fd24ace656a898173574860e409e89398a) |
+| Lipschitz Lifelong Reinforcement Learning | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://doi.org/10.1609/aaai.v35i9.17006) |
 | Damage Control During Domain Adaptation for Transducer Based Automatic Speech Recognition | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://www.semanticscholar.org/paper/08e90f0e3df3fcde7d1df2faf10b3ff031da8978) |
 | Biological Continued Pretraining Reshapes the Capability Profile of a Foundation Model Without Catastrophic Forgetting | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://doi.org/10.64898/2026.07.06.736700) |
 | Few-Shot Class-Incremental Audio Classification With Adaptive Mitigation of Forgetting and Overfitting | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://openalex.org/W4394564382) |
@@ -15658,7 +15661,7 @@ Distinct cards: 15907; focus-topic candidates: 10944; intersection candidates: 6
 | Benchmarking Machine Learning Methods Against Finite Element and Empirical Models for Predicting Solder Joint Characteristic Life | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://www.semanticscholar.org/paper/4c80d99bf95e813ce442c8a8f1bcde64748e5a83) |
 | Intelligent Visual Inspection of Stay Cable Defects in Cable-Stayed Bridges: A Review from Deep Learning-Based Detection to Digital Perception | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://doi.org/10.3390/s26247890) |
 | Learnable Fractional-Gradient Phase Tokenization and Few-Shot Prototypical Networks for Cross-Subject sEMG Gesture Recognition | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://doi.org/10.1088/2631-8695/aecc2c) |
-| Continual Vision-Language Retrieval via Dynamic Knowledge Rectification | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://www.semanticscholar.org/paper/39c5c55a4683d4d6771dac038f03fa0a8dd5836e) |
+| Continual Vision-Language Retrieval via Dynamic Knowledge Rectification | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://doi.org/10.1609/aaai.v38i10.29054) |
 | Mitigating catastrophic forgetting in lifelong learning: a hybrid architecture integrating neural ordinary differential equations with memory-augmented transformers | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://www.semanticscholar.org/paper/6a705e4fa94004967ae90924b4cc9b3d461741e8) |
 | An Efficient Dataset Condensation Plugin and Its Application to Continual Learning | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://www.semanticscholar.org/paper/f92a59a33b2860db91131c3ae65116e8a5dce5bc) |
 | Continual Test-Time Domain Adaptation | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://www.semanticscholar.org/paper/0430dbcbfed0a737881d22340fb044028ed851a9) |
@@ -15861,7 +15864,7 @@ Distinct cards: 15907; focus-topic candidates: 10944; intersection candidates: 6
 | Born to Learn: the Inspiration, Progress, and Future of Evolved Plastic Artificial Neural Networks | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://www.semanticscholar.org/paper/ac3b0a08163a0fdd7c43f37502d02411eae0abc0) |
 | Generalising without Forgetting for Lifelong Person Re-Identification | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://doi.org/10.1609/aaai.v35i4.16395) |
 | Research data for Few-shot learning in sparse-spiking SNNs with Eventprop | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://openalex.org/W7252731538) |
-| Continual Unsupervised Generative Modelling via Online Optimal Transport | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://www.semanticscholar.org/paper/728873d024109209031e799a1489bc4da18ad210) |
+| Continual Unsupervised Generative Modelling via Online Optimal Transport | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://doi.org/10.1609/aaai.v39i21.34362) |
 | Intelligent monitoring and early warning of crop diseases and pests based on sensing technologies and field applications: A review | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://openalex.org/W7250258700) |
 | Continual Federated Learning Based on Knowledge Distillation | abstract | machine_candidate_unreviewed | 11 | [Abstract](https://doi.org/10.24963/ijcai.2022/303) |
 | A Minimalistic Unified Framework for Incremental Learning across Image Restoration Tasks | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://www.semanticscholar.org/paper/c969ab91165c4d7d9178408ac8689b103cc1e7ce) |
@@ -15913,5 +15916,6 @@ Distinct cards: 15907; focus-topic candidates: 10944; intersection candidates: 6
 | Case Report: A catastrophic combination: fatal esophageal-pericardial fistula following concomitant ethanol and radiofrequency ablation for atrial fibrillation | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://doi.org/10.3389/fphys.2026.1974298) |
 | Temporal Matching of Unsupervised Cluster Structures for Monitoring Post-Catastrophic Floodplain Dynamics: A Case Study of Khortytsia Island | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://doi.org/10.3390/land15040624) |
 | Dynamic Integration of Task-Specific Adapters for Class Incremental Learning | abstract | machine_candidate_unreviewed | 11 | [Abstract](https://www.semanticscholar.org/paper/9d104635f3d5a284c42371b7229f133ad2e24594) |
+| Physics-guided cross-token attention prototypical network for cross-domain few-shot bearing fault diagnosis | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://doi.org/10.21595/jve.2026.26665) |
 | A Review of Off-Line Mode Dataset Shifts | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://www.semanticscholar.org/paper/603f79c445d6a519d14f190d8db5b62e3689f988) |
 | When Response Variability Increases Neural Network Robustness to Synaptic Noise | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/q-bio/0510036v1) |

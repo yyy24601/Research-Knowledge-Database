@@ -1,0 +1,36 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1609/aaai.v36i1.19949",
+  "title": "Lifelong Person Re-identification by Pseudo Task Knowledge Preservation",
+  "year": 2022,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "217ef2a598ddf03d79101456",
+  "source_catalog_revision": "d1c4aaaacfa9a54b0b6ffdb72a2ce9702731b261",
+  "source_url": "https://doi.org/10.1609/aaai.v36i1.19949",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1609/aaai.v36i1.19949",
+  "source_provider": "crossref",
+  "source_identifier": "10.1609/aaai.v36i1.19949",
+  "source_sha256": "a89af5ce028223ce4f70e1e0f099b81166e9b459458cb9ed42ac1b16ee3ba49f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A pseudo task knowledge preservation framework for lifelong learning with task-wise domain gap.",
+    "research_problem": "Lifelong person re-identification",
+    "research_question": "A pseudo task knowledge preservation framework to alleviate the domain gap",
+    "motivation": "to overcome the task-wise domain gap",
+    "novelty": "A pseudo task knowledge preservation framework to alleviate the domain gap",
+    "key_insight": "A pseudo task knowledge preservation framework",
+    "contributions": "A pseudo task knowledge preservation framework to alleviate the domain gap",
+    "methodology": "pseudo task knowledge preservation framework",
+    "key_findings": "A pseudo task knowledge preservation framework to alleviate the domain gap"
+  }
+}
