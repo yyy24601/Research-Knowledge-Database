@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2612.51103",
+  "doi": null,
+  "title": "Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "continual-learning",
+    "expert-routing"
+  ],
+  "paper_id": "e8e64343e01ae09d9bedeea2",
+  "source_catalog_revision": "d1c4aaaacfa9a54b0b6ffdb72a2ce9702731b261",
+  "source_url": "https://arxiv.org/abs/2612.51103v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.51103v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.51103",
+  "source_sha256": "4440c98cd447f3193f7c24b02ab4c9f7bf3b31d716f91792540fe6e22bd198d3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A model that maintains prior knowledge and learns that a fact has changed is trained on a store of versioned facts.",
+    "motivation": "to learn that a fact has changed",
+    "conclusion": "Learning a change proved harder",
+    "key_findings": "retaining prior knowledge was the most tractable requirement"
+  }
+}

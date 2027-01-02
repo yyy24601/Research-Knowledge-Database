@@ -2,7 +2,7 @@
 
 Machine candidates are not reviewed. Missing fields are unknown.
 
-Distinct cards: 15911; focus-topic candidates: 10948; intersection candidates: 669; minimum screening fields: 1728.
+Distinct cards: 15912; focus-topic candidates: 10949; intersection candidates: 669; minimum screening fields: 1728.
 
 [Detailed progress and field coverage](data/progress.json)
 
@@ -15185,6 +15185,7 @@ Distinct cards: 15911; focus-topic candidates: 10948; intersection candidates: 6
 | Adapt Part of the Way: Class Text as a Prior for Few-Shot Self-Supervised Vision Models | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2612.48575v1) |
 | Words as Prototypes: Learning, Localizing, and Explaining Named Visual Concepts | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2612.50315v1) |
 | Few-Shot Causal Effect Estimation for New Continuous Treatments via Foundation Model Embeddings | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2612.50951v1) |
+| Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2612.51103v1) |
 | MBT: A Memory-Based Part of Speech Tagger-Generator | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://arxiv.org/abs/cmp-lg/9607012v1) |
 | Storage Capacity of the Tilinglike Learning Algorithm | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/cond-mat/0008162v1) |
 | openDaVE - a data visualisation and transformation framework | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/cond-mat/0210429v1) |
