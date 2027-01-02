@@ -2,7 +2,7 @@
 
 Machine candidates are not reviewed. Missing fields are unknown.
 
-Distinct cards: 15906; focus-topic candidates: 10943; intersection candidates: 667; minimum screening fields: 1728.
+Distinct cards: 15907; focus-topic candidates: 10944; intersection candidates: 667; minimum screening fields: 1728.
 
 [Detailed progress and field coverage](data/progress.json)
 
@@ -15228,6 +15228,7 @@ Distinct cards: 15906; focus-topic candidates: 10943; intersection candidates: 6
 | Abstract 5234: Delayed Embolization Coil Migration to the Tricuspid Valve Apparatus with Catastrophic Iatrogenic Valve Injury During Percutaneous Retrieval: A Case Highlighting the Need for Multidisciplinary Preparedness | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://doi.org/10.1161/circ.154.suppl_1.5234) |
 | Adaptive Orthogonal Projection for Batch and Online Continual Learning | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://doi.org/10.1609/aaai.v36i6.20634) |
 | Pathogen-mediated Evolutionary Path-shaping and Catastrophic Mismatch a Speculative framework for Dinosaur Extinction Dynamics and Human Compensatory Adaptation | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://doi.org/10.2139/ssrn.6301361) |
+| Lamer-SSL: Layer-Aware Mixture of Lora Experts for Continual Multilingual Expansion of Self-Supervised Models without Forgetting | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://openalex.org/W7155050942) |
 | TDR Cable Fault Detection under Unknown Termination Conditions Using Unbalanced Optimal Transport and a Normal Prototype Bank | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://openalex.org/W7250251060) |
 | Chatter Type Identification in Robotic Milling Using a PGNN Guided by Cross-Domain Response Consistency | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://doi.org/10.3390/machines14121504) |
 | Assessment of 1000-year and catastrophic flood waves for the Liptovská Mara reservoir (Slovakia) using historical data and rainfall-runoff modeling | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://openalex.org/W7202153209) |
@@ -15293,7 +15294,7 @@ Distinct cards: 15906; focus-topic candidates: 10943; intersection candidates: 6
 | A multi-scale convolutional Siamese network for few-shot fault diagnosis of unmanned aerial vehicle rotor | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://doi.org/10.21595/jve.2025.25101) |
 | FedDKP: Dual-Path Knowledge Decoupling with Prototype Calibration for Personalized Federated Learning | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://doi.org/10.3390/electronics0004749374) |
 | Speeding Up Temporal Interaction Graph Representation Learning through Graph Partitioning | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://openalex.org/W7241980173) |
-| Knowledge Efficient Federated Continual Learning for Industrial Edge Systems | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://www.semanticscholar.org/paper/8aee45e3fd24986bcc9a700ad6225fa2ad109e6e) |
+| Knowledge Efficient Federated Continual Learning for Industrial Edge Systems | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://openalex.org/W4407900341) |
 | Automated extraction of subjective cognitive decline from clinical notes in atrial fibrillation patients using large language models | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://doi.org/10.1002/alz71973_012514) |
 | Serious fun: Communicating hazard warnings for global catastrophic risks | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://doi.org/10.5334/bdk.al) |
 | Developing an Indonesian Fake News Detection System Using IndoBERT and ProtoNet for Few-Shot Learning | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://openalex.org/W7225062744) |
@@ -15570,7 +15571,7 @@ Distinct cards: 15906; focus-topic candidates: 10943; intersection candidates: 6
 | Unsupervised Lifelong Learning with Curricula | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://www.semanticscholar.org/paper/c4e60448cca0439090620c3ab264578914abde29) |
 | Exploiting Low-Level Sparsity for Efficient Large Language Model Inference on GPU with SpInfer | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://doi.org/10.1145/3833419) |
 | Adaptive Federated Continual Learning for Heterogeneous Edge Environments: A Data-Free Distillation Approach | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://openalex.org/W4408325634) |
-| SEAL++: Addressing Catastrophic Forgetting, Scalability, and Accessibility in Self-Adapting Language Models | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://www.semanticscholar.org/paper/b12b90bfc161290b3b9dc52350662fdc35015747) |
+| SEAL++: Addressing Catastrophic Forgetting, Scalability, and Accessibility in Self-Adapting Language Models | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://openalex.org/W7225854787) |
 | The Evolution of Deep Learning in EEG-Based BCIs (From CNNs to Transformers): Systematic Review | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://doi.org/10.61710/n3qvb250) |
 | Incremental Learning Using Conditional Adversarial Networks | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://openalex.org/W2995139074) |
 | Catastrophic cost exposure for oral anticancer therapy under marketplace HDHPs. | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://doi.org/10.1200/op.2026.22.10_suppl.8) |

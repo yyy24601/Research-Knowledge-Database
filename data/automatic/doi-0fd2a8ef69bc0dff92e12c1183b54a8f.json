@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/icassp55912.2026.11460741",
+  "title": "Lamer-SSL: Layer-Aware Mixture of Lora Experts for Continual Multilingual Expansion of Self-Supervised Models without Forgetting",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "modular",
+    "parameter-efficient"
+  ],
+  "paper_id": "8e016b0ef2d3b30c3de573a0",
+  "source_catalog_revision": "0d6d885ee17d8a78640789833e1f229798350547",
+  "source_url": "https://openalex.org/W7155050942",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7155050942",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7155050942",
+  "source_sha256": "417000f761ccec7994a866b6d0797326784d4516124a0efc7d921afa31181df9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "Lamer-SSL is parameter-efficient"
+  }
+}
